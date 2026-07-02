@@ -46,6 +46,11 @@ export const fmtRatioDelta = (ratio: number | null | undefined) => {
   return `${sign}${percent.format(delta)}`;
 };
 
+/** Trunca rótulos longos (sigla de partido no eixo Y de gráficos) para caber em espaços
+ * estreitos (mobile) sem estourar o container — ex. "REPUBLICANOS" -> "REPUBLIC…". */
+export const truncateLabel = (value: string, maxChars = 9): string =>
+  value.length > maxChars ? `${value.slice(0, maxChars - 1)}…` : value;
+
 export const fmtDate = (iso: string | null | undefined) => {
   if (!iso) return "—";
   const date = new Date(iso);

@@ -11,6 +11,7 @@ import {
 import type { Deputy } from "../../types";
 import { scoreColor } from "../../lib/colors";
 import { partyStats } from "../../lib/data";
+import { truncateLabel } from "../../lib/format";
 import { chartColors, useTheme } from "../../lib/theme";
 
 /** Average integrity by party, for parties with a meaningful bench (>= minSize). */
@@ -32,7 +33,13 @@ export function PartyScoreChart({ deputies, minSize = 5 }: { deputies: Deputy[];
         margin={{ top: 4, right: 44, bottom: 4, left: 8 }}
       >
         <XAxis type="number" domain={[0, 1000]} tick={axis} hide />
-        <YAxis type="category" dataKey="party" tick={axis} width={70} />
+        <YAxis
+          type="category"
+          dataKey="party"
+          tick={axis}
+          width={70}
+          tickFormatter={(value: string) => truncateLabel(value)}
+        />
         <Tooltip
           cursor={{ fill: c.cursor }}
           formatter={(value: number, _name, item) => [

@@ -11,7 +11,7 @@ import {
 import type { Deputy } from "../../types";
 import { partyColor } from "../../lib/colors";
 import { partyStats } from "../../lib/data";
-import { fmtCurrency } from "../../lib/format";
+import { fmtCurrency, truncateLabel } from "../../lib/format";
 import { useOffice } from "../../lib/office";
 import { chartColors, useTheme } from "../../lib/theme";
 
@@ -31,7 +31,13 @@ export function PartySpendingChart({ deputies, minSize = 5 }: { deputies: Deputy
       <BarChart data={stats} layout="vertical" margin={{ top: 4, right: 16, bottom: 4, left: 8 }}>
         <CartesianGrid strokeDasharray="3 3" stroke={c.grid} horizontal={false} />
         <XAxis type="number" tick={axis} tickFormatter={(value) => `${Math.round(value / 1000)}k`} />
-        <YAxis type="category" dataKey="party" tick={axis} width={70} />
+        <YAxis
+          type="category"
+          dataKey="party"
+          tick={axis}
+          width={70}
+          tickFormatter={(value: string) => truncateLabel(value)}
+        />
         <Tooltip
           cursor={{ fill: c.cursor }}
           formatter={(value: number) => [

@@ -10,6 +10,8 @@ __pycache__/
 .DS_Store
 # Configuração local do Claude Code (específica da máquina, não do projeto).
 .claude/settings.local.json
+# Cache/estado local do wrangler CLI (deploy do Cloudflare Pages) — não é código do projeto.
+.wrangler/
 
 # --- data/ é inteiramente SAÍDA do ETL (backend/poligrafo_politico/*.py), regenerada por
 # --- scripts/run_pipeline.py e scripts/run_pipeline_senado.py — nunca editada à mão. Os
