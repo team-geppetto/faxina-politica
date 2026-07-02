@@ -1,0 +1,26 @@
+{
+  "count": 2,
+  "deputy_id": 74299,
+  "propositions": [
+    {
+      "ano": 2025,
+      "ementa": "Altera o § 4º do art. 220 da Constituição Federal para dispor sobre restrições legais à propaganda de qualquer modalidade lotérica.",
+      "id": 2596372,
+      "numero": 49,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2596372"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Estabelece novas regras para as Subcomissões na Câmara dos Deputados, dando nova redação ao Art. 29 do Regimento Interno da Câmara dos Deputados.",
+      "id": 2423081,
+      "numero": 8,
+      "outcome": "pending",
+      "theme": "Processo Legislativo e Atuação Parlamentar",
+      "type": "PRC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2423081"
+    }
+  ]
+}

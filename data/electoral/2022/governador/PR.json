@@ -1,0 +1,88 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ADRIANO TEIXEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADRIANO TEIXEIRA",
+      "party": "PCO",
+      "sq_candidate": "160001717339",
+      "state": "PR"
+    },
+    {
+      "ballot_name": "PROFESSORA ANGELA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANGELA ALVES MACHADO",
+      "party": "PSOL",
+      "sq_candidate": "160001621857",
+      "state": "PR"
+    },
+    {
+      "ballot_name": "CARLOS MASSA RATINHO JUNIOR",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "CARLOS ROBERTO MASSA JUNIOR",
+      "party": "PSD",
+      "sq_candidate": "160001614467",
+      "state": "PR"
+    },
+    {
+      "ballot_name": "PROFESSOR IVAN",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "IVAN RAMOS BERNARDO",
+      "party": "PSTU",
+      "sq_candidate": "160001603284",
+      "state": "PR"
+    },
+    {
+      "ballot_name": "JONI CORREIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JONI SILVA CORREIA JUNIOR",
+      "party": "DC",
+      "sq_candidate": "160001654981",
+      "state": "PR"
+    },
+    {
+      "ballot_name": "GOMYDE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RICARDO CRACHINESKI GOMYDE",
+      "party": "PDT",
+      "sq_candidate": "160001621842",
+      "state": "PR"
+    },
+    {
+      "ballot_name": "REQUIÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROBERTO REQUIÃO DE MELLO E SILVA",
+      "party": "PT",
+      "sq_candidate": "160001600815",
+      "state": "PR"
+    },
+    {
+      "ballot_name": "SOLANGE FERREIRA BUENO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SOLANGE FERREIRA BUENO",
+      "party": "PMN",
+      "sq_candidate": "160001717338",
+      "state": "PR"
+    },
+    {
+      "ballot_name": "VIVI MOTTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VIVIANE MOTTA DIAS NEVES",
+      "party": "PCB",
+      "sq_candidate": "160001654909",
+      "state": "PR"
+    }
+  ],
+  "count": 9,
+  "position": "governador",
+  "uf": "PR"
+}

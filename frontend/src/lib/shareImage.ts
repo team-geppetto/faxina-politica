@@ -102,7 +102,7 @@ function buildSvg(deputy: Deputy, photoDataUrl: string | null): string {
     `<rect x="200" y="240" width="380" height="12" rx="6" fill="url(#bar)" opacity="0.85"/>` +
     `<circle cx="${markerX.toFixed(1)}" cy="246" r="9" fill="#ffffff" stroke="${color}" stroke-width="3"/>` +
     statsEl +
-    `<text x="${W / 2}" y="362" font-size="13" fill="#7b87a0" text-anchor="middle" font-family="sans-serif">Score dos Políticos · Dados ${year} (parcial) · Team-Geppetto</text>` +
+    `<text x="${W / 2}" y="362" font-size="13" fill="#7b87a0" text-anchor="middle" font-family="sans-serif">Faxina Política · Dados ${year} (parcial) · Team-Geppetto</text>` +
     `</svg>`
   );
 }

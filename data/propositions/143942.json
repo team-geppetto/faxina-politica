@@ -1,0 +1,186 @@
+{
+  "count": 18,
+  "deputy_id": 143942,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para permitir que microempresas e empresas de pequeno porte optantes pelo Simples Nacional apurem crédito fiscal decorrente de dispêndios com o desenvolvimento de sistemas de inteligência artificial brasileiros.",
+      "id": 2607743,
+      "numero": 49,
+      "outcome": "pending",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2607743"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui medidas de incentivo ao desenvolvimento de sistemas de inteligência artificial brasileiros; altera a Lei nº 11.196, de 21 de novembro de 2005, e a Lei nº 11.540, de 12 de novembro de 2007.",
+      "id": 2607741,
+      "numero": 1074,
+      "outcome": "pending",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2607741"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 155 da Constituição Federal para estabelecer alíquota máxima e base de cálculo exclusiva do Imposto sobre a Propriedade de Veículos Automotores – IPVA, e acrescenta dispositivos ao Ato das Disposições Constitucionais Transitórias para limitar despesas com publicidade institucional e com o Poder Legislativo.",
+      "id": 2604173,
+      "numero": 3,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604173"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o inciso XVI do art. 37 da Constituição Federal para permitir a acumulação de cargos públicos por outros profissionais da área da educação.",
+      "id": 2595818,
+      "numero": 48,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2595818"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 13.756, de 12 de dezembro de 2018, para reorganizar a distribuição dos percentuais destinados ao Ministério do Esporte advindos do produto da arrecadação da loteria de prognósticos numéricos, a fim de incluir a Federação Nacional dos Atletas Profissionais de Futebol (FENAPAF).",
+      "id": 2572560,
+      "numero": 5213,
+      "outcome": "pending",
+      "theme": "Esporte e Lazer",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2572560"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 - Estatuto da Criança e do Adolescente, para proibir a utilização de mecanismos de sorteio ou recompensa aleatória em jogos eletrônicos destinados ao público infantil.",
+      "id": 2562163,
+      "numero": 4649,
+      "outcome": "pending",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2562163"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o Decreto-Lei n. 2.848, de 7 de dezembro de 1940, para incluir como crime de constituição de milícia privada a exploração ilegal de serviços públicos essenciais.",
+      "id": 2401234,
+      "numero": 5353,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2401234"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei n. 10.826, de 22 de dezembro de 2003, para aumentar a pena em crime de posse ou porte de arma de fogo de uso restrito ou proibido que possuam alto potencial destrutivo.",
+      "id": 2401233,
+      "numero": 5352,
+      "outcome": "archived",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2401233"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei n. 7.210, de 11 de julho de 1984, para estabelecer percentuais para progressão de pena em crimes de lavagem de dinheiro e crime de porte de arma de uso restrito quando a arma possuir alto potencial destrutivo.",
+      "id": 2401231,
+      "numero": 5351,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2401231"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 12.340, de 1º de Dezembro de 2010, para incluir ações voltadas para a proteção, prevenção e recuperação de áreas costeiras afetadas por erosão e avanço do mar.",
+      "id": 2397179,
+      "numero": 5042,
+      "outcome": "pending",
+      "theme": "Meio Ambiente e Desenvolvimento Sustentável",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2397179"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 13.787, de 27 de dezembro de 2018, para tratar da segurança das informações relativas a prontuário de paciente.",
+      "id": 2388067,
+      "numero": 4498,
+      "outcome": "unknown",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2388067"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 11.903, de 14 de janeiro de 2009, para tratar da segurança dos dados relativos ao Sistema Nacional de Controle de Medicamentos.",
+      "id": 2388064,
+      "numero": 4497,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2388064"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o artigo 463 da Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943.",
+      "id": 2387876,
+      "numero": 4477,
+      "outcome": "pending",
+      "theme": "Trabalho e Emprego",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2387876"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Estabelece a definição de moedas sociais, bem como regula a sua emissão e transação através da tecnologia de registro distribuído.",
+      "id": 2387875,
+      "numero": 4476,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2387875"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 7.998, de 11 de janeiro de 1990, para dispor sobre a contribuição voluntária das empresas que façam uso de inteligência artificial para o Fundo de Amparo ao Trabalhador e a concessão do selo “Empresa Amiga do Emprego”.",
+      "id": 2372802,
+      "numero": 3423,
+      "outcome": "pending",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372802"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Estabelece o ano de 2030 como meta para o Brasil atingir 100% (cem por cento) de energia elétrica renovável.",
+      "id": 2372240,
+      "numero": 3347,
+      "outcome": "archived",
+      "theme": "Energia, Recursos Hídricos e Minerais",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372240"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 12.527, de 18 de Novembro de 2011, para garantir a imutabilidade, auditabilidade e segurança das informações.",
+      "id": 2368363,
+      "numero": 2987,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2368363"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 8.036, de 11 de maio de 1990, e a Lei nº 4.595, de 31 de dezembro de 1964, para assegurar fontes de financiamento para a produção de energia limpa.",
+      "id": 2366270,
+      "numero": 2860,
+      "outcome": "archived",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2366270"
+    }
+  ]
+}

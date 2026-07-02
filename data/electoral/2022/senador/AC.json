@@ -1,0 +1,88 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ALAN RICK",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "ALAN RICK MIRANDA",
+      "party": "UNIÃO",
+      "sq_candidate": "10001714547",
+      "state": "AC"
+    },
+    {
+      "ballot_name": "BEYRUTH",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "CARLOS AUGUSTO BEYRUTH BORGES",
+      "party": "PSDB",
+      "sq_candidate": "10001723811",
+      "state": "AC"
+    },
+    {
+      "ballot_name": "DIMAS SANDAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DIMAS DA SILVA SANDAS",
+      "party": "AGIR",
+      "sq_candidate": "10001606585",
+      "state": "AC"
+    },
+    {
+      "ballot_name": "DR. JENILSON LEITE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JANILSON LOPES LEITE",
+      "party": "PSB",
+      "sq_candidate": "10001643446",
+      "state": "AC"
+    },
+    {
+      "ballot_name": "NEY AMORIM",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOZINEY ALVES AMORIM",
+      "party": "PODE",
+      "sq_candidate": "10001649256",
+      "state": "AC"
+    },
+    {
+      "ballot_name": "MARCIA BITTAR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCIA ESPINOSA BITTAR",
+      "party": "PL",
+      "sq_candidate": "10001643706",
+      "state": "AC"
+    },
+    {
+      "ballot_name": "NAZARÉ ARAÚJO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA DE NAZARETH MELLO DE ARAUJO LAMBERT",
+      "party": "PT",
+      "sq_candidate": "10001643544",
+      "state": "AC"
+    },
+    {
+      "ballot_name": "SANDERSON MOURA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SANDERSON SILVA DE MOURA",
+      "party": "PSOL",
+      "sq_candidate": "10001595339",
+      "state": "AC"
+    },
+    {
+      "ballot_name": "DRA. VANDA MILANI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VANDA DENIR MILANI NOGUEIRA",
+      "party": "PROS",
+      "sq_candidate": "10001601615",
+      "state": "AC"
+    }
+  ],
+  "count": 9,
+  "position": "senador",
+  "uf": "AC"
+}

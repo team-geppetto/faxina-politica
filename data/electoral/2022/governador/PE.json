@@ -1,0 +1,106 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ANDERSON FERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANDERSON FERREIRA RODRIGUES",
+      "party": "PL",
+      "sq_candidate": "170001602587",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CLAUDIA RIBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLAUDIA MACHADO RIBEIRO",
+      "party": "PSTU",
+      "sq_candidate": "170001601203",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DANILO CABRAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DANILO JORGE DE BARROS CABRAL",
+      "party": "PSB",
+      "sq_candidate": "170001618087",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JADILSON BOMBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JADILSON FRANCISCO DE ANDRADE",
+      "party": "PMB",
+      "sq_candidate": "170001613254",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JONES MANOEL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JONES MANOEL DA SILVA",
+      "party": "PCB",
+      "sq_candidate": "170001715590",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOÃO ARNALDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO ARNALDO NOVAES JÚNIOR",
+      "party": "PSOL",
+      "sq_candidate": "170001715331",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARÍLIA ARRAES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARÍLIA VALENÇA ROCHA ARRAES DE ALENCAR",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610442",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MIGUEL COELHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MIGUEL DE SOUZA LEÃO COELHO",
+      "party": "UNIÃO",
+      "sq_candidate": "170001604111",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RAQUEL LYRA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "RAQUEL TEIXEIRA LYRA LUCENA",
+      "party": "PSDB",
+      "sq_candidate": "170001604087",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "UBIRACY OLÍMPIO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "UBIRACY OLÍMPIO DA SILVA",
+      "party": "PCO",
+      "sq_candidate": "170001717342",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PASTOR WELLINGTON",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WELLINGTON DUARTE CARNEIRO",
+      "party": "PTB",
+      "sq_candidate": "170001618273",
+      "state": "PE"
+    }
+  ],
+  "count": 11,
+  "position": "governador",
+  "uf": "PE"
+}

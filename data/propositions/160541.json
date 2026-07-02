@@ -1,0 +1,26 @@
+{
+  "count": 2,
+  "deputy_id": 160541,
+  "propositions": [
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 9.433, de 8 de janeiro de 1997, para estabelecer categorial social para a cobrança pelo uso dos recursos hídricos.",
+      "id": 2561374,
+      "numero": 4620,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2561374"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o inciso LXXX ao artigo 5º da Constituição Federal para tornar imprescritível os crimes sexuais quando cometidos contra menores de doze anos de idade.",
+      "id": 2504516,
+      "numero": 21,
+      "outcome": "pending",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2504516"
+    }
+  ]
+}

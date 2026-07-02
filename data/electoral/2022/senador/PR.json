@@ -1,0 +1,97 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ALINE SLEUTJES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALINE SLEUTJES",
+      "party": "PROS",
+      "sq_candidate": "160001654975",
+      "state": "PR"
+    },
+    {
+      "ballot_name": "ALVARO DIAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALVARO FERNANDES DIAS",
+      "party": "PODE",
+      "sq_candidate": "160001614980",
+      "state": "PR"
+    },
+    {
+      "ballot_name": "DR SABOIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS EDUARDO SABOIA GOMES",
+      "party": "PMN",
+      "sq_candidate": "160001717642",
+      "state": "PR"
+    },
+    {
+      "ballot_name": "ROSANE FERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLEUSA ROSANE RIBAS FERREIRA",
+      "party": "PV",
+      "sq_candidate": "160001615117",
+      "state": "PR"
+    },
+    {
+      "ballot_name": "DESIREE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ENEIDA DESIREE SALGADO",
+      "party": "PDT",
+      "sq_candidate": "160001621902",
+      "state": "PR"
+    },
+    {
+      "ballot_name": "LAERSON MATIAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LAERSON VIDAL MATIAS",
+      "party": "PSOL",
+      "sq_candidate": "160001654754",
+      "state": "PR"
+    },
+    {
+      "ballot_name": "ORLANDO PESSUTI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ORLANDO PESSUTI",
+      "party": "MDB",
+      "sq_candidate": "160001654927",
+      "state": "PR"
+    },
+    {
+      "ballot_name": "PAULO MARTINS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PAULO EDUARDO LIMA MARTINS",
+      "party": "PL",
+      "sq_candidate": "160001621868",
+      "state": "PR"
+    },
+    {
+      "ballot_name": "ROBERTO FRANÇA DA SILVA JUNIOR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROBERTO FRANÇA DA SILVA JUNIOR",
+      "party": "PCO",
+      "sq_candidate": "160001717640",
+      "state": "PR"
+    },
+    {
+      "ballot_name": "SERGIO MORO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "SERGIO FERNANDO MORO",
+      "party": "UNIÃO",
+      "sq_candidate": "160001621846",
+      "state": "PR"
+    }
+  ],
+  "count": 10,
+  "position": "senador",
+  "uf": "PR"
+}

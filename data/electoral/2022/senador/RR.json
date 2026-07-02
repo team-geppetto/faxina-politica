@@ -1,0 +1,88 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "BARTÔ MACUXI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "BARTOLOMEU DA SILVA TOMAZ",
+      "party": "PSOL",
+      "sq_candidate": "230001610813",
+      "state": "RR"
+    },
+    {
+      "ballot_name": "JUIZ HELDER GIRÃO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "HELDER GIRÃO BARRETO",
+      "party": "PMN",
+      "sq_candidate": "230001610960",
+      "state": "RR"
+    },
+    {
+      "ballot_name": "DR. HIRAN",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "HIRAN MANUEL GONÇALVES DA SILVA",
+      "party": "PP",
+      "sq_candidate": "230001604259",
+      "state": "RR"
+    },
+    {
+      "ballot_name": "DR ILDERSON",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ILDERSON PEREIRA SILVA",
+      "party": "PTB",
+      "sq_candidate": "230001691798",
+      "state": "RR"
+    },
+    {
+      "ballot_name": "MARANHÃO DO POVÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "IRAN DE OLIVEIRA MARINHO",
+      "party": "PDT",
+      "sq_candidate": "230001670969",
+      "state": "RR"
+    },
+    {
+      "ballot_name": "MAURICIO COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MAURÍCIO COSTA DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "230001611094",
+      "state": "RR"
+    },
+    {
+      "ballot_name": "OZEAS COLARES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "OZEAS COSTA COLARES JUNIOR",
+      "party": "PODE",
+      "sq_candidate": "230001605864",
+      "state": "RR"
+    },
+    {
+      "ballot_name": "ROMERO JUCÁ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROMERO JUCÁ FILHO",
+      "party": "MDB",
+      "sq_candidate": "230001602198",
+      "state": "RR"
+    },
+    {
+      "ballot_name": "TELMARIO MOTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "TELMARIO MOTA DE OLIVEIRA",
+      "party": "PROS",
+      "sq_candidate": "230001600038",
+      "state": "RR"
+    }
+  ],
+  "count": 9,
+  "position": "senador",
+  "uf": "RR"
+}

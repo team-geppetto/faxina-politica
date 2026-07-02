@@ -1,0 +1,115 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ELIELTON LIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELIELTON REGO LIRA",
+      "party": "AVANTE",
+      "sq_candidate": "140001648414",
+      "state": "PA"
+    },
+    {
+      "ballot_name": "FLEXA RIBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FERNANDO DE SOUZA FLEXA RIBEIRO",
+      "party": "PP",
+      "sq_candidate": "140001611666",
+      "state": "PA"
+    },
+    {
+      "ballot_name": "GIDEON",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GIDEON WINDSOR BUSH MIRANDA DA SILVA",
+      "party": "AGIR",
+      "sq_candidate": "140001721632",
+      "state": "PA"
+    },
+    {
+      "ballot_name": "DELEGADO JARDEL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JARDEL LUIS CASTRO GUIMARÃES",
+      "party": "PODE",
+      "sq_candidate": "140001648644",
+      "state": "PA"
+    },
+    {
+      "ballot_name": "BETO FARO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "JOSÉ ROBERTO OLIVEIRA FARO",
+      "party": "PT",
+      "sq_candidate": "140001611661",
+      "state": "PA"
+    },
+    {
+      "ballot_name": "PROFESSOR JOÃO SANTIAGO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO CARLOS DA SILVA SANTIAGO",
+      "party": "PSTU",
+      "sq_candidate": "140001651202",
+      "state": "PA"
+    },
+    {
+      "ballot_name": "PIONEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MANOEL CARLOS ANTUNES",
+      "party": "PSDB",
+      "sq_candidate": "140001650188",
+      "state": "PA"
+    },
+    {
+      "ballot_name": "SABBÁ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCIO ANTONIO SABBÁ CORRÊA",
+      "party": "PMB",
+      "sq_candidate": "140001723472",
+      "state": "PA"
+    },
+    {
+      "ballot_name": "MARIO COUTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIO COUTO FILHO",
+      "party": "PL",
+      "sq_candidate": "140001600249",
+      "state": "PA"
+    },
+    {
+      "ballot_name": "PRADO SÁ",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MÁRIO DAVID PRADO SÁ",
+      "party": "PV",
+      "sq_candidate": "140001725923",
+      "state": "PA"
+    },
+    {
+      "ballot_name": "PAULO CASTELO BRANCO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PAULO GUILHERME SANTOS CASTELO BRANCO",
+      "party": "PROS",
+      "sq_candidate": "140001677260",
+      "state": "PA"
+    },
+    {
+      "ballot_name": "RENATA FONSECA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RENATA ABREU DO NASCIMENTO FONSECA",
+      "party": "PRTB",
+      "sq_candidate": "140001721581",
+      "state": "PA"
+    }
+  ],
+  "count": 12,
+  "position": "senador",
+  "uf": "PA"
+}

@@ -1,0 +1,79 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "AMAZONINO MENDES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AMAZONINO ARMANDO MENDES",
+      "party": "CIDADANIA",
+      "sq_candidate": "40001643027",
+      "state": "AM"
+    },
+    {
+      "ballot_name": "EDUARDO BRAGA",
+      "candidacy_status": "APTO",
+      "election_result": "2º TURNO",
+      "name": "CARLOS EDUARDO DE SOUZA BRAGA",
+      "party": "MDB",
+      "sq_candidate": "40001610345",
+      "state": "AM"
+    },
+    {
+      "ballot_name": "CAROL BRAZ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CAROLINE DA SILVA BRAZ",
+      "party": "PDT",
+      "sq_candidate": "40001618329",
+      "state": "AM"
+    },
+    {
+      "ballot_name": "DR ISRAEL TUYUKA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ISRAEL FONTES DUTRA",
+      "party": "PSOL",
+      "sq_candidate": "40001719168",
+      "state": "AM"
+    },
+    {
+      "ballot_name": "HENRIQUE OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE HENRIQUE OLIVEIRA",
+      "party": "PODE",
+      "sq_candidate": "40001719317",
+      "state": "AM"
+    },
+    {
+      "ballot_name": "RICARDO NICOLAU",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIS RICARDO SALDANHA NICOLAU",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "40001639064",
+      "state": "AM"
+    },
+    {
+      "ballot_name": "NAIR BLAIR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NAIR QUEIROZ BLAIR",
+      "party": "AGIR",
+      "sq_candidate": "40001718559",
+      "state": "AM"
+    },
+    {
+      "ballot_name": "WILSON LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "WILSON MIRANDA LIMA",
+      "party": "UNIÃO",
+      "sq_candidate": "40001619528",
+      "state": "AM"
+    }
+  ],
+  "count": 8,
+  "position": "governador",
+  "uf": "AM"
+}

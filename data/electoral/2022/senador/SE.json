@@ -1,0 +1,70 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "AIRTON COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AIRTON COSTA SANTOS",
+      "party": "DC",
+      "sq_candidate": "260001634212",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "VALADARES FILHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO CARLOS VALADARES FILHO",
+      "party": "PSB",
+      "sq_candidate": "260001666588",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DELEGADA DANIELLE GARCIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DANIELLE GARCIA ALVES",
+      "party": "PODE",
+      "sq_candidate": "260001600752",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DR. EDUARDO AMORIM",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDUARDO ALVES DO AMORIM",
+      "party": "PL",
+      "sq_candidate": "260001693738",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "HENRI CLAY",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "HENRI CLAY SANTOS ANDRADE",
+      "party": "PSOL",
+      "sq_candidate": "260001636124",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "HERALDO GOES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "HERALDO EDER GOES",
+      "party": "PSTU",
+      "sq_candidate": "260001691281",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "LAÉRCIO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "LAERCIO JOSE DE OLIVEIRA",
+      "party": "PP",
+      "sq_candidate": "260001635426",
+      "state": "SE"
+    }
+  ],
+  "count": 7,
+  "position": "senador",
+  "uf": "SE"
+}

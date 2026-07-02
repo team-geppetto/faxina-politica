@@ -1,0 +1,86 @@
+{
+  "count": 8,
+  "deputy_id": 227310,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Institui a Política Nacional de Transparência Pedagógica e Participação Familiar na educação básica, assegurando aos pais ou responsáveis o direito à informação prévia, ao diálogo qualificado e à precedência na orientação moral e religiosa de seus filhos menores",
+      "id": 2625881,
+      "numero": 2474,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2625881"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui o Programa \"Minha Empresa, Meu Futuro\", estabelecendo isenção de tributos federais para novos empreendimentos fundados por jovens em municípios com Índice de Desenvolvimento Humano Municipal (IDH-M) inferior à média nacional, e dá outras providências.",
+      "id": 2624360,
+      "numero": 2367,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2624360"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui o Programa \"Minha Empresa, Meu Futuro\", estabelecendo isenção de tributos federais para novos empreendimentos fundados por jovens em municípios com Índice de Desenvolvimento Humano Municipal (IDH-M) inferior à média nacional, e dá outras providências.",
+      "id": 2624322,
+      "numero": 2365,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2624322"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 228 da Constituição Federal, para reduzir a idade mínima de imputabilidade penal, nas condições que estabelece.",
+      "id": 2623604,
+      "numero": 9,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623604"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 228 da Constituição Federal para admitir, em caráter excepcional, a redução da maioridade penal em casos de crimes hediondos e de crueldade extrema contra pessoas e animais.",
+      "id": 2623400,
+      "numero": 8,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623400"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui a Política Nacional de Integração Tecnológica Estruturada na Educação Básica - Novo Saber; autoriza a criação de Núcleos de Produção Intelectual Aplicada à Educação Básica no âmbito das Instituições Científicas, Tecnológicas e de Inovação; incentiva a criação dos Centros de Vocações Tecnológicas Compartilhados; e estabelece mecanismos de indução federativa, em consonância com a Política Nacional de Educação Digital.",
+      "id": 2609192,
+      "numero": 1196,
+      "outcome": "pending",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609192"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Este Decreto Legislativo susta os efeitos da Nota Técnica Conjunta n° 2/2024-SAPS/SAES/MS.",
+      "id": 2419066,
+      "numero": 24,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419066"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a limitação de distância máxima entre o local de residência do paciente e a unidade de hemodiálise para atendimento de hemodiálise",
+      "id": 2415668,
+      "numero": 6133,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2415668"
+    }
+  ]
+}

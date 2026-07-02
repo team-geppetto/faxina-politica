@@ -1,0 +1,88 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "CORONEL DIEGO MELO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DIEGO GOMES MELO",
+      "party": "PL",
+      "sq_candidate": "180001601250",
+      "state": "PI"
+    },
+    {
+      "ballot_name": "GERALDO CARVALHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GERALDO DO NASCIMENTO CARVALHO",
+      "party": "PSTU",
+      "sq_candidate": "180001613545",
+      "state": "PI"
+    },
+    {
+      "ballot_name": "GESSY LIMA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GESSY KARLA LIMA BORGES FONSECA",
+      "party": "PSC",
+      "sq_candidate": "180001718004",
+      "state": "PI"
+    },
+    {
+      "ballot_name": "GUSTAVO HENRIQUE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GUSTAVO HENRIQUE LEITE FEIJÓ",
+      "party": "PATRIOTA",
+      "sq_candidate": "180001643494",
+      "state": "PI"
+    },
+    {
+      "ballot_name": "LOURDES  MELO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA DE LOURDES SOARES MELO",
+      "party": "PCO",
+      "sq_candidate": "180001713460",
+      "state": "PI"
+    },
+    {
+      "ballot_name": "MADALENA NUNES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA MADALENA NUNES",
+      "party": "PSOL",
+      "sq_candidate": "180001645030",
+      "state": "PI"
+    },
+    {
+      "ballot_name": "RAFAEL FONTELES",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "RAFAEL TAJRA FONTELES",
+      "party": "PT",
+      "sq_candidate": "180001604027",
+      "state": "PI"
+    },
+    {
+      "ballot_name": "RAVENNA CASTRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RAVENNA DE CASTRO LIMA AZEVEDO",
+      "party": "PMN",
+      "sq_candidate": "180001713732",
+      "state": "PI"
+    },
+    {
+      "ballot_name": "SILVIO MENDES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SILVIO MENDES DE OLIVEIRA FILHO",
+      "party": "UNIÃO",
+      "sq_candidate": "180001600497",
+      "state": "PI"
+    }
+  ],
+  "count": 9,
+  "position": "governador",
+  "uf": "PI"
+}

@@ -1,0 +1,70 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ARIDELMO ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ARIDELMO JOSÉ CAMPANHARO TEIXEIRA",
+      "party": "NOVO",
+      "sq_candidate": "80001606304",
+      "state": "ES"
+    },
+    {
+      "ballot_name": "AUDIFAX",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AUDIFAX CHARLES PIMENTEL BARCELOS",
+      "party": "REDE",
+      "sq_candidate": "80001713735",
+      "state": "ES"
+    },
+    {
+      "ballot_name": "MANATO",
+      "candidacy_status": "APTO",
+      "election_result": "2º TURNO",
+      "name": "CARLOS HUMBERTO MANNATO",
+      "party": "PL",
+      "sq_candidate": "80001721262",
+      "state": "ES"
+    },
+    {
+      "ballot_name": "CLAUDIO PAIVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLAUDIO CESAR MATTOS PAIVA",
+      "party": "PRTB",
+      "sq_candidate": "80001721631",
+      "state": "ES"
+    },
+    {
+      "ballot_name": "GUERINO ZANON",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GUERINO LUIZ ZANON",
+      "party": "PSD",
+      "sq_candidate": "80001723584",
+      "state": "ES"
+    },
+    {
+      "ballot_name": "RENATO CASAGRANDE",
+      "candidacy_status": "APTO",
+      "election_result": "2º TURNO",
+      "name": "JOSÉ RENATO CASAGRANDE",
+      "party": "PSB",
+      "sq_candidate": "80001649123",
+      "state": "ES"
+    },
+    {
+      "ballot_name": "CAPITÃO VINICIUS SOUSA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VINICIUS CASSIO CORREA DE SOUSA",
+      "party": "PSTU",
+      "sq_candidate": "80001609415",
+      "state": "ES"
+    }
+  ],
+  "count": 7,
+  "position": "governador",
+  "uf": "ES"
+}

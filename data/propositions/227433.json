@@ -1,0 +1,246 @@
+{
+  "count": 24,
+  "deputy_id": 227433,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera a da Lei nº \t13.756, de 12 de dezembro de 2018, para ampliar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa destinado a diversos setores da sociedade e para destinar parte da arrecadação para o fomento do ensino, da pesquisa, da extensão e da inovação na área do esporte nas universidades públicas brasileiras.",
+      "id": 2604836,
+      "numero": 773,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604836"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 14.597, de 14 de junho de 2023, que Institui a Lei Geral do Esporte, para vedar o desligamento de atletas em formação durante o período letivo escolar pelas organizações esportivas formadoras de atletas.",
+      "id": 2572628,
+      "numero": 5224,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2572628"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Esta Lei altera o artigo 5º, inciso XLIII, da Constituição Federal, o qual prevê que nos casos de crimes previstos neste inciso, a pena deverá ser cumprida integralmente em regime fechado, por eles respondendo os mandantes, os executores e os que, podendo evitá-los, se omitirem, e dá outras providências.",
+      "id": 2551011,
+      "numero": 32,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2551011"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o artigo 36 da Lei nº 14.597, de 14 de junho de 2023, para conceder prioridade para o recebimento de recursos públicos às organizações esportivas formadoras de atletas.",
+      "id": 2501704,
+      "numero": 1930,
+      "outcome": "pending",
+      "theme": "Esporte e Lazer",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2501704"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre incentivos e benefícios para fomentar as atividades de caráter desportivo e dá outras providências.",
+      "id": 2480979,
+      "numero": 234,
+      "outcome": "became_law",
+      "theme": "Economia",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2480979"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Declara o rapé sagrado ancestral como manifestação da cultura nacional.",
+      "id": 2480977,
+      "numero": 4957,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2480977"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o Dia Nacional do Espírito Esportivo, a ser comemorado, anualmente, no dia 29 de Agosto.",
+      "id": 2479577,
+      "numero": 4858,
+      "outcome": "pending",
+      "theme": "Esporte e Lazer",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2479577"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o Dia Nacional da Crônica Esportiva, a ser comemorado, anualmente, no dia 16 de maio.",
+      "id": 2476509,
+      "numero": 4714,
+      "outcome": "pending",
+      "theme": "Esporte e Lazer",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2476509"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o §9º do artigo 166 da Constituição Federal para destinar parte dos recursos oriundos das emendas individuais a programas e ações relacionados ao Esporte.",
+      "id": 2471383,
+      "numero": 44,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2471383"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o inciso VI ao art. 51 da Constituição Federal, para estabelecer competência privativa à Câmara dos Deputados relativa à fiscalização das atividades das agências reguladoras.",
+      "id": 2467670,
+      "numero": 42,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467670"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a oferta de atividades esportivas nas escolas em períodos não letivos.",
+      "id": 2455797,
+      "numero": 3356,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2455797"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Constituição Federal para acrescentar o Capítulo IX - Da Promoção Da Igualdade Racial, que institui o Fundo Nacional de Reparação Econômica e de Promoção da Igualdade Racial (FNREPIR) com o objetivo de promover a igualdade de oportunidades e a inclusão social dos brasileiros pretos e pardos, e dá outras providências",
+      "id": 2447265,
+      "numero": 27,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447265"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a concessão de Bolsa-Atleta aos atletas pertencentes à categoria máster ou similar",
+      "id": 2447181,
+      "numero": 2776,
+      "outcome": "pending",
+      "theme": "Esporte e Lazer",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447181"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera as Lei nºs 9.250, de 26 de dezembro de 1995 e a 11.438, de 29 de dezembro de 2006, para permitir às pessoas físicas a doação e patrocínio diretamente em sua Declaração de Ajuste Anual do Imposto de Renda a projetos desportivos, paradesportivos e ao Fundo Nacional do Esporte (Fundesporte).",
+      "id": 2441665,
+      "numero": 2461,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2441665"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o Dia Nacional da Crônica Esportiva, a ser comemorado, anualmente, no dia 16 de maio.",
+      "id": 2441077,
+      "numero": 2407,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2441077"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui a Política Nacional “Esporte em todas as Escolas”.",
+      "id": 2437440,
+      "numero": 2151,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2437440"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 9656, de 3 de junho de 1998, que dispõe sobre os planos e seguros privados de assistência à saúde, para dispor sobre o cancelamento em massa de contratos em andamento e dá outras providências",
+      "id": 2436937,
+      "numero": 2107,
+      "outcome": "unknown",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2436937"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o Programa Moradia Primeiro.",
+      "id": 2436298,
+      "numero": 2030,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2436298"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 14.620, de 13 de julho de 2023, que dispõe sobre o Programa Minha Casa, Minha Vida, para incluir as famílias que têm algum membro diagnosticado com Transtorno do Espectro Autista (TEA) no atendimento habitacional prioritário.",
+      "id": 2432420,
+      "numero": 1706,
+      "outcome": "unknown",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2432420"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a obrigatoriedade de divulgação das remunerações dos funcionários de Organizações Sociais que prestam serviços públicos e dá outras providências.",
+      "id": 2431073,
+      "numero": 1574,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2431073"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre medidas emergenciais para atenuar os efeitos da crise decorrente de desastres naturais nos setores de turismo e de cultura do Estado do Rio Grande do Sul.\r\n\r\nNOVA EMENTA: Dispõe sobre medidas emergenciais destinadas aos setores de turismo e de cultura do Estado do Rio Grande do Sul.",
+      "id": 2431026,
+      "numero": 1564,
+      "outcome": "became_law",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2431026"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a dedução de doações no imposto sobre a renda das doações efetuadas para a assistência às pessoas afetadas e a recuperação de danos decorrentes das enchentes no estado do Rio Grande do Sul em 2024.",
+      "id": 2431025,
+      "numero": 1563,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2431025"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 14.597 de 14 de junho de 2023, que Institui a Lei Geral do Esporte para dispor sobre a inclusão de salas sensoriais em estádios de futebol para atendimento a pessoas com Transtorno do Espectro Autista (TEA).",
+      "id": 2417101,
+      "numero": 107,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2417101"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Declara o Jiu-Jitsu como manifestação da cultura brasileira e patrimônio cultural imaterial, e institui o Dia do Jiu-Jitsu.",
+      "id": 2416920,
+      "numero": 47,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2416920"
+    }
+  ]
+}

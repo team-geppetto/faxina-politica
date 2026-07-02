@@ -1,0 +1,26 @@
+{
+  "count": 2,
+  "deputy_id": 160565,
+  "propositions": [
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a prioridade epidemiológica no tratamento de doenças neuromusculares com paralisia motora e dá outras providências.",
+      "id": 510035,
+      "numero": 934,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=510035"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre direito a dano moral e concessão de pensão especial à pessoa com Microcefalia ou com Síndrome de Guillain-Barré, decorrentes do Zika Vírus.\r\n\r\nNOVA EMENTA: Dispõe sobre o direito a indenização por dano moral e a concessão de pensão especial à pessoa com deficiência permanente decorrente de síndrome congênita associada à infecção pelo vírus Zika ou de Síndrome de Guillain-Barré causada pelo vírus Zika; e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, e as Leis nºs 8.742, de 7 de dezembro de 1993, e 8.213, de 24 de julho de 1991.",
+      "id": 2074843,
+      "numero": 6064,
+      "outcome": "became_law",
+      "theme": "Previdência e Assistência Social",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2074843"
+    }
+  ]
+}

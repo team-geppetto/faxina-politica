@@ -1,0 +1,70 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "AMARÍLIO MACÊDO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "AMARILIO PROENÇA DE MACÊDO",
+      "party": "PSDB",
+      "sq_candidate": "60001613000",
+      "state": "CE"
+    },
+    {
+      "ballot_name": "ENFERMEIRA ANA PAULA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ANA PAULA BRANDÃO DA SILVA FARIAS",
+      "party": "PDT",
+      "sq_candidate": "60001723707",
+      "state": "CE"
+    },
+    {
+      "ballot_name": "CAMILO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "CAMILO SOBREIRA DE SANTANA",
+      "party": "PT",
+      "sq_candidate": "60001633582",
+      "state": "CE"
+    },
+    {
+      "ballot_name": "ERIKA AMORIM",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ERIKA GONÇALVES AMORIM",
+      "party": "PSD",
+      "sq_candidate": "60001731829",
+      "state": "CE"
+    },
+    {
+      "ballot_name": "CARLOS SILVA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCO CARLOS ALVES DA SILVA",
+      "party": "PSTU",
+      "sq_candidate": "60001608997",
+      "state": "CE"
+    },
+    {
+      "ballot_name": "KAMILA CARDOSO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "KAMILA CARDOSO DE SOUZA RIBEIRO",
+      "party": "AVANTE",
+      "sq_candidate": "60001633970",
+      "state": "CE"
+    },
+    {
+      "ballot_name": "PAULO ANACÉ",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "PAULO RUBENS BARBOSA FRANÇA",
+      "party": "PSOL",
+      "sq_candidate": "60001613057",
+      "state": "CE"
+    }
+  ],
+  "count": 7,
+  "position": "senador",
+  "uf": "CE"
+}

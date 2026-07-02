@@ -1,0 +1,847 @@
+{
+  "apto_count": 25727,
+  "candidate_count": 28461,
+  "generated_at": "2026-06-29T16:24:07.723585+00:00",
+  "inapto_count": 2734,
+  "methodology": {
+    "caveat": "Candidaturas de 2026 só ficam disponíveis após o registro (agosto/2026); até lá usa-se uma eleição de referência anterior (2022).",
+    "eligibility": "APTO/INAPTO é a situação da candidatura no TSE — um FATO factual, exibido sem rótulo de mérito e FORA do score.",
+    "scope": "Camada eleitoral: todos os candidatos titulares (exclui vice/suplente) da eleição de referência 2022, por cargo e UF. Fonte oficial consulta_cand do TSE."
+  },
+  "positions": [
+    {
+      "apto": 11,
+      "code": 1,
+      "elected": 1,
+      "inapto": 2,
+      "label": "Presidente",
+      "slug": "presidente",
+      "states": [
+        {
+          "apto": 11,
+          "elected": 1,
+          "inapto": 2,
+          "total": 13,
+          "uf": "BR"
+        }
+      ],
+      "total": 13
+    },
+    {
+      "apto": 205,
+      "code": 3,
+      "elected": 19,
+      "inapto": 23,
+      "label": "Governador",
+      "slug": "governador",
+      "states": [
+        {
+          "apto": 7,
+          "elected": 1,
+          "inapto": 0,
+          "total": 7,
+          "uf": "AC"
+        },
+        {
+          "apto": 7,
+          "elected": 0,
+          "inapto": 0,
+          "total": 7,
+          "uf": "AL"
+        },
+        {
+          "apto": 8,
+          "elected": 1,
+          "inapto": 0,
+          "total": 8,
+          "uf": "AM"
+        },
+        {
+          "apto": 5,
+          "elected": 1,
+          "inapto": 1,
+          "total": 6,
+          "uf": "AP"
+        },
+        {
+          "apto": 6,
+          "elected": 0,
+          "inapto": 0,
+          "total": 6,
+          "uf": "BA"
+        },
+        {
+          "apto": 6,
+          "elected": 1,
+          "inapto": 0,
+          "total": 6,
+          "uf": "CE"
+        },
+        {
+          "apto": 10,
+          "elected": 1,
+          "inapto": 2,
+          "total": 12,
+          "uf": "DF"
+        },
+        {
+          "apto": 7,
+          "elected": 0,
+          "inapto": 0,
+          "total": 7,
+          "uf": "ES"
+        },
+        {
+          "apto": 8,
+          "elected": 1,
+          "inapto": 1,
+          "total": 9,
+          "uf": "GO"
+        },
+        {
+          "apto": 9,
+          "elected": 1,
+          "inapto": 0,
+          "total": 9,
+          "uf": "MA"
+        },
+        {
+          "apto": 10,
+          "elected": 1,
+          "inapto": 0,
+          "total": 10,
+          "uf": "MG"
+        },
+        {
+          "apto": 7,
+          "elected": 1,
+          "inapto": 1,
+          "total": 8,
+          "uf": "MS"
+        },
+        {
+          "apto": 4,
+          "elected": 1,
+          "inapto": 0,
+          "total": 4,
+          "uf": "MT"
+        },
+        {
+          "apto": 8,
+          "elected": 1,
+          "inapto": 1,
+          "total": 9,
+          "uf": "PA"
+        },
+        {
+          "apto": 7,
+          "elected": 0,
+          "inapto": 1,
+          "total": 8,
+          "uf": "PB"
+        },
+        {
+          "apto": 10,
+          "elected": 1,
+          "inapto": 1,
+          "total": 11,
+          "uf": "PE"
+        },
+        {
+          "apto": 6,
+          "elected": 1,
+          "inapto": 3,
+          "total": 9,
+          "uf": "PI"
+        },
+        {
+          "apto": 9,
+          "elected": 1,
+          "inapto": 0,
+          "total": 9,
+          "uf": "PR"
+        },
+        {
+          "apto": 6,
+          "elected": 1,
+          "inapto": 3,
+          "total": 9,
+          "uf": "RJ"
+        },
+        {
+          "apto": 9,
+          "elected": 1,
+          "inapto": 0,
+          "total": 9,
+          "uf": "RN"
+        },
+        {
+          "apto": 5,
+          "elected": 0,
+          "inapto": 2,
+          "total": 7,
+          "uf": "RO"
+        },
+        {
+          "apto": 8,
+          "elected": 1,
+          "inapto": 1,
+          "total": 9,
+          "uf": "RR"
+        },
+        {
+          "apto": 10,
+          "elected": 1,
+          "inapto": 2,
+          "total": 12,
+          "uf": "RS"
+        },
+        {
+          "apto": 9,
+          "elected": 0,
+          "inapto": 1,
+          "total": 10,
+          "uf": "SC"
+        },
+        {
+          "apto": 7,
+          "elected": 0,
+          "inapto": 2,
+          "total": 9,
+          "uf": "SE"
+        },
+        {
+          "apto": 10,
+          "elected": 0,
+          "inapto": 0,
+          "total": 10,
+          "uf": "SP"
+        },
+        {
+          "apto": 7,
+          "elected": 1,
+          "inapto": 1,
+          "total": 8,
+          "uf": "TO"
+        }
+      ],
+      "total": 228
+    },
+    {
+      "apto": 207,
+      "code": 5,
+      "elected": 27,
+      "inapto": 36,
+      "label": "Senador",
+      "slug": "senador",
+      "states": [
+        {
+          "apto": 8,
+          "elected": 1,
+          "inapto": 1,
+          "total": 9,
+          "uf": "AC"
+        },
+        {
+          "apto": 4,
+          "elected": 1,
+          "inapto": 1,
+          "total": 5,
+          "uf": "AL"
+        },
+        {
+          "apto": 8,
+          "elected": 1,
+          "inapto": 0,
+          "total": 8,
+          "uf": "AM"
+        },
+        {
+          "apto": 7,
+          "elected": 1,
+          "inapto": 1,
+          "total": 8,
+          "uf": "AP"
+        },
+        {
+          "apto": 5,
+          "elected": 1,
+          "inapto": 1,
+          "total": 6,
+          "uf": "BA"
+        },
+        {
+          "apto": 3,
+          "elected": 1,
+          "inapto": 4,
+          "total": 7,
+          "uf": "CE"
+        },
+        {
+          "apto": 10,
+          "elected": 1,
+          "inapto": 3,
+          "total": 13,
+          "uf": "DF"
+        },
+        {
+          "apto": 9,
+          "elected": 1,
+          "inapto": 0,
+          "total": 9,
+          "uf": "ES"
+        },
+        {
+          "apto": 9,
+          "elected": 1,
+          "inapto": 1,
+          "total": 10,
+          "uf": "GO"
+        },
+        {
+          "apto": 5,
+          "elected": 1,
+          "inapto": 0,
+          "total": 5,
+          "uf": "MA"
+        },
+        {
+          "apto": 9,
+          "elected": 1,
+          "inapto": 0,
+          "total": 9,
+          "uf": "MG"
+        },
+        {
+          "apto": 6,
+          "elected": 1,
+          "inapto": 0,
+          "total": 6,
+          "uf": "MS"
+        },
+        {
+          "apto": 6,
+          "elected": 1,
+          "inapto": 1,
+          "total": 7,
+          "uf": "MT"
+        },
+        {
+          "apto": 10,
+          "elected": 1,
+          "inapto": 2,
+          "total": 12,
+          "uf": "PA"
+        },
+        {
+          "apto": 6,
+          "elected": 1,
+          "inapto": 2,
+          "total": 8,
+          "uf": "PB"
+        },
+        {
+          "apto": 8,
+          "elected": 1,
+          "inapto": 1,
+          "total": 9,
+          "uf": "PE"
+        },
+        {
+          "apto": 6,
+          "elected": 1,
+          "inapto": 2,
+          "total": 8,
+          "uf": "PI"
+        },
+        {
+          "apto": 10,
+          "elected": 1,
+          "inapto": 0,
+          "total": 10,
+          "uf": "PR"
+        },
+        {
+          "apto": 10,
+          "elected": 1,
+          "inapto": 4,
+          "total": 14,
+          "uf": "RJ"
+        },
+        {
+          "apto": 10,
+          "elected": 1,
+          "inapto": 0,
+          "total": 10,
+          "uf": "RN"
+        },
+        {
+          "apto": 6,
+          "elected": 1,
+          "inapto": 2,
+          "total": 8,
+          "uf": "RO"
+        },
+        {
+          "apto": 8,
+          "elected": 1,
+          "inapto": 1,
+          "total": 9,
+          "uf": "RR"
+        },
+        {
+          "apto": 8,
+          "elected": 1,
+          "inapto": 3,
+          "total": 11,
+          "uf": "RS"
+        },
+        {
+          "apto": 9,
+          "elected": 1,
+          "inapto": 2,
+          "total": 11,
+          "uf": "SC"
+        },
+        {
+          "apto": 7,
+          "elected": 1,
+          "inapto": 0,
+          "total": 7,
+          "uf": "SE"
+        },
+        {
+          "apto": 10,
+          "elected": 1,
+          "inapto": 1,
+          "total": 11,
+          "uf": "SP"
+        },
+        {
+          "apto": 10,
+          "elected": 1,
+          "inapto": 3,
+          "total": 13,
+          "uf": "TO"
+        }
+      ],
+      "total": 243
+    },
+    {
+      "apto": 9476,
+      "code": 6,
+      "elected": 513,
+      "inapto": 1154,
+      "label": "Deputado Federal",
+      "slug": "deputado-federal",
+      "states": [
+        {
+          "apto": 128,
+          "elected": 8,
+          "inapto": 12,
+          "total": 140,
+          "uf": "AC"
+        },
+        {
+          "apto": 150,
+          "elected": 9,
+          "inapto": 34,
+          "total": 184,
+          "uf": "AL"
+        },
+        {
+          "apto": 149,
+          "elected": 8,
+          "inapto": 24,
+          "total": 173,
+          "uf": "AM"
+        },
+        {
+          "apto": 127,
+          "elected": 8,
+          "inapto": 27,
+          "total": 154,
+          "uf": "AP"
+        },
+        {
+          "apto": 666,
+          "elected": 39,
+          "inapto": 110,
+          "total": 776,
+          "uf": "BA"
+        },
+        {
+          "apto": 340,
+          "elected": 22,
+          "inapto": 74,
+          "total": 414,
+          "uf": "CE"
+        },
+        {
+          "apto": 195,
+          "elected": 8,
+          "inapto": 21,
+          "total": 216,
+          "uf": "DF"
+        },
+        {
+          "apto": 185,
+          "elected": 10,
+          "inapto": 16,
+          "total": 201,
+          "uf": "ES"
+        },
+        {
+          "apto": 336,
+          "elected": 17,
+          "inapto": 55,
+          "total": 391,
+          "uf": "GO"
+        },
+        {
+          "apto": 319,
+          "elected": 18,
+          "inapto": 48,
+          "total": 367,
+          "uf": "MA"
+        },
+        {
+          "apto": 1016,
+          "elected": 53,
+          "inapto": 87,
+          "total": 1103,
+          "uf": "MG"
+        },
+        {
+          "apto": 147,
+          "elected": 8,
+          "inapto": 14,
+          "total": 161,
+          "uf": "MS"
+        },
+        {
+          "apto": 148,
+          "elected": 8,
+          "inapto": 15,
+          "total": 163,
+          "uf": "MT"
+        },
+        {
+          "apto": 293,
+          "elected": 17,
+          "inapto": 30,
+          "total": 323,
+          "uf": "PA"
+        },
+        {
+          "apto": 196,
+          "elected": 12,
+          "inapto": 55,
+          "total": 251,
+          "uf": "PB"
+        },
+        {
+          "apto": 409,
+          "elected": 25,
+          "inapto": 65,
+          "total": 474,
+          "uf": "PE"
+        },
+        {
+          "apto": 153,
+          "elected": 10,
+          "inapto": 24,
+          "total": 177,
+          "uf": "PI"
+        },
+        {
+          "apto": 588,
+          "elected": 30,
+          "inapto": 44,
+          "total": 632,
+          "uf": "PR"
+        },
+        {
+          "apto": 1004,
+          "elected": 46,
+          "inapto": 79,
+          "total": 1083,
+          "uf": "RJ"
+        },
+        {
+          "apto": 167,
+          "elected": 8,
+          "inapto": 20,
+          "total": 187,
+          "uf": "RN"
+        },
+        {
+          "apto": 148,
+          "elected": 8,
+          "inapto": 17,
+          "total": 165,
+          "uf": "RO"
+        },
+        {
+          "apto": 139,
+          "elected": 8,
+          "inapto": 26,
+          "total": 165,
+          "uf": "RR"
+        },
+        {
+          "apto": 509,
+          "elected": 31,
+          "inapto": 37,
+          "total": 546,
+          "uf": "RS"
+        },
+        {
+          "apto": 286,
+          "elected": 16,
+          "inapto": 28,
+          "total": 314,
+          "uf": "SC"
+        },
+        {
+          "apto": 146,
+          "elected": 8,
+          "inapto": 23,
+          "total": 169,
+          "uf": "SE"
+        },
+        {
+          "apto": 1388,
+          "elected": 70,
+          "inapto": 152,
+          "total": 1540,
+          "uf": "SP"
+        },
+        {
+          "apto": 144,
+          "elected": 8,
+          "inapto": 17,
+          "total": 161,
+          "uf": "TO"
+        }
+      ],
+      "total": 10630
+    },
+    {
+      "apto": 15257,
+      "code": 7,
+      "elected": 1035,
+      "inapto": 1480,
+      "label": "Deputado Estadual",
+      "slug": "deputado-estadual",
+      "states": [
+        {
+          "apto": 330,
+          "elected": 24,
+          "inapto": 29,
+          "total": 359,
+          "uf": "AC"
+        },
+        {
+          "apto": 239,
+          "elected": 27,
+          "inapto": 43,
+          "total": 282,
+          "uf": "AL"
+        },
+        {
+          "apto": 409,
+          "elected": 24,
+          "inapto": 34,
+          "total": 443,
+          "uf": "AM"
+        },
+        {
+          "apto": 325,
+          "elected": 24,
+          "inapto": 39,
+          "total": 364,
+          "uf": "AP"
+        },
+        {
+          "apto": 844,
+          "elected": 63,
+          "inapto": 69,
+          "total": 913,
+          "uf": "BA"
+        },
+        {
+          "apto": 501,
+          "elected": 46,
+          "inapto": 72,
+          "total": 573,
+          "uf": "CE"
+        },
+        {
+          "apto": 492,
+          "elected": 30,
+          "inapto": 42,
+          "total": 534,
+          "uf": "ES"
+        },
+        {
+          "apto": 728,
+          "elected": 41,
+          "inapto": 72,
+          "total": 800,
+          "uf": "GO"
+        },
+        {
+          "apto": 509,
+          "elected": 42,
+          "inapto": 50,
+          "total": 559,
+          "uf": "MA"
+        },
+        {
+          "apto": 1340,
+          "elected": 77,
+          "inapto": 71,
+          "total": 1411,
+          "uf": "MG"
+        },
+        {
+          "apto": 346,
+          "elected": 24,
+          "inapto": 51,
+          "total": 397,
+          "uf": "MS"
+        },
+        {
+          "apto": 273,
+          "elected": 24,
+          "inapto": 56,
+          "total": 329,
+          "uf": "MT"
+        },
+        {
+          "apto": 589,
+          "elected": 41,
+          "inapto": 63,
+          "total": 652,
+          "uf": "PA"
+        },
+        {
+          "apto": 393,
+          "elected": 36,
+          "inapto": 68,
+          "total": 461,
+          "uf": "PB"
+        },
+        {
+          "apto": 544,
+          "elected": 49,
+          "inapto": 69,
+          "total": 613,
+          "uf": "PE"
+        },
+        {
+          "apto": 184,
+          "elected": 30,
+          "inapto": 26,
+          "total": 210,
+          "uf": "PI"
+        },
+        {
+          "apto": 836,
+          "elected": 54,
+          "inapto": 66,
+          "total": 902,
+          "uf": "PR"
+        },
+        {
+          "apto": 1529,
+          "elected": 70,
+          "inapto": 110,
+          "total": 1639,
+          "uf": "RJ"
+        },
+        {
+          "apto": 296,
+          "elected": 24,
+          "inapto": 24,
+          "total": 320,
+          "uf": "RN"
+        },
+        {
+          "apto": 389,
+          "elected": 24,
+          "inapto": 34,
+          "total": 423,
+          "uf": "RO"
+        },
+        {
+          "apto": 370,
+          "elected": 24,
+          "inapto": 37,
+          "total": 407,
+          "uf": "RR"
+        },
+        {
+          "apto": 773,
+          "elected": 55,
+          "inapto": 57,
+          "total": 830,
+          "uf": "RS"
+        },
+        {
+          "apto": 571,
+          "elected": 40,
+          "inapto": 46,
+          "total": 617,
+          "uf": "SC"
+        },
+        {
+          "apto": 304,
+          "elected": 24,
+          "inapto": 24,
+          "total": 328,
+          "uf": "SE"
+        },
+        {
+          "apto": 1868,
+          "elected": 94,
+          "inapto": 191,
+          "total": 2059,
+          "uf": "SP"
+        },
+        {
+          "apto": 275,
+          "elected": 24,
+          "inapto": 37,
+          "total": 312,
+          "uf": "TO"
+        }
+      ],
+      "total": 16737
+    },
+    {
+      "apto": 571,
+      "code": 8,
+      "elected": 24,
+      "inapto": 39,
+      "label": "Deputado Distrital",
+      "slug": "deputado-distrital",
+      "states": [
+        {
+          "apto": 571,
+          "elected": 24,
+          "inapto": 39,
+          "total": 610,
+          "uf": "DF"
+        }
+      ],
+      "total": 610
+    }
+  ],
+  "source": "tse_consulta_cand",
+  "source_file": "data/tse",
+  "source_url": "https://dadosabertos.tse.jus.br/dataset/candidatos",
+  "status": "ok",
+  "year": 2022
+}

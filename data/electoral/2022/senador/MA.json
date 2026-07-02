@@ -1,0 +1,52 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "FLÁVIO DINO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "FLÁVIO DINO DE CASTRO E COSTA",
+      "party": "PSB",
+      "sq_candidate": "100001607043",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PASTOR IVO NOGUEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "IVO NOGUEIRA",
+      "party": "DC",
+      "sq_candidate": "100001613450",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ANTONIA CARIONGO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA ANTONIA TEIXEIRA DIAS",
+      "party": "PSOL",
+      "sq_candidate": "100001713306",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ROBERTO ROCHA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROBERTO COELHO ROCHA",
+      "party": "PTB",
+      "sq_candidate": "100001639640",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SAULO ARCANGELI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SAULO COSTA ARCANGELI",
+      "party": "PSTU",
+      "sq_candidate": "100001600010",
+      "state": "MA"
+    }
+  ],
+  "count": 5,
+  "position": "senador",
+  "uf": "MA"
+}

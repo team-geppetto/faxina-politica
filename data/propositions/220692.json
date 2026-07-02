@@ -1,0 +1,66 @@
+{
+  "count": 6,
+  "deputy_id": 220692,
+  "propositions": [
+    {
+      "ano": 2025,
+      "ementa": "Altera os artigos 103-B e 130-A da Constituição Federal, para modificar a composição do Conselho Nacional de Justiça e do Conselho Nacional do Ministério Público.",
+      "id": 2598301,
+      "numero": 50,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2598301"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 12.188, de 11 de janeiro de 2010, para estabelecer a presença de engenheiros agrônomos, médicos veterinários ou zootecnistas, sempre que possível, entre os profissionais responsáveis pela execução dos serviços executados no âmbito do Programa Nacional de Assistência Técnica e Extensão Rural na Agricultura Familiar e na Reforma Agrária (Pronater).",
+      "id": 2526485,
+      "numero": 2925,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2526485"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dá nova redação ao inciso XIII, do artigo 7° da Constituição Federal para dispor sobre a redução da jornada de trabalho para quatro dias por semana no Brasil.",
+      "id": 2485341,
+      "numero": 8,
+      "outcome": "archived",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485341"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o §9º do artigo 166 da Constituição Federal para destinar parte dos recursos oriundos das emendas individuais a programas e ações relacionados ao Esporte.",
+      "id": 2471383,
+      "numero": 44,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2471383"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 8.989, de 24 de fevereiro de 1995, para conceder isenção do Imposto sobre Produtos Industrializados – IPI para os automóveis adquiridos por motoristas que exerçam o transporte remunerado privado individual de passageiros e para as motocicletas adquiridas por pessoas físicas que prestem serviço de entrega de mercadorias por intermédio de empresa de plataforma digital.",
+      "id": 2359509,
+      "numero": 2301,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2359509"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Insere o art. 18-A na Lei nº 13.022, de 8 de agosto de 2014, que dispõe sobre o Estatuto das Guardas Municipais, para estabelecer como direito de seus servidores o acesso a armamento adequado, acompanhamento psicológico e capacitação e treinamento permanentes, nos termos que especifica.",
+      "id": 2355932,
+      "numero": 1846,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2355932"
+    }
+  ]
+}

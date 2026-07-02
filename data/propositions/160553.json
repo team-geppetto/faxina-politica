@@ -1,0 +1,96 @@
+{
+  "count": 9,
+  "deputy_id": 160553,
+  "propositions": [
+    {
+      "ano": 2025,
+      "ementa": "Denomina “Viaduto Papa Francisco” o viaduto rodoviário localizado no Km 2,3 da rodovia BR-488, no Município de Aparecida, Estado de São Paulo.",
+      "id": 2500260,
+      "numero": 1856,
+      "outcome": "became_law",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2500260"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+      "id": 2458742,
+      "numero": 34,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Constituição Federal para acrescentar o Capítulo IX - Da Promoção Da Igualdade Racial, que institui o Fundo Nacional de Reparação Econômica e de Promoção da Igualdade Racial (FNREPIR) com o objetivo de promover a igualdade de oportunidades e a inclusão social dos brasileiros pretos e pardos, e dá outras providências",
+      "id": 2447265,
+      "numero": 27,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447265"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o §2º no Art. 4º da Constituição para acrescentar a integração dos países de língua portuguesa entre os princípios que regem as relações internacionais da República Federativa do Brasil.",
+      "id": 2436619,
+      "numero": 23,
+      "outcome": "pending",
+      "theme": "Relações Internacionais e Comércio Exterior",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2436619"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Prêmio Brasil Mais Inclusão Amália Barros.",
+      "id": 2433455,
+      "numero": 21,
+      "outcome": "archived",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PRC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2433455"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o Programa Acredita no Primeiro Passo, o Programa de Mobilização de Capital Privado Externo e Proteção Cambial - Programa Eco Invest Brasil, altera a Lei nº 13.999, de 18 de maio de 2020, para instituir o Programa de Crédito e Financiamento de Dívidas de Microempreendedores Individuais e Microempresas - Procred 360, institui o Programa de Renegociação de Dívidas de Microempreendedores Individuais - MEIs, Microempresas e Empresas de Pequeno Porte - Desenrola Pequenos Negócios, altera a Medida Provisória nº 2.196-3, de 24 de agosto de 2001, a Lei nº 10.735, de 11 de setembro de 2003, a Lei nº 12.087, de 11 de novembro de 2009, e a Lei nº 14.042, de 19 de agosto de 2020, e dá outras providências.\r\n\r\nNOVA EMENTA:  Institui o Programa Acredita no Primeiro Passo e o Programa de Mobilização de Capital Privado Externo e Proteção Cambial - Programa Eco Invest Brasil; altera a Lei nº 13.999, de 18 de maio de 2020, para instituir o Programa de Crédito e Financiamento de Dívidas de Microempreendedores Individuais e Microempresas - Procred 360; institui o Programa de Renegociação de Dívidas de Microempreendedores Individuais, Microempresas, Empresas de Pequeno Porte e Sociedades Cooperativas -Desenrola Pequenos Negócios; cria linha de crédito especial para financiar a aquisição de veículos destinados à renovação da frota utilizada na prestação de serviços de táxi; altera a Medida Provisória nº 2.196-3, de 24 de agosto de 2001, e as Leis nºs 7.827, de 27 de setembro de 1989, 10.735, de 11 de setembro de 2003, 12.087, de 11 de novembro de 2009, 13.340, de 28 de setembro de 2016, 13.606, de 9 de janeiro de 2018, 14.042, de 19 de agosto de 2020, 14.165, de 10 de junho de 2021, e 14.166, de 10 de junho de 2021; e dá outras providências.",
+      "id": 2432767,
+      "numero": 1725,
+      "outcome": "became_law",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2432767"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a dispensa de apresentação da Certidão Negativa de Débitos Federal (CND) para fins de celebração de convênio, contrato ou instrumento congênere entre o governo federal e os hospitais filantrópicos para os anos de 2023 e 2024.",
+      "id": 2373977,
+      "numero": 3542,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2373977"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 12.334, de 20 de setembro de 2010, que estabelece a Política Nacional de Segurança de Barragens (PNSB).",
+      "id": 2367592,
+      "numero": 2946,
+      "outcome": "pending",
+      "theme": "Meio Ambiente e Desenvolvimento Sustentável",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2367592"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Sistema Nacional de Certificação de Inclusão Social e cria o Selo da Inclusão Social da Pessoa com Deficiência e dá outras providências.",
+      "id": 2367591,
+      "numero": 2945,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2367591"
+    }
+  ]
+}

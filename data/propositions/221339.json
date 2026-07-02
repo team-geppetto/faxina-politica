@@ -1,0 +1,66 @@
+{
+  "count": 6,
+  "deputy_id": 221339,
+  "propositions": [
+    {
+      "ano": 2024,
+      "ementa": "Altera a Constituição Federal para acrescentar o Capítulo IX - Da Promoção Da Igualdade Racial, que institui o Fundo Nacional de Reparação Econômica e de Promoção da Igualdade Racial (FNREPIR) com o objetivo de promover a igualdade de oportunidades e a inclusão social dos brasileiros pretos e pardos, e dá outras providências",
+      "id": 2447265,
+      "numero": 27,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447265"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 13.722, de 4 de outubro de 2018, que torna obrigatória a capacitação em noções básicas de primeiros socorros de professores e funcionários de estabelecimentos de ensino públicos e privados de educação básica e de estabelecimentos de recreação infantil, para incluir como conteúdos básicos o atendimento a obstrução das vias aéreas e às emergências no diabetes tipo 1.",
+      "id": 2429912,
+      "numero": 1419,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2429912"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Programa Nacional de Tratamento Cirúrgico de Fraturas e Controle de Complicações Decorrentes.",
+      "id": 2386182,
+      "numero": 4360,
+      "outcome": "archived",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2386182"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Denomina “Ala Eduardo Barbosa” o corredor de acesso às Comissões Permanentes da Câmara dos Deputados, na área limítrofe entre os Anexos 2 e 3, no pavimento térreo.",
+      "id": 2382571,
+      "numero": 106,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PRC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2382571"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Programa Nacional de Tratamento da Obesidade Mórbida.",
+      "id": 2349641,
+      "numero": 746,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349641"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Programa Nacional de Controle do Câncer Colorretal.",
+      "id": 2348772,
+      "numero": 513,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2348772"
+    }
+  ]
+}

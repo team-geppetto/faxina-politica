@@ -1,0 +1,97 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ALTINO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALTINO DE MELO PRAZERES JUNIOR",
+      "party": "PSTU",
+      "sq_candidate": "250001609938",
+      "state": "SP"
+    },
+    {
+      "ballot_name": "ANTONIO JORGE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO JORGE FILHO",
+      "party": "DC",
+      "sq_candidate": "250001693024",
+      "state": "SP"
+    },
+    {
+      "ballot_name": "CAROL VIGLIAR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CAROLINA REJAILI VIGLIAR",
+      "party": "UP",
+      "sq_candidate": "250001601996",
+      "state": "SP"
+    },
+    {
+      "ballot_name": "EDSON DORTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDSON DORTA SILVA",
+      "party": "PCO",
+      "sq_candidate": "250001652196",
+      "state": "SP"
+    },
+    {
+      "ballot_name": "ELVIS CEZAR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELVIS LEONARDO CEZAR",
+      "party": "PDT",
+      "sq_candidate": "250001639534",
+      "state": "SP"
+    },
+    {
+      "ballot_name": "FERNANDO HADDAD",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FERNANDO HADDAD",
+      "party": "PT",
+      "sq_candidate": "250001612465",
+      "state": "SP"
+    },
+    {
+      "ballot_name": "GABRIEL COLOMBO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GABRIEL MAURILIO COLOMBO DE FREITAS",
+      "party": "PCB",
+      "sq_candidate": "250001638553",
+      "state": "SP"
+    },
+    {
+      "ballot_name": "RODRIGO GARCIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RODRIGO GARCIA",
+      "party": "PSDB",
+      "sq_candidate": "250001612450",
+      "state": "SP"
+    },
+    {
+      "ballot_name": "TARCÍSIO",
+      "candidacy_status": "APTO",
+      "election_result": "2º TURNO",
+      "name": "TARCISIO GOMES DE FREITAS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "250001615967",
+      "state": "SP"
+    },
+    {
+      "ballot_name": "VINICIUS POIT",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VINICIUS LAZZER POIT",
+      "party": "NOVO",
+      "sq_candidate": "250001597898",
+      "state": "SP"
+    }
+  ],
+  "count": 10,
+  "position": "governador",
+  "uf": "SP"
+}

@@ -1,0 +1,686 @@
+{
+  "count": 68,
+  "deputy_id": 204462,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 228 da Constituição Federal para admitir, em caráter excepcional, a redução da maioridade penal em casos de crimes hediondos e de crueldade extrema contra pessoas e animais.",
+      "id": 2623400,
+      "numero": 8,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623400"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Susta a eficácia do inciso XL do Art. 9°-C do Anexo XXI da Portaria de Consolidação GM/MS n° 2, de 28 de setembro de 2017, incluído pela Portaria GM/MS n° 10.719, de 7 de abril de 2026, que dispõe sobre a composição do Comitê Técnico Nacional de Saúde LGBTIA+.",
+      "id": 2617450,
+      "numero": 255,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617450"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Acrescenta o parágrafo § 6º ao art. 39 do Regimento Interno da Câmara dos Deputados, para estabelecer que os cargos de Presidente e de Vice-Presidentes da Comissão de Defesa dos Direitos da Mulher sejam ocupados exclusivamente por Deputadas do sexo feminino.",
+      "id": 2608967,
+      "numero": 9,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PRC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2608967"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui diretrizes para a organização da Rede Nacional de Atenção às Pessoas com Doenças Raras no âmbito do Sistema Único de Saúde – SUS, e dá outras providências.",
+      "id": 2605829,
+      "numero": 863,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605829"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o § 2º-A do art. 171 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), passando a prever como modalidade de fraude eletrônica aquela cometida mediante uso de imagens, vídeos ou áudios gerados por inteligência artificial.",
+      "id": 2601941,
+      "numero": 428,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601941"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para prever que não se aplicará limite de assentos aos automóveis de que trata o art. 149 e que a redução de alíquotas prevista no caput se estenderá aos equipamentos destinados às adaptações necessárias às pessoas com deficiência física.",
+      "id": 2601802,
+      "numero": 20,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601802"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a prática de prejuízo intencional do poder familiar.",
+      "id": 2595906,
+      "numero": 6351,
+      "outcome": "pending",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2595906"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o Art. 7° da Constituição Federal para prever a possibilidade de opção pelos empregados quanto à jornada de trabalho, podendo escolher entre o regime comum previsto pela Consolidação das Leis do Trabalho (CLT), ou um regime flexível baseado em horas trabalhadas.",
+      "id": 2578996,
+      "numero": 40,
+      "outcome": "pending",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2578996"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Constituição Federal para acrescentar os §§ 4º e 5º ao art. 164 para determinar que a criação, emissão e circulação de qualquer moeda digital do Banco Central (CBDC) ou outro ativo digital requer aprovação das duas Casas do Congresso Nacional, bem como para determinar que a extinção do papel-moeda forçada no território nacional é vedada, salvo se aprovada em cada uma das duas Casas do Congresso Nacional.",
+      "id": 2563273,
+      "numero": 35,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563273"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 8.742, de 7 de dezembro de 1993, para ampliar o limite de renda per capita familiar para concessão do Benefício de Prestação Continuada às pessoas com deficiência que demandem tratamento continuado.",
+      "id": 2554007,
+      "numero": 4270,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2554007"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta os efeitos do Decreto nº 12.574, de 5 de agosto de 2025, que revoga o Decreto nº 10.770, de 18 de agosto de 2021.",
+      "id": 2543195,
+      "numero": 543,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2543195"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Constituição Federal e o Ato das Disposições Constitucionais Transitórias para estabelecer regras antiprivilégios para agentes públicos.",
+      "id": 2543145,
+      "numero": 30,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2543145"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta os efeitos do Decreto nº 12.574, de 5 de agosto de 2025.",
+      "id": 2541975,
+      "numero": 537,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2541975"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente) para dispor que as editoras deverão indicar, na capa ou na contracapa dos livros publicados, a presença de conteúdo sensível, quando houver.",
+      "id": 2529505,
+      "numero": 3139,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2529505"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Revoga dispositivos da Lei nº 14.182, de 12 de julho de 2021, oriundos do Projeto de Lei nº 576, de 2021, que inserem obrigações de contratação compulsória de fontes energéticas específicas, por serem estranhos ao objeto original da proposição, e que geram impactos negativos à modicidade tarifária, à livre iniciativa, à liberdade econômica e à sustentabilidade do setor elétrico.",
+      "id": 2529111,
+      "numero": 3112,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2529111"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a oferta e apresentação de produtos em aplicativos e plataformas digitais de entrega, a fim de a eles estender a obrigação de prestar as informações elencadas no art. 31 da Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor).",
+      "id": 2528392,
+      "numero": 3062,
+      "outcome": "pending",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2528392"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta os efeitos da Resolução nº 265, de 12 de junho de 2025, do Conselho Nacional dos Direitos da Criança e do Adolescente (CONANDA), que estabelece diretrizes para o enfrentamento das violências sexuais contra crianças e adolescentes, por extrapolar os limites da competência regulamentar e contrariar preceitos constitucionais e legais.",
+      "id": 2527743,
+      "numero": 346,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2527743"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Promove a recategorização de 1.035 hectares na porção sul do Parque Nacional de Itatiaia para Monumento Natural do Vale do Rio Campo Belo e dá outras providências.",
+      "id": 2527322,
+      "numero": 3005,
+      "outcome": "withdrawn",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2527322"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei n° 8.080, de 19 de setembro de 1990, para dispor sobre a ampliação do direito de possuir acompanhante nos serviços de saúde a todas as pessoas em caso de exames e procedimentos que envolvam qualquer tipo de sedação ou rebaixamento do nível de consciência.",
+      "id": 2526956,
+      "numero": 2976,
+      "outcome": "unknown",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2526956"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 10.820, de 17 de dezembro de 2003, para dispor que as operações bancárias de empréstimo consignado contratadas por beneficiários do Instituto Nacional do Seguro Social (INSS) deverão utilizar sistemas de redundância que reforcem a segurança e a concordância contratual.",
+      "id": 2526870,
+      "numero": 2955,
+      "outcome": "archived",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2526870"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para tipificar como crime a conduta de expor criança ou adolescente a conteúdo erótico ou pornográfico.",
+      "id": 2509974,
+      "numero": 2353,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2509974"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta os efeitos da Resolução CNE/CEB nº 4, de 12 de maio de 2025, que institui os “Parâmetros Nacionais para a Oferta dos Itinerários Formativos de Aprofundamento (IFAs) no Ensino Médio.”",
+      "id": 2509973,
+      "numero": 209,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2509973"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Revoga os arts. 359-L e 359-M do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal Brasileiro.",
+      "id": 2508216,
+      "numero": 2265,
+      "outcome": "archived",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2508216"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o inciso LXXX ao artigo 5º da Constituição Federal para tornar imprescritível os crimes sexuais quando cometidos contra menores de doze anos de idade.",
+      "id": 2504516,
+      "numero": 21,
+      "outcome": "pending",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2504516"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 8.213, de 24 de julho de 1991, para vedar o desconto de mensalidades associativas, contribuições a entidades de classe ou quaisquer valores destinados a organizações similares nos benefícios previdenciários, ainda que mediante autorização do beneficiário.",
+      "id": 2499849,
+      "numero": 1813,
+      "outcome": "archived",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2499849"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o Capítulo II-B do Título II do Regimento Interno da Câmara dos Deputados para incluir o nascituro no escopo das atribuições do órgão disciplinado.",
+      "id": 2494934,
+      "numero": 35,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PRC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2494934"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para modificar regras relativas ao regime diferenciado do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) aplicável aos automóveis de passageiros adquiridos por pessoas com deficiência ou com transtorno do espectro autista.",
+      "id": 2494797,
+      "numero": 81,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2494797"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Prêmio Pró-Vida Chiara Corbella Petrillo.",
+      "id": 2491048,
+      "numero": 32,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PRC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2491048"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta a Portaria MJSP nº 911, de 27 de março de 2025.",
+      "id": 2490884,
+      "numero": 139,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490884"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o § 16 ao art. 198 da Constituição Federal, para dispor sobre as diretrizes para os Planos de Carreira e os pisos salariais nacionais dos profissionais de saúde do Sistema Único de Saúde.",
+      "id": 2485767,
+      "numero": 9,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485767"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a afixação de placas, nas unidades de saúde materno-infantil de todo o território nacional, contendo informações sobre a importância da amamentação exclusiva até o sexto mês do bebê, sobre a possibilidade de as lactantes se tornarem doadoras de leite materno, bem como sobre a localização e contato de bancos de leite e postos de coleta situados na unidade federativa.",
+      "id": 2485565,
+      "numero": 705,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485565"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta o parágrafo 6º do artigo 2º da Portaria do Ministério da Fazenda nº 1.138, de 10 de julho de 2024.",
+      "id": 2485216,
+      "numero": 108,
+      "outcome": "unknown",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485216"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o Decreto-lei nº 5.452, de 1º de maio de 1943 (Consolidação das Leis do Trabalho), a fim de garantir prioridade aos pais com filho em idade escolar na concessão de férias em período que coincida com o de férias escolares.",
+      "id": 2483490,
+      "numero": 362,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483490"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), modificando as penas dos crimes de estupro e de estupro de vulnerável.",
+      "id": 2483489,
+      "numero": 361,
+      "outcome": "unknown",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483489"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta dispositivo à Lei nº 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência), a fim de garantir o direito à obtenção da Carteira Nacional de Habilitação por pessoa com deficiência.",
+      "id": 2483137,
+      "numero": 312,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483137"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta o Decreto nº 12.341, de 23 de dezembro de 2024, que Regulamenta a Lei nº 13.060, de 22 de dezembro de 2014, para disciplinar o uso da força e dos instrumentos de menor potencial ofensivo pelos profissionais de segurança pública.",
+      "id": 2482260,
+      "numero": 24,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482260"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024, do Conselho Nacional dos Direitos da Criança e do Adolescente (CONANDA).",
+      "id": 2482078,
+      "numero": 3,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 8.213, de 1991, a fim de prever possibilidade de contratação de atletas paraolímpicos para cumprimento do que dispõe seu art. 93.",
+      "id": 2462497,
+      "numero": 3949,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462497"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o Dia Nacional do Padre, a ser celebrado anualmente no dia 4 de agosto.",
+      "id": 2458577,
+      "numero": 3605,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458577"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a legislação tributária, a fim de conceder isenção do Imposto sobre a Renda da Pessoa Física (IRPF) e do Imposto sobre a Renda da Pessoa Jurídica (IRPJ) para as pessoas físicas e jurídicas, respectivamente, atingidas por desastres climáticos, na forma a ser regulamentada pela Secretaria Especial da Receita Federal do Brasil.",
+      "id": 2434644,
+      "numero": 1919,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2434644"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei n. 6.015, de 31 de dezembro de 1973, a fim de dispor sobre a gratuidade na emissão de segunda via de certidões e outros documentos nos casos especificados.",
+      "id": 2432798,
+      "numero": 1729,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2432798"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a suspensão de exigências de pagamentos de tributos federais, durante o período de dois anos, para fatos geradores ocorridos exclusivamente no estado do Rio Grande do Sul.",
+      "id": 2431027,
+      "numero": 1565,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2431027"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre medidas emergenciais para atenuar os efeitos da crise decorrente de desastres naturais nos setores de turismo e de cultura do Estado do Rio Grande do Sul.\r\n\r\nNOVA EMENTA: Dispõe sobre medidas emergenciais destinadas aos setores de turismo e de cultura do Estado do Rio Grande do Sul.",
+      "id": 2431026,
+      "numero": 1564,
+      "outcome": "became_law",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2431026"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a dedução de doações no imposto sobre a renda das doações efetuadas para a assistência às pessoas afetadas e a recuperação de danos decorrentes das enchentes no estado do Rio Grande do Sul em 2024.",
+      "id": 2431025,
+      "numero": 1563,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2431025"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Cria a Bancada da Liberdade da Câmara dos Deputados e dá outras providências.",
+      "id": 2401826,
+      "numero": 120,
+      "outcome": "pending",
+      "theme": "Processo Legislativo e Atuação Parlamentar",
+      "type": "PRC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2401826"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal, a Lei nº 8.069, de 13 de julho de 1990 - Estatuto da Criança e do Adolescente, a Lei nº 8.072, de 25 de julho de 1990 - Lei de Crimes Hediondos, a Lei nº 7.210, de 11 de julho de 1984 - Lei de Execução Penal, e o Decreto Lei nº 3.689, de 3 de outubro de 1941 - Código de Processo Penal, para recrudescer o tratamento penal destinado aos crimes sexuais contra crianças e adolescentes, visando prevenir e coibir o incentivo à pedofilia.",
+      "id": 2392485,
+      "numero": 4789,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2392485"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta a Resolução n° 2, de 19 de setembro de 2023, do Conselho Nacional dos Direitos das Pessoas Lésbicas, Gays, Bissexuais, Travestis, Trans., Queers, Intersexos.",
+      "id": 2390075,
+      "numero": 337,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2390075"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta a Resolução CONAC-MPOR nº 1, de 10 agosto de 2023.",
+      "id": 2379900,
+      "numero": 262,
+      "outcome": "pending",
+      "theme": "Viação, Transporte e Mobilidade",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2379900"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Inclui as alíneas a e b ao inciso III do art. 2° da Lei n. 12.764, de 27 de dezembro de 2012, a fim de definir as atribuições do profissional psicólogo na prescrição de terapias voltadas ao tratamento de pessoas com Transtorno do Espectro Autista (TEA).",
+      "id": 2379119,
+      "numero": 3905,
+      "outcome": "withdrawn",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2379119"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Inclui dispositivos nos artigos 3º e 5º da Constituição da República Federativa do Brasil, estabelecendo o combate às drogas ilícitas como princípio fundamental e vedando expressamente a descriminalização do tráfico e a legalização de novas drogas recreativas.",
+      "id": 2377463,
+      "numero": 34,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2377463"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta parte dos efeitos do DECRETO Nº 6.286, DE 5 DE DEZEMBRO DE 2007, que institui o Programa Saúde na Escola - PSE, e dá outras providências.",
+      "id": 2374905,
+      "numero": 204,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374905"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta os efeitos da Resolução nº 715, de 20 de julho de 2023, do Conselho Nacional de Saúde, que trata das “orientações estratégicas para o Plano Plurianual (PPA) e para o Plano Nacional de Saúde (PNS) 2024-2027”.",
+      "id": 2374503,
+      "numero": 198,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374503"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta os efeitos do Decreto nº 11.611, de 19 de Julho 2023, que revoga o Decreto nº 10.004, de 5 de setembro de 2019, que institui o Programa Nacional das Escolas Cívico-Militares.",
+      "id": 2374328,
+      "numero": 186,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374328"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Concede anistia aos condenados por ilícitos cíveis eleitorais ou declarados inelegíveis do período de 2 de outubro 2016 até a data de entrada em vigor desta lei, na forma que especifica.",
+      "id": 2372030,
+      "numero": 3317,
+      "outcome": "archived",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372030"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei n. 14.598, de 14 de junho de 2023, a qual “dispõe sobre a realização de exames em gestantes”, a fim de aprimorar sua redação.",
+      "id": 2371172,
+      "numero": 3233,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2371172"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Concede, conforme art. 48, inciso VIII, da Constituição Federal, anistia aos candidatos às eleições de 2022, processados e condenados com fundamento em pedido de exoneração de cargo público antes da instalação de processo administrativo disciplinar.",
+      "id": 2363322,
+      "numero": 2671,
+      "outcome": "pending",
+      "theme": "Política, Partidos e Eleições",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2363322"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta os efeitos da Resolução n. 487, de 15 de fevereiro de 2023, do Conselho Nacional de Justiça, que “institui a Política Antimanicomial do Poder Judiciário e estabelece procedimentos e diretrizes para implementar a Convenção Internacional dos Direitos das Pessoas com Deficiência e a Lei n. 10.216/2001, no âmbito do processo penal e da execução das medidas de segurança”.",
+      "id": 2362328,
+      "numero": 153,
+      "outcome": "pending",
+      "theme": "Direito e Justiça",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2362328"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Veda a utilização de dinheiro público em quaisquer eventos e serviços que promovam a erotização precoce ou estimulem a sexualização de crianças e adolescentes.",
+      "id": 2362236,
+      "numero": 2568,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2362236"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a criação do crime de censura e confisco de plataforma na lei 13.869 de 5 de setembro de 2019, que dispõe sobre os crimes de abuso de autoridade, e adiciona o crime de censura na lei 1.079 de 10 de abril de 1950, que dispõe sobre os crimes de responsabilidade, e dá outras providências.",
+      "id": 2361794,
+      "numero": 2501,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2361794"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta os efeitos da Resolução nº 7, de 6 de abril de 2023, do Conselho Federal de Psicologia, que “estabelece normas para o exercício profissional em relação ao caráter laico da prática psicológica”.",
+      "id": 2360628,
+      "numero": 141,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2360628"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta a Portaria do Ministério da Justiça e Segurança Pública n° 351, de 12 de abril de 2023, que trata de medidas administrativas para prevenção à disseminação de conteúdos flagrantemente ilícitos, prejudiciais ou danosos por plataformas de redes sociais.",
+      "id": 2356012,
+      "numero": 122,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2356012"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei n. 12.764, de 27 de dezembro de 2012, a qual “institui a Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista; e altera o § 3º do art. 98 da Lei n. 8.112, de 11 de dezembro de 1990”, a fim de dispor sobre os prazos de validade do laudo que ateste o Transtorno do Espectro Autista e da Carteira de Identificação da Pessoa com Transtorno do Espectro Autista (Ciptea).",
+      "id": 2355759,
+      "numero": 1801,
+      "outcome": "archived",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2355759"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Acrescenta dispositivos ao Decreto-Lei n° 2.848, de 7 de dezembro de 1940 (Código Penal), para recrudescer a penalização dos crimes de homicídio e lesão corporal dolosa cometidos contra crianças, adolescentes, profissionais de ensino e auxiliares no âmbito de unidades escolares e creches.",
+      "id": 2355142,
+      "numero": 1685,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2355142"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta os efeitos da Resolução n. 492, de 17 de março de 2023, do Conselho Nacional de Justiça, que “estabelece, para adoção de Perspectiva de Gênero nos julgamentos em todo o Poder Judiciário, as diretrizes do protocolo aprovado pelo Grupo de Trabalho constituído pela Portaria CNJ n. 27/2021, institui obrigatoriedade de capacitação de magistrados e magistradas, relacionada a direitos humanos, gênero, raça e etnia, em perspectiva interseccional, e cria o Comitê de Acompanhamento e Capacitação sobre Julgamento com Perspectiva de Gênero no Poder Judiciário e o Comitê de Incentivo à Participação Institucional Feminina no Poder\nJudiciário”",
+      "id": 2354257,
+      "numero": 89,
+      "outcome": "pending",
+      "theme": "Direito e Justiça",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2354257"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta os efeitos da Portaria GM/MS n° 230, de 07 de março de 2023, a qual \"Institui o Programa Nacional de Equidade de Gênero, Raça e Valorização das Trabalhadoras no Sistema Único de Saúde - SUS\".",
+      "id": 2351134,
+      "numero": 70,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351134"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Tipifica como crime a venda ou qualquer outra ação que decorra do comércio ilegal de produtos ou medicamentos que possuam efeito abortivo e dá outras disposições.",
+      "id": 2347213,
+      "numero": 349,
+      "outcome": "unknown",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347213"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta os efeitos da Portaria GM/MS n° 13, de 13 de janeiro de 2023, a qual “revoga Portarias que especifica e dá outras providências”.",
+      "id": 2347120,
+      "numero": 23,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347120"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta os efeitos do Decreto n. 11.328, de 1° de janeiro de 2023, da Presidência da República, o qual “aprova a Estrutura Regimental e o Quadro Demonstrativo dos Cargos em Comissão e das Funções de Confiança da Advocacia-Geral da União e remaneja cargos em comissão e funções de confiança”.",
+      "id": 2347119,
+      "numero": 22,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347119"
+    }
+  ]
+}

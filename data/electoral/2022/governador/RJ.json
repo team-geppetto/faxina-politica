@@ -1,0 +1,88 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "CLÁUDIO CASTRO",
+      "candidacy_status": "INAPTO",
+      "election_result": "ELEITO",
+      "name": "CLÁUDIO BOMFIM DE CASTRO E SILVA",
+      "party": "PL",
+      "sq_candidate": "190001615753",
+      "state": "RJ"
+    },
+    {
+      "ballot_name": "CYRO GARCIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CYRO GARCIA",
+      "party": "PSTU",
+      "sq_candidate": "190001639537",
+      "state": "RJ"
+    },
+    {
+      "ballot_name": "EDUARDO SERRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDUARDO GONÇALVES SERRA",
+      "party": "PCB",
+      "sq_candidate": "190001723484",
+      "state": "RJ"
+    },
+    {
+      "ballot_name": "JULIETE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JULIETE PANTOJA ALVES",
+      "party": "UP",
+      "sq_candidate": "190001609712",
+      "state": "RJ"
+    },
+    {
+      "ballot_name": "LUIZ EUGÊNIO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIZ EUGÊNIO HONORATO",
+      "party": "PCO",
+      "sq_candidate": "190001716773",
+      "state": "RJ"
+    },
+    {
+      "ballot_name": "MARCELO FREIXO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCELO RIBEIRO FREIXO",
+      "party": "PSB",
+      "sq_candidate": "190001609389",
+      "state": "RJ"
+    },
+    {
+      "ballot_name": "PAULO GANIME ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PAULO GUSTAVO GANIME ALVES TEIXEIRA",
+      "party": "NOVO",
+      "sq_candidate": "190001600399",
+      "state": "RJ"
+    },
+    {
+      "ballot_name": "RODRIGO NEVES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RODRIGO NEVES BARRETO",
+      "party": "PDT",
+      "sq_candidate": "190001614665",
+      "state": "RJ"
+    },
+    {
+      "ballot_name": "WILSON WITZEL",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WILSON JOSÉ WITZEL",
+      "party": "PMB",
+      "sq_candidate": "190001714872",
+      "state": "RJ"
+    }
+  ],
+  "count": 9,
+  "position": "governador",
+  "uf": "RJ"
+}

@@ -1,0 +1,70 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ANTÔNIO GALVAN",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO GALVAN",
+      "party": "PTB",
+      "sq_candidate": "110001621186",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "FELICIANO AZUAGA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FELICIANO LHANOS AZUAGA",
+      "party": "NOVO",
+      "sq_candidate": "110001593948",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DR. JORGE YANAI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JORGE YOSHIAKI YANAI",
+      "party": "DC",
+      "sq_candidate": "110001643563",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JOSÉ ROBERTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ ROBERTO DE FREITAS CAVALCANTE",
+      "party": "PSOL",
+      "sq_candidate": "110001608766",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "KÁSSIO COELHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "KÁSSIO EDUARDO DA SILVA COELHO",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595899",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "NERI",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NERI GELLER",
+      "party": "PP",
+      "sq_candidate": "110001614071",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "WELLINGTON FAGUNDES",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "WELLINGTON ANTÔNIO FAGUNDES",
+      "party": "PL",
+      "sq_candidate": "110001676176",
+      "state": "MT"
+    }
+  ],
+  "count": 7,
+  "position": "senador",
+  "uf": "MT"
+}

@@ -1,0 +1,46 @@
+{
+  "count": 4,
+  "deputy_id": 74550,
+  "propositions": [
+    {
+      "ano": 2024,
+      "ementa": "Altera o art. 6º da Lei nª 14.601/2023 para estabelecer regras para a continuidade do percebimento do benefício instituído pelo Programa Bolsa Família.",
+      "id": 2463088,
+      "numero": 3993,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2463088"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a prorrogação do prazo de incentivos da Política Industrial Para o Setor de Tecnologias da Informação e Comunicação e para o Setor de Semicondutores, estabelecida pelas Leis nº 11.484, de 31 de maio de 2007 e Lei nº 8.248, de 23 de outubro de 1991, com as alterações da Lei nº 13.969, de 26 de dezembro de 2019.",
+      "id": 2420536,
+      "numero": 719,
+      "outcome": "archived",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2420536"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Programa de Assistência Médico-Hospitalar de Urgência aos profissionais da Segurança Pública.",
+      "id": 2388692,
+      "numero": 4545,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2388692"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei Complementar nº 97, de 9 de junho de 1999 para incluir a dragagem e recuperação de margens de rios, em todo território nacional, como missões subsidiárias do Exército.",
+      "id": 2383555,
+      "numero": 178,
+      "outcome": "archived",
+      "theme": "Defesa e Segurança",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2383555"
+    }
+  ]
+}

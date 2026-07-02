@@ -1,0 +1,56 @@
+{
+  "count": 5,
+  "deputy_id": 204376,
+  "propositions": [
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 13.675, de 11 de junho de 2018, para instituir, no âmbito do Sistema Único de Segurança Pública (SUSP), o Programa Nacional de Capacitação em Comunicação Operativa (PRONCOMOP).",
+      "id": 2545799,
+      "numero": 4000,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2545799"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre o transporte aéreo oficial de agentes públicos e estabelece o princípio da publicidade total das informações relativas à sua utilização.",
+      "id": 2533131,
+      "numero": 3288,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2533131"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 10.438, de 26 de abril de 2002, para conceder desconto na tarifa de energia elétrica a hospitais públicos e filantrópicos que prestem serviços ao Sistema Único de Saúde (SUS).",
+      "id": 2526321,
+      "numero": 2914,
+      "outcome": "pending",
+      "theme": "Energia, Recursos Hídricos e Minerais",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2526321"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a avaliação popular dos Ministros do Supremo Tribunal Federal (STF), a ser realizada de forma simultânea às eleições gerais, quanto à ocorrência de condutas incompatíveis com o decoro de suas funções e com a dignidade do cargo, entre outras.",
+      "id": 2523716,
+      "numero": 2792,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2523716"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Revoga os arts. 359-L e 359-M do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal Brasileiro.",
+      "id": 2508216,
+      "numero": 2265,
+      "outcome": "archived",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2508216"
+    }
+  ]
+}

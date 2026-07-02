@@ -1,0 +1,79 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ADONIS MARCOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADONIS MARCOS DE SOUZA",
+      "party": "PSOL",
+      "sq_candidate": "120001596872",
+      "state": "MS"
+    },
+    {
+      "ballot_name": "ANDRÉ PUCCINELLI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANDRÉ PUCCINELLI",
+      "party": "MDB",
+      "sq_candidate": "120001646278",
+      "state": "MS"
+    },
+    {
+      "ballot_name": "EDUARDO RIEDEL",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "EDUARDO CORREA RIEDEL",
+      "party": "PSDB",
+      "sq_candidate": "120001635628",
+      "state": "MS"
+    },
+    {
+      "ballot_name": "GISELLE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GISELLE MARQUES DE ARAÚJO",
+      "party": "PT",
+      "sq_candidate": "120001652149",
+      "state": "MS"
+    },
+    {
+      "ballot_name": "MAGNO DE SOUZA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MAGNO DE SOUZA",
+      "party": "PCO",
+      "sq_candidate": "120001674596",
+      "state": "MS"
+    },
+    {
+      "ballot_name": "MARQUINHOS TRAD",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCOS MARCELLO TRAD",
+      "party": "PSD",
+      "sq_candidate": "120001649554",
+      "state": "MS"
+    },
+    {
+      "ballot_name": "CAPITÃO CONTAR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RENAN BARBOSA CONTAR",
+      "party": "PRTB",
+      "sq_candidate": "120001714229",
+      "state": "MS"
+    },
+    {
+      "ballot_name": "ROSE MODESTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROSIANE MODESTO DE OLIVEIRA",
+      "party": "UNIÃO",
+      "sq_candidate": "120001618900",
+      "state": "MS"
+    }
+  ],
+  "count": 8,
+  "position": "governador",
+  "uf": "MS"
+}

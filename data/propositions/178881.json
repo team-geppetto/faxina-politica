@@ -1,0 +1,386 @@
+{
+  "count": 38,
+  "deputy_id": 178881,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 228 da Constituição Federal, para reduzir a idade mínima de imputabilidade penal, nas condições que estabelece.",
+      "id": 2623604,
+      "numero": 9,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623604"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 228 da Constituição Federal para admitir, em caráter excepcional, a redução da maioridade penal em casos de crimes hediondos e de crueldade extrema contra pessoas e animais.",
+      "id": 2623400,
+      "numero": 8,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623400"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Acrescenta o art. 132-A ao Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal, e altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 - Código de Processo Penal, para tipificar e agravar condutas relacionadas ao uso de linha chilena, cerol ou materiais cortantes em pipas e artefatos similares.",
+      "id": 2618866,
+      "numero": 2023,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2618866"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o § 4º do art. 220 da Constituição Federal para dispor sobre restrições legais à propaganda de qualquer modalidade lotérica.",
+      "id": 2596372,
+      "numero": 49,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2596372"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o inciso XVI do art. 37 da Constituição Federal para permitir a acumulação de cargos públicos por outros profissionais da área da educação.",
+      "id": 2595818,
+      "numero": 48,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2595818"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o Capítulo VII-A à Lei nº 7.210, de 11 de julho de 1984, que institui a Lei de Execução Penal, para criar e disciplinar a modalidade de prisão especial para os integrantes e ex-integrantes dos órgãos de segurança pública.",
+      "id": 2569426,
+      "numero": 5036,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2569426"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 10.826, de 22 de dezembro de 2003, para assegurar o porte de arma de fogo para os Auditores Fiscais Federais Agropecuários e Técnicos em Fiscalização Federal Agropecuária.",
+      "id": 2561808,
+      "numero": 4631,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2561808"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet), para dispor sobre a proteção de crianças e adolescentes em ambientes digitais e estabelecer requisitos para a criação e manutenção de perfis em plataformas digitais e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar crime praticado por responsáveis legais em contextos digitais.",
+      "id": 2552086,
+      "numero": 4208,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2552086"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Esta Lei altera o artigo 5º, inciso XLIII, da Constituição Federal, o qual prevê que nos casos de crimes previstos neste inciso, a pena deverá ser cumprida integralmente em regime fechado, por eles respondendo os mandantes, os executores e os que, podendo evitá-los, se omitirem, e dá outras providências.",
+      "id": 2551011,
+      "numero": 32,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2551011"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Cria a Política Nacional de Proteção Integral contra a Mendicância Infantil e a Erradicação da Situação de Rua Familiar",
+      "id": 2532323,
+      "numero": 3266,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2532323"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a presunção de legalidade das ações policiais no cumprimento de prisões e estabelece diretrizes para a garantia da autoridade policial.",
+      "id": 2516195,
+      "numero": 2539,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2516195"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o inciso LXXX ao artigo 5º da Constituição Federal para tornar imprescritível os crimes sexuais quando cometidos contra menores de doze anos de idade.",
+      "id": 2504516,
+      "numero": 21,
+      "outcome": "pending",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2504516"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Prorroga o prazo para pagamento de tributos federais, nos termos do § 1º do art. 167-F da Constituição Federal, em áreas afetadas por calamidade pública, reconhecida pelo Governo Federal",
+      "id": 2503893,
+      "numero": 108,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2503893"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta dispositivos à Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor sobre a obrigatoriedade de disponibilização de canais acessíveis e eficazes para congelamento e cancelamento de contratos de prestação de serviços.",
+      "id": 2503343,
+      "numero": 2049,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2503343"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta os §§ 11, 12 e 13 ao art. 144 da Constituição Federal, para instituir o piso salarial dos servidores policiais civis e militares e bombeiros militares.",
+      "id": 2499794,
+      "numero": 17,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2499794"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 13.608, de 10 de janeiro de 2018, para incluir artigo que trata de informantes e colaboradores.",
+      "id": 2490312,
+      "numero": 1252,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490312"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), para tornar desnecessária, em caso de realização de inventário e partilha de bens deixados por pessoa falecida por via extrajudicial, a assistência das partes interessadas por advogado ou defensor público",
+      "id": 2487357,
+      "numero": 1064,
+      "outcome": "pending",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487357"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o § 16 ao art. 198 da Constituição Federal, para dispor sobre as diretrizes para os Planos de Carreira e os pisos salariais nacionais dos profissionais de saúde do Sistema Único de Saúde.",
+      "id": 2485767,
+      "numero": 9,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485767"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 7.713, de 1988, para ampliar o escopo de isenção no imposto de renda das pessoas físicas, incluindo os rendimentos do trabalho dos portadores de doenças graves em atividade.",
+      "id": 2477398,
+      "numero": 4783,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2477398"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Tipifica como crime a ordem ilegal em área dominada por facção criminosa e milícia privada.",
+      "id": 2468476,
+      "numero": 4335,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2468476"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Define milícia privada, dispõe sobre as infrações penais correlatas, a investigação criminal, os meios de obtenção da prova, além de alterar o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), a Lei nº 8.072, de 25 de julho de 1990 (Lei de Crimes Hediondos) e a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal).",
+      "id": 2467588,
+      "numero": 4293,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467588"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Susta a Resolução nº 252, de 16 do outubro de 2024, Conselho Nacional dos Direitos da Criança e do Adolescente (CONANDA), que dispõe sobre as diretrizes nacionais para a segurança e proteção integral de adolescentes e jovens em restrição e privação de liberdade no Sistema Nacional de Atendimento Socioeducativo, retirando prerrogativas de agentes do sistema e precarizando suas funções de segurança",
+      "id": 2463324,
+      "numero": 363,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2463324"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui a cobrança de multa pelo porte e uso de entorpecentes em ambientes públicos.",
+      "id": 2448942,
+      "numero": 2860,
+      "outcome": "pending",
+      "theme": "Direito e Justiça",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2448942"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o art. 326-B da Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), para tornar mais grave o crime de violência política contra a mulher.",
+      "id": 2443148,
+      "numero": 2565,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2443148"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal) e a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para estabelecer punições mais severas aos crimes de estupro e estupro de vulnerável.",
+      "id": 2440784,
+      "numero": 2388,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2440784"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o art. 1º da Lei nº 8.072, de 25 de julho de 1990, para inserir o homicídio, a lesão corporal grave e gravíssima, bem como o furto qualificado,se cometidos por ocasião de calamidade pública ou de situação de emergência, no rol de crimes hediondos.",
+      "id": 2434934,
+      "numero": 1954,
+      "outcome": "archived",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2434934"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o “Novembro Branco”, Campanha Nacional de Combate à Violência Contra Policiais, a ser realizado, anualmente, em novembro.",
+      "id": 2424954,
+      "numero": 1133,
+      "outcome": "archived",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2424954"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Insere o art. 295-A no Decreto-Lei nº 3.689, de 3 de outubro de 1941, Código de Processo Penal, para instituir prisão especial para integrantes e ex-integrantes de órgãos de segurança pública, nos termos que especifica.",
+      "id": 2406014,
+      "numero": 5649,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2406014"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera os arts. 40 e 144 da Constituição Federal para dispor sobre as Polícias Municipais.",
+      "id": 2402861,
+      "numero": 57,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2402861"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Cria a Rota Turística Caminho das Areias, nos Estados do Maranhão e do Pìauí.",
+      "id": 2388510,
+      "numero": 4538,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2388510"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 11.771, de 17 de setembro de 2008.",
+      "id": 2387929,
+      "numero": 4480,
+      "outcome": "unknown",
+      "theme": "Turismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2387929"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Inclui dispositivos nos artigos 3º e 5º da Constituição da República Federativa do Brasil, estabelecendo o combate às drogas ilícitas como princípio fundamental e vedando expressamente a descriminalização do tráfico e a legalização de novas drogas recreativas.",
+      "id": 2377463,
+      "numero": 34,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2377463"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Tipifica a conduta de ceder, gratuita ou onerosamente, conta bancária para que nela transitem recursos destinados ao financiamento de atividade criminosa ou que dela sejam fruto, e cria causa de aumento de pena no crime de associação criminosa para o caso em que se vale de fraude bancária para movimentar os recursos destinados ao financiamento da atividade criminosa ou que dela sejam fruto.",
+      "id": 2375362,
+      "numero": 3703,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2375362"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 7.565, de 1986 (Código Brasileiro de Aeronáutica), para permitir a transferência de passagem aérea de uma pessoa a outra.",
+      "id": 2368660,
+      "numero": 3017,
+      "outcome": "pending",
+      "theme": "Viação, Transporte e Mobilidade",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2368660"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 7.565, de 19 de dezem-bro de 1986 – Código Brasileiro de Aero-náutica, para instituir o Sistema Nacional de Aeronaves e Veículos Aéreos Remotamente Pilotados (Sinavarp).",
+      "id": 2366515,
+      "numero": 2871,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2366515"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a obrigatoriedade da instalação de dispositivo sonoro de alerta de segurança em berçários, creches, e instituições de ensino de Educação Básica, públicas e privadas.",
+      "id": 2362355,
+      "numero": 2584,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2362355"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Concede anistia aos participantes das manifestações reivindicatórias de motivação política ocorridas entre o dia 30 de outubro de 2022 e o dia de entrada em vigor desta Lei, e dá outras providências.",
+      "id": 2358548,
+      "numero": 2162,
+      "outcome": "became_law",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358548"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 13.675, de 11 de junho de 2018, para definir direção do Susp pelos respectivos órgãos em âmbitos da União, dos Estados e dos Municípios.",
+      "id": 2356928,
+      "numero": 1967,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2356928"
+    }
+  ]
+}

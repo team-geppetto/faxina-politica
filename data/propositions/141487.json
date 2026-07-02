@@ -1,0 +1,56 @@
+{
+  "count": 5,
+  "deputy_id": 141487,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 9º da Emenda Constitucional nº 132, de 20 de dezembro de 2023, para permitir a concessão de créditos do Imposto sobre Bens e Serviços através de fomento indireto a doadores e patrocinadores de projetos culturais e esportivos.",
+      "id": 2631190,
+      "numero": 13,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631190"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dá nova redação ao Art. 10, revogando-se o § 2º e § 4º, e Art. 15, § 5º., da Lei no 8.906, de 4 de julho de 1994, que dispõe sobre o Estatuto da Advocacia e a Ordem dos Advogados do Brasil – OAB.",
+      "id": 2466442,
+      "numero": 4213,
+      "outcome": "pending",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466442"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 9.503, de 1997, Código de Trânsito Brasileiro, para dispor sobre medidor de velocidade de veículos para fins de comprovação de infração de trânsito.",
+      "id": 2403677,
+      "numero": 5488,
+      "outcome": "pending",
+      "theme": "Viação, Transporte e Mobilidade",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2403677"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Denomina “Ala Eduardo Barbosa” o corredor de acesso às Comissões Permanentes da Câmara dos Deputados, na área limítrofe entre os Anexos 2 e 3, no pavimento térreo.",
+      "id": 2382571,
+      "numero": 106,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PRC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2382571"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Objetiva a criação, no âmbito dos Ofícios de Registro de Títulos e Documentos, dos procedimentos extrajudiciais de usucapião e adjudicação compulsória de bens móveis.",
+      "id": 2371545,
+      "numero": 3268,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2371545"
+    }
+  ]
+}

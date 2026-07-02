@@ -1,0 +1,546 @@
+{
+  "count": 54,
+  "deputy_id": 220660,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 12.318, de 26 de agosto de 2010, para aperfeiçoar a disciplina da alienação parental, reforçar a proteção integral da criança e do adolescente e aprimorar a apreciação judicial de situações de risco no âmbito familiar.",
+      "id": 2631440,
+      "numero": 3042,
+      "outcome": "unknown",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631440"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para instituir o acompanhamento individualizado por Gestor de Caso nas situações de risco elevado de violência doméstica e familiar contra a mulher, e dá outras providências.",
+      "id": 2626483,
+      "numero": 2525,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2626483"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui regime especial de combate ao devedor contumaz no setor de fabricação de cigarros e de demais produtos derivados do tabaco; estabelece, como efeitos automáticos da contumácia tributária, o cancelamento do Registro Especial de que trata o art. 1º da Lei nº 9.532, de 10 de dezembro de 1997, e do registro sanitário concedido pela Agência Nacional de Vigilância Sanitária – ANVISA; altera a Lei nº 9.532, de 10 de dezembro de 1997, a Lei nº 11.488, de 15 de junho de 2007, e a Lei nº 12.546, de 14 de dezembro de 2011; e dá outras providências.",
+      "id": 2623915,
+      "numero": 2333,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623915"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei n° 3.268, de 30 de setembro de 1957, que \"Dispõe sôbre os Conselhos de Medicina, e dá outras providências\", para dispor sobre o Exame de Suficiência em Medicina como requisito obrigatório para o registro profissional.",
+      "id": 2622297,
+      "numero": 2228,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2622297"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 13.426, de 2017, para denominar o Programa Nacional de Esterilização de Animais, determinar tratamento prioritário para animais em situação de rua e criar a obrigatoriedade de cidades com população superior a 50.000 habitantes instituírem Unidades de Pronto Atendimento (UPAs) para realizar o atendimento de saúde e a esterilização dos animais.",
+      "id": 2622129,
+      "numero": 2210,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2622129"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a redação do § 4º do art. 212 da Constituição Federal para considerar o programa de alimentação escolar como despesa de manutenção e desenvolvimento de ensino.",
+      "id": 2591196,
+      "numero": 46,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2591196"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Declara a Festa da Padroeira da Região Metropolitana do Cariri, dedicada a Nossa Senhora de Fátima, como Manifestação da Cultura Nacional.",
+      "id": 2589119,
+      "numero": 5994,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2589119"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Declara como Patrimônio Religioso Cultural Material Nacional a imagem de Nossa Senhora de Fátima instalada no Município de Crato, Estado do Ceará, incluindo as manifestações religiosas a ela associadas, e autoriza a atuação do IPHAN na sua proteção e preservação.",
+      "id": 2589117,
+      "numero": 5993,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2589117"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Cria a Rota Turística Religiosa do Cariri – Juazeiro do Norte, Crato, Barbalha e Santana do Cariri.",
+      "id": 2585361,
+      "numero": 5878,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2585361"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a inclusão da Educação Climática e Ambiental como eixo transversal e interdisciplinar obrigatório no currículo da educação básica, e dá outras providências.",
+      "id": 2572933,
+      "numero": 5252,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2572933"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Estabelece diretrizes para a promoção da justiça climática com enfoque na equidade racial, social e territorial, no âmbito das políticas públicas ambientais, e dá outras providências.",
+      "id": 2572931,
+      "numero": 5251,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2572931"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Programa Nacional de Transição Ecológica Justa (PNTEJ), com o objetivo de promover o desenvolvimento sustentável, a descarbonização progressiva e justa da economia brasileira, a justiça social e climática e a proteção dos biomas nacionais, em consonância com os compromissos internacionais assumidos pelo Brasil no âmbito da Convenção-Quadro das Nações Unidas sobre Mudança do Clima (UNFCCC), e dá outras providências.",
+      "id": 2572930,
+      "numero": 5250,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2572930"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 14.133, de 1º de abril de 2021, e a Lei nº 14.620, de 13 de julho de 2023, para incluir penalidades pelo descumprimento de prazos contratuais de entrega de empreendimentos do Programa Minha Casa, Minha Vida (PMCMV) e dá outras providências",
+      "id": 2564402,
+      "numero": 4757,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2564402"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui a Bolsa de Apoio Social “Mãe Resiliente”, destinada a mulheres com diagnóstico de Transtorno do Espectro Autista que comprovem o exercício da maternidade e a mães ou tutoras legais de pessoas com TEA em situação de vulnerabilidade, e dá outras providências.",
+      "id": 2564401,
+      "numero": 4756,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2564401"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal para dar mais celeridade e eficiência aos processos penais decorrentes de prisão em flagrante, e dá outras providências.",
+      "id": 2555110,
+      "numero": 4333,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555110"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a destinação de bens, direitos e valores apreendidos e confiscados nos crimes previstos na Lei nº 11.343, de 23 de agosto de 2006, e estabelece mecanismos de compensação financeira aos Estados e ao Distrito Federal e dá outras providências.",
+      "id": 2555108,
+      "numero": 4332,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555108"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei 13.756, de 12 de dezembro de 2018, aumenta a destinação da arrecadação com jogos de apostas de quota fixa (bets) para o financiamento da segurança pública, e dá outras providências.",
+      "id": 2555107,
+      "numero": 4331,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555107"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Estabelece a obrigatoriedade de implementação de redes elétricas inteligentes pelas concessionárias e permissionárias de distribuição e de transmissão de energia elétrica no Brasil.",
+      "id": 2550723,
+      "numero": 4133,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2550723"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para estabelecer multa diária em favor da vítima em caso de descumprimento de medida protetiva de urgência e estabelecer a possibilidade de decretação de prisão preventiva.",
+      "id": 2539867,
+      "numero": 3723,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2539867"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre o valor mínimo de remuneração para serviços de trabalhadores de plataformas digitais de entregas e mototaxistas, estabelece regras de transparência, cria obrigação de seguro de acidentes e dá outras providências.",
+      "id": 2515591,
+      "numero": 2479,
+      "outcome": "pending",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2515591"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a obrigatoriedade da disponibilização de desfibrilador externo automático (DEA) em academias de ginástica e estabelecimentos similares em todo o território nacional.",
+      "id": 2508871,
+      "numero": 2305,
+      "outcome": "pending",
+      "theme": "Esporte e Lazer",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2508871"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 11.540, de 12 de novembro de 2007, para autorizar a destinação do FNDCT ao Programa Conhecimento Brasil - Atração e Fixação de Talentos.",
+      "id": 2488830,
+      "numero": 1204,
+      "outcome": "pending",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2488830"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 12.009, de 29 de julho de 2009, para instituir a obrigatoriedade do curso de atualização profissional para motociclistas que exercem as atividades de mototáxi e motofrete, e dá outras providências.",
+      "id": 2483555,
+      "numero": 379,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483555"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a inclusão da disciplina de Inteligência Artificial – IA, no currículo da educação básica e do ensino médio, e dá outras providências.",
+      "id": 2477011,
+      "numero": 4758,
+      "outcome": "pending",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2477011"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o §9º do artigo 166 da Constituição Federal para destinar parte dos recursos oriundos das emendas individuais a programas e ações relacionados ao Esporte.",
+      "id": 2471383,
+      "numero": 44,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2471383"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a obrigatoriedade de empresas de apostas informarem os usuários sobre os riscos associados aos jogos de azar, incluindo a dependência, os impactos financeiros e os danos à saúde mental, e estabelece outras medidas",
+      "id": 2470087,
+      "numero": 4431,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2470087"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Estabelece o Dia Nacional do Dia dos Profissionais do Serviço de Atendimento Móvel de Urgência (Samu).",
+      "id": 2469515,
+      "numero": 4394,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2469515"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o inciso VI ao art. 51 da Constituição Federal, para estabelecer competência privativa à Câmara dos Deputados relativa à fiscalização das atividades das agências reguladoras.",
+      "id": 2467670,
+      "numero": 42,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467670"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Inclui no Calendário Turístico Nacional a vaquejada da cidade de Brejo Santo, no estado do Ceará e dá outras providências.",
+      "id": 2467638,
+      "numero": 4300,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467638"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a regulamentação da compra, venda, furto e receptação de fios de cobre; e altera o Decreto-Lei nº 2.848, de 07 de dezembro de 1940 – Código Penal, e dá outras providências.",
+      "id": 2466904,
+      "numero": 4250,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466904"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui os abrigos de cães e gatos, em municípios com população igual ou superior a 50.000 (cinquenta mil) habitantes, e dá outras providências.",
+      "id": 2466714,
+      "numero": 4239,
+      "outcome": "pending",
+      "theme": "Meio Ambiente e Desenvolvimento Sustentável",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466714"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Inclui no Calendário Turístico Oficial do Brasil o Cariri Moto Fest, que se realiza no Município do Crato, Estado do Ceará.",
+      "id": 2457292,
+      "numero": 3487,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2457292"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a instituição do Programa Bolsa EJA para alunos com idade entre 40 (quarenta) a 60 (sessenta) anos e dá outras providências.",
+      "id": 2447365,
+      "numero": 2785,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447365"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o Dia Nacional da Mulher na Política.",
+      "id": 2430678,
+      "numero": 1517,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430678"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Reconhece e declara Patrimônio Religioso, Cultural e Imaterial do Brasil, a Campanha da Fraternidade.",
+      "id": 2430677,
+      "numero": 1516,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430677"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Confere ao Município de Potengi, na região do Cariri no Estado do Ceará, o título de “Capital dos Ferreiros”.",
+      "id": 2429608,
+      "numero": 1408,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2429608"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a obrigatoriedade da disciplina \"Convívio Social, Tolerância e Respeito para Todos\" no currículo do Ensino Médio das escolas públicas e técnicas brasileiras e adota outras providências.",
+      "id": 2428217,
+      "numero": 1345,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428217"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Inclui no Calendário Turístico oficial do País a Festa do Pau da Bandeira de Santo Antônio em Barbalha na região do Cariri, Estado do Ceará.",
+      "id": 2428216,
+      "numero": 1344,
+      "outcome": "pending",
+      "theme": "Turismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428216"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Inclui no Calendário Turístico oficial do País as datas de Romarias do município de Juazeiro do Norte na região do Cariri, Estado do Ceará.",
+      "id": 2416611,
+      "numero": 6223,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2416611"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Inclui no Calendário Turístico oficial do País a Expo Crato, no Município do Crato na região do Cariri, Estado do Ceará.",
+      "id": 2414823,
+      "numero": 6083,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2414823"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a obrigatoriedade de baixa automática e eletrônica de gravames por instituições credoras após o cumprimento das obrigações por parte do devedor.",
+      "id": 2406828,
+      "numero": 5718,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2406828"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 11.771, de 17 de setembro de 2008.",
+      "id": 2405554,
+      "numero": 5629,
+      "outcome": "pending",
+      "theme": "Turismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2405554"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a obrigatoriedade da afixação de cartazes nos bares, casas de espetáculos, restaurantes e estabelecimentos similares, visando à proteção das mulheres e adota outras providências.",
+      "id": 2403623,
+      "numero": 5481,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2403623"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Declara o “Reisado ou folia de reis”, como Manifestação da Cultura Nacional.",
+      "id": 2402905,
+      "numero": 5418,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2402905"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Acrescenta artigo à lei no 10.741, de 1º de outubro de 2003, que dispõe sobre o estatuto da pessoa idosa e dá outras providências",
+      "id": 2401392,
+      "numero": 5363,
+      "outcome": "archived",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2401392"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 14.682, de 20 de setembro de 2023, para ampliar os requisitos para concessão do selo Empresa Amiga da Mulher.",
+      "id": 2400939,
+      "numero": 5310,
+      "outcome": "pending",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2400939"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Autoriza a permanência de veículo automotor em estacionamento, por tempo adicional de 30 (trinta) minutos, contados a partir do pagamento da tarifa, nos locais que especifica.",
+      "id": 2400934,
+      "numero": 5308,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2400934"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Torna o feminicídio um crime autônomo e aumenta a pena a ele cominada.",
+      "id": 2371451,
+      "numero": 3251,
+      "outcome": "archived",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2371451"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Dia dos Profissionais do Serviço de Atendimento Móvel de Urgência (Samu).",
+      "id": 2362361,
+      "numero": 2585,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2362361"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 10.714, de 13 de agosto de 2003, para dispor sobre medidas de combate à violência contra a mulher, tornando obrigatória a utilização de placas com o número do disque denúncia, nos locais que especifica, assim como cria o Programa Yanny Brena e dá outras providências.",
+      "id": 2359057,
+      "numero": 2259,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2359057"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 10.714, de 13 de agosto de 2003, para dispor sobre medidas de combate à violência contra a mulher, tornando obrigatória a utilização de placas com o número do disque denúncia, nos locais que especifica, assim como cria o Programa Yanny Brena e dá outras providências.",
+      "id": 2358792,
+      "numero": 2220,
+      "outcome": "withdrawn",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358792"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a exposição na Internet dos agressores cadastrados por violência doméstica e familiar nos termos da Lei Maria da Penha.",
+      "id": 2353945,
+      "numero": 1479,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2353945"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a autorização prévia pelo Congresso Nacional para operações de crédito de instituições financeiras oficiais federais  ou da República Federativa do Brasil que tenham por objeto a concessão de crédito a outros países ou suas sociedades estatais.",
+      "id": 2351620,
+      "numero": 6,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351620"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 13.999, de 18 de maio de 2020, a Lei nº 14.161, de 2 de junho de 2021, a Lei nº 14.166, de 10 de junho de 2021, e a Lei nº 11.540, de 12 de novembro de 2007, para flexibilizar e aprimorar as condições de contratação e renegociação das operações do Programa Nacional de Apoio às Microempresas e Empresas de Pequeno Porte – Pronampe, bem como para ampliar prazo para a renegociação extraordinária de débitos no âmbito do Fundo Constitucional de Financiamento do Norte (FNO), do Fundo Constitucional de Financiamento do Nordeste (FNE) e do Fundo Constitucional de Financiamento do Centro-Oeste (FCO) e facilitar o \n fomento à ciência e tecnologia.",
+      "id": 2349774,
+      "numero": 1,
+      "outcome": "became_law",
+      "theme": "Economia",
+      "type": "PLV",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349774"
+    }
+  ]
+}

@@ -1,0 +1,5524 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ABELARDO CABRAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ABELARDO JOSE MODESTO CORREIA CABRAL",
+      "party": "PMB",
+      "sq_candidate": "170001722253",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ABIMAEL SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ABIMAEL DOS SANTOS PEREIRA",
+      "party": "PL",
+      "sq_candidate": "170001619693",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ABRAÃO BARROS",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ABRAAO PEREIRA DE BARROS",
+      "party": "PMN",
+      "sq_candidate": "170001718131",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ADEILDO MOURA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADEILDO ANTONIO DE MOURA",
+      "party": "PDT",
+      "sq_candidate": "170001618931",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "IRMÃO DA PEDRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADEILDO FRANCISCO GOMES",
+      "party": "AGIR",
+      "sq_candidate": "170001718641",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ADEILDO DA IGREJA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADEILDO PEREIRA LINS",
+      "party": "PL",
+      "sq_candidate": "170001619697",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ADELMO STO AMARO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADELMO FERREIRA BARBOSA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595433",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ADELMO ARRUDA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ADELMO MENDES DE ARRUDA",
+      "party": "AVANTE",
+      "sq_candidate": "170001613424",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ADEMAR DE BARROS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADEMAR SOARES DE BARROS",
+      "party": "PP",
+      "sq_candidate": "170001618744",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ADERALDO PINTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADERALDO DE OLIVEIRA FLORÊNCIO",
+      "party": "PSB",
+      "sq_candidate": "170001620392",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PROF ADRELINA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADRELINA BARATA DA SILVA",
+      "party": "AVANTE",
+      "sq_candidate": "170001613425",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ADRIAN MAIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADRIAN MAIA BARBOSA LIMA",
+      "party": "PTB",
+      "sq_candidate": "170001619979",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "AECIO VIANA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AECIO ROBSON DE ANDRADE VIANA",
+      "party": "PMN",
+      "sq_candidate": "170001718137",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "AELSON DA HORA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "AELSON FERREIRA DA HORA",
+      "party": "PSOL",
+      "sq_candidate": "170001618410",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "GALEGA DA BANCA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AGUINAIR GOMES DA SILVA",
+      "party": "PMN",
+      "sq_candidate": "170001718132",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "AGÁPITO MARTINS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AGÁPITO MARTINS DE OLIVEIRA JÚNIOR",
+      "party": "PDT",
+      "sq_candidate": "170001618945",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "AILCE MOREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "AILCE MOREIRA DE MELO",
+      "party": "PSOL",
+      "sq_candidate": "170001618400",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "AIRLEY JUSTINO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "AIRLEY DE ARAÚJO JUSTINO DO NASCIMENTO",
+      "party": "PSOL",
+      "sq_candidate": "170001618426",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DELEGADO AMARELINHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALAUMO GOMES DE LIMA",
+      "party": "AVANTE",
+      "sq_candidate": "170001613426",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CORONEL ALBERTO FEITOSA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ALBERTO JORGE DO NASCIMENTO FEITOSA",
+      "party": "PL",
+      "sq_candidate": "170001619685",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ALCIDES CARDOSO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALCIDES JOSE DE ALBUQUERQUE CARDOSO",
+      "party": "PSDB",
+      "sq_candidate": "170001605475",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ALDENY BRUNO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALDENY BRUNO FERREIRA DOS PRAZERES",
+      "party": "PL",
+      "sq_candidate": "170001619711",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "IRMÃ ALDIENE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALDIENE MARIA PEREIRA",
+      "party": "PMB",
+      "sq_candidate": "170001722270",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "NEGONA ALESSANDRA SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALESSANDRA VIRGINIA DOS SANTOS SILVA",
+      "party": "AVANTE",
+      "sq_candidate": "170001613427",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ALEX BRITO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALEX JOSE TAVARES DE BRITO",
+      "party": "DC",
+      "sq_candidate": "170001723372",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ALEXANDRE PIRES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALEXANDRE HENRIQUE BEZERRA PIRES",
+      "party": "PSOL",
+      "sq_candidate": "170001618407",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "XANDE BOLA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALEXANDRE PABLO DE ALBUQUERQUE",
+      "party": "PL",
+      "sq_candidate": "170001619713",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ALISSON MADEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALISSON AURELIO MADEIRO",
+      "party": "PMB",
+      "sq_candidate": "170001722252",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PROF. ALLAN MAUX",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALLAN MAUX SANTANA",
+      "party": "PSDB",
+      "sq_candidate": "170001605476",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "IRMÃO ALMIR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALMIR JOSÉ DA SILVA",
+      "party": "PL",
+      "sq_candidate": "170001619704",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ALTAIR FERREIRA ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALTAIR DA SILVA FERREIRA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609266",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ALVARO PORTO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ALVARO PORTO DE BARROS",
+      "party": "PSDB",
+      "sq_candidate": "170001605464",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PASTOR AMINADABE FLOR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AMINADABE FLOR DA SILVA",
+      "party": "PRTB",
+      "sq_candidate": "170001717060",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ANA CLARA DE CHRISTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANA CLARA DE CHRISTO LOPES",
+      "party": "PDT",
+      "sq_candidate": "170001618935",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CLAUDIA BARROS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANA CLAÚDIA DE FÁTIMA DOS PASSOS BARROS LIMA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609286",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ANA E AS MULHERES SERTANEJAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANA CLÁUDIA PINTO DOS SANTOS",
+      "party": "PSOL",
+      "sq_candidate": "170001724245",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "BISPA ANA CAMPELO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANA ELIZABETH DA SILVA CORREIA CAMPELO",
+      "party": "PP",
+      "sq_candidate": "170001618763",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LELA DOS BICHOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANA WALERIA DA SILVA",
+      "party": "AGIR",
+      "sq_candidate": "170001718651",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DR. ANDERSON AQUINO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANDERSON CHRYSTIAN RODRIGUES DE FIGUEIREDO AQUINO",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609860",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ANDRÉA PAULA DA SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANDREA PAULA DA SILVA COSTA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609300",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ANDREA PAULA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANDREA PAULA PEREIRA DE ALBUQUERQUE",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595434",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MÃE ANDREIA DA DIVERSAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANDREIA DELOIZI DE LIMA CONCEIÇÃO",
+      "party": "PSOL",
+      "sq_candidate": "170001618396",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "FLOR DA COLETIVA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANDRESSA LAYSA QUEIROZ RIBEIRO",
+      "party": "PC DO B",
+      "sq_candidate": "170001608983",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ANDREZA SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANDREZA BATISTA DOS SANTOS",
+      "party": "AGIR",
+      "sq_candidate": "170001718649",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ANDRÉ CARVALHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANDRÉ CARVALHO DE MOURA",
+      "party": "PDT",
+      "sq_candidate": "170001618926",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "IRMÃO ANDRÉ PATRIOTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANDRÉ DE SENA GOMES",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609883",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ANDREZÃO SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANDRÉ FILIPE VIEIRA PEREIRA DA SILVA",
+      "party": "PSOL",
+      "sq_candidate": "170001618414",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ANGELA COUTINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANGELA DE FATIMA DE AGUIAR COUTINHO D ANGELO",
+      "party": "PSB",
+      "sq_candidate": "170001620363",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DR ANSELMO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANSELMO JOSÉ DA SILVA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001730690",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ANTONIA ROSA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTONIA ROSA DO NASCIMENTO",
+      "party": "PSOL",
+      "sq_candidate": "170001724247",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ANTONIA SANDRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIA SANDRA DE ALMEIDA LIMA",
+      "party": "PRTB",
+      "sq_candidate": "170001717067",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "GUTO SANTA CRUZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTONIO AUGUSTO SANTA CRUZ DE SOUZA",
+      "party": "REDE",
+      "sq_candidate": "170001618411",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "TOINHO DA UNIAO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTONIO BATISTA DE MOURA FILHO",
+      "party": "PP",
+      "sq_candidate": "170001618749",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PROFESSOR SANTANA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO DE LIMA SANTANA",
+      "party": "DC",
+      "sq_candidate": "170001723367",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ANTONIO MORAES",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ANTONIO DE MORAIS ANDRADE NETO",
+      "party": "PP",
+      "sq_candidate": "170001618738",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "BARBOSA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTONIO DE OLIVEIRA BARBOSA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001604066",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ANTONIO COELHO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ANTONIO DE SOUZA LEAO COELHO",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609285",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ANTONIO FERNANDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTONIO FERNANDO DE AQUINO BEZERRA",
+      "party": "PP",
+      "sq_candidate": "170001618753",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "TONY GEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTONIO GERALDO RODRIGUES DA SILVA",
+      "party": "PSB",
+      "sq_candidate": "170001620372",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DR ANTONIO MÉDICO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO OLIVEIRA DE MORAES FILHO",
+      "party": "PRTB",
+      "sq_candidate": "170001717061",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MANGA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ANTÔNIO BARROS  DE SOUZA FILHO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610717",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "TONHO DO POVÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTÔNIO JOÃO DOS SANTOS",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610724",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "NENA CABRAL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTÔNIO RICARDO CABRAL DE SOUZA",
+      "party": "PL",
+      "sq_candidate": "170001619719",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DR. VALDI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTÔNIO VALDI DE FRANÇA SALES",
+      "party": "PL",
+      "sq_candidate": "170001619683",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ARI ABÁ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ARINALDO LINS FULCO",
+      "party": "AVANTE",
+      "sq_candidate": "170001613428",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ARMANDINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ARMANDO DANTAS DE BARROS FILHO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610738",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ARNALDO DELMONDES",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ARNALDO DELMONDES OLIVEIRA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609309",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "AÇUCENA CALHEIROS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "AÇUCENA LIRA LINS",
+      "party": "PSB",
+      "sq_candidate": "170001620391",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CABO AÊNIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "AÊNIA DANIELI FEITOSA BARBOSA",
+      "party": "PL",
+      "sq_candidate": "170001619701",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "BERTINHO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "BARTOLOMEU GALDINO DA SILVA",
+      "party": "PROS",
+      "sq_candidate": "170001723517",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "BASILIO MACIEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "BASILIO BARBOSA MACIEL",
+      "party": "PSDB",
+      "sq_candidate": "170001605477",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DELEGADA BEATRIZ GIBSON",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "BEATRIZ GIBSON CUNHA DE SANTANA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610716",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "BENÉ DA PAVIMENTAÇÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "BENEDITO JOSÉ ALVES DA SILVA JUNIOR",
+      "party": "PL",
+      "sq_candidate": "170001619716",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "BETÂNIA LINDOLFO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "BETANIA DA SILVA LINDOLFO",
+      "party": "PMB",
+      "sq_candidate": "170001722255",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ENFERMEIRA BRUNA CAROLINA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "BRUNA CAROLINA LINS DOS SANTOS",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610744",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "BRUNA KARINA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "BRUNA KARINA ANASTÁCIA GOMES DA SILVA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609269",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "BRUNA PAES BARRETO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "BRUNA LEAL PAES BARRETO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595435",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "BRUNO PEREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "BRUNO GOMES DE OLIVEIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609880",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "BRUNO PANTOJA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "BRUNO PAULO PANTOJA",
+      "party": "REDE",
+      "sq_candidate": "170001618399",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CARLOS ALBERTO JUNTOS POR PE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CARLOS ALBERTO ALVES",
+      "party": "REDE",
+      "sq_candidate": "170001724249",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CARLOS ALBERTO CAUSA ANIMAL ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CARLOS ALBERTO DOS SANTOS",
+      "party": "PP",
+      "sq_candidate": "170001618748",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CARLOS ANDREY DE SOUZA FERREIR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CARLOS ANDREY DE SOUZA FERREIRA",
+      "party": "PL",
+      "sq_candidate": "170001619689",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CARLOS FREITAS DA SAUDE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS ANTONIO ALVES DE FREITAS",
+      "party": "AGIR",
+      "sq_candidate": "170001718662",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CARLINHOS DA GENTE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CARLOS CORREIA DE OLIVEIRA NASCIMENTO",
+      "party": "PP",
+      "sq_candidate": "170001618760",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CARLOS BRAGA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CARLOS EDUARDO BRAGA FARIAS",
+      "party": "PSDB",
+      "sq_candidate": "170001605478",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "EDUARDO VILA NOVA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CARLOS EDUARDO VILA NOVA DE SOUZA",
+      "party": "PL",
+      "sq_candidate": "170001619688",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CARLOS FERNANDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS FERNANDO DO NASCIMENTO",
+      "party": "PDT",
+      "sq_candidate": "170001618933",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CARLOS MORAIS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CARLOS MARIO DE MORAIS",
+      "party": "PC DO B",
+      "sq_candidate": "170001608968",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SGT RAUL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CARLOS RAUL LINS PEREIRA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595421",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CARLOS NETO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CARLOS ROBERTO DA SILVA NETO",
+      "party": "PP",
+      "sq_candidate": "170001618739",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CARMEM ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CARMELINDA MARQUES",
+      "party": "PL",
+      "sq_candidate": "170001619696",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CASSIA COELHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CASSIA COELHO DE SOUZA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595422",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CASSIANO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CASSIANO OLIVEIRA DA SILVA",
+      "party": "CIDADANIA",
+      "sq_candidate": "170001605479",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CASSIO VICTOR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CASSIO VICTOR DE MELO ALVES",
+      "party": "AVANTE",
+      "sq_candidate": "170001613429",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CAYO ALBINO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CAYO FILIPE OLIVEIRA ALBINO",
+      "party": "PSB",
+      "sq_candidate": "170001620364",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CELINA SILVESTRE",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CELINA LIMA PADILHA SILVESTRE",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609866",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CID BEZERRA DE MENEZES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CID ALMEIDA BEZERRA DE MENEZES",
+      "party": "PSB",
+      "sq_candidate": "170001620365",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CLARICE CORREA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "CLARICE LEMOS CORREA DE OLIVEIRA ANDRADE",
+      "party": "PP",
+      "sq_candidate": "170001618724",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CLAUDIA LUPERCIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLAUDIA CORDEIRO DO NASCIMENTO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595432",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CLAUDINHA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLAUDIA SIQUEIRA SILVA",
+      "party": "DC",
+      "sq_candidate": "170001723371",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CLAUDIANO CAMPOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLAUDIANO CAMPOS DA SILVA JUNIOR",
+      "party": "PRTB",
+      "sq_candidate": "170001717072",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CLAUDIANO FILHO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "CLAUDIANO FERREIRA MARTINS FILHO",
+      "party": "PP",
+      "sq_candidate": "170001618756",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PASTOR CLEITON COLLINS",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "CLEITON GONÇALVES DA SILVA",
+      "party": "PP",
+      "sq_candidate": "170001618728",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CLÓVIS PAIVA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLOVIS JOSÉ PRAGANA PAIVA",
+      "party": "PP",
+      "sq_candidate": "170001618736",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CHAPARRAL",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "CLÉBER JOSÉ DE AGUIAR DA SILVA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609297",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "COSETE  CAMARA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "COSETE GALINDO CAMARA",
+      "party": "PSB",
+      "sq_candidate": "170001620366",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CRHISTIAN LISBOA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "CRHISTIAN FERNANDO LISBOA",
+      "party": "PP",
+      "sq_candidate": "170001618746",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CRISTIANO NASCIMENTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CRISTIANO BATISTA DO NASCIMENTO",
+      "party": "REDE",
+      "sq_candidate": "170001618428",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CRISTIANY TORRES",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "CRISTIANY TORRES DA COSTA PATRIOTA",
+      "party": "PSDB",
+      "sq_candidate": "170001724675",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CÍCERA É AGORA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CÍCERA MARIA MARQUES DE LIMA",
+      "party": "PL",
+      "sq_candidate": "170001619706",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CÍCERO DE EUCLIDES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CÍCERO COELHO DA SILVA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609271",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MESTRE DAMIAO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DAMIAO PEDRO DA SILVA",
+      "party": "CIDADANIA",
+      "sq_candidate": "170001605480",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DANIEL ALVES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DANIEL ALVES BEZERRA",
+      "party": "PV",
+      "sq_candidate": "170001608971",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DANIEL DO SALVE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DANIEL BRANDT GALVÃO",
+      "party": "REDE",
+      "sq_candidate": "170001618409",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DANNI DIAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DANIELLA DIAS DOS SANTOS",
+      "party": "CIDADANIA",
+      "sq_candidate": "170001605481",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DANI PORTELA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "DANIELLE GONDIM PORTELA",
+      "party": "PSOL",
+      "sq_candidate": "170001618395",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DANIELLE RODRIGUES",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DANIELLE RODRIGUES CAVALCANTI",
+      "party": "DC",
+      "sq_candidate": "170001735036",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DANY MONTEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DANIELLY MEDEIROS COSTA MONTEIRO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610746",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DANNILO GODOY",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "DANNILO CAVALCANTE VIEIRA",
+      "party": "PSB",
+      "sq_candidate": "170001620384",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LUCIA MAIMONE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DARGINA LUCIA MAIMONE",
+      "party": "PMB",
+      "sq_candidate": "170001722280",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DARIO PESSOA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DARIO PESSOA DE BARROS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595423",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DAVI MUNIZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DAVI BERNARDO MUNIZ",
+      "party": "PSB",
+      "sq_candidate": "170001620367",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DAVI WALDIR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DAVI WALDIR EVANGELISTA DO NASCIMENTO",
+      "party": "PMB",
+      "sq_candidate": "170001722254",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DAVID ALVES SIMBORA RENOVAR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DAVID ALVES DA SILVA ANDRADE",
+      "party": "REDE",
+      "sq_candidate": "170001724251",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DEBORA ALMEIDA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "DEBORA LUZINETE DE ALMEIDA SEVERO",
+      "party": "PSDB",
+      "sq_candidate": "170001605482",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DENIS RICARDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DENIS DA SILVA RICARDO",
+      "party": "CIDADANIA",
+      "sq_candidate": "170001605483",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DENISE PADILHA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DENISE HELENA PADILHA BARBOSA",
+      "party": "PL",
+      "sq_candidate": "170001619709",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DENISE LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DENISE WILLIANE DA SILVA LIMA",
+      "party": "PC DO B",
+      "sq_candidate": "170001608957",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DEYVID DA COSTA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DEYVID JANUÁRIO DA COSTA",
+      "party": "AVANTE",
+      "sq_candidate": "170001613433",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MESSIAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DEYVSON MESSIAS PESSOA DO REGO",
+      "party": "PSOL",
+      "sq_candidate": "170001618418",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DHIEGO SERRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DHIEGO ADAUTO MAGALHÃES MOURATO",
+      "party": "PL",
+      "sq_candidate": "170001619712",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DIEGO KETRIRI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DIEGO DE SANTANA LEITE",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609288",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DIEGO PEREZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DIEGO PORTO PEREZ",
+      "party": "PSB",
+      "sq_candidate": "170001620373",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DIOGO MORAES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DIOGO CASE MORAES",
+      "party": "PSB",
+      "sq_candidate": "170001620395",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DARIO JOGADOR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DIVANILSON GONCALVES DA SILVA",
+      "party": "PP",
+      "sq_candidate": "170001618722",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DORGIVAL SALES",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DORGIVAL JOSÉ DE SALES",
+      "party": "PCO",
+      "sq_candidate": "170001717290",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DORIEL",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "DORIEL SATURNINO DE BARROS",
+      "party": "PT",
+      "sq_candidate": "170001608977",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "BRANCA DURVANICE",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "DURVANICE GONÇALO DE OLIVEIRA",
+      "party": "CIDADANIA",
+      "sq_candidate": "170001605484",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "EDELSON BENÇA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDELSON PEREIRA DOS SANTOS",
+      "party": "PMB",
+      "sq_candidate": "170001722256",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "EDILSON CARLOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDILSON CARLOS DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609865",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "EDILSON DO METRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDILSON GOMES DE MELO",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609296",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "EDINALDA CUIDADORA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDINALDA MORAIS DOS SANTOS",
+      "party": "REDE",
+      "sq_candidate": "170001618419",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "INSPETOR EDJAILSON",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDJAILSON TAVARES DOS SANTOS",
+      "party": "PRTB",
+      "sq_candidate": "170001717066",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "EDSON VIEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDSON DE SOUZA VIEIRA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609260",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "EDSON DO UBER BOI BOM",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDSON DOMINGOS DE SOUZA",
+      "party": "DC",
+      "sq_candidate": "170001723368",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SARGENTO EDSON JÚNIOR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDSON FERREIRA DA SILVA JÚNIOR",
+      "party": "PL",
+      "sq_candidate": "170001619684",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "EDSON FERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDSON FERREIRA DE ARRUDA",
+      "party": "PL",
+      "sq_candidate": "170001619687",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "EDUARDO VASCONCELOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDUARDO AYRTON CAVALCANTI VASCONCELOS",
+      "party": "AVANTE",
+      "sq_candidate": "170001613430",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "EDUARDO CAMPELO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDUARDO CAMPELO DE MORAIS",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609871",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "EDUARDO LACERDA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDUARDO GERMANO LACERDA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595424",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DR. EDUARDO MIRANDA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDUARDO MIRANDA BRANDÃO",
+      "party": "PL",
+      "sq_candidate": "170001619698",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ROMMEL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDUARDO ROMMEL CAVALCANTI RAMOS",
+      "party": "PRTB",
+      "sq_candidate": "170001717069",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARACA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDVALDO MARIO DO MONTE",
+      "party": "PSOL",
+      "sq_candidate": "170001724252",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MIRANDA QUARTETO DA ESPERANÇA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDVALDO MIRANDA BATISTA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001738824",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "VÂNIA SANTOS ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDVANIA MARIA DOS SANTOS",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610720",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ELAINE PRETAS JUNTAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELAINE CRISTINA DA SILVA",
+      "party": "PSOL",
+      "sq_candidate": "170001618405",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PROFESSORA ELAINE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELAINE PEREIRA DO NASCIMENTO",
+      "party": "DC",
+      "sq_candidate": "170001723369",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ELBA SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELBANIA SEVERINA DOS SANTOS",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609275",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ELDA ALBERI DOS CAMINHONEIROS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELDA ALITA DA SILVA LIRA OLIVEIRA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595425",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ELISAMA ALMEIDA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ELISAMA ARAÚJO DE ALMEIDA",
+      "party": "PDT",
+      "sq_candidate": "170001618938",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ELISEU DE CAVALEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELISEU PEREIRA NASCIMENTO",
+      "party": "AGIR",
+      "sq_candidate": "170001718639",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ELISVALDO LORINHO DO POVO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELISVALDO HENRIQUE DA SILVA",
+      "party": "PC DO B",
+      "sq_candidate": "170001723182",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ELIZEU",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELIZEU BARBOSA DE LIMA",
+      "party": "PMB",
+      "sq_candidate": "170001722276",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ELLINSON DOS RODOVIARIOS",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ELLINSSON JOSE FERREIRA DE LIMA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609263",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DOUTOR EMANOEL ANDRADE",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "EMANOEL GOMES DE ANDRADE",
+      "party": "PMB",
+      "sq_candidate": "170001722279",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "EMMANUELL CLECIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EMANUEL CLECIO DE OLIVEIRA",
+      "party": "PP",
+      "sq_candidate": "170001618742",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "EMERSON LEAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EMERSON LEAL DA SILVA",
+      "party": "AGIR",
+      "sq_candidate": "170001718659",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "NINO DE ENOQUE",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "ENOQUE FERREIRA DA COSTA JÚNIOR",
+      "party": "PL",
+      "sq_candidate": "170001619691",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ERIBERTO FILHO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ERIBERTO GABRIEL ACIOLI MEDEIROS",
+      "party": "PSB",
+      "sq_candidate": "170001620394",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ERICK CASTELO BRANCO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ERICK CASTELO BRANCO",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609304",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DELEGADO LESSA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ERICK DA SILVA LESSA",
+      "party": "PP",
+      "sq_candidate": "170001618743",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ERIKA SURUAGY",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ERIKA SURUAGY ASSIS DE FIGUEIREDO",
+      "party": "PT",
+      "sq_candidate": "170001608966",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ERNANDE XAVIER",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ERNANDE MARINHO XAVIER",
+      "party": "AVANTE",
+      "sq_candidate": "170001613431",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ERNESTO JUNIOR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ERNESTO GONÇALVES DIAS JUNIOR",
+      "party": "PMB",
+      "sq_candidate": "170001722265",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "NEIDINHA DE WELBER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ERONEIDES CRISTINA GOMES DO NASCIMENTO",
+      "party": "PSDB",
+      "sq_candidate": "170001605485",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PASTOR ESDRAS NOBERTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ESDRAS NOBERTO DA SILVA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609302",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ANUNCIADO VIEIRA ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EUCIAS ANUNCIADA VIEIRA",
+      "party": "PP",
+      "sq_candidate": "170001618727",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "EULINA COUTINHO ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EULINA MARIA COUTINHO DA SILVA",
+      "party": "PSTU",
+      "sq_candidate": "170001604069",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "EUMA LEONIDAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EUMA DECIA LEONIDAS GOMES TAVARES DE SOUSA",
+      "party": "PP",
+      "sq_candidate": "170001618761",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "EUNICE MELO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EUNICE APARECIDA DE SOUZA ALVES DE MELO",
+      "party": "CIDADANIA",
+      "sq_candidate": "170001605486",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "EURICO CEZAR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EURICO DE LIMA CÉZAR JÚNIOR",
+      "party": "REDE",
+      "sq_candidate": "170001618397",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DJ EVERALDO SILVA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "EVERALDO JUSTINO DA SILVA",
+      "party": "PMB",
+      "sq_candidate": "170001722269",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "VEVÉ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EVERALDO NUNES QUEIROZ",
+      "party": "PP",
+      "sq_candidate": "170001618725",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "EVODIA ROSA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "EVODIA ROSA DOS SANTOS SILVA",
+      "party": "PL",
+      "sq_candidate": "170001619705",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "EVÂNGELA VIEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EVÂNGELA VIEIRA GALDINO VILELA DANTAS",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610745",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RAMOS JÚNIOR DE GAMELEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EZEQUIEL RAMOS JUNIOR",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610718",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "FABIANA SCHREINER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FABIANA SCHREINER DE ANDRADE",
+      "party": "PV",
+      "sq_candidate": "170001608964",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "KLEBER SHAMPOO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FABIANO KLEBER DE ALMEIDA DINIZ",
+      "party": "PTB",
+      "sq_candidate": "170001619986",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "FABINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FABIO LISANDRO DE LIMA BARROS",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609852",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "FÁBIO MAGGI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FABIO MAGGI",
+      "party": "PP",
+      "sq_candidate": "170001618734",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "FABRICIO FERNANDES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FABRICIO FERNANDES CAVALCANTE",
+      "party": "PSOL",
+      "sq_candidate": "170001618423",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "FABRIZIO FERRAZ",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "FABRIZIO DARIO DE SÁ FERRAZ",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610750",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PROFESSOR FELIX",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FELIX LEONARDO DE LIMA",
+      "party": "DC",
+      "sq_candidate": "170001723364",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "FERNANDA COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FERNANDA MARIA TIMOTEO SOUZA COSTA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595426",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "FLAVINHA LINS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FLÁVIA DE CÁSSIA OLIVEIRA",
+      "party": "PP",
+      "sq_candidate": "170001618741",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "FLÁVIA HELLEN",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FLÁVIA HELLEN DE OLIVEIRA GOMES",
+      "party": "PT",
+      "sq_candidate": "170001608963",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "NENEM DA SAÚDE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCA GOMES DA SILVA",
+      "party": "DC",
+      "sq_candidate": "170001723366",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "FRANCISCA DE NALDO DO BARRACO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCA TENÓRIO DE RESENDE AMARAL",
+      "party": "PSD",
+      "sq_candidate": "170001609930",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "FRANCISCO DE ASSIS",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCO DE ASSIS GUEDES DA COSTA",
+      "party": "PTB",
+      "sq_candidate": "170001715192",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ASSIS HEREGE",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "FRANCISCO DE ASSIS GUEDES DA COSTA",
+      "party": "PTB",
+      "sq_candidate": "170001736697",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "FRANCISCO FIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCO DE ASSIS VITOR DE SOUZA",
+      "party": "AGIR",
+      "sq_candidate": "170001718650",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ZITTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCO EZILTO CRUZ",
+      "party": "PMB",
+      "sq_candidate": "170001722264",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CHICO KIKO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO FERREIRA DA SILVA FILHO",
+      "party": "PP",
+      "sq_candidate": "170001618745",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "FRANCISCO LAYON",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO JOSE LAYON DE SOUZA E SILVA",
+      "party": "CIDADANIA",
+      "sq_candidate": "170001605487",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "FRANCISMAR",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "FRANCISMAR MENDES PONTES",
+      "party": "PSB",
+      "sq_candidate": "170001620393",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "FRANCE HACKER",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "FRANZ ARAUJO HACKER",
+      "party": "PSB",
+      "sq_candidate": "170001620376",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "FRED FILHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FREDERICO JOSÉ DA SILVA PEREIRA FILHO",
+      "party": "PL",
+      "sq_candidate": "170001619682",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "GABRIEL FONTES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GABRIEL ALMEIDA DE FONTES",
+      "party": "PP",
+      "sq_candidate": "170001618732",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "GABRIEL MENEZES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GABRIEL JOSE DE MENEZES ASSIS",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609884",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SAMIA A VERAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GDNIA SAMIA ARAUJO VERAS",
+      "party": "CIDADANIA",
+      "sq_candidate": "170001605488",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PROFESSOR GENESIANO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GENESIANO CARNEIRO DE SOUSA",
+      "party": "PTB",
+      "sq_candidate": "170001619982",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "GERA DO POSTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GERALDO DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609853",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "IRMÃO TUTUI",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GERCINALDO DO NASCIMENTO BARBOZA",
+      "party": "PTB",
+      "sq_candidate": "170001619988",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "IRMÃO TUTUI",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "GERCINALDO DO NASCIMENTO BARBOZA",
+      "party": "PTB",
+      "sq_candidate": "170001736575",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "GERITON BARBOSA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GERITON JOSÉ BARBOSA",
+      "party": "PL",
+      "sq_candidate": "170001619718",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JUNIOR MATUTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GILBERTO GONÇALVES FEITOSA JUNIOR",
+      "party": "PSB",
+      "sq_candidate": "170001620377",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PROF. GILMAR SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GILMAR DOS SANTOS PEREIRA",
+      "party": "PT",
+      "sq_candidate": "170001608961",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PASTOR GILVAN COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GILVAN OLIVEIRA COSTA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609294",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DIDO VIEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GILVANDRO VIEIRA DE ANDRADE FILHO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595427",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DR . GIL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GILVANI DE OLIVEIRA LIMA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609292",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "GIVA DA SAÚDE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GIVANILDO FERREIRA DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001734021",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "NEGUINHO DE ISRAEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GIVANILDO PEDRO DA SILVA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610729",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "GLAUCIA NUNES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GLAUCIA NUNES DA SILVA",
+      "party": "AGIR",
+      "sq_candidate": "170001718647",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "GLAUCO DE MARIA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GLAUCO MATIAS DE SOUZA MARIA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595428",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "GLAURIA SIMÕES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GLAURIA MARIA SIMOES MAIA ALMEIDA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610733",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DELEGADA GLEIDE ANGELO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "GLEIDE NASCIMENTO ANGELO",
+      "party": "PSB",
+      "sq_candidate": "170001620397",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "GRACIVAN ALMEIDA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GRACIVAN ALMEIDA DOS SANTOS",
+      "party": "PL",
+      "sq_candidate": "170001619708",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "GUSTAVO GOUVEIA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "GUSTAVO FUCHS CAMPOS GOUVEIA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610732",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "GUTEMBERGUE ALVES DE SANTANA J",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GUTEMBERGUE ALVES DE SANTANA JUNIOR",
+      "party": "PL",
+      "sq_candidate": "170001619724",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "GUTEMBERGUE MOBILIDADE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GUTEMBERGUE PEREIRA DE OLIVEIRA",
+      "party": "CIDADANIA",
+      "sq_candidate": "170001605489",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "HELENO ARAÚJO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HELENO MANOEL GOMES DE ARAÚJO FILHO",
+      "party": "PT",
+      "sq_candidate": "170001608980",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "HELIO GUABIRABA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HELIO BATISTA DE OLIVEIRA",
+      "party": "PSB",
+      "sq_candidate": "170001620375",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "HELLOYSA FERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HELLOYSA FERREIRA SILVA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610723",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PROFESSOR HELMILTON BESERRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HELMILTON JOSÉ GONÇALVES BESERRA",
+      "party": "PC DO B",
+      "sq_candidate": "170001608979",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "QUINHO FENELON",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HENRIQUE FENELON DE BARROS NETO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595429",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "HENRIQUE QUEIROZ FILHO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "HENRIQUE JOSE QUEIROZ COSTA FILHO",
+      "party": "PP",
+      "sq_candidate": "170001618759",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "KIKO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HENRIQUE SEVERIANO DE BRITTO AZEDO",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609303",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "HIURI BARRETO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HIURI BARRETO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610752",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "HOSANA JANE ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HOSANA GUILHERME DOS SANTOS",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609287",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SIQUEIRA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ILO ALVES SIQUEIRA",
+      "party": "DC",
+      "sq_candidate": "170001723374",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "INÊS DIAS",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "INÊS MARIA DIAS DA SILVA",
+      "party": "PMB",
+      "sq_candidate": "170001722263",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "IRMA IOLANDA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "IOLANDA MARIA DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609851",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CENIRA DA SAÚDE",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "IRACENIRA DA SILVA PAIXÃO FALCÃO FARIAS",
+      "party": "AVANTE",
+      "sq_candidate": "170001613432",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ISABEL CRISTINA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ISABEL CRISTINA TEIXEIRA DA SILVA",
+      "party": "PRTB",
+      "sq_candidate": "170001717070",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ISALTINO NASCIMENTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ISALTINO JOSÉ DO NASCIMENTO FILHO",
+      "party": "PSB",
+      "sq_candidate": "170001620385",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ISIS PAQUITA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ISIS GOMES DA SILVA",
+      "party": "PSB",
+      "sq_candidate": "170001620396",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ITMARA SOUZA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ITAMARA GOMES DE SOUZA",
+      "party": "PL",
+      "sq_candidate": "170001619692",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "IVAN MORAES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "IVAN VASCONCELLOS DE MORAES FILHO",
+      "party": "PSOL",
+      "sq_candidate": "170001618403",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CHICO TAKAYAMMA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "IVANILDO FRANCISCO DE LIMA",
+      "party": "PSOL",
+      "sq_candidate": "170001724255",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "IVANILDO PEDRO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "IVANILDO PEDRO DA SILVA",
+      "party": "PMN",
+      "sq_candidate": "170001718145",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "IZAIAS REGIS",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "IZAIAS REGIS NETO",
+      "party": "PSDB",
+      "sq_candidate": "170001605490",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "IZAILDO NASCIMENTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "IZAILDO NASCIMENTO DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609872",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JACKSON NOGUEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JACKSON NOGUEIRA DA SILVA",
+      "party": "AGIR",
+      "sq_candidate": "170001718652",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DINDA DA CULTURA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JACY SOARES DE LIMA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595437",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PROF JADSON CAETANO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JADSON CAETANO DA SILVA",
+      "party": "CIDADANIA",
+      "sq_candidate": "170001605491",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JADSON QUARTETO DA ESPERANÇA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JADSON JOSÉ BARBOSA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609267",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JADSON DA CONSTRUÇÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JADSON LIMA DO NASCIMENTO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610735",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "IRMÃ JAILZA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JAILZA CHRISTINE SILVA REIS",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609282",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JAIME MARCELINO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JAIME MARCELINO DA SILVA",
+      "party": "PSOL",
+      "sq_candidate": "170001618406",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JAIRO METÓDIO E RODOVIÁRIOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JAIRO JOSE FRANCISCO METODIO",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609305",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JAMILTON DE MELO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JAMILTON DE MELO PEREIRA PINTO",
+      "party": "PCO",
+      "sq_candidate": "170001717289",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ALLAN CARNEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JANILTON ALLAN MAIA CARNEIRO",
+      "party": "CIDADANIA",
+      "sq_candidate": "170001605492",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JARBAS FILHO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JARBAS DE ANDRADE VASCONCELOS FILHO",
+      "party": "PSB",
+      "sq_candidate": "170001620402",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JARIBE CARNEIRO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JARIBE SILVA DE NOBAIA CARNEIRO",
+      "party": "PSOL",
+      "sq_candidate": "170001724254",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JAYME ASFORA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JAYME JEMIL ASFORA FILHO",
+      "party": "PSDB",
+      "sq_candidate": "170001605493",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JEFERSON TIMÓTEO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JEFERSON TIMÓTEO DE LIMA",
+      "party": "PP",
+      "sq_candidate": "170001618730",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JEFFERSON RIBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JEFFERSON RIBEIRO DE ANDRADE SOUZA",
+      "party": "PSTU",
+      "sq_candidate": "170001604068",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JESUINO ARAUJO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JESUINO GOMES DE ARAUJO NETO",
+      "party": "CIDADANIA",
+      "sq_candidate": "170001605494",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JHONATA CAIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JHONATA CAIO SOUZA MARINHO",
+      "party": "REDE",
+      "sq_candidate": "170001618412",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOACI FREITAS ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOACI DE FREITAS VALENTIM DA SILVA",
+      "party": "PP",
+      "sq_candidate": "170001618755",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOAMY ALVES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOAMY ALVES DE OLIVEIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609875",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "KELLY GOMES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOANA KELLY GOMES DE LIMA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610749",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOAQUIM",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOAQUIM CAMELO GALVÃO DE MELO",
+      "party": "PSD",
+      "sq_candidate": "170001609931",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOAQUIM LIRA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JOAQUIM ELIAS CARNEIRO DE LIRA",
+      "party": "PV",
+      "sq_candidate": "170001608973",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOAQUIM NETO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOAQUIM NETO DE ANDRADE SILVA",
+      "party": "PSDB",
+      "sq_candidate": "170001605495",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PB JOBSON NASCIMENTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOBSON MANOEL SILVA DO NASCIMENTO",
+      "party": "DC",
+      "sq_candidate": "170001723379",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOEL GALDINO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOEL DESCHAMPS GALDINO",
+      "party": "PP",
+      "sq_candidate": "170001618747",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOEL DA HARPA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JOEL MAURINO DO CARMO",
+      "party": "PL",
+      "sq_candidate": "170001619707",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOELSON O LISO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOELSON VICTOR DIAS",
+      "party": "PMN",
+      "sq_candidate": "170001718138",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CONTERRÂNEO JONAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JONAS DE OLIVEIRA FERREIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609867",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PR. JONAS PEREIRÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JONAS PEREIRA",
+      "party": "PL",
+      "sq_candidate": "170001619727",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CAPELÃO JORGE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JORGE ANTÔNIO MACIEL",
+      "party": "PL",
+      "sq_candidate": "170001619702",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JORGE GOMES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JORGE GOMES DA SILVA",
+      "party": "AGIR",
+      "sq_candidate": "170001718643",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JORGE VIANA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JORGE LINO VIANA",
+      "party": "DC",
+      "sq_candidate": "170001723375",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JORGE CARREIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JORGE LUIS CARREIRO DE BARROS",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610719",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOSAFÁ ARAÚJO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSAFA JOSE DE ARAUJO",
+      "party": "REDE",
+      "sq_candidate": "170001727901",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOSAFÁ ALABASTRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSAFÁ RIBEIRO DA SILVA",
+      "party": "PMN",
+      "sq_candidate": "170001718136",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DEMAS NEVES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSE ADEMILSON DAS NEVES",
+      "party": "PP",
+      "sq_candidate": "170001618729",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CIDINHO ANDRADE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE APARECIDO ANDRADE SILVEIRA",
+      "party": "PDT",
+      "sq_candidate": "170001618929",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "AUGUSTO MIRANDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE AUGUSTO MATOS DE MIRANDA",
+      "party": "PDT",
+      "sq_candidate": "170001618932",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "IRMÃO CARLOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE CARLOS DE LIRA CUNHA",
+      "party": "PDT",
+      "sq_candidate": "170001618941",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOSÉ CARLOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSE CARLOS DOS SANTOS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595438",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ZÉ CARLOS CORREDOR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSE CARLOS FERREIRA DOS SANTOS",
+      "party": "PP",
+      "sq_candidate": "170001618731",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "IRMAO CLECIO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOSE CLECIO DA TRINDADE",
+      "party": "PP",
+      "sq_candidate": "170001618740",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOSÉ PATRIOTA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JOSE COIMBRA PATRIOTA FILHO",
+      "party": "PSB",
+      "sq_candidate": "170001620399",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "NETO G DE GALEGO DE IBIRAJUBA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSE CUNTO GUERREIRO NETO",
+      "party": "UNIÃO",
+      "sq_candidate": "170001739178",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOSE OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE DE OLIVEIRA BRITO",
+      "party": "AVANTE",
+      "sq_candidate": "170001613434",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "EDUINO FILHO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOSE EDUINO DE BRITO CAVALCANTI",
+      "party": "PSDB",
+      "sq_candidate": "170001726026",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "HUMBERTO MARRETA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOSE HUMBERTO DA SILVA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595439",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "IRMÃO NALDINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSE INALDO DA SILVA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609261",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CORONEL OSTHERVALD",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSE OSTHERVALD DA SILVA JUNIOR",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609308",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RICARDO BOMBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSE RICARDO MEDEIROS DE ARAUJO",
+      "party": "PSDB",
+      "sq_candidate": "170001605496",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RON PRODUÇÕES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSE RONALDO DE MORAES CORREA",
+      "party": "PSDB",
+      "sq_candidate": "170001605497",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "IDO SEMPRE COM VOCE ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE ROSENILDO ANDRADE DE SOUZA",
+      "party": "PMN",
+      "sq_candidate": "170001718133",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "WELSON AMARAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE WELSON DA SILVA",
+      "party": "AGIR",
+      "sq_candidate": "170001718646",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "GALEGO DE IBIRAJUBA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOSENANCIO CAVALCANTE DA SILVA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609272",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOJÓ GUERRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSIAS CORREIA GUERRA",
+      "party": "PL",
+      "sq_candidate": "170001619695",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DETE SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSIDETE BARBOSA DA SILVA",
+      "party": "PC DO B",
+      "sq_candidate": "170001608954",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOSI DA ONG",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOSIVANIA MARIA BARBOSA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595436",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DODUEL VARELA ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSUÉ VARELA DE OLIVEIRA",
+      "party": "PP",
+      "sq_candidate": "170001618733",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ADALTO SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JOSÉ ADALTO DOS SANTOS",
+      "party": "PP",
+      "sq_candidate": "170001618735",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ALUISIO LESSA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ ALUISIO LESSA DA SILVA FILHO",
+      "party": "PSB",
+      "sq_candidate": "170001620374",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "BERTOTTI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ ANTÔNIO BERTOTTI JÚNIOR",
+      "party": "PC DO B",
+      "sq_candidate": "170001608978",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "GALEGUINHO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOSÉ APARECIDO XAVIER DIAS",
+      "party": "PSOL",
+      "sq_candidate": "170001724257",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ZÉ BRAZ COLETIVO AFROS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ BRAZ DA SILVA",
+      "party": "REDE",
+      "sq_candidate": "170001724259",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ZECA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ CAVALCANTI ALVES JÚNIOR",
+      "party": "UNIÃO",
+      "sq_candidate": "170001613821",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CRISTIANO ROMÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ CRISTIANO TEODÓSIO ROMÃO",
+      "party": "PCB",
+      "sq_candidate": "170001715595",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DOMINGOS SOLDADOR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ DOMINGOS DOS SANTOS",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609887",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "FERNANDES CONCRETOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ FERNANDES DOS SANTOS JUNIOR",
+      "party": "PL",
+      "sq_candidate": "170001723343",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "GILMAR JUNIOR",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JOSÉ GILMAR COSTA DE SOUZA JUNIOR",
+      "party": "PV",
+      "sq_candidate": "170001608972",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SOUZA VIGILANTE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ INÁCIO CASSIANO DE SOUZA",
+      "party": "REDE",
+      "sq_candidate": "170001618421",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PASTOR JUNIOR TERCIO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JOSÉ IVANILDO DE MOURA JUNIOR",
+      "party": "PP",
+      "sq_candidate": "170001618752",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOSÉ LAURENTINO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ LAURENTINO",
+      "party": "PSTU",
+      "sq_candidate": "170001604071",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PROFESSOR ZÉ LUÍS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ LUÍS SIMÕES",
+      "party": "PT",
+      "sq_candidate": "170001608985",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MAJOR MARIANO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ MARIANO DA SILVA",
+      "party": "AGIR",
+      "sq_candidate": "170001718655",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ZÉ QUEIROZ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ QUEIROZ DE LIMA",
+      "party": "PDT",
+      "sq_candidate": "170001618937",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "BETO ACCIOLY",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ ROBERTO SANTOS DE MOURA ACCIOLY",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609859",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CEARÁ DAS PRAIAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ ROGNEY DA COSTA",
+      "party": "PSOL",
+      "sq_candidate": "170001724260",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOSÉ ALVES DOAÇÕES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ SEBASTIÃO ALVES DE OLIVEIRA FILHO",
+      "party": "PRTB",
+      "sq_candidate": "170001717062",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ZÉ CACHIMBO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ SEVERINO PESSOA",
+      "party": "PSOL",
+      "sq_candidate": "170001724261",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "THOMÁS BRITO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ THOMAS BARBOSA DA SILVA BRITO",
+      "party": "PDT",
+      "sq_candidate": "170001618936",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "VALDECK FARIAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ VALDECK DE FARIAS",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610725",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "VICENTE GALVÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ VICENTE BARBOSA CINTRA GALVÃO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610730",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "WILTON BRITO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ WILTON DE BRITO CAVALCANTI",
+      "party": "PSB",
+      "sq_candidate": "170001620370",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOSI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉLIA DIAS DE SOUZA DOS SANTOS",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609877",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOZELMA PAIZINHO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOZELMA PAIZINHO DOS SANTOS MOURA",
+      "party": "PMB",
+      "sq_candidate": "170001722261",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "AGOSTINHO FERRAZ SIM",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOÃO AGOSTINHO LIMA FERRAZ",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609295",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SANTOS FARIAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOÃO AMORIM DE FARIAS",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610726",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOÃO AMÉRICO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO AMÉRICO REIS DOS SANTOS",
+      "party": "PMB",
+      "sq_candidate": "170001722251",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOÃO DA COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOÃO DA COSTA BEZERRA FILHO",
+      "party": "PT",
+      "sq_candidate": "170001608975",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOÃO LIRA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO FRANCISCO DE LIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609886",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOÃO GUIDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOÃO INOCÊNCIO GUIDO",
+      "party": "PL",
+      "sq_candidate": "170001619681",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOÃO LUIZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOÃO LUIZ DE MESQUITA",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609885",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOÃO PAULO COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JOÃO PAULO DA COSTA CAVALCANTI",
+      "party": "PC DO B",
+      "sq_candidate": "170001608952",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOÃO PAULO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JOÃO PAULO LIMA E SILVA",
+      "party": "PT",
+      "sq_candidate": "170001608984",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RAFAEL CAVALCANTI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOÃO RAFAEL DE OLIVEIRA MENDES CORREIA CAVALCANTI",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609307",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOÃO TURBINA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOÃO SEVERINO DE ASSUNÇÃO",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609876",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOÃOZINHO TENÓRIO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JOÃO TENÓRIO VAZ CAVALCANTI JÚNIOR",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609868",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JOÃO DE NADEGI",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "JOÃO VICTOR QUEIROZ DO NASCIMENTO",
+      "party": "PV",
+      "sq_candidate": "170001608974",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JULIANA POPULAR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JULIANA CARLA HERMINIA DE ALMEIDA",
+      "party": "PMN",
+      "sq_candidate": "170001718139",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JÚLIA SÉRVULO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JÚLIA PATRÍCIA SÉRVULO DA COSTA",
+      "party": "AGIR",
+      "sq_candidate": "170001718654",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JÚLIO LÓSSIO FILHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JÚLIO EMÍLIO LÓSSIO DE MACEDO FILHO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610739",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "KAIO MANIÇOBA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "KAIO CESAR DE MOURA MANIÇOBA NOVAES FERRAZ",
+      "party": "PP",
+      "sq_candidate": "170001618737",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "KARINA RIBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "KARINA DE SANTANA RIBEIRO",
+      "party": "PP",
+      "sq_candidate": "170001618758",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "KAKÁ BEZERRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "KATHARYNE RAYLLE BEZERRA DA SILVA",
+      "party": "REDE",
+      "sq_candidate": "170001618425",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "KATIANY  ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "KATIANY DE ANDRADE NUNES",
+      "party": "PSTU",
+      "sq_candidate": "170001604070",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "KEILA CERQUEIRA A SINDICA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "KEILLA CERQUEIRA SIQUEIRA BARROS",
+      "party": "CIDADANIA",
+      "sq_candidate": "170001605498",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PROFESSORA KEYLA CUNHA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "KEYLA AGRÍCIA DA SILVA CUNHA",
+      "party": "AGIR",
+      "sq_candidate": "170001718660",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JANE DE MEU JOVEM",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LADJANE EZIDIO DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609879",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PROF LAERCIO CRUZ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LAERCIO GOMES DA CRUZ FILHO",
+      "party": "AGIR",
+      "sq_candidate": "170001718661",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "AMIGÃO LAMARTH PIANCO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LAMARTH LEITE PIANCO",
+      "party": "PSDB",
+      "sq_candidate": "170001605465",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LAZINHO TORITAMA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LAZARO JOSÉ DE LUCENA",
+      "party": "PL",
+      "sq_candidate": "170001619700",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LEANDRO KARIOKA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LEANDRO OLIVEIRA DOS ANJOS",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610751",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "IRMÃO LEDILSON DA OFICINA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "LEDILSON GOMES DA SILVA",
+      "party": "PMB",
+      "sq_candidate": "170001722262",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LEO FERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LEONARDO ALVES FERREIRA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595440",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LEONARDO GALVÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LEONARDO DE LIMA GALVÃO",
+      "party": "PTB",
+      "sq_candidate": "170001619980",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MURILINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LEONARDO FELIPE SILVA",
+      "party": "CIDADANIA",
+      "sq_candidate": "170001605466",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SARGENTO MOURA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LEONARDO FERREIRA DE MOURA",
+      "party": "PL",
+      "sq_candidate": "170001619726",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LEO DAMASSA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "LEONARDO JOSÉ MARINHO DAMASCENO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610740",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LÉO QUINTAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LEONARDO QUINTAS MARQUES",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609863",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LEO SALAZAR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LEONARDO SANTOS SALAZAR",
+      "party": "CIDADANIA",
+      "sq_candidate": "170001605467",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "POLLYANA DIAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LILIAN POLLYANA DIAS FERREIRA",
+      "party": "PSB",
+      "sq_candidate": "170001620369",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LILIANY TENÓRIO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LILIANY PATRÍCIA DUDA TENÓRIO",
+      "party": "PCO",
+      "sq_candidate": "170001717288",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LINDA VITAL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LINDALVA VITAL DA SILVA",
+      "party": "PP",
+      "sq_candidate": "170001618726",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LUCÉLIA LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUCELIA REJANE DE ALBUQUERQUE LIMA",
+      "party": "PDT",
+      "sq_candidate": "170001639702",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LUCIANA PATRIOTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUCIANA LUIZA DE LIMA",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609878",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LUCIANA SENA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUCIANA MARIA DE SENA",
+      "party": "DC",
+      "sq_candidate": "170001723381",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LUCIANA TEREZA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUCIANA TEREZA SANTOS DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609882",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LUCIANA GOMES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUCIANA WILSON DE VASCONCELOS",
+      "party": "UNIÃO",
+      "sq_candidate": "170001730685",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LUCIANO RAÇÕES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUCIANO ALVES DA SILVA",
+      "party": "AGIR",
+      "sq_candidate": "170001718656",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LUCIANO DUQUE",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "LUCIANO DUQUE DE GODOY SOUSA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610741",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LUCIANO FERREIRA ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUCIANO FERREIRA DA SILVA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610737",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "BOVINO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "LUCIANO JORGE OLIVEIRA",
+      "party": "CIDADANIA",
+      "sq_candidate": "170001613173",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LUCIANO RIBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUCIANO MARCELO DOS SANTOS MIRANDA",
+      "party": "PMN",
+      "sq_candidate": "170001718142",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LUCIANO PACHECO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUCIANO RODRIGUES PACHECO",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609864",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LUCIMAR AMORIM",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUCIMAR AMORIM ALENCAR",
+      "party": "PROS",
+      "sq_candidate": "170001610950",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LUCYANE GOMES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUCYANE GOMES BARBOSA GONÇALVES",
+      "party": "PL",
+      "sq_candidate": "170001619714",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LUIZ ANTÔNIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUIZ ANTONIO DE MELO",
+      "party": "REDE",
+      "sq_candidate": "170001618422",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "NETO LULA APOLINÁRIO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "LUIZ APOLINÁRIO NETO",
+      "party": "REDE",
+      "sq_candidate": "170001619013",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "BUDA GÁS",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "LUIZ BEZERRA DE OLIVEIRA FILHO",
+      "party": "PMB",
+      "sq_candidate": "170001722250",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LULA CABRAL",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "LUIZ CABRAL DE OLIVEIRA FILHO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610753",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LUIZ CARLOS PÉ DE SERRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIZ CARLOS DA ROCHA",
+      "party": "AVANTE",
+      "sq_candidate": "170001613435",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LUIZ CARLOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUIZ CARLOS VERA CRUZ",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609301",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LUIZA MELO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIZA CARLA DE MELO",
+      "party": "PCB",
+      "sq_candidate": "170001715594",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LUPÉRCIA SOUZA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUPERCIA REGINA RUBERIA DE SOUZA",
+      "party": "PROS",
+      "sq_candidate": "170001723516",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PASTOR LUPERCIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUPERCIO ALVES BEZERRA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609279",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LU QUEIROZ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LURDINEZ NAZARE DOS SANTOS DE ANDRADE QUEIROZ",
+      "party": "PROS",
+      "sq_candidate": "170001610951",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LÍVIA LIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LÍVIA DA PAZ LIRA",
+      "party": "REDE",
+      "sq_candidate": "170001618420",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PROFESSORA MALBA LUCENA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MALBA LUCENA DE OLIVEIRA MELLO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610731",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CARLOS XIMENES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MANOEL CARLOS XIMENES",
+      "party": "DC",
+      "sq_candidate": "170001723370",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MANÉTIKIN",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MANOEL LIRA ALVES SIQUEIRA",
+      "party": "PRTB",
+      "sq_candidate": "170001717071",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CORONEL MÉDICO ÁLVARO MIRANDA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MANUEL ALVARO DE MIRANDA NETO",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609862",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MANUEL AGUIAR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MANUEL AUGUSTO OLIVEIRA DE AGUIAR",
+      "party": "REDE",
+      "sq_candidate": "170001618404",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MANU TORRES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MANUELE TORRES DA SILVA",
+      "party": "AVANTE",
+      "sq_candidate": "170001613419",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARCANTONIO DOURADO FILHO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCANTONIO DOURADO FILHO",
+      "party": "PSB",
+      "sq_candidate": "170001620398",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARCELA ARRUDA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCELA ALEXANDRA DA SILVA ARRUDA",
+      "party": "PP",
+      "sq_candidate": "170001618750",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARCELO BARROS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCELO BARTOLOMEU NASCIMENTO DO REGO BARROS",
+      "party": "PDT",
+      "sq_candidate": "170001618940",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARCELO DA COOPERATIVA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCELO CEZAR SANTOS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595441",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARCELO TUBARÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCELO DAMIÃO SIQUEIRA MACEDO",
+      "party": "PL",
+      "sq_candidate": "170001619686",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARCELO E O COLETIVO INDÍGENA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCELO GOMES MONTEIRO LUZ",
+      "party": "REDE",
+      "sq_candidate": "170001618398",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARCELO VIEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCELO VIEIRA BEZERRA",
+      "party": "PRTB",
+      "sq_candidate": "170001717063",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARCIO ALEXANDRE",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MARCIO ALEXANDRE NUNES",
+      "party": "PMB",
+      "sq_candidate": "170001722274",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARCIO MAQUEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCIO DOS SANTOS VIEIRA",
+      "party": "PTB",
+      "sq_candidate": "170001619987",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "NEMÉDIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCIO NEMEDIO NOGUEIRA ALVES",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610747",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARCO SMOKE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCO AURELIO DE BARROS E SILVA",
+      "party": "AVANTE",
+      "sq_candidate": "170001613420",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARCO AURELIO MEU AMIGO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCO AURELIO DE MEDEIROS LIMA",
+      "party": "PSB",
+      "sq_candidate": "170001620401",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARCOS FRANÇA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCOS ANTONIO DE OLIVEIRA FRANÇA",
+      "party": "AGIR",
+      "sq_candidate": "170001718648",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CORONEL CAMPOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCOS CAMPOS DE ALBUQUERQUE",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609299",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PROF POLICIAL MARCOS DOURADO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCOS JOSE DOURADO CABRAL",
+      "party": "PRTB",
+      "sq_candidate": "170001717068",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARQUINHO DO MERCADINHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCOS OTAVIANO CAVALCANTI DA SILVA",
+      "party": "PMB",
+      "sq_candidate": "170001722249",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "APARECIDA ABILIO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA APARECIDA ABILIO DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001734022",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "APARECIDA SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA APARECIDA DA CONCEIÇÃO SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609874",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CIDA DE BOM JARDIM",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA APARECIDA DO NASCIMENTO",
+      "party": "AGIR",
+      "sq_candidate": "170001718640",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CIDA FREIRE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA APARECIDA FREIRE BESERRA",
+      "party": "PDT",
+      "sq_candidate": "170001618944",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CIDA PEDROSA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA APARECIDA PEDROSA BEZERRA",
+      "party": "PC DO B",
+      "sq_candidate": "170001608956",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CAROL GUIMARÃES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA CAROLINA GUIMARÃES WANDERLEY",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609869",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CRISTINA COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA CRISTINA COSTA DE CARVALHO",
+      "party": "PT",
+      "sq_candidate": "170001608967",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CEÇA RIBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA DA CONCEIÇAO RIBEIRO DA SILVA SOUZA",
+      "party": "PDT",
+      "sq_candidate": "170001739177",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MISSIONARIA GRAÇA MIRANDA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA DAS GRAÇAS DA SILVA MIRANDA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595430",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SOCORRO PIMENTEL",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "MARIA DO SOCORRO HOLANDA MUNIZ FALCÃO DO ESPIRITO SANTO",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609284",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SOCORRO ",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MARIA DO SOCORRO PEREIRA DA COSTA",
+      "party": "PMB",
+      "sq_candidate": "170001722267",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARIA ELENA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA ELENA DE ALENCAR",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609283",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ELIANE ALVES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA ELIANE ALVES DA CRUZ",
+      "party": "PSB",
+      "sq_candidate": "170001620368",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARIA FERNANDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA FERNANDA BARROS",
+      "party": "AVANTE",
+      "sq_candidate": "170001613436",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DRA FLAVIA VANDERLEI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA FLAVIA RICARDO VANDERLEI E OLIVEIRA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595442",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "GORETE MENEZES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA GORETE MENEZES FREITAS",
+      "party": "PTB",
+      "sq_candidate": "170001619983",
+      "state": "PE"
+    },
+    {
+      "ballot_name": " MARIA INÊS PANELAÇO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA INÊS FERREIRA DE ALBUQUERQUE",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609856",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JANAÍNA GOMES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA JANAINA GOMES DOS SANTOS",
+      "party": "PDT",
+      "sq_candidate": "170001618946",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JÔ DAS JUNTAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA JOSELITA PEREIRA CAVALCANTI",
+      "party": "PSOL",
+      "sq_candidate": "170001618417",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PASTORA LAUDICEIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA LAUDICEIA DA CONCEIÇÃO",
+      "party": "AGIR",
+      "sq_candidate": "170001718657",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LUCINHA MOTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA LUCIA MOTA DA SILVA",
+      "party": "PSDB",
+      "sq_candidate": "170001605468",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LUCIENE ÍNDIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA LUCIENE DA SILVA",
+      "party": "PL",
+      "sq_candidate": "170001619703",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARIA LUIZA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA LUIZA DE SOUZA",
+      "party": "CIDADANIA",
+      "sq_candidate": "170001613174",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DRA. NATAL FREIRE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA NATAL EVANGELISTA FREIRE",
+      "party": "PL",
+      "sq_candidate": "170001619723",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "NUBIA SALVI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA NUBIA FINIZOLA SALVI",
+      "party": "PV",
+      "sq_candidate": "170001608962",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARI LESSA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIANA MEDEIROS LESSA",
+      "party": "PDT",
+      "sq_candidate": "170001618928",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARIANA NUNES ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIANA NUNES DE ARAUJO",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609277",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIO PEREIRA DA SILVA",
+      "party": "PL",
+      "sq_candidate": "170001619715",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARIO RICARDO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "MARIO RICARDO SANTOS DE LIMA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595443",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MARQUILANO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARQUILANO FRANCISCO DA SILVA",
+      "party": "PSB",
+      "sq_candidate": "170001620378",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LU FRAGOSO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARÍLIA DE LOURDES FRAGOSO HITZELBERGER",
+      "party": "PL",
+      "sq_candidate": "170001619699",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MAURICIO PEDREIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MAURICIO CORDEIRO DOS SANTOS",
+      "party": "PMB",
+      "sq_candidate": "170001722278",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MAURICIO TREVO LAJES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MAURÍCIO JOSÉ DA SILVA",
+      "party": "PC DO B",
+      "sq_candidate": "170001608969",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MAURÍCIO RIBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MAURÍCIO RIBEIRO DA LUZ",
+      "party": "PL",
+      "sq_candidate": "170001619729",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MICHEL VAQUEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MICHEL VALENÇA DE OLIVEIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609858",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MICILENE MEDEIROS SCHWAB",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MICILENE DE MEDEIROS SCHWAB",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609881",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MILENA REIS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MILLENA  TAISA SILVA DOS REIS",
+      "party": "REDE",
+      "sq_candidate": "170001619012",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MURILO RABELLO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MURILO RABELLO DE SOUZA JUNIOR",
+      "party": "AVANTE",
+      "sq_candidate": "170001613437",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MÔNICA COLETIVO ARCO-ÍRIS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MÔNICA GLEITE DA SILVA",
+      "party": "REDE",
+      "sq_candidate": "170001618413",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "NADELSON LEITE",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "NADELSON LEITE COSTA",
+      "party": "AVANTE",
+      "sq_candidate": "170001613438",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "NADJÂNIA GOMES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "NADJÂNIA GOMES NOGUEIRA",
+      "party": "PL",
+      "sq_candidate": "170001619720",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "NATALIA LÚCIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NATALIA LÚCIA BARBOSA CARNEIRO",
+      "party": "UP",
+      "sq_candidate": "170001600158",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "NELSON MONTEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "NELSON MONTEIRO COSTA NETTO",
+      "party": "PL",
+      "sq_candidate": "170001619722",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DR. NELSON E O COLETIVO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NELSON TADEU DANIEL",
+      "party": "DC",
+      "sq_candidate": "170001723380",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "NERIVALTER DO IBURA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "NERIVALTER NASCIMENTO DE LIMA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609291",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "NIVALDO CAVALCANTI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NIVALDO CAVALCANTI",
+      "party": "PDT",
+      "sq_candidate": "170001618943",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ODACY AMORIM",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ODACY AMORIM DE SOUZA",
+      "party": "PT",
+      "sq_candidate": "170001608976",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "OSMAR RICARDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "OSMAR RICARDO CABRAL BARRETO",
+      "party": "PT",
+      "sq_candidate": "170001608970",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "OSVALDO CAVALCANTE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "OSVALDO ALVES CAVALCANTE",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595444",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "OTACILIO LINS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "OTACILIO RIBEIRO LINS",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609289",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PAMELA MENDES",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "PAMELA KATHELLEN SILVA MENDES",
+      "party": "PMN",
+      "sq_candidate": "170001718140",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DELEGADA PATRICIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PATRICIA DE OLIVEIRA DOMINGOS",
+      "party": "PSDB",
+      "sq_candidate": "170001605469",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PATRICIA VIUVA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PATRICIA LUCIA DE SOUZA ROMÃO",
+      "party": "PSB",
+      "sq_candidate": "170001620389",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PATRÍCIA HENRY",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PATRICIA TORRES HENRY",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609281",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MISSIONÁRIA PAULA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PAULA SEBASTIAO DA SILVA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001730689",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "POETA PAULO DE CARVALHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PAULO DE CARVALHO SILVA",
+      "party": "PSOL",
+      "sq_candidate": "170001618415",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PAULO JUCÁ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PAULO DE TARSO LIRA JUCÁ",
+      "party": "PSB",
+      "sq_candidate": "170001620388",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PROFESSOR PAULO DUTRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PAULO FERNANDO DE VASCONCELOS DUTRA",
+      "party": "PSB",
+      "sq_candidate": "170001620387",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "JÚNIOR DELIVERY",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PAULO JOSE DA SILVA JUNIOR",
+      "party": "PMN",
+      "sq_candidate": "170001718141",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RENATO ANTUNES",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "PAULO RENATO ANTUNES GUIMARÃES",
+      "party": "PL",
+      "sq_candidate": "170001619710",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PAULO MACIEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PAULO ROBERTO RODRIGUES MACIEL",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609298",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PEDRO BARBOSA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PEDRO BARBOSA DE SOUZA MELANCOLIE",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609861",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PROFESSOR PEDRO FALCÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PEDRO HENRIQUE DE BARROS FALCÃO",
+      "party": "PC DO B",
+      "sq_candidate": "170001608953",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PEDÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PEDRO IVO DA SILVA WANDERLEY",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610715",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PRISCILA SILVA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "PRISCILA BEZERRA DA SILVA",
+      "party": "PMB",
+      "sq_candidate": "170001722257",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RAFAEL DA NOVA ALIANÇA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "RAFAEL CARDOSO DA SILVA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609276",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RAFAEL LEITAO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAFAEL LEITAO DE ALBUQUERQUE GONCALVES DA SILVA",
+      "party": "PP",
+      "sq_candidate": "170001618754",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RAFAEL MONTENEGRO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "RAFAEL MONTENEGRO DE OLIVEIRA",
+      "party": "PRTB",
+      "sq_candidate": "170001717064",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RAFAEL WANDERLEY",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RAFAEL WANDERLEY DA SILVA",
+      "party": "UP",
+      "sq_candidate": "170001600159",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RAFFIÊ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAFFIE DELLON JORDAO BARBOSA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609274",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LUCÉLIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RAIMUNDA LUCELIA ARARUNA SANTANA",
+      "party": "PMB",
+      "sq_candidate": "170001722273",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ERNANDES ROITHIMA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAIMUNDO ERNANDES EVANGELISTA DA SILVA",
+      "party": "PSOL",
+      "sq_candidate": "170001618401",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MUNDINHO DE TAMANDARÉ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAIMUNDO NONATO LOPES JUNIOR",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609268",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "REBECA LUCENA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "REBECA LUCENA DE SOUZA SANTOS DANTAS",
+      "party": "PL",
+      "sq_candidate": "170001619717",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "REGIVANDO SIQUEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "REGIVANDO ARAÚJO SIQUEIRA",
+      "party": "PC DO B",
+      "sq_candidate": "170001608955",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RENATA LIMA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "RENATA VANESSA BARBOSA DE LIMA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609273",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RENNAN NASCIMENTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RENNAN HYGOR SANTOS DO NASCIMENTO",
+      "party": "AGIR",
+      "sq_candidate": "170001718663",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RICARDO RADIADOR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RICARDO JOSÉ BARBOSA CALADO",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609870",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DIÁCONO RICARDO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "RICARDO MARCOS BARROS",
+      "party": "PMB",
+      "sq_candidate": "170001722248",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RINALDO DO SANTO AFONSO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RINALDO ALEXANDRE TEIXEIRA PONTES",
+      "party": "PDT",
+      "sq_candidate": "170001618939",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RINALDO MOTOCICLISTAS JUNTOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RINALDO EDUARDO TAVARES",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609280",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RISLAYNE SOUZA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RISLAYNE CHISMAR DO NASCIMENTO SOUZA",
+      "party": "PDT",
+      "sq_candidate": "170001618927",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ROBERIA PINCHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROBERIA SURAMA FERNANDES PINCHO",
+      "party": "PMN",
+      "sq_candidate": "170001718143",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ROBERTA LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROBERTA DE CASSIA LIMA MARINHO",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609873",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ROBERTA ARRAES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROBERTA MACEDO BERTINO ARRAES",
+      "party": "PP",
+      "sq_candidate": "170001618757",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "FALCÃO BENÉ PROFESSOR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROBERTO JOSE FALCAO FERREIRA",
+      "party": "PDT",
+      "sq_candidate": "170001618942",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ROBERTO MAGLIANO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROBERTO MAGLIANO JUNIOR",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609306",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ROBERVAL DE JESUS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROBERVAL DE JESUS",
+      "party": "DC",
+      "sq_candidate": "170001723376",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ROBSON DE AGUAZINHA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ROBSON GUIMARÃES FERREIRA",
+      "party": "PMB",
+      "sq_candidate": "170001722277",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RÓ DO BAR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROBSON LEÃO DE SOUZA",
+      "party": "PSOL",
+      "sq_candidate": "170001724264",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RODRIGO NOVAES",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "RODRIGO CAVALCANTI NOVAES",
+      "party": "PSB",
+      "sq_candidate": "170001620381",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RODRIGO FARIAS",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "RODRIGO MOTA DE FARIAS",
+      "party": "PSB",
+      "sq_candidate": "170001620383",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RODRIGUES PEDREIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RODRIGUES FRANCISCO DA SILVA",
+      "party": "PMB",
+      "sq_candidate": "170001722260",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "BELO BELO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROGERIO FAÇANHA DE SOUZA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001735574",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DR ROLAND POVOAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROLAND JOSÉ POVOAS DE CARVALHO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610728",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ROMERO SALES FILHO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ROMERO ANTONIO RAPOSO SALES FILHO",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609264",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ROMERO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ROMERO LIMA BEZERRA DE ALBUQUERQUE",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609265",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PROFESSORA ROSA HELENA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSA HELENA DOS SANTOS FARIAS",
+      "party": "PSB",
+      "sq_candidate": "170001620400",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ROSA AMORIM",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ROSA KARINA SOUZA DE AMORIM",
+      "party": "PT",
+      "sq_candidate": "170001608960",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ROSALY ALMEIDA ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSALY DE ALMEIDA SILVA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609278",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ROSANA GOMES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSANA DE MIRANDA FERREIRA GOMES",
+      "party": "PP",
+      "sq_candidate": "170001618723",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ROSA DA SINDICALISTAS RESISTEM",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSILDA MARIA DA SILVA PINHEIRO",
+      "party": "PSOL",
+      "sq_candidate": "170001618429",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LENINHA BELÍSSIMA ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSILENE COSTA DA SILVA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610742",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "IRMÃ ROSE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSIMERE DOS SANTOS QUIRINO OLIVEIRA",
+      "party": "PP",
+      "sq_candidate": "170001618762",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "TENENTE ROSE",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ROSINETE VIANA DOS SANTOS",
+      "party": "PMB",
+      "sq_candidate": "170001722266",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ANE EBRAHIM",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSSIANE EBRAHIM DOWSLEY COURA DE MENEZES",
+      "party": "CIDADANIA",
+      "sq_candidate": "170001605470",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DELEGADO ROSSINE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSSINE BLESMANY DOS SANTOS CORDEIRO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610714",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PROFESSOR BIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SALUSTIANO PEREIRA DE ARAUJO NETO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595445",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SAL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SALVELINA DE SOUZA MENDONÇA",
+      "party": "PSOL",
+      "sq_candidate": "170001618408",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SAMUEL DA SULANCA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SAMUEL FRANCISCO DA SILVA",
+      "party": "DC",
+      "sq_candidate": "170001723365",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SANDRA AZEVEDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SANDRA FATIMA SOUSA DE AZEVEDO",
+      "party": "AVANTE",
+      "sq_candidate": "170001613439",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SANDRA CELESTINO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SANDRA MARIA DA SILVA FIDELIS",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610722",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PERITA SANDRA SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SANDRA MARIA DOS SANTOS",
+      "party": "PSDB",
+      "sq_candidate": "170001605471",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SANDRA MATOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SANDRA MATOS PONTES",
+      "party": "PDT",
+      "sq_candidate": "170001618930",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SANDRA COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SANDRA REGINA DA COSTA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610748",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SANDRA SUELI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SANDRA SUELI VILELA DA SILVA BEZERRA",
+      "party": "CIDADANIA",
+      "sq_candidate": "170001724674",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CANTOR SANDRYNO FERRAZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SANDRINO RODRIGUES DE CARVALHO FERRAZ",
+      "party": "PL",
+      "sq_candidate": "170001619725",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SANDRO ABRANTES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SANDRO ABRANTES SARMENTO",
+      "party": "AVANTE",
+      "sq_candidate": "170001613421",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SANDRO FERRAZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SANDRO HENRIQUE FERRAZ",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595446",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SANDRO DO CACHORRO QUENTE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SANDRO PEREIRA DA SILVA",
+      "party": "AGIR",
+      "sq_candidate": "170001718658",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "MISSIONARIA SAVANA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SANEY SAVANA NASCIMENTO DOS ANJOS",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609270",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DOUTOR SAULO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SAULO BARROS DE ALBUQUERQUE",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609857",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "BEZINHA BELÉM",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SEBASTIANA DA COSTA BELÉM",
+      "party": "PTB",
+      "sq_candidate": "170001619984",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SEBASTIÃO DAS CAROLINAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SEBASTIÃO FRANCISCO FARIAS FILHO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610734",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "TÃO SEBASTIÃO NETO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SEBASTIÃO SOARES NETO",
+      "party": "AVANTE",
+      "sq_candidate": "170001724874",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SELMA DAS MULHERES ARTICULADAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SELMA BARBOSA GALDINO",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609293",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SERGIO BRITES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SERGIO HENRIQUE LINS BRITES",
+      "party": "AVANTE",
+      "sq_candidate": "170001613422",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SERGINHO ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SERGIO SILVA DE OLIVEIRA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609262",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PASTORA MANA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SEVERINA DA CONCEIÇÃO MARTINS SILVA",
+      "party": "PP",
+      "sq_candidate": "170001618751",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "IRMÃO ALEXANDRE",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "SEVERINO ALEXANDRE DE LIMA",
+      "party": "PMB",
+      "sq_candidate": "170001722268",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PING DA CONSTRUÇÃO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "SEVERINO BARBOZA DE SOUZA",
+      "party": "DC",
+      "sq_candidate": "170001723377",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "BARROZO MORAIS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SEVERINO BARROZO DE MORAIS",
+      "party": "DC",
+      "sq_candidate": "170001723378",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SAMURAY",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SEVERINO CARDOSO SOBRINHO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595447",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "BIL OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SEVERINO JOSÉ DE OLIVEIRA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595448",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RAMOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SEVERINO RAMOS DE SANTANA",
+      "party": "PSDB",
+      "sq_candidate": "170001605472",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "RAMINHO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "SEVERINO RAMOS DE SANTANA",
+      "party": "PMN",
+      "sq_candidate": "170001718135",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SHERLEY GOMES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SHERLEY DA SILVA GOMES BARROS DO NASCIMENTO",
+      "party": "PL",
+      "sq_candidate": "170001619728",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "YARA MARQUES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SIDINARA MARQUES MENDES NERES",
+      "party": "DC",
+      "sq_candidate": "170001723373",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SIDNEY SILVA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "SIDNEY JOSE DA SILVA",
+      "party": "PMN",
+      "sq_candidate": "170001718134",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SILENO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "SILENO SOUSA GUEDES",
+      "party": "PSB",
+      "sq_candidate": "170001620380",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SILMARA ENFERMEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SILMARA CRISTIANE DA SILVA CARVALHO",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609290",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SILVANA RODRIGUES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SILVANA RODRIGUES DA CRUZ",
+      "party": "PSB",
+      "sq_candidate": "170001620386",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SIMONE SANTANA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "SIMONE ALICE DE OLIVEIRA SANTANA",
+      "party": "PSB",
+      "sq_candidate": "170001620379",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SIMONE DE PAULA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SIMONE DA SILVA PONTES",
+      "party": "AVANTE",
+      "sq_candidate": "170001613423",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SIMONE PAZ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SIMONE PAES BARRETO CARDOSO",
+      "party": "AVANTE",
+      "sq_candidate": "170001613440",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SORAIA ALVES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SORAIA SIQUEIRA CAVALCANTI ALVES",
+      "party": "PTB",
+      "sq_candidate": "170001619985",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SUZI RODRIGUES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SUZINEIDE RODRIGUES DE MEDEIROS",
+      "party": "PT",
+      "sq_candidate": "170001608965",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SUELEN CAMILA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SWELLEN CAMILA LIMA DA SILVA",
+      "party": "AGIR",
+      "sq_candidate": "170001718664",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SYLVIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SYLVIA SIQUEIRA CAMPOS",
+      "party": "REDE",
+      "sq_candidate": "170001618416",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SÉRGIO URT",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SÉRGIO EDUARDO URT ALMEIDA DE  MORAES",
+      "party": "PT",
+      "sq_candidate": "170001608959",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "TADEU ANJOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "TADEU ANJOS DO AMARAL",
+      "party": "PC DO B",
+      "sq_candidate": "170001608982",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "KELLY SOUZA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "TATIANE KELLY BEZERRA SOUZA",
+      "party": "PL",
+      "sq_candidate": "170001619694",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "TATI PIMENTA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "TATIANE MORAIS PIMENTEL",
+      "party": "PMB",
+      "sq_candidate": "170001722258",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "GEORGE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "TEMISTHOCLIS GEORGE DA SILVA",
+      "party": "PMB",
+      "sq_candidate": "170001722272",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "TEREZINHA DE JESUS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "TEREZINHA DE JESUS ALVES BEZERRA",
+      "party": "PMN",
+      "sq_candidate": "170001718144",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "THAMIRES SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "THAMIRES OTILIA DA SILVA",
+      "party": "PRTB",
+      "sq_candidate": "170001730684",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "LETICIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "THAYANE LETICIA DOS SANTOS",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609855",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PROFESSOR THIAGO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "THIAGO DA SILVA",
+      "party": "CIDADANIA",
+      "sq_candidate": "170001605473",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "TIAGO MEDEIROS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "TIAGO FEITOSA DOS SANTOS MEDEIROS",
+      "party": "PL",
+      "sq_candidate": "170001619690",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "TIAGO MENEZES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "TIAGO MENEZES PEREIRA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595449",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "TIAGO PONTES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "TIAGO PONTES QUEIROZ",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595450",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "BIRA AMBIENTAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "UBIRAJARA JOSÉ DE CARVALHO",
+      "party": "AGIR",
+      "sq_candidate": "170001718644",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "OLIMPIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "UBIRATAN OLIMPIO DA SILVA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610736",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PASTOR VALDEMIR",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "VALDEMIR COSTA DA SILVA",
+      "party": "PMB",
+      "sq_candidate": "170001722275",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "VALDEMIR OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VALDEMIR JOAO DE OLIVEIRA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610721",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "VALDIR RAMOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VALDIR RAMOS DA SILVA",
+      "party": "PMB",
+      "sq_candidate": "170001722259",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CORRETOR VALMIR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VALMIR ALMEIDA DE SANTANA",
+      "party": "AGIR",
+      "sq_candidate": "170001718645",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "VALTER COUTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VALTER ALVES DO COUTO FILHO",
+      "party": "REDE",
+      "sq_candidate": "170001618427",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "VERA LETICIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VERA LETICIA MOREIRA LINS",
+      "party": "PSDB",
+      "sq_candidate": "170001726025",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "VICTOR TORRES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VICTOR GILLIARD DE CARVALHO LOPES",
+      "party": "CIDADANIA",
+      "sq_candidate": "170001605474",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "VITINHO MAIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VICTOR LUCAS BEZERRA DE SIQUEIRA",
+      "party": "AGIR",
+      "sq_candidate": "170001718642",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "AGLAILSON VICTOR",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "VICTOR MORAES QUERALVARES",
+      "party": "PSB",
+      "sq_candidate": "170001620371",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "VILHENIA FILGUEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VILHENIA CRISTINA FILGUEIRA DOS SANTOS",
+      "party": "PP",
+      "sq_candidate": "170001729155",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "VILMA E ZÉLIA - COLETIVO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VILMA MARIA FERREIRA",
+      "party": "REDE",
+      "sq_candidate": "170001618402",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "VINICIUS CASTELLO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VINICIUS NASCIMENTO DOS SANTOS",
+      "party": "PT",
+      "sq_candidate": "170001608958",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "VIVI MARTINS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VIVIANE MARTINS DE ARRUDA",
+      "party": "PL",
+      "sq_candidate": "170001619721",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "VIVIANE TRINDADE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VIVIANE ROSE NOVO TRINDADE DOS SANTOS",
+      "party": "PRTB",
+      "sq_candidate": "170001717065",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "PASTOR WALDECK",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WALDECK SANDRO BATISTA DE OLIVEIRA",
+      "party": "AVANTE",
+      "sq_candidate": "170001613441",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "WALDEMAR BORGES",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "WALDEMAR ALBERTO BORGES RODRIGUES NETO",
+      "party": "PSB",
+      "sq_candidate": "170001620382",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "WANDERSON",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WANDERSON SOBRAL FLORÊNCIO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610727",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "WASHINGTON DA UMPE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WASHINGTON JORGE FERREIRA",
+      "party": "AVANTE",
+      "sq_candidate": "170001613442",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "IRMÃO WASHINGTON",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WASHINGTON JOSE GADELHA",
+      "party": "PDT",
+      "sq_candidate": "170001618934",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "WEDSON GALINDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WEDSON CARLOS MARINHO GALINDO",
+      "party": "PT",
+      "sq_candidate": "170001608981",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "TENENTE WEIDSON",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "WEIDSON HUGO DE ARAÚJO",
+      "party": "PTB",
+      "sq_candidate": "170001619981",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "WELL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WELL CARLOS DA SILVA",
+      "party": "PSOL",
+      "sq_candidate": "170001618424",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "WELNA DRA CHUCHU",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WELNA ROUSY CABRAL ALMEIDA",
+      "party": "PSB",
+      "sq_candidate": "170001620390",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "WENDEL BONDE DA NOVA ALIANÇA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WENDEL FELIX DOS SANTOS",
+      "party": "UNIÃO",
+      "sq_candidate": "170001739180",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "WILBER MATEUS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WILBER MATEUS DA SILVA",
+      "party": "PDT",
+      "sq_candidate": "170001618947",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "WILLIAM ALVES",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "WILLIAM DE SANTANA ALVES",
+      "party": "PMB",
+      "sq_candidate": "170001722271",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "WILLIAM BRIGIDO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "WILLIAM DOS SANTOS BRIGIDO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "170001595431",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "WRANIO SARAIVA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WRANIO JOSÉ MENDES SARAIVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "170001609854",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "SUBTENENTE ROCHA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ZENOILDO ROCHA PRATES",
+      "party": "AGIR",
+      "sq_candidate": "170001718653",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ALVARO FILHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ÁLVARO SOARES DE MELO FILHO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "170001610743",
+      "state": "PE"
+    }
+  ],
+  "count": 613,
+  "position": "deputado-estadual",
+  "uf": "PE"
+}

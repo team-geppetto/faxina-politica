@@ -1,0 +1,115 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "VIEIRA DA CUNHA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS EDUARDO VIEIRA DA CUNHA",
+      "party": "PDT",
+      "sq_candidate": "210001615206",
+      "state": "RS"
+    },
+    {
+      "ballot_name": "CARLOS MESSALLA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS MESSALLA LIMA DA ROSA",
+      "party": "PCB",
+      "sq_candidate": "210001697029",
+      "state": "RS"
+    },
+    {
+      "ballot_name": "CESAR AUGUSTO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CESAR AUGUSTO PONTES FERREIRA",
+      "party": "PCO",
+      "sq_candidate": "210001737241",
+      "state": "RS"
+    },
+    {
+      "ballot_name": "EDUARDO LEITE",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "EDUARDO FIGUEIREDO CAVALHEIRO LEITE",
+      "party": "PSDB",
+      "sq_candidate": "210001609847",
+      "state": "RS"
+    },
+    {
+      "ballot_name": "EDEGAR PRETTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO EDEGAR PRETTO",
+      "party": "PT",
+      "sq_candidate": "210001604469",
+      "state": "RS"
+    },
+    {
+      "ballot_name": "LUIS CARLOS HEINZE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIS CARLOS HEINZE",
+      "party": "PP",
+      "sq_candidate": "210001619618",
+      "state": "RS"
+    },
+    {
+      "ballot_name": "ONYX LORENZONI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ONYX DORNELLES LORENZONI",
+      "party": "PL",
+      "sq_candidate": "210001609934",
+      "state": "RS"
+    },
+    {
+      "ballot_name": "PAULO ROBERTO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "PAULO ROBERTO SILVEIRA PEDRA JUNIOR",
+      "party": "PCO",
+      "sq_candidate": "210001697794",
+      "state": "RS"
+    },
+    {
+      "ballot_name": "REJANE DE OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "REJANE SILVA DE OLIVEIRA",
+      "party": "PSTU",
+      "sq_candidate": "210001605930",
+      "state": "RS"
+    },
+    {
+      "ballot_name": "RICARDO JOBIM",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RICARDO MUNARSKI JOBIM",
+      "party": "NOVO",
+      "sq_candidate": "210001606124",
+      "state": "RS"
+    },
+    {
+      "ballot_name": "ARGENTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROBERTO ARGENTA",
+      "party": "PSC",
+      "sq_candidate": "210001609945",
+      "state": "RS"
+    },
+    {
+      "ballot_name": "VICENTE BOGO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VICENTE JOAQUIM BOGO",
+      "party": "PSB",
+      "sq_candidate": "210001604536",
+      "state": "RS"
+    }
+  ],
+  "count": 12,
+  "position": "governador",
+  "uf": "RS"
+}

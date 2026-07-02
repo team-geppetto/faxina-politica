@@ -1,0 +1,346 @@
+{
+  "count": 34,
+  "deputy_id": 160632,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 9º da Emenda Constitucional nº 132, de 20 de dezembro de 2023, para permitir a concessão de créditos do Imposto sobre Bens e Serviços através de fomento indireto a doadores e patrocinadores de projetos culturais e esportivos.",
+      "id": 2631190,
+      "numero": 13,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631190"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o inciso XVI do art. 37 da Constituição Federal para permitir a acumulação de cargos públicos por outros profissionais da área da educação.",
+      "id": 2595818,
+      "numero": 48,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2595818"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui a Ocupação Nacional de Extensionista Rural, estabelece diretrizes gerais para sua definição profissional e multidisciplinar, reconhece as atividades específicas da Assistência Técnica e Extensão Rural (ATER) e dá outras providências.",
+      "id": 2592973,
+      "numero": 6181,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2592973"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a redação do § 4º do art. 212 da Constituição Federal para considerar o programa de alimentação escolar como despesa de manutenção e desenvolvimento de ensino.",
+      "id": 2591196,
+      "numero": 46,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2591196"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Banco Nacional de Dados Multibiométricos e de Impressões Digitais, estabelece a obrigatoriedade de consulta interestadual aos bancos de dados dos Institutos de Identificação antes do sepultamento de pessoas não identificadas pelos Institutos Médicos Legais, altera a Lei nº 6.015, de 31 de dezembro de 1973 (Lei de Registros Públicos), e cria mecanismos desburocratizados para o registro tardio de óbito e a retificação de assentos. \nDenomina-se a presente norma como “Lei Carlos Pereira de Araújo Júnior”.",
+      "id": 2589948,
+      "numero": 6058,
+      "outcome": "pending",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2589948"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre o direito das mães, pais e responsáveis legais receberem orientações e participarem do cuidado dos filhos com transtorno do espectro autista.",
+      "id": 2583985,
+      "numero": 5804,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2583985"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a proibição da reconstituição de leite em pó e outros derivados de origem importada para consumo humano, estabelece diretrizes para proteção da cadeia produtiva láctea e dá outras providências.",
+      "id": 2582540,
+      "numero": 5738,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2582540"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta os efeitos da Consulta Pública Processo: 50000.034372/2025-74 de 02/10/2025, emitida pela Secretaria de Nacional de Trânsito – SENATRAN, que trata de Minuta de Resolução que “normatiza os procedimentos sobre a aprendizagem, habilitação e expedição de documentos de condutores e o processo de formação do candidato à obtenção da Carteira Nacional de Habilitação ou da Autorização para Conduzir Ciclomotor”.",
+      "id": 2567768,
+      "numero": 800,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2567768"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, que \"dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente\", para proibir o abandono temporário de cães por período superior a 48 (quarenta e oito) horas.",
+      "id": 2543153,
+      "numero": 3962,
+      "outcome": "pending",
+      "theme": "Meio Ambiente e Desenvolvimento Sustentável",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2543153"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para assegurar à pessoa com transtorno do espectro autista a aplicação domiciliar de imunobiológicos do Programa Nacional de Imunizações.",
+      "id": 2542207,
+      "numero": 3870,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2542207"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Confere o título de “Capital Nacional do Pastel de Angu” ao município de Itabirito (MG), e dá outras providências.",
+      "id": 2531447,
+      "numero": 3204,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2531447"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o inciso LXXX ao artigo 5º da Constituição Federal para tornar imprescritível os crimes sexuais quando cometidos contra menores de doze anos de idade.",
+      "id": 2504516,
+      "numero": 21,
+      "outcome": "pending",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2504516"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Confere ao município de Dores de Campos, no Estado de Minas Gerais, o título de Capital Nacional da Selaria e institui o Dia Nacional do Seleiro.",
+      "id": 2486001,
+      "numero": 783,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2486001"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a regulamentação do exercício da profissão de queijista.",
+      "id": 2483920,
+      "numero": 437,
+      "outcome": "pending",
+      "theme": "Trabalho e Emprego",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483920"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta nos termos do art. 49, V e X, da Constituição Federal  o artigo 38 do Decreto nº 11.615, de 21 de julho de 2023, aonde restringe o funcionamento dos clubes de tiro ao horário das 18h às 22h, alterado pelo Decreto 12.345 de 30 de dezembro de 2024.",
+      "id": 2482263,
+      "numero": 27,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482263"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o §9º do artigo 166 da Constituição Federal para destinar parte dos recursos oriundos das emendas individuais a programas e ações relacionados ao Esporte.",
+      "id": 2471383,
+      "numero": 44,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2471383"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+      "id": 2458742,
+      "numero": 34,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 8.629, de 25 de fevereiro de 1993, para dispor sobre os casos de esbulhos possessórios.",
+      "id": 2458396,
+      "numero": 3578,
+      "outcome": "pending",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458396"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui a Política Nacional de Minerais Críticos e Estratégicos (PNMCE), o Comitê de Minerais Críticos e Estratégicos (CMCE), vinculado ao Conselho Nacional de Política Mineral, e dá outras providências.",
+      "id": 2447259,
+      "numero": 2780,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447259"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 14.300, de 6 de janeiro de 2022, para dispor sobre as atividades de produção de energia elétrica, por meio de microgeração ou de minigeração distribuída e de exploração econômica, de instalações exercidas pelas concessionárias e permissionárias de distribuição de energia elétrica, por suas controladas ou coligadas.",
+      "id": 2444852,
+      "numero": 2683,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2444852"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera as Leis nº 11.326, de 24 de julho de 2006, nº 11.947, de 16 de junho de 2009, e nº 14.628, de 20 de julho de 2023, para prever a inclusão do jovem rural entre os fornecedores de gêneros alimentícios diretamente da agricultura familiar para o Programa Nacional de Alimentação Escolar.",
+      "id": 2442397,
+      "numero": 2501,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2442397"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o Decreto-Lei nº 227, de 28 de fevereiro de 1967 (Código de Minas), para simplificar e desburocratizar os procedimentos de outorga de autorização de pesquisa.",
+      "id": 2440226,
+      "numero": 2330,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2440226"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui a Cesta Básica Nacional de Alimentos - CeNA criada pelo artigo 8º da Emenda Constitucional nº 132, de 20 de dezembro de 2023.",
+      "id": 2423486,
+      "numero": 35,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2423486"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a prorrogação do prazo de incentivos da Política Industrial Para o Setor de Tecnologias da Informação e Comunicação e para o Setor de Semicondutores, estabelecida pelas Leis nº 11.484, de 31 de maio de 2007 e Lei nº 8.248, de 23 de outubro de 1991, com as alterações da Lei nº 13.969, de 26 de dezembro de 2019.",
+      "id": 2420536,
+      "numero": 719,
+      "outcome": "archived",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2420536"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Acrescenta dispositivo à Lei Geral do Esporte (Lei nº 14.597, de 14 de junho de 2023), a fim de combater a violência e a intimidação contra profissionais do esporte.",
+      "id": 2412308,
+      "numero": 5968,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2412308"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Dia Nacional do Numismata, a ser celebrado, anualmente, no dia 1º de dezembro.",
+      "id": 2412148,
+      "numero": 5961,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2412148"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Cria o Dia Nacional do Numismata.",
+      "id": 2407304,
+      "numero": 5743,
+      "outcome": "withdrawn",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2407304"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o artigo 122 do Ato das Disposições Constitucionais Transitórias.",
+      "id": 2404706,
+      "numero": 62,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2404706"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre medidas de incentivo ao setor de mineração no Brasil, estabelece normas para o incentivo ao investimento em pesquisa mineral.",
+      "id": 2402977,
+      "numero": 5424,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2402977"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 8.171, de 17 de janeiro de 1991, para dispor sobre o pastoreio racional e dar outras providências.",
+      "id": 2400974,
+      "numero": 5311,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2400974"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei n° 13.105, de 2015 (Código de Processo Civil) de modo a simplificar a ação alimentícia, criar novo procedimento para o pagamento automático da prestação alimentícia, e permitir a penhora de ativos adicionais, exclusivamente para pagar alimentos. Finalmente, acrescenta itens à Lei n° 11.364, para permitir que a sociedade tenha acesso a estatísticas detalhadas sobre a atividade judiciária, inclusive em relação a ações de alimentos.",
+      "id": 2395783,
+      "numero": 4978,
+      "outcome": "pending",
+      "theme": "Direito e Justiça",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2395783"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a isenção da cobrança do direito de arena para o serviço de radiodifusão de sons em eventos esportivos.",
+      "id": 2384419,
+      "numero": 4228,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2384419"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe mecanismo de rastreamento digital obrigatório para operações envolvendo ouro.",
+      "id": 2362341,
+      "numero": 2580,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2362341"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei de Política Agrícola para estabelecer que a produção agropecuária nacional é prioridade de Estado.",
+      "id": 2360272,
+      "numero": 2367,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2360272"
+    }
+  ]
+}

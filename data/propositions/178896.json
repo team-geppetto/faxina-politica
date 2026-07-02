@@ -1,0 +1,106 @@
+{
+  "count": 10,
+  "deputy_id": 178896,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 155 da Constituição Federal para estabelecer alíquota máxima e base de cálculo exclusiva do Imposto sobre a Propriedade de Veículos Automotores – IPVA, e acrescenta dispositivos ao Ato das Disposições Constitucionais Transitórias para limitar despesas com publicidade institucional e com o Poder Legislativo.",
+      "id": 2604173,
+      "numero": 3,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604173"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o inciso XVI do art. 37 da Constituição Federal para permitir a acumulação de cargos públicos por outros profissionais da área da educação.",
+      "id": 2595818,
+      "numero": 48,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2595818"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 14.790, de 29 de dezembro de 2023, para estabelecer que a utilização de plataformas de apostas de quota fixa somente poderá ocorrer mediante transferência bancária proveniente de conta própria do apostador, vedando a utilização de recursos de programas sociais.",
+      "id": 2496736,
+      "numero": 1630,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2496736"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 13.874, de 20 de setembro de 2019, para incluir o inciso XIII ao art. 3º, dispondo sobre a dispensa de reconhecimento de firma e autenticação em atos assinados conforme a Lei nº 14.063, de 23 de setembro de 2020, inclusive em relações entre pessoas naturais ou jurídicas de direito privado.",
+      "id": 2496716,
+      "numero": 1629,
+      "outcome": "pending",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2496716"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o inciso X do § 22 e insere o § 21-A no art. 40 da Constituição, altera o art. 11 da Emenda Constitucional nº 103, de 12 de novembro de 2019 e revoga os §§ 1º-A, 1º-B e 1º-C do art. 149 da Constituição e o § 8º do art. 9º da Emenda Constitucional nº 103, de 2019.",
+      "id": 2419252,
+      "numero": 6,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419252"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta a aplicação do Edital de Chamamento Público nº 1/MEC, de 04 de outubro de 2023, e da Portaria SERES/MEC nº 397, de 20 de outubro de 2023.",
+      "id": 2400523,
+      "numero": 385,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2400523"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 9.430, de 27 de dezembro de 1996, para criar alíquota adicional de imposto sobre a renda de instituições financeiras.",
+      "id": 2389697,
+      "numero": 4613,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2389697"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o art. 71 da Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1943, que dispõe sobre a hora ficta noturna.",
+      "id": 2389696,
+      "numero": 4612,
+      "outcome": "pending",
+      "theme": "Trabalho e Emprego",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2389696"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o art. 151 da Lei nº 8.213, de 24 de julho de 1991, para incluir a Esclerose Lateral Amiotrófica Transtorno (ELA) entre as doenças que permitem a concessão, sem período de carência, de auxílio-doença e aposentadoria por invalidez.",
+      "id": 2350083,
+      "numero": 876,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350083"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei Complementar nº 87/1996 (Lei Kandir), de forma a garantir a utilização de créditos acumulados de ICMS.",
+      "id": 2350062,
+      "numero": 36,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350062"
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "count": 31,
+  "deputy_id": 220572,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Susta dispositivos das Resoluções nº 5.268 de 18 de dezembro de 2025 e nº 5.193, de 19 de dezembro de 2024, do Conselho Monetário Nacional, que tratam de condicionantes ambientais para concessão de crédito rural.",
+      "id": 2613296,
+      "numero": 178,
+      "outcome": "unknown",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2613296"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre o enfrentamento à violência digital contra as mulheres por sua condição de mulher, com base na Lei Modelo Interamericana para Prevenir, Punir e Erradicar a Violência Digital de Gênero contra as Mulheres, elaborada no âmbito da Organização dos Estados Americanos (OEA).",
+      "id": 2605145,
+      "numero": 805,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605145"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Dia Nacional de Conscientização sobre as Doenças do Sangue e inclui data no calendário oficial de eventos da saúde.",
+      "id": 2588395,
+      "numero": 5981,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2588395"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta, nos termos do art. 49 inciso V da Constituição Federal, os efeitos do Decreto nº 12.686, de 20 de outubro de 2025, que “Institui a Política Nacional de Educação Especial Inclusiva e a Rede Nacional de Educação Especial Inclusiva\".",
+      "id": 2576179,
+      "numero": 908,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2576179"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o inciso IX ao art. 225, §º1 da Constituição Federal, a alínea “e” ao inciso II do art. 9º, §3º e o §14 ao art. 9º da Emenda Constitucional 132/2023 para corrigir o tratamento injusto concedido pela Reforma Tributária aos agentes que atuam no setor de reciclagem, desvalorizando os materiais recicláveis e desincentivando a economia circular.",
+      "id": 2557024,
+      "numero": 34,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2557024"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Constituição Federal e o Ato das Disposições Constitucionais Transitórias para estabelecer regras antiprivilégios para agentes públicos.",
+      "id": 2543145,
+      "numero": 30,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2543145"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a Política Nacional de Produção Eficiente da Borracha Natural (RenovaBor) e dá outras providências.",
+      "id": 2539184,
+      "numero": 3664,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2539184"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 13.756, de 12 de dezembro de 2018, que dispõe sobre o Fundo Nacional de Segurança Pública (FNSP), a fim de instituir mecanismo de incentivo financeiro federativo, por meio de repartição proporcional de parte dos recursos do Fundo Nacional de Segurança Pública (FNSP), aos entes estaduais e distrital que comprovarem resultados concretos no combate à violência contra a mulher.",
+      "id": 2535460,
+      "numero": 3366,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2535460"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Dia Nacional do Alho Brasileiro",
+      "id": 2534910,
+      "numero": 3356,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2534910"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a obrigatoriedade de o órgão federal gestor do Sistema Único de Saúde (SUS) instituir plataforma digital nacional de transparência das filas de espera por consultas, exames, procedimentos e cirurgias eletivas, e dá outras providências.",
+      "id": 2521230,
+      "numero": 2759,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2521230"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui a Política Nacional de Proteção Emocional, Educação Consciente e Combate à Violência entre Jovens – JUVENTUDE EQUILIBRADA, e dá outras providências.",
+      "id": 2504603,
+      "numero": 2122,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2504603"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre isenções de tributos para equipamentos de combate a incêndio.",
+      "id": 2498158,
+      "numero": 1733,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2498158"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Dia Nacional do Alho Brasileiro",
+      "id": 2497606,
+      "numero": 1684,
+      "outcome": "withdrawn",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2497606"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir causas de aumento de pena nos crimes de lesão corporal e de feminicídio cometidos contra a mulher em área ou propriedade rural, e a Lei nº 10.778, de 24 de novembro de 2003, para dispor sobre a notificação compulsória dos casos de suspeita de violência contra a mulher, ocorridos em área ou propriedade rural, quando a vítima for atendida em serviços de saúde públicos ou privados.",
+      "id": 2490849,
+      "numero": 1298,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490849"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o Artigo 133º da Constituição Federal, que dispõe sobre a importância do exercicio do advogado, junto a administração da justiça.",
+      "id": 2487249,
+      "numero": 10,
+      "outcome": "pending",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487249"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta nos termos do art. 49, V e X, da Constituição Federal  o artigo 38 do Decreto nº 11.615, de 21 de julho de 2023, aonde restringe o funcionamento dos clubes de tiro ao horário das 18h às 22h, alterado pelo Decreto 12.345 de 30 de dezembro de 2024.",
+      "id": 2482263,
+      "numero": 27,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482263"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Susta a Resolução nº 715, de 19 de outubro de 2024, do Conselho Federal de Biologia – CFBio.",
+      "id": 2466436,
+      "numero": 376,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466436"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 9.279, de 14 de maio de 1996, que “Regula direitos e obrigações relativos à propriedade industrial”, para fins de dispor sobre a patente em biotecnologia transgênica.",
+      "id": 2463680,
+      "numero": 4042,
+      "outcome": "archived",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2463680"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera as Leis nº 9.393, de 19 de dezembro de 1996; nº 6.938, de 31 de agosto de 1981, nº 11.250, de 27 de dezembro de 2005, e dá outras providências.",
+      "id": 2460079,
+      "numero": 3806,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2460079"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+      "id": 2458742,
+      "numero": 34,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Autoriza o uso de aeronaves de combate a incêndio dos Corpos de Bombeiros nas áreas rurais afetadas por incêndios, especialmente em plantações de cana de açúcar, plantações e pastagens em áreas rurais e agrícolas, e dá outras providências.",
+      "id": 2457351,
+      "numero": 3493,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2457351"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o art. 47 da Lei nº 12.351, de 22 de dezembro de 2010, para incluir a Política Nacional de Cuidados entre os programas e projetos beneficiados pelo Fundo Social.",
+      "id": 2449804,
+      "numero": 2947,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2449804"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui a Cesta Básica Nacional de Alimentos - CeNA criada pelo artigo 8º da Emenda Constitucional nº 132, de 20 de dezembro de 2023.",
+      "id": 2423486,
+      "numero": 35,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2423486"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a criação do Programa “ELAS NAS ESTRADAS” cujo objetivo é a gratuidade da emissão da Carteira Nacional de Habilitação nas categorias C, D e E para mulheres.",
+      "id": 2419250,
+      "numero": 563,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419250"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o art. 6º da Lei nº 10.820, de 17 de dezembro de 2003, que dispõe sobre a autorização para desconto de prestações em folha de pagamento, para permitir o empréstimo consignado aos titulares do auxílio por incapacidade temporária do Regime Geral de Previdência Social.",
+      "id": 2391229,
+      "numero": 4692,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391229"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o art. 159 da Constituição Federal para disciplinar a distribuição de recursos pela União ao Fundo de Participação dos Municípios, criar os Fundos Constitucionais de financiamento das Regiões Sul e Sudeste, e dá outras providências.",
+      "id": 2363434,
+      "numero": 27,
+      "outcome": "unknown",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2363434"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o art. 106 da Lei nº 8.213, de 24 de julho de 1991, para dispor sobre o reconhecimento da qualidade de segurada especial da mulher.",
+      "id": 2357620,
+      "numero": 2047,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2357620"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a contratação de vigilância armada nas instituições de ensino públicas.",
+      "id": 2357619,
+      "numero": 2046,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2357619"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 7.102, de 20 de junho de 1983, para permitir o emprego de armas de fogo de calibres restritos por vigilantes empenhados no transporte de valores ou na guarda de empresas de transporte de valores.",
+      "id": 2355909,
+      "numero": 1837,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2355909"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta o Decreto nº 11.417/2023, que “Altera o Decreto nº 99.274, de 6 de junho de 1990, para dispor sobre a composição e o funcionamento do Conselho Nacional do Meio Ambiente - Conama.”",
+      "id": 2351564,
+      "numero": 75,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351564"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta os efeitos da PORTARIA N° 299, de 30 de janeiro de 2023, que dispõe sobre o cadastro de armas no Sistema Nacional de Armas- Sinarm, nos termos do Decreto n° 11.366, de 1° de janeiro de 2023.",
+      "id": 2348964,
+      "numero": 47,
+      "outcome": "unknown",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2348964"
+    }
+  ]
+}

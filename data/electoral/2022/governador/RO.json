@@ -1,0 +1,70 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "DANIEL PEREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DANIEL PEREIRA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "220001723308",
+      "state": "RO"
+    },
+    {
+      "ballot_name": "IVO CASSOL",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "IVO NARCISO CASSOL",
+      "party": "PP",
+      "sq_candidate": "220001609507",
+      "state": "RO"
+    },
+    {
+      "ballot_name": "LÉO MORAES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LEONARDO BARRETO DE MORAES",
+      "party": "PODE",
+      "sq_candidate": "220001719268",
+      "state": "RO"
+    },
+    {
+      "ballot_name": "CORONEL MARCOS ROCHA",
+      "candidacy_status": "APTO",
+      "election_result": "2º TURNO",
+      "name": "MARCOS JOSÉ ROCHA DOS SANTOS",
+      "party": "UNIÃO",
+      "sq_candidate": "220001609511",
+      "state": "RO"
+    },
+    {
+      "ballot_name": "MARCOS ROGERIO",
+      "candidacy_status": "APTO",
+      "election_result": "2º TURNO",
+      "name": "MARCOS ROGERIO DA SILVA BRITO",
+      "party": "PL",
+      "sq_candidate": "220001647595",
+      "state": "RO"
+    },
+    {
+      "ballot_name": "PIMENTA DE RONDONIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NASCIMENTO ANTONIO DA SILVA",
+      "party": "PSOL",
+      "sq_candidate": "220001635569",
+      "state": "RO"
+    },
+    {
+      "ballot_name": "COMENDADOR VAL QUEIROZ",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "VALCLEI QUEIROZ DA SILVA",
+      "party": "AGIR",
+      "sq_candidate": "220001713811",
+      "state": "RO"
+    }
+  ],
+  "count": 7,
+  "position": "governador",
+  "uf": "RO"
+}

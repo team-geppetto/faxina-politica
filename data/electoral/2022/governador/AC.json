@@ -1,0 +1,70 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "MARA ROCHA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CYLMARA FERNANDES DA ROCHA GRIPP",
+      "party": "MDB",
+      "sq_candidate": "10001639519",
+      "state": "AC"
+    },
+    {
+      "ballot_name": "DAVID HALL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DAVID SOARES HALL",
+      "party": "AGIR",
+      "sq_candidate": "10001606307",
+      "state": "AC"
+    },
+    {
+      "ballot_name": "GLADSON CAMELI",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "GLADSON DE LIMA CAMELI",
+      "party": "PP",
+      "sq_candidate": "10001612476",
+      "state": "AC"
+    },
+    {
+      "ballot_name": "JORGE VIANA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JORGE NEY VIANA MACEDO NEVES",
+      "party": "PT",
+      "sq_candidate": "10001616169",
+      "state": "AC"
+    },
+    {
+      "ballot_name": "MARCIO BITTAR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCIO MIGUEL BITTAR",
+      "party": "UNIÃO",
+      "sq_candidate": "10001623440",
+      "state": "AC"
+    },
+    {
+      "ballot_name": "PROFESSOR NILSON",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NILSON EUCLIDES DA SILVA",
+      "party": "PSOL",
+      "sq_candidate": "10001595336",
+      "state": "AC"
+    },
+    {
+      "ballot_name": "PETECÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SÉRGIO DE OLIVEIRA CUNHA",
+      "party": "PSD",
+      "sq_candidate": "10001601556",
+      "state": "AC"
+    }
+  ],
+  "count": 7,
+  "position": "governador",
+  "uf": "AC"
+}

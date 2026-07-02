@@ -1,0 +1,61 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ELMANO DE FREITAS",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "ELMANO DE FREITAS DA COSTA",
+      "party": "PT",
+      "sq_candidate": "60001633585",
+      "state": "CE"
+    },
+    {
+      "ballot_name": "CHICO MALTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCO RAIMUNDO MALTA DE ARAÚJO",
+      "party": "PCB",
+      "sq_candidate": "60001692640",
+      "state": "CE"
+    },
+    {
+      "ballot_name": "ZÉ BATISTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ BATISTA NETO",
+      "party": "PSTU",
+      "sq_candidate": "60001608950",
+      "state": "CE"
+    },
+    {
+      "ballot_name": "ROBERTO CLÁUDIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROBERTO CLÁUDIO RODRIGUES BEZERRA",
+      "party": "PDT",
+      "sq_candidate": "60001612926",
+      "state": "CE"
+    },
+    {
+      "ballot_name": "SERLEY LEAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SERLEY DE SOUSA LEAL",
+      "party": "UP",
+      "sq_candidate": "60001634109",
+      "state": "CE"
+    },
+    {
+      "ballot_name": "CAPITÃO WAGNER",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WAGNER SOUSA GOMES",
+      "party": "UNIÃO",
+      "sq_candidate": "60001608845",
+      "state": "CE"
+    }
+  ],
+  "count": 6,
+  "position": "governador",
+  "uf": "CE"
+}

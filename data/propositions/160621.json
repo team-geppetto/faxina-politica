@@ -1,0 +1,46 @@
+{
+  "count": 4,
+  "deputy_id": 160621,
+  "propositions": [
+    {
+      "ano": 2024,
+      "ementa": "Altera os artigos 155, 157, 180 e 266 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal.",
+      "id": 2092056,
+      "numero": 4872,
+      "outcome": "became_law",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092056"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para estabelecer valor de multa e critério de fixação pelo juízo competente.",
+      "id": 2406076,
+      "numero": 5658,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2406076"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei Complementar nº 109, de 29 de maio de 2001, e dá outras providências.",
+      "id": 2350376,
+      "numero": 40,
+      "outcome": "pending",
+      "theme": "Previdência e Assistência Social",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350376"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Cria o Regime Especial de Competitividade das Empresas domésticas, traz diretrizes alocativas para o Fundo de Garantia às Exportações e para o Fundo de Garantia de Operações, e dá outras providências.",
+      "id": 2348780,
+      "numero": 27,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2348780"
+    }
+  ]
+}

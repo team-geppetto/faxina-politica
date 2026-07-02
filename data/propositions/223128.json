@@ -1,0 +1,166 @@
+{
+  "count": 16,
+  "deputy_id": 223128,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 155 da Constituição Federal para estabelecer alíquota máxima e base de cálculo exclusiva do Imposto sobre a Propriedade de Veículos Automotores – IPVA, e acrescenta dispositivos ao Ato das Disposições Constitucionais Transitórias para limitar despesas com publicidade institucional e com o Poder Legislativo.",
+      "id": 2604173,
+      "numero": 3,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604173"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o § 4º do art. 220 da Constituição Federal para dispor sobre restrições legais à propaganda de qualquer modalidade lotérica.",
+      "id": 2596372,
+      "numero": 49,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2596372"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o inciso XVI do art. 37 da Constituição Federal para permitir a acumulação de cargos públicos por outros profissionais da área da educação.",
+      "id": 2595818,
+      "numero": 48,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2595818"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a redação do § 4º do art. 212 da Constituição Federal para considerar o programa de alimentação escolar como despesa de manutenção e desenvolvimento de ensino.",
+      "id": 2591196,
+      "numero": 46,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2591196"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o Código Penal (Decreto-Lei nº 2.848/1940) e o ECA (Lei nº 8.069/1990) para proteger crianças e adolescentes no ambiente digital, tipificando como crime a adultização e erotização digital e estabelecendo medidas preventivas, responsabilização das plataformas e campanhas educativas.",
+      "id": 2547151,
+      "numero": 4030,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2547151"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Constituição Federal e o Ato das Disposições Constitucionais Transitórias para estabelecer regras antiprivilégios para agentes públicos.",
+      "id": 2543145,
+      "numero": 30,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2543145"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o art. 181, inciso XVII, da Lei nº 9.503, de 23 de setembro de 1997 — Código de Trânsito Brasileiro — para estabelecer que a infração de estacionamento em desacordo com a sinalização regulamentadora seja punida apenas com multa, sem aplicação de pontos na Carteira Nacional de Habilitação.",
+      "id": 2524287,
+      "numero": 2816,
+      "outcome": "pending",
+      "theme": "Viação, Transporte e Mobilidade",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2524287"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 10.826, de 22 de dezembro de 2003, para dispor sobre o porte de arma aos monitores de ressocialização prisional.",
+      "id": 2486700,
+      "numero": 948,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2486700"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta os efeitos da Instrução Normativa RFB nº 2.219, de 17 de setembro de 2024, que estabelece a obrigatoriedade de reporte de movimentações financeiras de pessoas físicas e jurídicas à Receita Federal acima de determinados valores, incluindo transações via Pix.",
+      "id": 2482401,
+      "numero": 41,
+      "outcome": "archived",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482401"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta a Resolução Conanda nº 258, de 23 de dezembro de 2024, que dispõe sobre o atendimento de crianças e adolescentes vítimas de violência sexual e a garantia dos seus direitos",
+      "id": 2482261,
+      "numero": 25,
+      "outcome": "archived",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482261"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta o Decreto nº 12.341, de 23 de dezembro de 2024, que Regulamenta a Lei nº 13.060, de 22 de dezembro de 2014, para disciplinar o uso da força e dos instrumentos de menor potencial ofensivo pelos profissionais de segurança pública.",
+      "id": 2482260,
+      "numero": 24,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482260"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Susta parcialmente o Decreto nº 11.615, de 21 de julho de 2023, que regulamenta a Lei nº 10.826, de 22 de dezembro de 2003, que “dispõe sobre registro, posse e comercialização de armas de fogo e munição, sobre o Sistema Nacional de Armas - Sinarm, define crimes e dá outras providências”, uma vez que exorbita o poder regulamentar, inviabilizando a prática do colecionamento e do tiro desportivo.\r\n\r\nNOVA EMENTA: Susta parcialmente o Decreto nº 11.615, de 21 de julho de 2023, que regulamenta a Lei nº 10.826, de 22 de dezembro de 2003, a qual dispõe sobre registro, posse e comercialização de armas de fogo e munição.",
+      "id": 2430026,
+      "numero": 206,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430026"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a prorrogação do prazo de incentivos da Política Industrial Para o Setor de Tecnologias da Informação e Comunicação e para o Setor de Semicondutores, estabelecida pelas Leis nº 11.484, de 31 de maio de 2007 e Lei nº 8.248, de 23 de outubro de 1991, com as alterações da Lei nº 13.969, de 26 de dezembro de 2019.",
+      "id": 2420536,
+      "numero": 719,
+      "outcome": "archived",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2420536"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Confere o título de \"Capital Nacional da Madeira Engenheirada\" ao Município de Guarapuava, localizado no Estado do Paraná.",
+      "id": 2416561,
+      "numero": 6214,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2416561"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Confere o título de“Capital Nacional dos Pinheirais” ao Município de Turvo, localizado no Estado do Paraná.",
+      "id": 2399580,
+      "numero": 5223,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2399580"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta o Decreto nº 11.366, de 1º de janeiro 2023, que limita o registro e a aquisição de armas de fogos.",
+      "id": 2351705,
+      "numero": 79,
+      "outcome": "unknown",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351705"
+    }
+  ]
+}

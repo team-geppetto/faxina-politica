@@ -420,7 +420,7 @@ def build_payload(
                 "O Score combina custo ao contribuinte, produção legislativa, presença, coerência "
                 "e risco — sempre a partir de dados públicos. Veja a Metodologia."
             ),
-            "source": "Score dos Políticos",
+            "source": "Faxina Política",
             "enabled": True,
             "weight": 4,
         },

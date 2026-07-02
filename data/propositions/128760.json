@@ -1,0 +1,36 @@
+{
+  "count": 3,
+  "deputy_id": 128760,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 228 da Constituição Federal, para reduzir a idade mínima de imputabilidade penal, nas condições que estabelece.",
+      "id": 2623604,
+      "numero": 9,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623604"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 228 da Constituição Federal para admitir, em caráter excepcional, a redução da maioridade penal em casos de crimes hediondos e de crueldade extrema contra pessoas e animais.",
+      "id": 2623400,
+      "numero": 8,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623400"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Estabelece que as penas dos crimes praticados contra a Administração Pública serão aplicadas em dobro quando afetarem os recursos públicos destinados à educação com finalidade de gastos em custeio de merenda ou transporte escolar ou, de algum modo, comprometerem a efetiva prestação desses serviços; e inclui novos delitos no rol dos crimes hediondos.",
+      "id": 2410415,
+      "numero": 5904,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2410415"
+    }
+  ]
+}

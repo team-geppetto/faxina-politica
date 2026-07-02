@@ -1,0 +1,236 @@
+{
+  "count": 23,
+  "deputy_id": 220596,
+  "propositions": [
+    {
+      "ano": 2024,
+      "ementa": "Susta o Decreto nº 11.995, de 15 de abril de 2024, que “Institui o Programa Terra da Gente e dispõe sobre a incorporação de imóveis rurais no âmbito da Política Nacional de Reforma Agrária”.",
+      "id": 2428635,
+      "numero": 203,
+      "outcome": "pending",
+      "theme": "Estrutura Fundiária",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428635"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990, para dispor sobre o cadastramento das pessoas com deficiência no âmbito dos sistemas nacionais de informação em saúde.",
+      "id": 2423652,
+      "numero": 981,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2423652"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o art. 87-A à Lei nº 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência), para dispor sobre a inclusão de \"abordagens e atendimentos às pessoas com deficiência baseados nos direitos humanos\" nos cursos de formação e de aperfeiçoamento dos integrantes dos órgãos de  segurança pública e defesa civil, previstos no art. 144 da Constituição Federal.",
+      "id": 2423650,
+      "numero": 980,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2423650"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 10.098, de 19 de dezembro de 2000, que estabelece normas gerais e critérios básicos para a promoção da acessibilidade das pessoas com deficiência ou com mobilidade reduzida, para suprimir a expressão \"com dificuldade de locomoção\" do caput do art. 7º e atualizar a denominação da pessoa com deficiência, de acordo com a Convenção Internacional sobre os Direitos das Pessoas com Deficiência.",
+      "id": 2418299,
+      "numero": 344,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418299"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Insere o §6º no art. 16 e o art.38-A na Lei nº 14.751, de 12 de dezembro de 2023, que Institui a Lei Orgânica Nacional das Polícias Militares e dos Corpos de Bombeiros Militares dos Estados, do Distrito Federal e dos Territórios.",
+      "id": 2417008,
+      "numero": 68,
+      "outcome": "withdrawn",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2417008"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Acrescenta o artigo 21-B à Lei nº 8.742, de 7 de dezembro de 1993, para garantir o décimo terceiro salário para os beneficiários da prestação continuada.",
+      "id": 2399422,
+      "numero": 5196,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2399422"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta a Resolução n° 2, de 19 de setembro de 2023, do Conselho Nacional dos Direitos das Pessoas Lésbicas, Gays, Bissexuais, Travestis, Trans., Queers, Intersexos.",
+      "id": 2390075,
+      "numero": 337,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2390075"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a oferta de profissionais de apoio escolar especializados nas salas de aula para atendimento aos alunos com deficiência, e dá outras providências.\r\n\r\nNOVA EMENTA: Dispõe sobre a oferta do profissional de apoio escolar em instituições públicas e privadas de ensino.",
+      "id": 2381431,
+      "numero": 4050,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2381431"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Inclui dispositivos nos artigos 3º e 5º da Constituição da República Federativa do Brasil, estabelecendo o combate às drogas ilícitas como princípio fundamental e vedando expressamente a descriminalização do tráfico e a legalização de novas drogas recreativas.",
+      "id": 2377463,
+      "numero": 34,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2377463"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta os efeitos da Resolução nº 715, de 20 de julho de 2023, do Conselho Nacional de Saúde, que trata das “orientações estratégicas para o Plano Plurianual (PPA) e para o Plano Nacional de Saúde (PNS) 2024-2027”.",
+      "id": 2374503,
+      "numero": 198,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374503"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta o Decreto nº 11.615, de 21 de julho de 2023, que regulamenta a Lei nº 10.826, de 22 de dezembro de 2003, para estabelecer regras e procedimentos relativos à aquisição, ao registro, à posse, ao porte, ao cadastro e à comercialização nacional de armas de fogo, munições e acessórios, disciplinar as atividades de caça excepcional, de caça de subsistência, de tiro desportivo e de colecionamento de armas de fogo, munições e acessórios, disciplinar o funcionamento das entidades de tiro desportivo e dispor sobre a estruturação do Sistema Nacional de Armas - Sinarm.",
+      "id": 2374340,
+      "numero": 189,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374340"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o dia 23 de abril como Dia Nacional de Conscientização da Fibrodisplasia Ossificante Progressiva (FOP).",
+      "id": 2372968,
+      "numero": 3448,
+      "outcome": "became_law",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372968"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o inciso XIV do artigo 22, da Lei Complementar nº 64, de 18 de maio de 1990, para determinar que a sanção de inelegibilidade para as eleições a se realizarem seja nos 2 (dois) anos subsequentes à eleição.",
+      "id": 2372482,
+      "numero": 141,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372482"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Concede anistia aos condenados por ilícitos cíveis eleitorais ou declarados inelegíveis do período de 2 de outubro 2016 até a data de entrada em vigor desta lei, na forma que especifica.",
+      "id": 2372030,
+      "numero": 3317,
+      "outcome": "archived",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372030"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o Código Penal, para dispor sobre a tipificação do crime de permissão de ingresso de ditador em território nacional.",
+      "id": 2370152,
+      "numero": 3142,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2370152"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 4.117, de 27 de agosto de 1962, que institui o Código Brasileiro de Telecomunicações, para dispor sobre a proibição de partidos políticos serem concessionários de serviços de radiodifusão.",
+      "id": 2368457,
+      "numero": 3002,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2368457"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Acrescenta dispositivos ao Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal – e dá outras providências.",
+      "id": 2364178,
+      "numero": 2730,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2364178"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta os efeitos da Resolução n. 487, de 15 de fevereiro de 2023, do Conselho Nacional de Justiça, que “institui a Política Antimanicomial do Poder Judiciário e estabelece procedimentos e diretrizes para implementar a Convenção Internacional dos Direitos das Pessoas com Deficiência e a Lei n. 10.216/2001, no âmbito do processo penal e da execução das medidas de segurança”.",
+      "id": 2362328,
+      "numero": 153,
+      "outcome": "pending",
+      "theme": "Direito e Justiça",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2362328"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Veda a utilização de dinheiro público em quaisquer eventos e serviços que promovam a erotização precoce ou estimulem a sexualização de crianças e adolescentes.",
+      "id": 2362236,
+      "numero": 2568,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2362236"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a autorização prévia pelo Congresso Nacional para operações de crédito de instituições financeiras oficiais federais  ou da República Federativa do Brasil que tenham por objeto a concessão de crédito a outros países ou suas sociedades estatais.",
+      "id": 2351620,
+      "numero": 6,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351620"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 9.656, de 3 de junho de 1998, que dispõe sobre planos privados de assistência à saúde, para tratar da cobertura dos procedimentos clínicos ou cirúrgicos relacionados ao implante, ao ajuste ou ao explante de lentes esclerais ou próteses oculares para o olho atrófico, bem como do fornecimento desses produtos.",
+      "id": 2351304,
+      "numero": 1126,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351304"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a proibição de bloqueio puberal hormonal em crianças e adolescentes em processo transexualizador e de terapia hormonal e cirurgia de redesignação sexual, respectivamente a menores de 18 e 21 anos.",
+      "id": 2347069,
+      "numero": 269,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347069"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta o Decreto nº 11.366, de 1º de janeiro 2023, que limita o registro e a aquisição de armas de fogos.",
+      "id": 2345680,
+      "numero": 3,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345680"
+    }
+  ]
+}

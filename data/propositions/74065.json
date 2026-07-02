@@ -1,0 +1,56 @@
+{
+  "count": 5,
+  "deputy_id": 74065,
+  "propositions": [
+    {
+      "ano": 2025,
+      "ementa": "Confere o título de “Capital Nacional do meio do mundo” a cidade de Macapá, no Estado do Amapá.",
+      "id": 2574943,
+      "numero": 5363,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2574943"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 10.216, de 6 de abril de 2001, para dispor sobre o atendimento prioritário e humanizado às pessoas com transtornos mentais graves e persistentes.",
+      "id": 2574524,
+      "numero": 5347,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2574524"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 14.231, de 28 de outubro de 2021, para dispor sobre a inclusão do profissional psicólogo na estratégia saúde da família.",
+      "id": 2573902,
+      "numero": 5314,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2573902"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Concede isenção do Imposto de Renda da Pessoa Física aos professores da educação básica da rede pública e privada de ensino que atingirem metas de qualidade de ensino estabelecidas com base no Índice de Desenvolvimento da Educação Básica (IDEB) e em indicadores equivalentes, e dá outras providências.",
+      "id": 2572614,
+      "numero": 5216,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2572614"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Inclui, na grade curricular obrigatória dos cursos de Licenciaturas e Pedagogia no Ensino Superior, as disciplinas Neurociências, Física Quântica e Ensino Transdisciplinar por Problemas e/ou Necessidades, com o objetivo de transformar o processo educativo, alinhando o pensamento, visão, sentimento e ação dos estudantes, promovendo o êxito no projeto de vida de cada estudante.",
+      "id": 2572437,
+      "numero": 5204,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2572437"
+    }
+  ]
+}

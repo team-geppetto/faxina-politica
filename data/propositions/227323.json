@@ -1,0 +1,66 @@
+{
+  "count": 6,
+  "deputy_id": 227323,
+  "propositions": [
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a obrigatoriedade de instalação de pontos de apoio no Brasil para caminhoneiros e ajudantes nos estabelecimentos que recebam ou despachem mercadorias por meio de caminhões.",
+      "id": 2424541,
+      "numero": 1079,
+      "outcome": "archived",
+      "theme": "Trabalho e Emprego",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2424541"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o programa de cirurgias capilares pelo Sistema Único de Saúde (SUS) para pessoas vítimas de doenças graves ou acidentes que resultem em perda capilar significativa.",
+      "id": 2424539,
+      "numero": 1078,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2424539"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o §3º ao art. 10 é altera os artigos 9º, 24º e o inciso IX do artigo 6º da Lei nº 10.826, de 22 de dezembro de 2003 – Estatuto do Desarmamento, para tornar vinculado o porte de arma de fogo de uso permitido para os integrantes das entidades de desporto legalmente constituídas.",
+      "id": 2422751,
+      "numero": 918,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2422751"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o § 9o ao art. 98 da Lei no 13.105, de 16 de março de 2015 (Código de Processo Civil), para prever o direito à gratuidade da justiça aos pacientes em tratamento do câncer, deficientes físicos ou pessoas com\ntranstorno do espectro autista  (TEA).",
+      "id": 2422750,
+      "numero": 917,
+      "outcome": "pending",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2422750"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a gratuidade nas contas de luz e água para pacientes em tratamento do câncer pelo sistema único de saúde (SUS), deficientes físicos, pessoas com transtorno do espectro autista (TEA).",
+      "id": 2422739,
+      "numero": 916,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2422739"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o Decreto-Lei nº 2.848 de 07 de dezembro de 1940 – Código Penal Brasileiro, para dispor sobre a exposição da intimidade sexual.",
+      "id": 2421654,
+      "numero": 822,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2421654"
+    }
+  ]
+}

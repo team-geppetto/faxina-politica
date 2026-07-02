@@ -1,0 +1,10 @@
+{
+  "apto_count": 0,
+  "candidate_count": 0,
+  "generated_at": "2026-06-30T00:53:53.042168+00:00",
+  "inapto_count": 0,
+  "positions": [],
+  "reason": "missing --tse-csv/--tse-year",
+  "source": "tse_consulta_cand",
+  "status": "skipped"
+}

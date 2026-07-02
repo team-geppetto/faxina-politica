@@ -1,0 +1,286 @@
+{
+  "count": 28,
+  "deputy_id": 178992,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Reconhece a coxinha como patrimônio cultural imaterial do Brasil, em razão de sua relevância histórica, cultural e gastronômica para a identidade nacional.",
+      "id": 2631521,
+      "numero": 3043,
+      "outcome": "unknown",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631521"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 9º da Emenda Constitucional nº 132, de 20 de dezembro de 2023, para permitir a concessão de créditos do Imposto sobre Bens e Serviços através de fomento indireto a doadores e patrocinadores de projetos culturais e esportivos.",
+      "id": 2631190,
+      "numero": 13,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631190"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para instituir regime especial de importação de serviços técnicos destinados à pesquisa, desenvolvimento e inovação em saúde.",
+      "id": 2619988,
+      "numero": 121,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2619988"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o inciso XVI do art. 37 da Constituição Federal para permitir a acumulação de cargos públicos por outros profissionais da área da educação.",
+      "id": 2595818,
+      "numero": 48,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2595818"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a redação do § 4º do art. 212 da Constituição Federal para considerar o programa de alimentação escolar como despesa de manutenção e desenvolvimento de ensino.",
+      "id": 2591196,
+      "numero": 46,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2591196"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre o uso compartilhado e comunitário dos veículos de transporte escolar e dos espaços físicos das escolas públicas, e dá outras providências.",
+      "id": 2586661,
+      "numero": 5914,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2586661"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Benefício de Apoio à Adoção Tardia, destinado a famílias de baixa renda que adotem criança ou adolescente com mais de três anos de idade, e dá outras providências.",
+      "id": 2584453,
+      "numero": 5816,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2584453"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Regula o restabelecimento automático do Benefício de Prestação Continuada (BPC) ao beneficiado que teve o benefício suspenso em razão de inserção no mercado de trabalho e posterior perda de vínculo empregatício, e dá outras providências.",
+      "id": 2583751,
+      "numero": 5787,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2583751"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o Art. 7° da Constituição Federal para prever a possibilidade de opção pelos empregados quanto à jornada de trabalho, podendo escolher entre o regime comum previsto pela Consolidação das Leis do Trabalho (CLT), ou um regime flexível baseado em horas trabalhadas.",
+      "id": 2578996,
+      "numero": 40,
+      "outcome": "pending",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2578996"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta os efeitos da Consulta Pública Processo: 50000.034372/2025-74 de 02/10/2025, emitida pela Secretaria de Nacional de Trânsito – SENATRAN, que trata de Minuta de Resolução que “normatiza os procedimentos sobre a aprendizagem, habilitação e expedição de documentos de condutores e o processo de formação do candidato à obtenção da Carteira Nacional de Habilitação ou da Autorização para Conduzir Ciclomotor”.",
+      "id": 2567768,
+      "numero": 800,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2567768"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o inciso IX ao art. 225, §º1 da Constituição Federal, a alínea “e” ao inciso II do art. 9º, §3º e o §14 ao art. 9º da Emenda Constitucional 132/2023 para corrigir o tratamento injusto concedido pela Reforma Tributária aos agentes que atuam no setor de reciclagem, desvalorizando os materiais recicláveis e desincentivando a economia circular.",
+      "id": 2557024,
+      "numero": 34,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2557024"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Programa Nacional de Atração e Retenção de Talentos - PNART com a finalidade de fomentar a atração, o retorno e a permanência no país de profissionais de excelência, com o objetivo de desenvolver projetos de pesquisa científica e de inovação tecnológica, visando promover o avanço econômico e social no país.",
+      "id": 2549064,
+      "numero": 4077,
+      "outcome": "pending",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2549064"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Constituição Federal e o Ato das Disposições Constitucionais Transitórias para estabelecer regras antiprivilégios para agentes públicos.",
+      "id": 2543145,
+      "numero": 30,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2543145"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 14.133, de 1º de abril de 2021, tornando obrigatória o estabelecimento de margem de preferência nos casos que menciona; fixa novos percentuais de margem de preferência; e acrescenta o artigo 39-A conferindo ao Setor Público o poder de realizar licitações exclusivas para compra de bens e serviços nacionais em setores estratégicos.",
+      "id": 2538141,
+      "numero": 3558,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2538141"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 13.303, de 30 de junho de 2016, com acréscimo dos artigos 39-A e 39-B; introduzindo o preceito de margem de preferência nos casos que menciona; fixa  percentuais de margem de preferência; e  confere às empresas públicas e de economia mista o poder de realizar licitações exclusivas para compra de bens e serviços nacionais.",
+      "id": 2538140,
+      "numero": 3557,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2538140"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Marco Legal da Aceleração da Eficiência Energética nos refrigeradores.",
+      "id": 2520698,
+      "numero": 2717,
+      "outcome": "pending",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520698"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a destinação de percentual dos recursos depositados em plataformas digitais de operação financeira para contas de poupança de titularidade do usuário, e dá outras providências.",
+      "id": 2508480,
+      "numero": 2280,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2508480"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a responsabilidade tributária das plataformas digitais e dá outras providências.",
+      "id": 2507861,
+      "numero": 2247,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2507861"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta os §§ 11, 12 e 13 ao art. 144 da Constituição Federal, para instituir o piso salarial dos servidores policiais civis e militares e bombeiros militares.",
+      "id": 2499794,
+      "numero": 17,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2499794"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Proíbe a prática e a exploração comercial de apostas relativas a eventos reais ou virtuais em que é definido, no momento de sua efetivação, quanto o apostador pode ganhar em caso de acerto do prognóstico (apostas de quota fixa, denominadas bets) no Brasil e dá outras providências.",
+      "id": 2494936,
+      "numero": 1516,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2494936"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei no 14.108, de 16 de dezembro de 2020, prorrogando até 31 de dezembro de 2030 os benefícios tributários relativos às Taxas de Fiscalização de Instalação e Funcionamento, à Contribuição para o Fomento da Radiodifusão Pública e à Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine) incidentes sobre as estações de telecomunicações que integrem sistemas de comunicação máquina a máquina.",
+      "id": 2474069,
+      "numero": 4635,
+      "outcome": "became_law",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2474069"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o inciso VI ao art. 51 da Constituição Federal, para estabelecer competência privativa à Câmara dos Deputados relativa à fiscalização das atividades das agências reguladoras.",
+      "id": 2467670,
+      "numero": 42,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467670"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Estabelece medida excepcional de proteção social a ser adotada no contexto do estado de calamidade pública novamente reconhecido no Estado do Rio Grande do Sul em decorrência da persistência dos graves eventos climáticos que já atingiram quase oitenta por cento dos municípios gaúchos.",
+      "id": 2432258,
+      "numero": 1686,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2432258"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Estabelece medidas excepcionais destinadas às pessoas jurídicas instaladas no Estado do Rio Grande do Sul com o objetivo de criar condições para que o setor produtivo daquele ente federado possa mitigar as perdas decorrentes da persistência dos graves eventos climáticos que vitimaram seu território e institui o Recupera Rio Grande.",
+      "id": 2432256,
+      "numero": 1685,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2432256"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Cria a Rota dos Tropeiros, nos Estados de São Paulo, Paraná, Santa Catarina e Rio Grande do Sul.",
+      "id": 2427130,
+      "numero": 1280,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2427130"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Disciplina a importação de partes e acessórios de equipamentos e dispositivos médicos de diagnóstico, e sua utilização para a manutenção e reparação, por empresas não fabricantes.",
+      "id": 2424860,
+      "numero": 1115,
+      "outcome": "pending",
+      "theme": "Relações Internacionais e Comércio Exterior",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2424860"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a prorrogação do prazo de incentivos da Política Industrial Para o Setor de Tecnologias da Informação e Comunicação e para o Setor de Semicondutores, estabelecida pelas Leis nº 11.484, de 31 de maio de 2007 e Lei nº 8.248, de 23 de outubro de 1991, com as alterações da Lei nº 13.969, de 26 de dezembro de 2019.",
+      "id": 2420536,
+      "numero": 719,
+      "outcome": "archived",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2420536"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta, nos termos do inciso V do art. 49 da Constituição Federal, a Portaria nº 3.665, de 13 de Novembro de 2023, do Ministério do Trabalho e Emprego, que revoga os subitens 1, 2, 4, 5, 6, 17, 18, 19, 23, 25, 27 e 28, do item II - Comércio, do Anexo IV, bem como altera o subitem 14, do item II - Comércio, do Anexo IV, da Portaria/MTP nº 671, de 8 de novembro de 2021.",
+      "id": 2404103,
+      "numero": 415,
+      "outcome": "pending",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2404103"
+    }
+  ]
+}

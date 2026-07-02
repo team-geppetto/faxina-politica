@@ -1,0 +1,656 @@
+{
+  "count": 65,
+  "deputy_id": 221328,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre a criação do Sistema Integrado de Alerta de Proximidade (SIAP), mediante aplicativo de dispositivos móveis, para o monitoramento em tempo real de agressores sob medida protetiva com uso de tornozeleira eletrônica, e dá outras providências",
+      "id": 2621569,
+      "numero": 2182,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2621569"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 155 da Constituição Federal para estabelecer alíquota máxima e base de cálculo exclusiva do Imposto sobre a Propriedade de Veículos Automotores – IPVA, e acrescenta dispositivos ao Ato das Disposições Constitucionais Transitórias para limitar despesas com publicidade institucional e com o Poder Legislativo.",
+      "id": 2604173,
+      "numero": 3,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604173"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o Art. 7° da Constituição Federal para prever a possibilidade de opção pelos empregados quanto à jornada de trabalho, podendo escolher entre o regime comum previsto pela Consolidação das Leis do Trabalho (CLT), ou um regime flexível baseado em horas trabalhadas.",
+      "id": 2578996,
+      "numero": 40,
+      "outcome": "pending",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2578996"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre o manejo e a conservação de espécies da fauna brasileira ameaçadas de extinção em Terras Indígenas e estabelece mecanismos de cooperação e gestão territorial e ambiental com as comunidades.",
+      "id": 2578594,
+      "numero": 5469,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2578594"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Programa Nacional de Segurança e Apoio Logístico aos Romeiros em Rodovias Federais (PRONAR), aplicável durante períodos de grande peregrinação religiosa em vias federais, e dá outras providências.",
+      "id": 2572924,
+      "numero": 5248,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2572924"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Programa Nacional de Segurança e Apoio Logístico aos Romeiros da Rodovia Presidente Dutra (BR-116) durante as celebrações em homenagem a Nossa Senhora Aparecida, e dá outras providências.",
+      "id": 2572073,
+      "numero": 5175,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2572073"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta os efeitos da Consulta Pública Processo: 50000.034372/2025-74 de 02/10/2025, emitida pela Secretaria de Nacional de Trânsito – SENATRAN, que trata de Minuta de Resolução que “normatiza os procedimentos sobre a aprendizagem, habilitação e expedição de documentos de condutores e o processo de formação do candidato à obtenção da Carteira Nacional de Habilitação ou da Autorização para Conduzir Ciclomotor”.",
+      "id": 2567768,
+      "numero": 800,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2567768"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre vedações à atuação de magistrados no exercício da função jurisdicional, com o objetivo de preservar os princípios constitucionais do devido processo legal, imparcialidade, juiz natural, liberdade de expressão e separação de Poderes.",
+      "id": 2541173,
+      "numero": 3798,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2541173"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a aplicação de sanções administrativas e restrições a indivíduos, nacionais ou estrangeiros, responsáveis por crimes graves, incluindo tortura, tráfico de drogas, corrupção, violação de direitos humanos, entre outros, e dá outras providências.",
+      "id": 2539268,
+      "numero": 3681,
+      "outcome": "withdrawn",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2539268"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta os efeitos do Decreto nº 12.551, de 14 de julho de 2025, que regulamenta a Lei nº 15.122, de 11 de abril de 2025 (Lei de Reciprocidade Econômica), que “Estabelece critérios para suspensão de concessões comerciais, de investimentos e de obrigações relativas a direitos de propriedade intelectual em resposta a medidas unilaterais adotadas por país ou bloco econômico que impactem negativamente a competitividade internacional brasileira; e dá outras providências”.",
+      "id": 2537338,
+      "numero": 506,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2537338"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre o perdão de dívidas tributárias e não tributárias de Santas Casas de Misericórdia, hospitais filantrópicos e entidades beneficentes de assistência à saúde, com possibilidade de parcelamento dos débitos remanescentes.",
+      "id": 2519733,
+      "numero": 2667,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2519733"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o “Dia com Deus” e dá outras providências.",
+      "id": 2518551,
+      "numero": 2636,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2518551"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a proibição de trotes vexatórios, abusivos ou violentos em instituições de ensino superior públicas e privadas e estabelece sanções administrativas.",
+      "id": 2518540,
+      "numero": 2635,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2518540"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Revoga os arts. 359-L e 359-M do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal Brasileiro.",
+      "id": 2508216,
+      "numero": 2265,
+      "outcome": "archived",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2508216"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Proíbe ações de telemarketing via ligação telefônica realizada por bots, robôs ou qualquer programa de software que execute tarefas automatizadas, repetitivas e pré-definida em todo território nacional.",
+      "id": 2508006,
+      "numero": 2258,
+      "outcome": "unknown",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2508006"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a proibição da publicidade de apostas e jogos de azar, inclusive em plataformas digitais, nos mesmos moldes da restrição aplicada à publicidade de produtos fumígenos, conforme estabelece a Lei nº 9.294, de 15 de julho de 1996.",
+      "id": 2508005,
+      "numero": 2257,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2508005"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre o prazo máximo de duração dos inquéritos, estabelecendo limite de 4 meses, prorrogável por mais 2 meses mediante justificativa fundamentada.",
+      "id": 2503328,
+      "numero": 2042,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2503328"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a inclusão na Lei nº 9.610, de 19 de fevereiro de 1998, da regulação da titularidade, autoria, registro, proteção e responsabilidade civil relativa às obras intelectuais geradas por sistemas de Inteligência Artificial (IA).",
+      "id": 2502877,
+      "numero": 1969,
+      "outcome": "pending",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2502877"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 8.213, de 24 de julho de 1991, para vedar o desconto de mensalidades associativas, contribuições a entidades de classe ou quaisquer valores destinados a organizações similares nos benefícios previdenciários, ainda que mediante autorização do beneficiário.",
+      "id": 2499849,
+      "numero": 1813,
+      "outcome": "archived",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2499849"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Estabelece a obrigatoriedade de concessão de escrituras definitivas de propriedade para todos os assentados em terras da União, com 10 (dez) ou mais anos de ocupação, que não possuam ações jurídicas em andamento relacionadas ao imóvel",
+      "id": 2492343,
+      "numero": 1402,
+      "outcome": "pending",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2492343"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Autoriza a instalação de sistemas de energia solar e outras formas de energia sustentável em propriedades residenciais, comerciais, empresariais e rurais para consumo próprio e/ou venda, e estabelece condições tributárias favoráveis para incentivar o uso dessas fontes de energia.",
+      "id": 2492341,
+      "numero": 1401,
+      "outcome": "pending",
+      "theme": "Energia, Recursos Hídricos e Minerais",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2492341"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a regulamentação da cobrança de pedágio para caminhões e carretas, de forma a evitar cobranças indevidas nos casos de eixos erguido e peso das cargas transportadas.",
+      "id": 2489362,
+      "numero": 1230,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2489362"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a autorização para que cidadãos com 16 anos, residentes em áreas rurais, possam obter a Carteira Nacional de Habilitação (CNH) para condução de motocicletas de até 250 cilindradas.",
+      "id": 2489360,
+      "numero": 1228,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2489360"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a concessão de benefícios fiscais aos catadores de materiais recicláveis no setor de vidros e plásticos, com o intuito de fomentar a economia circular e melhorar as condições de trabalho e renda desses profissionais.",
+      "id": 2489359,
+      "numero": 1227,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2489359"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta o Decreto nº 12.341, de 23 de dezembro de 2024, que Regulamenta a Lei nº 13.060, de 22 de dezembro de 2014, para disciplinar o uso da força e dos instrumentos de menor potencial ofensivo pelos profissionais de segurança pública.",
+      "id": 2482260,
+      "numero": 24,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482260"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta o Decreto Nº 12.341, de 23 de Dezembro de 2024 que “Regulamenta a Lei nº 13.060, de 22 de dezembro de 2014, para disciplinar o uso da força e dos instrumentos de menor potencial ofensivo pelos profissionais de segurança pública.”",
+      "id": 2482163,
+      "numero": 13,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482163"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Confere a Sertãozinho e região, no estado de São Paulo, no Estado de São Paulo, o título de Capital Nacional do Açúcar, Álcool e seus derivados.",
+      "id": 2479091,
+      "numero": 4834,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2479091"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o §9º do artigo 166 da Constituição Federal para destinar parte dos recursos oriundos das emendas individuais a programas e ações relacionados ao Esporte.",
+      "id": 2471383,
+      "numero": 44,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2471383"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Cria o Dia Nacional do Amendoim",
+      "id": 2465935,
+      "numero": 4155,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2465935"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a inclusão de Pasta de Amendoim aos detentos do Sistema Prisional .",
+      "id": 2457647,
+      "numero": 3515,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2457647"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 12.865, de 9 de outubro de 2013, para estender ao farelo e ao óleo de amendoim o mesmo tratamento tributário concedido à soja e ao milho relativamente à incidência da Contribuição para o PIS/Pasep e da Cofins.",
+      "id": 2457212,
+      "numero": 3482,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2457212"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Susta o Decreto nº 8.324, de 6 de outubro de 2014, que dispõe sobre a execução do Acordo de Complementação Econômica nº 69, firmado entre a República Federativa do Brasil e a República Bolivariana da Venezuela em 26 de dezembro de 2012.",
+      "id": 2450491,
+      "numero": 329,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2450491"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui a cobrança de multa pelo porte e uso de entorpecentes em ambientes públicos.",
+      "id": 2448942,
+      "numero": 2860,
+      "outcome": "pending",
+      "theme": "Direito e Justiça",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2448942"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Constituição Federal para acrescentar o Capítulo IX - Da Promoção Da Igualdade Racial, que institui o Fundo Nacional de Reparação Econômica e de Promoção da Igualdade Racial (FNREPIR) com o objetivo de promover a igualdade de oportunidades e a inclusão social dos brasileiros pretos e pardos, e dá outras providências",
+      "id": 2447265,
+      "numero": 27,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447265"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Confere a Sertãozinho e região, no estado de São Paulo, no Estado de São Paulo, o título de Capital Nacional da Cana de Açúcar e seus derivados.",
+      "id": 2441723,
+      "numero": 2465,
+      "outcome": "withdrawn",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2441723"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 8.001, de 13 de março de 1990, com o objetivo de criar a participação especial pela exploração de recursos minerais e o Fundo Social da Mineração (FSM).",
+      "id": 2439834,
+      "numero": 2307,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2439834"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acresce dois parágrafos ao art. 124, um parágrafo único ao artigo 125, um segundo parágrafo ao artigo 126 e um parágrafo único ao artigo 128, todos do Código Penal Brasileiro, e dá outras providências.",
+      "id": 2434493,
+      "numero": 1904,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2434493"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o programa emergencial de incentivo a donativos e voluntariado para situações de emergência e calamidade pública, altera as leis n. 6.437, de 20 de agosto de 1977, 8.137, de 27 de dezembro de 1990,  8.234, de 17 de setembro de 1991, 9.537, de 11 de dezembro de 1997 e dá outras providências.",
+      "id": 2431054,
+      "numero": 1571,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2431054"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a suspensão de exigências de pagamentos de tributos federais, durante o período de dois anos, para fatos geradores ocorridos exclusivamente no estado do Rio Grande do Sul.",
+      "id": 2431027,
+      "numero": 1565,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2431027"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre medidas emergenciais para atenuar os efeitos da crise decorrente de desastres naturais nos setores de turismo e de cultura do Estado do Rio Grande do Sul.\r\n\r\nNOVA EMENTA: Dispõe sobre medidas emergenciais destinadas aos setores de turismo e de cultura do Estado do Rio Grande do Sul.",
+      "id": 2431026,
+      "numero": 1564,
+      "outcome": "became_law",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2431026"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a dedução de doações no imposto sobre a renda das doações efetuadas para a assistência às pessoas afetadas e a recuperação de danos decorrentes das enchentes no estado do Rio Grande do Sul em 2024.",
+      "id": 2431025,
+      "numero": 1563,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2431025"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a destinação de 50% do Fundo Especial de Financiamento de Campanha para a implementação de medidas emergenciais em resposta à calamidade pública decorrente das enchentes no Estado do Rio Grande do Sul.",
+      "id": 2430967,
+      "numero": 1551,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430967"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o § 6º do art. 2º da Lei nº 8.269, de 25 de fevereiro de 1993 e acrescenta artigo 2° e 3º, em havendo esbulho possessório ou invasão do imóvel rural, este não poderá ser vistoriado, avaliado ou desapropriado para fins de reforma agrária, sem a autorização do legítimo proprietário.",
+      "id": 2427908,
+      "numero": 1320,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2427908"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 1.579, de 18 de março de 1952, que dispõe sobre as Comissões Parlamentares de Inquérito, para possibilitar o acompanhamento das providências adotadas após o encerramento dos trabalhos.",
+      "id": 2424865,
+      "numero": 1116,
+      "outcome": "pending",
+      "theme": "Direito e Justiça",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2424865"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Susta, parcialmente, a Resolução 23.732 de 27 de fevereiro de 2024 do Tribunal Superior Eleitoral, que dispõe sobre propaganda eleitoral, utilização e geração do horário gratuito e condutas ilícitas em campanha eleitoral, especificamente os artigos 9º-D, 9º-E, 9º-F e 9ª-H incluídos pelo art. 1º da Resolução.",
+      "id": 2419264,
+      "numero": 30,
+      "outcome": "pending",
+      "theme": "Política, Partidos e Eleições",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419264"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Cria a Bancada da Liberdade da Câmara dos Deputados e dá outras providências.",
+      "id": 2401826,
+      "numero": 120,
+      "outcome": "pending",
+      "theme": "Processo Legislativo e Atuação Parlamentar",
+      "type": "PRC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2401826"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui a Lista de Organizações Terroristas, altera a Lei nº 13.260, de 16 de março de 2016, e dá outras providências.",
+      "id": 2396351,
+      "numero": 5021,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2396351"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Cria o Dia Nacional do Perdão - Yom Kippur.",
+      "id": 2395206,
+      "numero": 4929,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2395206"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Confere ao município de Jaboticabal, no Estado de São Paulo, o título de Capital Nacional do Amendoim.",
+      "id": 2394385,
+      "numero": 4877,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2394385"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Adiciona-se parágrafo 9ºB ao artigo 166 da Constituição Federal para permitir o emendamento em reserva, de 5% para o uso em catástrofes e emergências naturais.\n\n\n\r\n\r\nNOVA EMENTA: Altera o art. 166 da Constituição Federal e acrescenta o art. 138 no Ato das Disposições Constitucionais Transitórias, para destinar parte dos recursos das emendas individuais e de bancadas estaduais e do orçamento da União a ações de prevenção, mitigação, preparação, resposta e recuperação de desastres.",
+      "id": 2388029,
+      "numero": 44,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2388029"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Cria o Dia Nacional do Amendoim.",
+      "id": 2387871,
+      "numero": 4475,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2387871"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Confere a Ribeirão Preto e região metropolitana, no estado de São Paulo, no Estado de São Paulo, o título de Capital Nacional da Cana de Açúcar e seus derivados.",
+      "id": 2386890,
+      "numero": 4405,
+      "outcome": "withdrawn",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2386890"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Cria o Dia Nacional do Patriota.",
+      "id": 2383558,
+      "numero": 4195,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2383558"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta a Resolução CONAC-MPOR nº 1, de 10 agosto de 2023.",
+      "id": 2379900,
+      "numero": 262,
+      "outcome": "pending",
+      "theme": "Viação, Transporte e Mobilidade",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2379900"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Inclui dispositivos nos artigos 3º e 5º da Constituição da República Federativa do Brasil, estabelecendo o combate às drogas ilícitas como princípio fundamental e vedando expressamente a descriminalização do tráfico e a legalização de novas drogas recreativas.",
+      "id": 2377463,
+      "numero": 34,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2377463"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o inciso XIV do artigo 22, da Lei Complementar nº 64, de 18 de maio de 1990, para determinar que a sanção de inelegibilidade para as eleições a se realizarem seja nos 2 (dois) anos subsequentes à eleição.",
+      "id": 2372482,
+      "numero": 141,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372482"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Concede anistia aos fatos que especifica.",
+      "id": 2372008,
+      "numero": 3312,
+      "outcome": "archived",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372008"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o parágrafo a Lei nº 13.426, de 30 de março de 2017, para prever a obrigatoriedade de disponibilização de unidade publica com veterinários para castração e auxílio em doenças.",
+      "id": 2362423,
+      "numero": 2588,
+      "outcome": "pending",
+      "theme": "Meio Ambiente e Desenvolvimento Sustentável",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2362423"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a distribuição gratuita, por parte do Ministério da Saúde, de protetor e bloqueador solar para os trabalhadores rurais expostos ao sol.",
+      "id": 2362085,
+      "numero": 2546,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2362085"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Concede anistia aos participantes das manifestações reivindicatórias de motivação política ocorridas entre o dia 30 de outubro de 2022 e o dia de entrada em vigor desta Lei, e dá outras providências.",
+      "id": 2358548,
+      "numero": 2162,
+      "outcome": "became_law",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358548"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Autoriza o acesso ao transporte escolar mantido e adquirido por meio dos programas instituídos pela União e de propriedade dos Entes Federados, em nível intermunicipal e interestadual aos estudantes beneficiários de programas governamentais de acesso a educação.",
+      "id": 2357133,
+      "numero": 1991,
+      "outcome": "unknown",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2357133"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre diretrizes para a instituição de políticas publicas pelos Estados, objetivando a prestação de serviços de telecomunicações para prover acesso à internet nas áreas rurais de seus territórios.",
+      "id": 2353333,
+      "numero": 1380,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2353333"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Acrescenta § 4º-A ao art. 150 da Constituição Federal, para dispor sobre a imunidade tributária de que tratam as suas alíneas “b” e “c” do inciso VI.",
+      "id": 2351506,
+      "numero": 5,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o caput do art. 14º e acresce o parágrafo 1º da Lei nº 10.098, de 19 de dezembro de 2000, para tornar obrigatório elevadores de passageiros em edifícios com dois ou mais pavimentos.",
+      "id": 2350459,
+      "numero": 976,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350459"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o parágrafo 5º e acresce os parágrafos 6º e 7º ao art. 25 da Lei nº 9.605, de 12 de fevereiro de 1998, para vedar a queima ou a destruição dos instrumentos utilizados nas infrações ambientais, que deverão ser doados à Administração Pública ou vendidos, quando ficará revertido o valor em favor do município em que ocorreu a infração.",
+      "id": 2348805,
+      "numero": 526,
+      "outcome": "pending",
+      "theme": "Meio Ambiente e Desenvolvimento Sustentável",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2348805"
+    }
+  ]
+}

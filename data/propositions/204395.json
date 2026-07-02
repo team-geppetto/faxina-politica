@@ -1,0 +1,456 @@
+{
+  "count": 45,
+  "deputy_id": 204395,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 228 da Constituição Federal para admitir, em caráter excepcional, a redução da maioridade penal em casos de crimes hediondos e de crueldade extrema contra pessoas e animais.",
+      "id": 2623400,
+      "numero": 8,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623400"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Susta dispositivos das Resoluções nº 5.268 de 18 de dezembro de 2025 e nº 5.193, de 19 de dezembro de 2024, do Conselho Monetário Nacional, que tratam de condicionantes ambientais para concessão de crédito rural.",
+      "id": 2613296,
+      "numero": 178,
+      "outcome": "unknown",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2613296"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.433/1997 para ampliar a definição de uso insignificante de recursos hídricos na atividade agropecuária.",
+      "id": 2609469,
+      "numero": 1214,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609469"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Confere ao município de Campo Mourão, Estado do Paraná, o título de Capital Nacional da conservação de solos no Brasil.",
+      "id": 2607435,
+      "numero": 1004,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2607435"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 8.989, de 1995, para conceder isenção do Imposto sobre Produtos Industrializados (IPI) na aquisição de automóveis de passageiros por Representantes Comerciais.",
+      "id": 2607434,
+      "numero": 1003,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2607434"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar nº 224, de dezembro de 2025, para ajustar os incentivos ao setor agropecuário.",
+      "id": 2604259,
+      "numero": 34,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604259"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 155 da Constituição Federal para estabelecer alíquota máxima e base de cálculo exclusiva do Imposto sobre a Propriedade de Veículos Automotores – IPVA, e acrescenta dispositivos ao Ato das Disposições Constitucionais Transitórias para limitar despesas com publicidade institucional e com o Poder Legislativo.",
+      "id": 2604173,
+      "numero": 3,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604173"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o inciso XVI do art. 37 da Constituição Federal para permitir a acumulação de cargos públicos por outros profissionais da área da educação.",
+      "id": 2595818,
+      "numero": 48,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2595818"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta dispositivos à Lei nº 14.600, de 19 de junho de 2023, para estabelecer a competência privativa do órgão federal responsável pela agricultura para análise econômica e manifestação prévia vinculante sobre atos normativos que impactem espécies de interesse produtivo; e dá outras providências.",
+      "id": 2586587,
+      "numero": 5900,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2586587"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta o Decreto nº 12.710, de 5 de novembro de 2025 que institui o Plano Nacional de Proteção a Defensoras e Defensores de Direitos Humanos.",
+      "id": 2582896,
+      "numero": 939,
+      "outcome": "unknown",
+      "theme": "Administração Pública",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2582896"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o Art. 7° da Constituição Federal para prever a possibilidade de opção pelos empregados quanto à jornada de trabalho, podendo escolher entre o regime comum previsto pela Consolidação das Leis do Trabalho (CLT), ou um regime flexível baseado em horas trabalhadas.",
+      "id": 2578996,
+      "numero": 40,
+      "outcome": "pending",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2578996"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta o Decreto nº 12.686, de 20 de outubro de 2025, que institui a Política Nacional de Educação Especial Inclusiva e a Rede Nacional de Educação Especial Inclusiva.",
+      "id": 2575516,
+      "numero": 895,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2575516"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta os efeitos da Instrução Normativa Conjunta SPA/SDI/SE-MAPA n° 1, de 25 de agosto de 2025, do Ministério da Agricultura e Pecuária, que “Estabelece os atestados emitidos pela Infraestrutura de Verificação Agrícola, Monitoramento e Conformidade de Grãos (VMG) como componente obrigatório dos projetos técnicos apresentados no âmbito das políticas públicas de competência do Ministério da Agricultura e Pecuária.",
+      "id": 2573411,
+      "numero": 842,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2573411"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 10.826, de 22 de dezembro de 2003, para assegurar o porte de arma de fogo para os Auditores Fiscais Federais Agropecuários e Técnicos em Fiscalização Federal Agropecuária.",
+      "id": 2561808,
+      "numero": 4631,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2561808"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 10.826, de 22 de dezembro de 2003, para dispor sobre a análise de requerimentos de posse e porte de armas de fogo e dar outras providências.",
+      "id": 2560983,
+      "numero": 4581,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2560983"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 8.023, de 12 de abril de 1990, para conferir correta interpretação à legislação do Imposto de Renda sobre o resultado da atividade rural em relação aos rendimentos provenientes de arrendamento de imóvel rural.",
+      "id": 2524951,
+      "numero": 2827,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2524951"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta os efeitos da Portaria MAPA nº 805, de 9 de junho de 2025, do Ministério da Agricultura e Pecuária, que institui o Programa Nacional de Rastreabilidade de Agrotóxicos e Afins (PNRA).",
+      "id": 2524931,
+      "numero": 312,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2524931"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre o acesso da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) às informações fiscais dos agentes regulados para fins de fiscalização e regulação do setor, nos termos do art. 145, § 1º, da Constituição Federal.",
+      "id": 2503998,
+      "numero": 109,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2503998"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a criação do Programa de Desenvolvimento Econômico e Social \"Emprega Turismo\", institui incentivos especiais para contratação de empregados nos setores vinculados ao turismo, garante a manutenção do benefício do  Bolsa Família e altera a Lei nº 8.036/1990, que dispõe sobre o Fundo de Garantia do Tempo de Serviço (FGTS).",
+      "id": 2496168,
+      "numero": 1599,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2496168"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta integralmente a Portaria MMA/MDA nº 1.309, de 4 de fevereiro de 2025.",
+      "id": 2483304,
+      "numero": 75,
+      "outcome": "unknown",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483304"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta os efeitos do Decreto nº 12.373, de 31 de janeiro de 2025, que regulamenta o exercício do poder de polícia da Fundação Nacional dos Povos Indígenas – FUNAI",
+      "id": 2483034,
+      "numero": 67,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483034"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta o Decreto nº 12.341, de 23 de dezembro de 2024, que regulamenta a Lei nº 13.060, de 22 de dezembro de 2014, para disciplinar o uso da força e dos instrumentos de menor potencial ofensivo pelos profissionais de segurança pública.",
+      "id": 2482408,
+      "numero": 42,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482408"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta o Decreto Nº 12.341, de 23 de Dezembro de 2024 que “Regulamenta a Lei nº 13.060, de 22 de dezembro de 2014, para disciplinar o uso da força e dos instrumentos de menor potencial ofensivo pelos profissionais de segurança pública.”",
+      "id": 2482163,
+      "numero": 13,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482163"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 6.001, de 19 de dezembro de 1973, para definir os procedimentos legais aplicáveis para o reconhecimento da nacionalidade brasileira a indígenas.",
+      "id": 2476757,
+      "numero": 4740,
+      "outcome": "pending",
+      "theme": "Direito Constitucional",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2476757"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o §9º do artigo 166 da Constituição Federal para destinar parte dos recursos oriundos das emendas individuais a programas e ações relacionados ao Esporte.",
+      "id": 2471383,
+      "numero": 44,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2471383"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o inciso VI ao art. 51 da Constituição Federal, para estabelecer competência privativa à Câmara dos Deputados relativa à fiscalização das atividades das agências reguladoras.",
+      "id": 2467670,
+      "numero": 42,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467670"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Assegura o devido processo legal na seara das demarcações de terras indígenas.",
+      "id": 2463661,
+      "numero": 4039,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2463661"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Constituição Federal para acrescentar no art. 5º texto sobre o marco temporal de início da vida humana explicitando de forma inequívoca a inviolabilidade do direito à vida, desde a sua concepção, bem como cria o inciso LXXX para especificar que a concepção é a junção do gameta masculino e o feminino, ocorrida durante a fecundação, em local propício para o desenvolvimento celular.",
+      "id": 2448752,
+      "numero": 29,
+      "outcome": "pending",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2448752"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 11.952, de 25 de junho de 2009, para prever que a sustação do processo de regularização fundiária somente se dará em áreas de propriedade e com posse da União.",
+      "id": 2430511,
+      "numero": 1497,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430511"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui a Cesta Básica Nacional de Alimentos - CeNA criada pelo artigo 8º da Emenda Constitucional nº 132, de 20 de dezembro de 2023.",
+      "id": 2423486,
+      "numero": 35,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2423486"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Susta os efeitos do inciso I do art. 38 do Decreto nº 11.615, de 21 de julho de 2023, que regulamenta a Lei nº 10.826, de 22 de dezembro de 2003,para excluir exigência de distanciamento de entidades de tiro desportivo em relação a estabelecimentos de ensino no País.",
+      "id": 2417190,
+      "numero": 6,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2417190"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Cria a Bancada da Liberdade da Câmara dos Deputados e dá outras providências.",
+      "id": 2401826,
+      "numero": 120,
+      "outcome": "pending",
+      "theme": "Processo Legislativo e Atuação Parlamentar",
+      "type": "PRC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2401826"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta o Decreto nº 11.764, de 31 de outubro de 2023, que altera a Tabela de Incidência do Imposto sobre Produtos Industrializados - TIPI, aprovada pelo Decreto nº 11.158, de 29 de julho de 2022.",
+      "id": 2401109,
+      "numero": 392,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2401109"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre sanções políticas e econômicas relacionadas ao Hamas e ao Hezbollah, os classifica como grupos terroristas, e criminaliza manifestações de apoio a esses grupos.",
+      "id": 2394641,
+      "numero": 4894,
+      "outcome": "pending",
+      "theme": "Política, Partidos e Eleições",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2394641"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta a Resolução n° 2, de 19 de setembro de 2023, do Conselho Nacional dos Direitos das Pessoas Lésbicas, Gays, Bissexuais, Travestis, Trans., Queers, Intersexos.",
+      "id": 2390075,
+      "numero": 337,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2390075"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta o Decreto nº 11.615, de 21 de julho de 2023, que regulamenta a Lei nº 10.826, de 22 de dezembro de 2003, para estabelecer regras e procedimentos relativos à aquisição, ao registro, à posse, ao porte, ao cadastro e à comercialização nacional de armas de fogo, munições e acessórios, disciplinar as atividades de caça excepcional, de caça de subsistência, de tiro desportivo e de colecionamento de armas de fogo, munições e acessórios, disciplinar o funcionamento das entidades de tiro desportivo e dispor sobre a estruturação do Sistema Nacional de Armas - Sinarm.",
+      "id": 2374340,
+      "numero": 189,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374340"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Concede anistia aos condenados por ilícitos cíveis eleitorais ou declarados inelegíveis do período de 2 de outubro 2016 até a data de entrada em vigor desta lei, na forma que especifica.",
+      "id": 2372030,
+      "numero": 3317,
+      "outcome": "archived",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372030"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o Código Penal, para dispor sobre a tipificação do crime de permissão de ingresso de ditador em território nacional.",
+      "id": 2370152,
+      "numero": 3142,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2370152"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o Código Eleitoral e institui o Programa Cidadania Plena, orientado a facilitar o alistamento, a transferência e votação de idosos, pessoas hospitalizadas e com mobilidade reduzida e de cidadãos das comunidades quilombolas, das comunidades caiçaras e ribeirinhas e das aldeias indígenas.",
+      "id": 2355858,
+      "numero": 1815,
+      "outcome": "pending",
+      "theme": "Política, Partidos e Eleições",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2355858"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a garantia da segurança jurídica nas decisões em sede de ações do controle abstrato de constitucionalidade e da sistemática da repercussão geral que impactam a coisa julgada.",
+      "id": 2349542,
+      "numero": 731,
+      "outcome": "unknown",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349542"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta os efeitos da PORTARIA N° 299, de 30 de janeiro de 2023, que dispõe sobre o cadastro de armas no Sistema Nacional de Armas- Sinarm, nos termos do Decreto n° 11.366, de 1° de janeiro de 2023.",
+      "id": 2348964,
+      "numero": 47,
+      "outcome": "unknown",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2348964"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Condiciona à autorização específica do Senado Federal a realização, pelo Banco Nacional de Desenvolvimento Econômico e Social – BNDES, das operações de financiamento e de equalização de taxas de juros vinculadas à exportação de bens e serviços, a que se refere a Lei nº 10.184, de 12 de fevereiro de 2001, e do Seguro de Crédito à Exportação, previsto na Lei nº 6.704, de 26 de outubro de 1979.",
+      "id": 2348639,
+      "numero": 23,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2348639"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Condiciona à autorização específica do Senado Federal a realização, pelo Banco Nacional de Desenvolvimento Econômico e Social – BNDES, das operações de financiamento e de equalização de taxas de juros vinculadas à exportação de bens e serviços, a que se refere a Lei nº 10.184, de 12 de fevereiro de 2001, e do Seguro de Crédito à Exportação, previsto na Lei nº 6.704, de 26 de outubro de 1979.",
+      "id": 2348630,
+      "numero": 482,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2348630"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta os efeitos da PORTARIA N° 299, de 30 de janeiro de 2023, que dispõe sobre o cadastro de armas no Sistema Nacional de Armas- Sinarm, nos termos do Decreto n° 11.366, de 1° de janeiro de 2023",
+      "id": 2347015,
+      "numero": 17,
+      "outcome": "withdrawn",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347015"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta o Decreto nº 11.366, de 1º de janeiro 2023, que limita o registro e a aquisição de armas de fogos.",
+      "id": 2345680,
+      "numero": 3,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345680"
+    }
+  ]
+}

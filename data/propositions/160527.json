@@ -1,0 +1,26 @@
+{
+  "count": 2,
+  "deputy_id": 160527,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 9º da Emenda Constitucional nº 132, de 20 de dezembro de 2023, para permitir a concessão de créditos do Imposto sobre Bens e Serviços através de fomento indireto a doadores e patrocinadores de projetos culturais e esportivos.",
+      "id": 2631190,
+      "numero": 13,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631190"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal) para permitir que o juiz, de ofício, decrete medidas cautelares, inclusive prisão preventiva, bem como converta a prisão em flagrante em preventiva, nos casos de crime praticado no âmbito de violência doméstica e familiar contra a mulher, de que trata a Lei nº 11.340, de 7 de agosto de 2006, desde que presentes os requisitos do art. 312 do Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal).\r\n\r\nNOVA EMENTA: Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para permitir que o juiz, de ofício, decrete medidas cautelares, inclusive prisão preventiva, e converta a prisão em flagrante em preventiva, nos casos de crime praticado com violência doméstica e familiar contra a mulher, de que trata a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha).",
+      "id": 2408230,
+      "numero": 5781,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2408230"
+    }
+  ]
+}

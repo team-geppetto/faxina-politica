@@ -1,0 +1,106 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "AFRÂNIO BOPPRÉ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AFRÂNIO TADEU BOPPRÉ",
+      "party": "PSOL",
+      "sq_candidate": "240001610105",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CAROLINE SANT ANNA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CAROLINE SANT ANNA",
+      "party": "PCO",
+      "sq_candidate": "240001679860",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CELSO MALDANER",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CELSO MALDANER",
+      "party": "MDB",
+      "sq_candidate": "240001647359",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CHRIS STUART",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "CHRISTIANE STUART",
+      "party": "PSC",
+      "sq_candidate": "240001614319",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "KENNEDY NUNES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLARIKENNEDY NUNES",
+      "party": "PTB",
+      "sq_candidate": "240001644895",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DÁRIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DARIO ELIAS BERGER",
+      "party": "PSB",
+      "sq_candidate": "240001679865",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GILMAR SALGADO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GILMAR SALGADO DOS SANTOS",
+      "party": "PSTU",
+      "sq_candidate": "240001610795",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "HILDA DEOLA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "HILDA CAROLINA DEOLA",
+      "party": "PDT",
+      "sq_candidate": "240001644705",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JORGE SEIF",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "JORGE SEIF JUNIOR",
+      "party": "PL",
+      "sq_candidate": "240001611131",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RAIMUNDO COLOMBO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO RAIMUNDO COLOMBO",
+      "party": "PSD",
+      "sq_candidate": "240001620979",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LUIZ BARBOZA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIZ BARBOZA NETO",
+      "party": "NOVO",
+      "sq_candidate": "240001602695",
+      "state": "SC"
+    }
+  ],
+  "count": 11,
+  "position": "senador",
+  "uf": "SC"
+}

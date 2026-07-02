@@ -4,7 +4,7 @@ Atualizado em: 2026-06-30
 
 ## Sumário Executivo
 
-O **Score dos Políticos** (ex-"Polígrafo Político") tem ETL funcional, **score de Integridade multidimensional** (fiscal,
+A **Faxina Política** (ex-"Score dos Políticos", ex-"Polígrafo Político") tem ETL funcional, **score de Integridade multidimensional** (fiscal,
 jurídico, ineficiência e incoerência) e um **frontend novo em React/Vite servido por nginx em
 Docker**. As Sprints 1–3 estão substancialmente entregues; o **CI/CD local** (worker com cron
 diário) já roda, e da Sprint 4 seguem pendentes a **camada de IA** e o **deploy público** (adiado).

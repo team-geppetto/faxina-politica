@@ -1,0 +1,646 @@
+{
+  "count": 64,
+  "deputy_id": 220555,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Institui a Política Nacional dos Direitos das Pessoas LGBTQIA+ e dá outras providências.",
+      "id": 2619274,
+      "numero": 2054,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2619274"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Autoriza a União a instituir empresa estatal, ou subsidiária de sociedade de economia mista federal, para atuar na distribuição de combustíveis, biocombustíveis e gás liquefeito de petróleo (GLP), autoriza a recomposição da presença pública em ativos estratégicos do abastecimento nacional, e estabelece diretrizes para a soberania energética, a segurança do abastecimento, a modicidade de preços e a defesa do consumidor.",
+      "id": 2616663,
+      "numero": 1853,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2616663"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 14.192, de 4 de agosto de 2021, para dispor sobre o combate à violência política de gênero e raça, inclusive em meios digitais, e dá outras providências.",
+      "id": 2612399,
+      "numero": 1440,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612399"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 7.716, de 8 de janeiro de 1989, para instituir mecanismos de proteção e assistência integral à vítima de crimes resultantes de discriminação ou preconceito de raça, cor, etnia, religião ou procedência nacional, com foco no atendimento especializado e na não revitimização.",
+      "id": 2608871,
+      "numero": 1157,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2608871"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui a Política Nacional de Programas e Grupos Reflexivos sobre Masculinidades, Prevenção da Violência e Cultura de Paz, estabelece seus princípios, objetivos e diretrizes, e dá outras providências",
+      "id": 2608574,
+      "numero": 1138,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2608574"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui pensão especial para pessoas com deficiência decorrente de violência doméstica e familiar; altera a Lei nº 8.213, de 24 de julho de 1991, para dispensar do cumprimento de carência o requerente de auxílio por incapacidade temporária e aposentadoria por incapacidade permanente decorrente de violência doméstica e familiar; e altera a Lei nº 11.340, de 7 de agosto de 2006, a fim de dispor sobre determinação judicial de avaliação médica, para fins de instrução do pedido de pensão especial, em caso de violência doméstica e familiar que resulte em aquisição de deficiência permanente pela ofendida ou pelo ofendido.",
+      "id": 2608238,
+      "numero": 1107,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2608238"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui a Política de Atenção Integral e Proteção às Mulheres Sobreviventes de Tentativas de Feminicídio",
+      "id": 2607582,
+      "numero": 1042,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2607582"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Tipifica a promoção de misoginia e a incitação à violência ou discriminação contra mulheres, inclusive pela organização e propagação de ideologias ou teorias misóginas, inclusive as associadas a comunidades conhecidas como “red pill”, “incel”, “MGTOW” ou denominações equivalentes.",
+      "id": 2607439,
+      "numero": 1006,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2607439"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre o Sistema Nacional de Enfrentamento da Violência contra Meninas e Mulheres e a destinação de recursos às ações de enfrentamento ao feminicídio e de garantia da vida de meninas e mulheres.",
+      "id": 2606313,
+      "numero": 41,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2606313"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre o enfrentamento à violência digital contra as mulheres por sua condição de mulher, com base na Lei Modelo Interamericana para Prevenir, Punir e Erradicar a Violência Digital de Gênero contra as Mulheres, elaborada no âmbito da Organização dos Estados Americanos (OEA).",
+      "id": 2605145,
+      "numero": 805,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605145"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 13.756, de 12 de dezembro de 2018, para dispor sobre a destinação de recursos da arrecadação de apostas de quota fixa para o Fundo Nacional de Segurança Pública e ampliar o percentual de aplicação em ações de prevenção do feminicídio",
+      "id": 2601818,
+      "numero": 420,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601818"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera os artigos 103-B e 130-A da Constituição Federal, para modificar a composição do Conselho Nacional de Justiça e do Conselho Nacional do Ministério Público.",
+      "id": 2598301,
+      "numero": 50,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2598301"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre o atendimento de crianças e adolescentes vítimas de violência sexual e a garantia dos seus direitos",
+      "id": 2582519,
+      "numero": 5736,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2582519"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui a Plataforma Escola Cuidada e dispõe sobre a transparência e o planejamento da adaptação das escolas da educação básica às mudanças climáticas.",
+      "id": 2578344,
+      "numero": 5462,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2578344"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui a Política Nacional de Combate ao Racismo Ambiental e dá outras providências.",
+      "id": 2573501,
+      "numero": 5286,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2573501"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre o uso do nome social nos registros escolares da rede pública e privada de ensino em todo o território nacional.",
+      "id": 2565198,
+      "numero": 4800,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2565198"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Revoga o art. 284 (crime de curandeirismo) do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e altera os arts. 129 e 283 para reforçar o combate ao estelionato e a proteção à saúde pública.",
+      "id": 2532073,
+      "numero": 3262,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2532073"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 10.233, de 2001, para dispor sobre a escolha de assentos por mulheres, no serviço de transporte rodoviário interestadual e internacional de passageiros.",
+      "id": 2524316,
+      "numero": 2819,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2524316"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o Código Penal (Decreto-Lei nº 2.848, de 7 de dezembro de 1940) para incluir o artigo 121-B, que tipifica o homicídio vicário como a conduta de homicídio de descendentes ou pessoas sob  guarda ou responsabilidade direta de outrem, especialmente mulher, cometido com o propósito de causar-lhe sofrimento, em contexto de violência doméstica e familiar",
+      "id": 2523381,
+      "numero": 2767,
+      "outcome": "archived",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2523381"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dá nova redação ao inciso XIII, do artigo 7° da Constituição Federal para dispor sobre a redução da jornada de trabalho para quatro dias por semana no Brasil.",
+      "id": 2485341,
+      "numero": 8,
+      "outcome": "archived",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485341"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 14.192, de 2021, que dispõe sobre a violência política de gênero, e a Lei nº 4.737, de 1965 (Código Eleitoral), para incluir medidas específicas de proteção e apoio a mulheres em espaços de poder que sofram violência política de gênero.",
+      "id": 2482275,
+      "numero": 68,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482275"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Consolidação das Leis do Trabalho e a Lei nº 12.790, de 14 de março de 2013, para estabelecer que a duração normal do trabalho não poderá exceder quarenta horas semanais e para garantir ao menos dois dias semanais de repouso remunerado aos trabalhadores.",
+      "id": 2482274,
+      "numero": 67,
+      "outcome": "pending",
+      "theme": "Trabalho e Emprego",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482274"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei Complementar nº 64, de 18 de maio de 1990 (Lei de Inelegibilidade), para tornar inelegíveis para qualquer cargo os condenados criminalmente em situação de violência doméstica e familiar contra a mulher",
+      "id": 2476768,
+      "numero": 219,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2476768"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei Complementar nº 97, de 9 de junho de 1999, para autorizar a Aeronáutica a transportar brasileiros falecidos e seus acompanhantes, quando se tratar de pessoas em situação de hipossuficiência que necessitem realizar traslado à cidade de domicílio.",
+      "id": 2470447,
+      "numero": 204,
+      "outcome": "pending",
+      "theme": "Viação, Transporte e Mobilidade",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2470447"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Modifica as Leis nºs 7.716, de 5 de janeiro de 1989; 8.069, de 13 de julho de 1990; 8.080, de 19 de setembro de 1990; 8.742, de 7 de dezembro de 1993 e 13.257, de 8 de março de 2016 para instituir medidas de prevenção e enfrentamento ao racismo praticado contra a primeira infância, crianças e adolescentes.",
+      "id": 2468655,
+      "numero": 4360,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2468655"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o art. 121 e o art. 226 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal, para prever o lesbocídio como circunstância qualificadora do crime de homicídio e o estupro corretivo lesbofóbico como majorante do crime de estupro.",
+      "id": 2462935,
+      "numero": 3983,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462935"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+      "id": 2458742,
+      "numero": 34,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei n º 11.664, de 29 de abril de 2008, que “dispõe sobre a efetivação de ações de saúde que assegurem a prevenção, a detecção, o tratamento e o seguimentos dos cânceres de colo uterino, de mama e colorretal no âmbito do Sistema Único de Saúde (SUS)”, para determinar a consideração da orientação sexual da mulher.",
+      "id": 2458335,
+      "numero": 3561,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458335"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a garantia de assistência psicológica no âmbito do Sistema Único de Saúde (SUS) para indivíduos que realizarem denúncia de ato tipificado como racismo.",
+      "id": 2457463,
+      "numero": 3508,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2457463"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o dia 18 de Agosto como o Dia Nacional da Dança Afro-Brasileira",
+      "id": 2456400,
+      "numero": 3420,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2456400"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta os arts.91-A, 91-B e a alínea “g” do inciso I do artigo 159 da Constituição Federal, para instituir o Conselho Nacional de Mudança Climática, a Autoridade Climática Nacional e o Fundo Nacional de Mudança Climática.",
+      "id": 2455515,
+      "numero": 31,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2455515"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui a Política Nacional de Capacitação e Formação Continuada de Profissionais de Saúde Pública no Atendimento a Mulheres Lésbicas e Bissexuais no Sistema Único de Saúde.",
+      "id": 2455018,
+      "numero": 3307,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2455018"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei Complementar nº79, de 7 de janeiro de 1994, e a Leinº 13.756, de 12 de dezembro de 2018, para dispor, expressamente, sobre a aplicação de recursos do Fundo Penitenciário Nacional (FUPEN) e do Fundo Nacional de Segurança Pública (FNSP) em órgãos e entidadesque implementam ações de prevenção e enfrentamento da violência contra a mulher nos âmbitos estadual e municipal.",
+      "id": 2454257,
+      "numero": 136,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2454257"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Constituição Federal para acrescentar o Capítulo IX - Da Promoção Da Igualdade Racial, que institui o Fundo Nacional de Reparação Econômica e de Promoção da Igualdade Racial (FNREPIR) com o objetivo de promover a igualdade de oportunidades e a inclusão social dos brasileiros pretos e pardos, e dá outras providências",
+      "id": 2447265,
+      "numero": 27,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447265"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o §2º no Art. 4º da Constituição para acrescentar a integração dos países de língua portuguesa entre os princípios que regem as relações internacionais da República Federativa do Brasil.",
+      "id": 2436619,
+      "numero": 23,
+      "outcome": "pending",
+      "theme": "Relações Internacionais e Comércio Exterior",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2436619"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre o respeito à diversidade sexual e de gênero.",
+      "id": 2436393,
+      "numero": 2046,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2436393"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o Programa Emergencial de Manutenção do Emprego e da Renda e dispõe sobre medidas complementares para enfrentamento do estado de calamidade pública no estado do Rio Grande Sul reconhecido pelo Decreto Legislativo nº 36, de 07 de maios de 2024.",
+      "id": 2435916,
+      "numero": 2006,
+      "outcome": "pending",
+      "theme": "Previdência e Assistência Social",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2435916"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o Regime Extraordinário Fiscal, Financeiro e de Contratações destinado ao enfrentamento de calamidade pública e à reconstrução da infraestrutura física e social no Estado do Rio Grande do Sul, bem como ao suporte direto às famílias afetadas.",
+      "id": 2435133,
+      "numero": 20,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2435133"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui a Política Nacional dos Deslocados Ambientais e Climáticos – PNDAC, estabelecendo seus direitos e fornecendo diretrizes para que o Poder Público promova sua proteção.",
+      "id": 2431186,
+      "numero": 1594,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2431186"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre medidas emergenciais para atenuar os efeitos da crise decorrente de desastres naturais nos setores de turismo e de cultura do Estado do Rio Grande do Sul.\r\n\r\nNOVA EMENTA: Dispõe sobre medidas emergenciais destinadas aos setores de turismo e de cultura do Estado do Rio Grande do Sul.",
+      "id": 2431026,
+      "numero": 1564,
+      "outcome": "became_law",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2431026"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a dedução de doações no imposto sobre a renda das doações efetuadas para a assistência às pessoas afetadas e a recuperação de danos decorrentes das enchentes no estado do Rio Grande do Sul em 2024.",
+      "id": 2431025,
+      "numero": 1563,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2431025"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Concede isenção total de pagamentos das contas de água e energia elétrica em locais atingidos por desastres ambientais.",
+      "id": 2431003,
+      "numero": 1560,
+      "outcome": "archived",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2431003"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a concessão de abono adicional aos beneficiários do Benefício de Prestação Continuada.",
+      "id": 2430963,
+      "numero": 1549,
+      "outcome": "pending",
+      "theme": "Previdência e Assistência Social",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430963"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o inciso II-A do parágrafo único do art. 16 da Lei nº 9.250, de 26 de dezembro de 1995, para estabelecer que, após os idosos e profissionais de educação, os contribuintes que sofreram com catástrofes climáticas tenham prioridade para recebimento da restituição do imposto de renda de pessoa física.",
+      "id": 2430961,
+      "numero": 1548,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430961"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera dispositivos da Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), a fim de estabelecer medidas mais rigorosas contra o aumento abusivo de preços durante declaração de emergência ou situações de calamidade pública, e dá outras providências.",
+      "id": 2430957,
+      "numero": 1547,
+      "outcome": "pending",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430957"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o art. 6º da Constituição Federal, para positivar o direito aos cuidados no rol de direitos sociais.",
+      "id": 2428346,
+      "numero": 14,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428346"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei n.º 8.078, de 11 de setembro de 1990, que “Dispõe sobre a proteção ao consumidor e dá outras providências” para obrigar a divulgação da vida útil dos produtos e para disciplinar o período pelo qual os fornecedores permanecem obrigados à oferta de componentes e peças de reposição.",
+      "id": 2426926,
+      "numero": 1266,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2426926"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990, para tratar da transparência e publicidade dos medicamentos disponíveis pelo Sistema Único de Saúde.",
+      "id": 2426848,
+      "numero": 1256,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2426848"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a prorrogação do prazo de incentivos da Política Industrial Para o Setor de Tecnologias da Informação e Comunicação e para o Setor de Semicondutores, estabelecida pelas Leis nº 11.484, de 31 de maio de 2007 e Lei nº 8.248, de 23 de outubro de 1991, com as alterações da Lei nº 13.969, de 26 de dezembro de 2019.",
+      "id": 2420536,
+      "numero": 719,
+      "outcome": "archived",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2420536"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o inciso X do § 22 e insere o § 21-A no art. 40 da Constituição, altera o art. 11 da Emenda Constitucional nº 103, de 12 de novembro de 2019 e revoga os §§ 1º-A, 1º-B e 1º-C do art. 149 da Constituição e o § 8º do art. 9º da Emenda Constitucional nº 103, de 2019.",
+      "id": 2419252,
+      "numero": 6,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419252"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta inciso ao art. 7º da Lei nº11.906 de 20 de janeiro de 2009 que “cria o Instituto Brasileiro de Museus - IBRAM, cria 425 (quatrocentos e vinte e cinco) cargos efetivos do Plano Especial de Cargos da Cultura, cria Cargos em Comissão do Grupo-Direção e Assessoramento Superiores - DAS e Funções Gratificadas, no âmbito do Poder Executivo Federal, e dá outras providências”.",
+      "id": 2417028,
+      "numero": 83,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2417028"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a regulamentação do direito de acesso dos candidatos ao Exame Nacional do Ensino Médio (ENEM).",
+      "id": 2399692,
+      "numero": 5238,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2399692"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Estabelece políticas públicas de prevenção e promoção de saúde mental voltados aos profissionais de saúde e altera as leis nº 13.819, de 26 de abril de 2019 e nº 8.080, de 19 de setembro de 1990, a Lei Complementar nº 187, de 16 de dezembro de 2021 e o Decreto-Lei nº 5.452, de 1º de maio de 1943.",
+      "id": 2391490,
+      "numero": 4724,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391490"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Dia Nacional do Orgulho Bissexual.",
+      "id": 2390101,
+      "numero": 4639,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2390101"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui a Política Nacional de Prevenção ao Assoreamento de Rios, por meio da Recomposição de Matas Ciliares e do Controle da Erosão, e dá outras providências.",
+      "id": 2387999,
+      "numero": 4488,
+      "outcome": "pending",
+      "theme": "Meio Ambiente e Desenvolvimento Sustentável",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2387999"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a instituição do Protocolo Nacional de Acolhimento e atendimento à Mulher Lésbica, vítima de violência física, sexual e/ou psicológica, e dá outras providências.",
+      "id": 2382875,
+      "numero": 4155,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2382875"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a criação do Dia Nacional da Visibilidade Lésbica.",
+      "id": 2371631,
+      "numero": 3278,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2371631"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre o enfrentamento do HIV/AIDS e outras infecções sexualmente transmissíveis  as mulheres em situação de vulnerabilidades",
+      "id": 2368630,
+      "numero": 3016,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2368630"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a proibição de perguntas referentes à existência de filhos, convicção religiosa, origem, orientação sexual, ou de natureza familiar em formulário, questionário, entrevista de emprego e demais processos seletivos.",
+      "id": 2367838,
+      "numero": 2968,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2367838"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Acrescenta o Capítulo IX ao Título VIII para oferecer diretrizes sobre o direito social ao transporte previsto no art. 6º e sobre o Sistema único de Mobilidade e autoriza a União, Distrito Federal e Municípios a instituírem\ncontribuição pelo uso do sistema viário, destinada ao custeio do transporte público coletivo urbano.",
+      "id": 2362526,
+      "numero": 25,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2362526"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Protocolo Nacional Antirracista, determinando aos estabelecimentos de grande circulação de pessoas em todo o território nacional a implementação de medidas de prevenção, conscientização e acolhimento de vítimas em situações de racismo.",
+      "id": 2361472,
+      "numero": 2476,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2361472"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 6.019, de 3 de janeiro de 1974, para dispor sobre a apresentação de garantia de cumprimento de direitos pela empresa prestadora de serviços e sobre a responsabilização solidária da empresa contratante.",
+      "id": 2357890,
+      "numero": 2096,
+      "outcome": "pending",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2357890"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o dia 18 de Agosto como o Dia Nacional da Dança Afro-Brasileira",
+      "id": 2356460,
+      "numero": 1908,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2356460"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Programa Nacional \"Trabalho Igual, Salário Igual\", cria o selo \"Trabalho Igual, Salário Igual\" e dá outras providências.",
+      "id": 2348293,
+      "numero": 413,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2348293"
+    }
+  ]
+}

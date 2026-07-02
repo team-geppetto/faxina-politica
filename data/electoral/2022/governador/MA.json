@@ -1,0 +1,88 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "CARLOS BRANDÃO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "CARLOS ORLEANS BRANDÃO JÚNIOR",
+      "party": "PSB",
+      "sq_candidate": "100001667487",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "EDIVALDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDIVALDO DE HOLANDA BRAGA JÚNIOR",
+      "party": "PSD",
+      "sq_candidate": "100001604435",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ENILTON RODRIGUES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ENILTON SILVA RODRIGUES",
+      "party": "PSOL",
+      "sq_candidate": "100001713289",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FRANKLE COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANKLE DA COSTA LIMA",
+      "party": "PCB",
+      "sq_candidate": "100001605313",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "HERTZ DIAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "HERTZ DA CONCEICAO DIAS",
+      "party": "PSTU",
+      "sq_candidate": "100001600008",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROFESSOR JOAS MORAES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOAS MORAES DOS SANTOS",
+      "party": "DC",
+      "sq_candidate": "100001615758",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SIMPLICIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE SIMPLICIO ALVES DE ARAUJO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "100001600504",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LAHESIO BONFIM",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LAHESIO RODRIGUES DO BONFIM",
+      "party": "PSC",
+      "sq_candidate": "100001609046",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "WEVERTON",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WEVERTON ROCHA MARQUES DE SOUSA",
+      "party": "PDT",
+      "sq_candidate": "100001599612",
+      "state": "MA"
+    }
+  ],
+  "count": 9,
+  "position": "governador",
+  "uf": "MA"
+}

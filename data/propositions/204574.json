@@ -1,0 +1,116 @@
+{
+  "count": 11,
+  "deputy_id": 204574,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre a inclusão dos estabelecimentos e profissionais da área de beleza e estética nas ações de capacitação e orientação às mulheres em situação de violência, e dá outras providências",
+      "id": 2612579,
+      "numero": 1457,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612579"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre a vedação de nomeação, contratação ou designação para cargo, emprego ou função pública, de pessoa condenada por crime sexual praticado contra criança ou adolescente, e dá outras providências.",
+      "id": 2612578,
+      "numero": 1456,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612578"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a autorização para a doação de órgãos, tecidos e partes do corpo humano de pessoas falecidas em condição de indigência ou não identificadas, e dá outras providências.",
+      "id": 2581717,
+      "numero": 5676,
+      "outcome": "pending",
+      "theme": "Direito e Justiça",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2581717"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a obrigatoriedade do traslado gratuito de pessoas falecidas em território nacional, por via terrestre, aérea ou marítima, e dá outras providências.",
+      "id": 2581712,
+      "numero": 5675,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2581712"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a retirada da obrigatoriedade do segredo de justiça em processos e procedimentos relacionados a crimes de violência doméstica e familiar contra a mulher, e dá outras providências.",
+      "id": 2573985,
+      "numero": 5317,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2573985"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre o atendimento prioritário ao Corretor de Imóveis em todo o território nacional, e dá outras providências.",
+      "id": 2573981,
+      "numero": 5316,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2573981"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Constituição Federal para acrescentar os §§ 4º e 5º ao art. 164 para determinar que a criação, emissão e circulação de qualquer moeda digital do Banco Central (CBDC) ou outro ativo digital requer aprovação das duas Casas do Congresso Nacional, bem como para determinar que a extinção do papel-moeda forçada no território nacional é vedada, salvo se aprovada em cada uma das duas Casas do Congresso Nacional.",
+      "id": 2563273,
+      "numero": 35,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563273"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para estabelecer efeitos automáticos da condenação de pessoas físicas por crimes.",
+      "id": 2405180,
+      "numero": 5611,
+      "outcome": "pending",
+      "theme": "Meio Ambiente e Desenvolvimento Sustentável",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2405180"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a obrigatoriedade de fornecimento de cursos sobre a Lei Brasileira de Inclusão (LBI) e acessibilidade física, sensorial, bem como do Transtorno do Espectro Autista (TEA), para condôminos e síndicos em condomínios residenciais e comerciais.",
+      "id": 2403167,
+      "numero": 5449,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2403167"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Acrescenta parágrafo ao art. 6º da Lei nº 11.947, de 2009, dispondo sobre a atualização anual dos valores per capita do Programa Nacional de Alimentação Escolar – PNAE.",
+      "id": 2399212,
+      "numero": 5168,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2399212"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a obrigatoriedade de comunicação de crimes de racismo e injúria racial às autoridades policiais nas ocorrências em estabelecimentos comerciais, de lazer, casas de show, eventos e similares e dá outras providências.",
+      "id": 2394758,
+      "numero": 4914,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2394758"
+    }
+  ]
+}

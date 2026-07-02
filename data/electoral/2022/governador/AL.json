@@ -1,0 +1,70 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "PROFESSOR CICERO ALBUQUERQUE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CICERO FERREIRA DE ALBUQUERQUE",
+      "party": "PSOL",
+      "sq_candidate": "20001610327",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "COLLOR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FERNANDO AFFONSO COLLOR DE MELLO",
+      "party": "PTB",
+      "sq_candidate": "20001697076",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "LUCIANO ALMEIDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUCIANO ANDRE COSTA DE ALMEIDA",
+      "party": "PRTB",
+      "sq_candidate": "20001653458",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "BOMBEIRO LUCIANO FONTES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUCIANO VALDOMIRO SILVA FONTES",
+      "party": "PMB",
+      "sq_candidate": "20001717270",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "PAULO DANTAS",
+      "candidacy_status": "APTO",
+      "election_result": "2º TURNO",
+      "name": "PAULO SURUAGY DO AMARAL DANTAS",
+      "party": "MDB",
+      "sq_candidate": "20001697934",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "RODRIGO CUNHA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RODRIGO SANTOS CUNHA",
+      "party": "UNIÃO",
+      "sq_candidate": "20001695808",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "RUI PALMEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RUI SOARES PALMEIRA",
+      "party": "PSD",
+      "sq_candidate": "20001651898",
+      "state": "AL"
+    }
+  ],
+  "count": 7,
+  "position": "governador",
+  "uf": "AL"
+}

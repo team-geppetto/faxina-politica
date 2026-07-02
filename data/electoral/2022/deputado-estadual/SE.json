@@ -1,0 +1,2959 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ABY",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ABI CUSTODIO DIVINO FILHO",
+      "party": "PT",
+      "sq_candidate": "260001668317",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ADAILTON MARTINS",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "ADAILTON MARTINS DE OLIVEIRA FILHO",
+      "party": "PSD",
+      "sq_candidate": "260001636403",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CRIS ESTRELA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADELIA CRISTINA NUNES IVANICSKA",
+      "party": "PDT",
+      "sq_candidate": "260001669447",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ADELSON BARRETO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADELSON BARRETO DOS SANTOS",
+      "party": "PDT",
+      "sq_candidate": "260001669450",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PROFESSORA ADRIANA LEITE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADRIANA OLIVEIRA SANTOS LEITE",
+      "party": "PODE",
+      "sq_candidate": "260001602610",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CORONEL ADRIANO REIS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADRIANO JOSE BARBOZA REIS",
+      "party": "PODE",
+      "sq_candidate": "260001602604",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "AGNALDO MORAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AGNALDO SANTOS CONCEIÇAO",
+      "party": "PSB",
+      "sq_candidate": "260001669088",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ALAN NASCIMENTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALAN ARAUJO DO NASCIMENTO SILVA",
+      "party": "PDT",
+      "sq_candidate": "260001669441",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ALAN DE MUNDINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALAN CARDOSO VIEIRA",
+      "party": "PP",
+      "sq_candidate": "260001644232",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ALECIO COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALECIO GRAÇA DA COSTA",
+      "party": "PMN",
+      "sq_candidate": "260001691801",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "SANDRA CIGANINHA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALEX SANDRA PRADO DE OLIVEIRA",
+      "party": "PSD",
+      "sq_candidate": "260001636414",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "IRMAO ALEX PAULINO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALEX SILVA PAULINO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618216",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ALEXANDRE SOARES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALEXANDRE DOS SANTOS SOARES",
+      "party": "PSD",
+      "sq_candidate": "260001636413",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MAJOR LINO DE VALMIR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALEXSANDRO LINO DA CONCEIÇÃO SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712714",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ALFANINA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALFANINA SANTOS SIMÕES DOS REIS",
+      "party": "DC",
+      "sq_candidate": "260001646659",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ALINE MANGUEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALINE MANGUEIRA SANTOS",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646913",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ALLANA ANTIFA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ALLANA DO NASCIMENTO SANTOS",
+      "party": "UP",
+      "sq_candidate": "260001617963",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PASTOR ALLYSON O SONHADOR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALLYSON DOS SANTOS FIGUEIREDO",
+      "party": "PTB",
+      "sq_candidate": "260001711842",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DRA. ALYNE ALMEIDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALYNE ALMEIDA DE ARAÚJO",
+      "party": "PODE",
+      "sq_candidate": "260001602603",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CABO AMINTAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "AMINTAS OLIVEIRA BATISTA",
+      "party": "PL",
+      "sq_candidate": "260001712265",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ANA CARLA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANA CARLA BISPO CRUZ",
+      "party": "PROS",
+      "sq_candidate": "260001692885",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PROFESSORA ANA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANA CELIA SANTANA",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646904",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DONA ANA DO AMBULATÓRIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANA LÚCIA DOS SANTOS",
+      "party": "CIDADANIA",
+      "sq_candidate": "260001600228",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ANINHA ALVES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANA MARIA DO NASCIMENTO ALVES",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646914",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "TENENTE ANANIAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANANIAS OLIVEIRA FILHO",
+      "party": "PP",
+      "sq_candidate": "260001644233",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PROF ANDESON CANELA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANDESON FERNANDO SANTANA DE JESUS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618217",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ANDRE MUSSUM",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ANDRE LUCAS SANTOS",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712715",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DR. ANDRÉ SOTERO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANDRÉ LUIS MOURA SOTERO",
+      "party": "CIDADANIA",
+      "sq_candidate": "260001600218",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ANDRÉA TENENTE MIGUEZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANDRÉA LUIZA DA SILVA MIGUEZ DE SEABRA",
+      "party": "PP",
+      "sq_candidate": "260001644224",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ANGELA EMPREGUETE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANGELA MARIA PEREIRA ARAUJO",
+      "party": "PP",
+      "sq_candidate": "260001644234",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ROSA VIGILANTE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTONIO CARLOS ROSA DA SILVA",
+      "party": "CIDADANIA",
+      "sq_candidate": "260001600207",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ANTÔNIO AUTRAN",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTÔNIO AUTRAN DA CONCEIÇÃO",
+      "party": "PC DO B",
+      "sq_candidate": "260001668306",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "VALADARES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTÔNIO CARLOS VALADARES",
+      "party": "PSB",
+      "sq_candidate": "260001669090",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DA LUZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTÔNIO DA LUZ CARVALHO",
+      "party": "PDT",
+      "sq_candidate": "260001669430",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "TONHAO NOVA ESPERANCA DO POVO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTÔNIO VIEIRA DOS SANTOS",
+      "party": "PTB",
+      "sq_candidate": "260001711843",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "BAÍTO DE TETÊ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ARIAILTON VIEIRA DE MELO",
+      "party": "PMN",
+      "sq_candidate": "260001691802",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "NETO COUTINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ARNOBIO COUTINHO NETO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618218",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "SERGIO REIS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ARTUR SERGIO DE ALMEIDA REIS",
+      "party": "PSD",
+      "sq_candidate": "260001636415",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PINHA MOTOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "AUGUSTO CESAR GEAMBASTIANE SANTOS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618219",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PROFESSOR BONFIM",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "BONFIM FRANCISCO DOS SANTOS",
+      "party": "PL",
+      "sq_candidate": "260001712258",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CACIO JEORGE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CACIO JEORGE SILVA",
+      "party": "PMN",
+      "sq_candidate": "260001691803",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CARLOS VILÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS ALBERTO DOS SANTOS MENEZES",
+      "party": "PMN",
+      "sq_candidate": "260001691804",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PATO MARAVILHA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "CARLOS ALEXANDRE SANTOS COSTA",
+      "party": "PL",
+      "sq_candidate": "260001712249",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MAX PREJUIZO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS MAX PREJUIZO",
+      "party": "PMN",
+      "sq_candidate": "260001691805",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CRISTIANO CAVALCANTE",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "CHRISTIANO ROGÉRIO RÊGO CAVALCANTE",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646915",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "KAKÁ SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "CLAILTON BATISTA DOS SANTOS",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646916",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CLARA SUKITA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLARA MIRANIR SANTOS",
+      "party": "PT",
+      "sq_candidate": "260001668318",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "SGT CESAR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLAUDIO CESAR SANTOS OLIVEIRA",
+      "party": "PODE",
+      "sq_candidate": "260001602608",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CLAUDIO DEDE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLAUDIO DA MOTA SANTOS",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712717",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "SARGENTO KAKÁ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLAUDIO DOS SANTOS LIMA",
+      "party": "PMN",
+      "sq_candidate": "260001691812",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CLAUDIO SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLAUDIO SANTOS SILVA",
+      "party": "PDT",
+      "sq_candidate": "260001669446",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CLAYTON MOORE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLAYTON MOORE DE OLIVEIRA SOUZA",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646905",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CLEITON NOVENTA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "CLEITON SOUZA SANTOS",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712718",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CLEO FRENTISTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLEOSVALDO BATISTA SANTOS FILHO",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712719",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "NENÊ CAMINHONEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLERISTON DE SANTANA MENEZES",
+      "party": "PMN",
+      "sq_candidate": "260001691813",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CLEVSON DO BIKE ROUBADA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLEVSON DOS SANTOS PASSOS",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712720",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DAISY MARTINS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DAISY HELEN DE JESUS SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712721",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DANIELZINHO KACETEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DANIEL BATISTA DA CRUZ FILHO",
+      "party": "PSD",
+      "sq_candidate": "260001636404",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PROFESSOR DANIEL DO ESPORTE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DANIEL SANTOS FILHO",
+      "party": "PODE",
+      "sq_candidate": "260001602598",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DANILO FARIAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DANILO FARIAS DE SANTANA",
+      "party": "PSD",
+      "sq_candidate": "260001636406",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DELMAN CABRAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DELMAN DA SILVA CABRAL",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712722",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DENINHO MARTINS",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DENIS DAYANT MARTINS DE MENEZES",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646906",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DISNEI VIANA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DISNEI VIANA RIBEIRO",
+      "party": "PP",
+      "sq_candidate": "260001644235",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DIVO RODRIGUES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DIVO RODRIGUES DOS SANTOS FILHO",
+      "party": "PL",
+      "sq_candidate": "260001738773",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CANTORA DÉBORA CRISTIANE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DÉBORA CRISTIANE DOS ANJOS CAVALCANTE",
+      "party": "PODE",
+      "sq_candidate": "260001602611",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DENI CEREJA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "EDENISE NUNES DE ARAUJO",
+      "party": "PMN",
+      "sq_candidate": "260001691814",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "EDINEIDE MEDEIROS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDINEIDE MEDEIROS SANTOS",
+      "party": "PT",
+      "sq_candidate": "260001668322",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "NEIDE DE TOCO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDINEIDE RODRIGUES SOUZA LIMA CRUZ",
+      "party": "PDT",
+      "sq_candidate": "260001669452",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "EDIVALDO FONTES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDIVALDO COSTA FONTES",
+      "party": "PSB",
+      "sq_candidate": "260001669096",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "EDMILSON",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDMILSON JOSE SANTOS ARAUJO",
+      "party": "PT",
+      "sq_candidate": "260001668307",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "EDNA CELL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDNA MARTINEZ",
+      "party": "PP",
+      "sq_candidate": "260001644219",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "EDSON LARANJEIRAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDSON DOS SANTOS",
+      "party": "CIDADANIA",
+      "sq_candidate": "260001600211",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "EDSON JUNIOR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDSON SALVADOR SIMPLICIO JUNIOR",
+      "party": "PMN",
+      "sq_candidate": "260001691815",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "AMENDOIM",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDVALDO ALBERTO SANTOS",
+      "party": "PDT",
+      "sq_candidate": "260001669434",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ELAINE ALMEIDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELAINE ALMEIDA DE ALCANTARA",
+      "party": "PODE",
+      "sq_candidate": "260001602607",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CAROL BOMFIM",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELAINE CAROLINE GOMES BOMFIM",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618231",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ELAINE DE NEGÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELAINE CRISTINA DOS SANTOS",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646907",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ELIANA DA ACADEPOL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELIANA SOUZA DA SILVA",
+      "party": "PSB",
+      "sq_candidate": "260001669086",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ACIOLI DA FARMACIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELIAQUIAS ACIOLI DOS SANTOS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618220",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ELI CORCINIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELISANGELA CORCINIO DOS SANTOS",
+      "party": "PL",
+      "sq_candidate": "260001712261",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ALOIZIO DA SAÚDE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELOIZIO ALMEIDA DE SOUZA",
+      "party": "PMN",
+      "sq_candidate": "260001691816",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MESSIAS DE POÇO REDONDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EMANOEL MESSIAS COSTA",
+      "party": "CIDADANIA",
+      "sq_candidate": "260001600220",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DR. EMERSON",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EMERSON FERREIRA DA COSTA",
+      "party": "PSB",
+      "sq_candidate": "260001669080",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ENOQUE DA CULTURA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ENOQUE ARAUJO DA PAIXAO",
+      "party": "PT",
+      "sq_candidate": "260001668324",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ERICA TUR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ERICA FABIANA DE OLIVEIRA RIBEIRO",
+      "party": "PMN",
+      "sq_candidate": "260001691817",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "OSVALDO CAMPOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ERIOSVALDO CAMPOS",
+      "party": "PODE",
+      "sq_candidate": "260001602613",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ERNAN SENA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ERNAN DE ARAUJO SENA",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646928",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "NICINHA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ERONDICE BARRETO DAS CHAGAS",
+      "party": "PMN",
+      "sq_candidate": "260001691818",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "TIÃO BILA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "EUSTAQUIO SANTANA ANDRADE",
+      "party": "PDT",
+      "sq_candidate": "260001669436",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "EVALDO CAMPOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EVALDO FERNANDES CAMPOS",
+      "party": "PODE",
+      "sq_candidate": "260001602595",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "TADEU TAXISTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EVANDRO TADEU FONTES SILVA",
+      "party": "PSDB",
+      "sq_candidate": "260001600224",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "EVERTON RODRIGUES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EVERTON RODRIGUES DOS SANTOS",
+      "party": "PTB",
+      "sq_candidate": "260001711844",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JUNIOR VALADARES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EWERTON ALMEIDA VALADARES JUNIOR",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646919",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DELEGADO FABIO PIMENTEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FABIO ALAN PINTO PIMENTEL",
+      "party": "PSD",
+      "sq_candidate": "260001636416",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "FABIO ET",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FABIO ALVES DE FARIAS",
+      "party": "PDT",
+      "sq_candidate": "260001669433",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MAJOR FABIO FERNANDES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FABIO FERNANDES SANTOS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618221",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "FERNANDA FARINE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FERNANDA ALMEIDA FARINE",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646917",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "FERNANDA SOUZA ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FERNANDA VERONICA SILVA SOUZA",
+      "party": "PODE",
+      "sq_candidate": "260001602596",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CHICO DO CORREIO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "FRANCISCO CARLOS NOGUEIRA NASCIMENTO",
+      "party": "PT",
+      "sq_candidate": "260001668323",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "NETO FELIX",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO FELIX DA SILVA NETO",
+      "party": "PDT",
+      "sq_candidate": "260001669445",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "BOLSONARO SERGIPANO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCO OLINDA DE ASSIS",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712723",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "FRED MASSA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FREDER DOS SANTOS SANTANA",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712724",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CIBELE BRAZ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GEANE CIBELE SANTOS BRAZ",
+      "party": "PTB",
+      "sq_candidate": "260001711845",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "GEORGE MARTINS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GEORGE MARTINS MORAES DA SILVA",
+      "party": "PSD",
+      "sq_candidate": "260001636418",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "GEORGEO PASSOS",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "GEORGEO ANTONIO CESPEDES PASSOS",
+      "party": "CIDADANIA",
+      "sq_candidate": "260001600214",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "GEOVANIO CELESTINO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GEOVANIO CELESTINO SANTOS",
+      "party": "PMN",
+      "sq_candidate": "260001691819",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DJ JHESSY",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GEYCE FRANCIELE SANTANA SANTOS",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712725",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "GICELMA SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GICELMA MARIA DOS SANTOS",
+      "party": "PSB",
+      "sq_candidate": "260001669095",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "GILENO PAO FILHO DE ZÉ CINEMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GILENO DOS SANTOS",
+      "party": "PTB",
+      "sq_candidate": "260001711846",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "GILMAR CARVALHO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "GILMAR JOSÉ FAGUNDES DE CARVALHO",
+      "party": "PL",
+      "sq_candidate": "260001712247",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DR. GILSON",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GILSON DE JESUS GUIMARÃES",
+      "party": "PSOL",
+      "sq_candidate": "260001636117",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DR. GILVAN MERCENA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GILVAN MERCENA SANTOS",
+      "party": "MDB",
+      "sq_candidate": "260001644518",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "GIL DE NEÓPOLIS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GILVANETE ALMEIDA PEREIRA DOS SANTOS",
+      "party": "PMN",
+      "sq_candidate": "260001691820",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "GIL SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GILZIENE ARAUJO DOS SANTOS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618222",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "GIVALDA-COL.BEATRIZ NASCIMENTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GIVALDA MARIA DOS SANTOS BENTO",
+      "party": "PT",
+      "sq_candidate": "260001668314",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "GIVALDO GARÇÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GIVALDO MENEZES GARÇÃO FILHO",
+      "party": "PL",
+      "sq_candidate": "260001712259",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "BOMBEIRO CIVIL CHAVES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GLACILINO GUIMARAES SANTOS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618232",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "TIA GLEIDE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GLEIDE NADJA RODRIGUES SANTOS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618233",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PROF HAMILTON",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "HAMILTON JOSÉ NASCIMENTO",
+      "party": "DC",
+      "sq_candidate": "260001646660",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "HANS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "HANS WEBERLING SOARES",
+      "party": "PSB",
+      "sq_candidate": "260001669087",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "HENRIQUE MURILO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HENRIQUE MURILO DA SILVA SANTOS",
+      "party": "PSOL",
+      "sq_candidate": "260001636113",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PATO ROCO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HUMBERTO BEZERRA SANTOS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618223",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "IBRAIN DE VALMIR",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "IBRAIN SILVA MONTEIRO",
+      "party": "PV",
+      "sq_candidate": "260001668315",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "IGOR MELO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "IGOR MELO DE FARIAS",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712726",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ILANI PAULINA ENFERMEIRA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ILANI PAULINA DA SILVA",
+      "party": "PP",
+      "sq_candidate": "260001644218",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "TENENTE ILKA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ILKA SANTOS GOMES",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712727",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "IOLANDA DE PORFIRIO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "IOLANDA ALVES VIEIRA",
+      "party": "PSB",
+      "sq_candidate": "260001669094",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ITAMAR ALVES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ITAMAR ALVES DOS SANTOS",
+      "party": "PL",
+      "sq_candidate": "260001712256",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "IVANIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "IVANIA PEREIRA DA SILVA TELES",
+      "party": "PC DO B",
+      "sq_candidate": "260001668316",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ITO CARRETEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "IVSON ANDRADE QUEIROZ",
+      "party": "DC",
+      "sq_candidate": "260001646661",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JADSON DA JK",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JADSON DE JESUS SOUZA",
+      "party": "PSDB",
+      "sq_candidate": "260001600222",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JADSON BAIRRO AMÉRICA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JADSON DE LUNAS OLIVEIRA",
+      "party": "PMN",
+      "sq_candidate": "260001691821",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "TEN CORONEL TOTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JAILSON SANTOS DE ARAUJO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618239",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PROFESSOR JAIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JAIRO MARQUES CAMPOS PEREIRA",
+      "party": "PC DO B",
+      "sq_candidate": "260001668325",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JAIRO DE GLÓRIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JAIRO SANTANA DA SILVA",
+      "party": "PP",
+      "sq_candidate": "260001644220",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JAMES FEITOSA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JAMES FEITOSA MOURA",
+      "party": "CIDADANIA",
+      "sq_candidate": "260001600217",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JEFERSON ANDRADE",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JEFERSON LUIZ DE ANDRADE",
+      "party": "PSD",
+      "sq_candidate": "260001636411",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JOANA D ARC",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOANA D ARC SANTOS DA CONCEIÇÃO",
+      "party": "PDT",
+      "sq_candidate": "260001669448",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PASTOR JOEL FERNANDES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOEL FERNANDES DA CRUZ",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618238",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JU DO POVO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOELIUDE MENESES PEREIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712728",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JORJÃO DA SAUDE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JORGE ALVES DA MOTA",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712729",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JORGINHO ARAUJO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "JORGE ARAUJO FILHO",
+      "party": "PSD",
+      "sq_candidate": "260001636408",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JOSA O COZINHEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSAFA DE JESUS ESTEVES",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618224",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "SGT NALDINHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE ALENALDO SILVA DE ALMEIDA",
+      "party": "PSB",
+      "sq_candidate": "260001669083",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PASTOR ZÉ CARLOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSE CARLOS OLIVEIRA SANTOS",
+      "party": "CIDADANIA",
+      "sq_candidate": "260001600229",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "COY DO PAGODE",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOSE COSME DOS SANTOS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618225",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "LEO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE DA SILVA",
+      "party": "PSTU",
+      "sq_candidate": "260001690956",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "INSTRUTOR FIGUEIREDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSE DE FIGUEIREDO BARRETO NETO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618226",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "LUIZAO DONA TRAMPI",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "JOSE LUIZ DA MOTA CRUZ",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646927",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ZE NETO EU",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSE NETO DOS SANTOS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001737617",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "TAIOBA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE ORLANDO MORAIS",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712730",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JP",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE PEDRO DOS SANTOS",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712731",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "RICARDO MARQUES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSE RICARDO MARQUES DOS SANTOS",
+      "party": "CIDADANIA",
+      "sq_candidate": "260001600206",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "RICARDO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOSE RICARDO SANTANA DA SILVA",
+      "party": "PMN",
+      "sq_candidate": "260001691822",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JUNIOR OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSE RINALDO OLIVEIRA JUNIOR",
+      "party": "PT",
+      "sq_candidate": "260001668309",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MAJOR TOLEDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSE TOLEDO NETO",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646908",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "AUREA RIBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JOSEFA AUREA DE SOUZA RIBEIRO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618227",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JÔ VALENÇA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSEFA MARIA DE JESUS DOS SANTOS",
+      "party": "PDT",
+      "sq_candidate": "260001669442",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "FINHA DA SAGRADA FAMÍLIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSEFA SOARES DOS SANTOS",
+      "party": "CIDADANIA",
+      "sq_candidate": "260001600219",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "VOVOZINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSELITO DOS SANTOS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618228",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PONTES DO UBER ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSEMAR SANTOS DE PONTES",
+      "party": "PODE",
+      "sq_candidate": "260001602605",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JOSICLEIDE FARIAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSICLEIDE SANTOS FARIAS",
+      "party": "PDT",
+      "sq_candidate": "260001669449",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "GIGI POETISA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSINEIDE DANTAS",
+      "party": "PSOL",
+      "sq_candidate": "260001636123",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JOSI ADHUMA: VAI TER PRETA SIM",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSINEIDE SANTANA NASCIMENTO",
+      "party": "PSOL",
+      "sq_candidate": "260001636120",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JOSIVALDO DA EQUOTERAPIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSIVALDO ALVES SANTOS",
+      "party": "CIDADANIA",
+      "sq_candidate": "260001600208",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "BÊTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ ALBERTO DE JESUS GOIS",
+      "party": "PSB",
+      "sq_candidate": "260001669079",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ZÉ DO RADIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ AUGUSTO FERREIRA TELES",
+      "party": "PSOL",
+      "sq_candidate": "260001636121",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "AUGUSTINHO SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ AUGUSTO SANTOS SILVA",
+      "party": "DC",
+      "sq_candidate": "260001646664",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "NETO BATALHA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JOSÉ BATALHA DE GOES NETO",
+      "party": "PP",
+      "sq_candidate": "260001644221",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MACHADO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ CARLOS MACHADO",
+      "party": "PL",
+      "sq_candidate": "260001712254",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "SOUZA DA ENFERMAGEM",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ DE SOUZA SANTOS",
+      "party": "PV",
+      "sq_candidate": "260001668311",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "GOMES TECNÓLOGOS TERAPÊUTAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ GOMES DE ANDRADE FILHO",
+      "party": "PODE",
+      "sq_candidate": "260001602612",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "IRAN BARBOSA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ IRAN BARBOSA FILHO",
+      "party": "PSOL",
+      "sq_candidate": "260001636122",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JORGE DA CIDADE NOVA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ JORGE BATISTA DOS SANTOS",
+      "party": "PV",
+      "sq_candidate": "260001668308",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "SARGENTO MORAIS NEGO LAU",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ MARCOS MORAIS SANTOS",
+      "party": "PL",
+      "sq_candidate": "260001712250",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "NEUTON SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ NEUTON DOS SANTOS",
+      "party": "MDB",
+      "sq_candidate": "260001644523",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "BISPO NILSON CARRETEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ NILSON DOS SANTOS",
+      "party": "DC",
+      "sq_candidate": "260001646665",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ORLANDO DO TÊNIS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ ORLANDO DE MELO",
+      "party": "PSB",
+      "sq_candidate": "260001669091",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JOSE PEDRO O JP",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ PEDRO DA SILVA",
+      "party": "DC",
+      "sq_candidate": "260001646666",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DR UBIRATAN",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOSÉ UBIRATAN DE OLIVEIRA GREGORIO",
+      "party": "DC",
+      "sq_candidate": "260001646667",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PROF. JOVANKA LEAL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOVANKA CARVALHO PRACIANO IDEBURQUE LEAL",
+      "party": "PL",
+      "sq_candidate": "260001712252",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PROF. JOÃO ANTÔNIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOÃO ANTÔNIO DO NASCIMENTO MOREIRA",
+      "party": "PDT",
+      "sq_candidate": "260001669444",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "LOBÃO DE ITABAIANA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOÃO ELIAS FONTES SILVA",
+      "party": "DC",
+      "sq_candidate": "260001646662",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JOÃO MARINHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO MARINHO NASCIMENTO TELES",
+      "party": "PROS",
+      "sq_candidate": "260001692884",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "SARGENTO RAMILO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOÃO RAMILO DOS SANTOS",
+      "party": "DC",
+      "sq_candidate": "260001646663",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CIENE DO CASTELO BRANCO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JUCIENE BOMFIM SANTOS",
+      "party": "MDB",
+      "sq_candidate": "260001644521",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MARA MULHERES ANTIFA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JUCIMARA SANTOS MAIA",
+      "party": "UP",
+      "sq_candidate": "260001738593",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JULIANA TARANTELLA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JULIANA MENEZES PAES",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646918",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JUJU MANSUR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JULIANE MANSUR SANTIAGO DE ANDRADE RIGONATO",
+      "party": "PSB",
+      "sq_candidate": "260001669089",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CORONEL JULIO CESAR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JULIO CESAR DE ARAUJO MENEZES",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618229",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "NINA GOMES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JUTAILDE GOMES SÁ BARRETO",
+      "party": "PSB",
+      "sq_candidate": "260001669082",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JÉSSICA FONSECA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JÉSSICA JUSSARA SANTOS FONSECA",
+      "party": "PSDB",
+      "sq_candidate": "260001600225",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "KADJA RUTE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "KADJA RUTE OLIVEIRA DOS SANTOS",
+      "party": "PSOL",
+      "sq_candidate": "260001636114",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "KEL GUIMARÃES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "KETRY SILVA GUIMARAES LEITAO",
+      "party": "PODE",
+      "sq_candidate": "260001602599",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DR KLEYTON",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "KLEYTON OLIVEIRA CAIRES",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712732",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "LARISSA SANTANA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LARISSA BRUNA DA SILVA SANTANA",
+      "party": "DC",
+      "sq_candidate": "260001646668",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "LEO ROCHA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LEONARDO FARIA DA ROCHA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618234",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "NETINHO GUIMARÃES",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "LEUDES ALVES DOS SANTOS NETO",
+      "party": "PL",
+      "sq_candidate": "260001712262",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "LIDIA CASTELINO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "LIDIA CASTELINO BITENCOURT",
+      "party": "PT",
+      "sq_candidate": "260001668319",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DRA LIDIANE LUCENA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "LIDIANE CECILIA AZEVEDO CARVALHO LUCENA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618235",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MÃE LIGIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LIGIA MARIA DA SILVA BORGES",
+      "party": "PT",
+      "sq_candidate": "260001668326",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "LINDA BRASIL",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "LINDA BRASIL AZEVEDO SANTOS",
+      "party": "PSOL",
+      "sq_candidate": "260001636118",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "LINDA INÊS ",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "LINDA INÊS NASCIMENTO AMARAL",
+      "party": "PODE",
+      "sq_candidate": "260001602609",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "LINDOMAR XOKO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LINDOMAR SANTOS RODRIGUES",
+      "party": "PT",
+      "sq_candidate": "260001668312",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "LUAN ARAUJO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUAN ARAUJO CARDOZO",
+      "party": "PP",
+      "sq_candidate": "260001644225",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "LUCAS SANTIAGO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUCAS MATOS SANTANA",
+      "party": "PSOL",
+      "sq_candidate": "260001636116",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "LUCIANO PIMENTEL",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "LUCIANO AZEVEDO PIMENTEL",
+      "party": "PP",
+      "sq_candidate": "260001644231",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "LUCIANO BISPO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "LUCIANO BISPO DE LIMA",
+      "party": "PSD",
+      "sq_candidate": "260001636402",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "LUCIANO PAZ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUCIANO PAZ XAVIER",
+      "party": "PODE",
+      "sq_candidate": "260001602594",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PROFESSOR LUCIANO ROCHA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUCIANO SANTANA ROCHA",
+      "party": "PSOL",
+      "sq_candidate": "260001636115",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "TIA LÚ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUCIENE RODRIGUES PRATA",
+      "party": "PMN",
+      "sq_candidate": "260001728382",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "LÚCIO FLÁVIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUCIO FLAVIO MIRANDA DA ROCHA",
+      "party": "PP",
+      "sq_candidate": "260001644222",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CORRETOR BOSCO SÁ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUIZ BOSCO DE SA",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646920",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "LUIZ DO AUGUSTO FRANCO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIZ CARLOS DE ALMEIDA",
+      "party": "PMN",
+      "sq_candidate": "260001691806",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "LUIZ EDUARDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUIZ EDUARDO OLIVEIRA",
+      "party": "CIDADANIA",
+      "sq_candidate": "260001600215",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "GARIBALDE",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "LUIZ GARIBALDE RABELO DE MENDONÇA",
+      "party": "PDT",
+      "sq_candidate": "260001669431",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "LUIZ FONSECA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUIZ SIMPLICIANO DA FONSECA",
+      "party": "PP",
+      "sq_candidate": "260001644226",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DRA. MAFRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MAFRA MERIS RIBEIRO LIMA PAZ DE CARVALHO",
+      "party": "PL",
+      "sq_candidate": "260001712251",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PROFESSOR MAGNOVALDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MAGNOVALDO SANTOS ALVES",
+      "party": "DC",
+      "sq_candidate": "260001646669",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MAICON DO RIM",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MAICON NAITH BORGES DOS SANTOS",
+      "party": "PMN",
+      "sq_candidate": "260001691807",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MAISA MITIDIERI",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "MAISA CRUZ MITIDIERI",
+      "party": "PSD",
+      "sq_candidate": "260001636409",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MALVAR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MALVA RAMOS MALVAR",
+      "party": "PL",
+      "sq_candidate": "260001712253",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "FABIO DE DR JUNIOR CHAGAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MANOEL FABIO DOS SANTOS CHAGAS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618236",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DR MANUEL MARCOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MANUEL MARCOS DOS SANTOS",
+      "party": "PSD",
+      "sq_candidate": "260001636407",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DR. MANUELA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MANUELA OLIVEIRA SILVA",
+      "party": "PSD",
+      "sq_candidate": "260001636410",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "IRMÃ MARA LÚCIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARA LÚCIA DE PAULA",
+      "party": "CIDADANIA",
+      "sq_candidate": "260001600212",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MARCELO SOBRAL",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "MARCELO OLIVEIRA SOBRAL",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646921",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MARCELO SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCELO SILVA DOS SANTOS",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646922",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MARCIA CRISTINA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCIA CRISTINA REIS",
+      "party": "PV",
+      "sq_candidate": "260001668328",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MARCIO SOTTER",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCIO SOUZA SANTOS",
+      "party": "PSB",
+      "sq_candidate": "260001669085",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MARCO PINHEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCO AURELIO PINHEIRO TARQUINIO",
+      "party": "PL",
+      "sq_candidate": "260001712264",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "FABIANO ADVENTISTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCOS FABIANO DE CARVALHO LIMA",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001731739",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JETER ANDRADE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCOS JETER JOSEPETTI DE ANDRADE",
+      "party": "PP",
+      "sq_candidate": "260001644236",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MARCOS OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "MARCOS VINICIUS LIMA DE OLIVEIRA",
+      "party": "PL",
+      "sq_candidate": "260001712248",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PROFESSORA MARGARIDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARGARIDA MARIA DE MELO SANTOS",
+      "party": "MDB",
+      "sq_candidate": "260001726060",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CRISTINA BRANDÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA CRISTINA BRANDÃO OLIVEIRA DOS SANTOS",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712733",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CRISTINA E CIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA CRISTINA SANTOS OLIVEIRA",
+      "party": "PSDB",
+      "sq_candidate": "260001600226",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "GRACINHA GARCEZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA DAS GRAÇAS SOUZA GARCEZ",
+      "party": "PL",
+      "sq_candidate": "260001712255",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "FÁTIMA DE VADINHO ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA DE FATIMA ALMEIDA DE CARVALHO",
+      "party": "UNIÃO",
+      "sq_candidate": "260001738836",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CRYS MOURA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA DE LOURDES OTAVIANO DE MOURA",
+      "party": "PP",
+      "sq_candidate": "260001644223",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CARMINHA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "MARIA DO CARMO PAIVA DA SILVA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618237",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "EMILIA BOTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA EMILIA DE MELO BOTO",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712734",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PROF IZABEL SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA IZABEL DA SILVA",
+      "party": "MDB",
+      "sq_candidate": "260001644519",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "LUZIA LIMA BLOGUEIRA DO SERTÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA LUZIA VIEIRA LIMA",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646909",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MARIA PEDRITA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA SAO PEDRO SILVEIRA SOUZA LIMA",
+      "party": "PSB",
+      "sq_candidate": "260001669093",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "VAL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA VALDINEZ DE SOUZA",
+      "party": "PSD",
+      "sq_candidate": "260001731741",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MARIA MENDONÇA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA VIEIRA DE MENDONÇA",
+      "party": "PDT",
+      "sq_candidate": "260001669439",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ZELINHA SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA ZELIA DA SILVA",
+      "party": "DC",
+      "sq_candidate": "260001646670",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MARÍLIA GABRIELA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARILIA GABRIELA SOUZA SANTOS",
+      "party": "PP",
+      "sq_candidate": "260001644227",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MARILZA BISPO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARILZA BISPO DOS SANTOS",
+      "party": "DC",
+      "sq_candidate": "260001646671",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MARIANA SERVENTE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARINA SANTOS SILVA",
+      "party": "PP",
+      "sq_candidate": "260001644237",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MARIVAL SANTANA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIVAL SILVA SANTANA",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646910",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PASTORA MARLETE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARLETE MARIA DOS SANTOS",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646923",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MATHEUS CORREA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MATHEUS FRAGA CORREA",
+      "party": "CIDADANIA",
+      "sq_candidate": "260001600216",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PROFESSORA MELISSA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MELLISSA ROLLEMBERG CAMBOIM",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712735",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MIGUEL REAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MIGUEL ANGELO REAL MOTA",
+      "party": "PSB",
+      "sq_candidate": "260001669084",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MISAEL DANTAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MISAEL DANTAS SOARES",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646924",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MATOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MORITOS DA SILVA MATOS",
+      "party": "PMN",
+      "sq_candidate": "260001691808",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MÁRCIO SOUZA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MÁRCIO SOUZA SANTOS",
+      "party": "PSOL",
+      "sq_candidate": "260001636119",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "NEILSON MOTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "NEILSON DOS SANTOS MOTA",
+      "party": "PDT",
+      "sq_candidate": "260001669437",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "NELSON ARAUJO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NELSON ARAUJO DOS SANTOS",
+      "party": "DC",
+      "sq_candidate": "260001646672",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "NEYME MATEUS",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NEYME WILLIAMS SANTOS MATEUS",
+      "party": "MDB",
+      "sq_candidate": "260001644522",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "NIVALDA IRMÃ DE ISAIS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NIVALDA GONCALVES",
+      "party": "PMN",
+      "sq_candidate": "260001691809",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "BARETA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "OTONIEL RODRIGUES AMADO",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712716",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PALOMA DO GALEGO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "PALOMA NASCIMENTO CARDOSO",
+      "party": "PSD",
+      "sq_candidate": "260001636419",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PATRÍCIO NASCIMENTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PATRÍCIO NASCIMENTO MATOS",
+      "party": "MDB",
+      "sq_candidate": "260001726061",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PAULO JR",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "PAULO ROBERTO DE SANTANA JUNIOR",
+      "party": "PV",
+      "sq_candidate": "260001668327",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PEDRO FIRMINO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PEDRO FIRMINO DE ANDRADE",
+      "party": "PL",
+      "sq_candidate": "260001712267",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "TENENTE PRISCILA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PRISCILA MARIA MENNA GONÇALVES KINOSHITA",
+      "party": "PL",
+      "sq_candidate": "260001712269",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "KITTY LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PRISCILLA LIMA DA COSTA PINTO",
+      "party": "CIDADANIA",
+      "sq_candidate": "260001600213",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DRA RAFAELA VIEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAFAELA PRUDENTE DE ANDRADE VIEIRA",
+      "party": "PDT",
+      "sq_candidate": "260001669435",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ENG. RAILDO QUEIROZ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RAILDO RAMOS DE QUEIRÓZ",
+      "party": "PODE",
+      "sq_candidate": "260001602602",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CHICÃO DE POÇO VERDE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAIMUNDO DE OLIVEIRA",
+      "party": "CIDADANIA",
+      "sq_candidate": "260001600209",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "RANULFO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RANULFO JOSÉ DOS SANTOS",
+      "party": "PDT",
+      "sq_candidate": "260001669451",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ADVOGADA RAQUEL TAVARES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAQUEL MARQUES TAVARES DE MENDONÇA",
+      "party": "PP",
+      "sq_candidate": "260001644228",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "REGI DAS CARROCINHAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "REGINALDO DOS SANTOS",
+      "party": "PL",
+      "sq_candidate": "260001712266",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ALEXANDRE FALCÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RICARDO ALEXANDRE CORREIA DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712736",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "RICARDINHO LABAFERO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RICARDO LIMA SOARES",
+      "party": "PROS",
+      "sq_candidate": "260001692883",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "RICARDO SANTIAGO - RICARDÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RICARDO SERGIO SILVA SANTIAGO",
+      "party": "PODE",
+      "sq_candidate": "260001602600",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "RICARDO THAIRON",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RICARDO THAIRON DOS SANTOS",
+      "party": "PSB",
+      "sq_candidate": "260001669097",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "RITA DANTAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RITA DE CASSIA DOS SANTOS FARIAS",
+      "party": "PDT",
+      "sq_candidate": "260001669432",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "VÉIO DO RIO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RIVANDO DE GOIS RIBEIRO",
+      "party": "REDE",
+      "sq_candidate": "260001733371",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ROBERT FRAGA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROBERT IGOR SOUZA FRAGA MARTINS",
+      "party": "PODE",
+      "sq_candidate": "260001602597",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ROBERTO BARRACÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROBERTO CORREIA SANTANA",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646911",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ROBSON VIANA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROBSON COSTA VIANA",
+      "party": "PT",
+      "sq_candidate": "260001668320",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ROBSON TAXISTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROBSON GOMES DOS SANTOS",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646912",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "SARGENTO ROBSON",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROBSON SANTOS SIQUEIRA",
+      "party": "PP",
+      "sq_candidate": "260001644229",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "RODRIGO CERQUEIRA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RODRIGO CERQUEIRA DE CARVALHO",
+      "party": "UP",
+      "sq_candidate": "260001737728",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ROSANA SCANDIAN",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROSANA SCANDIAN DE MELO",
+      "party": "PODE",
+      "sq_candidate": "260001602606",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ROSE MARTINS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSE MARY BATISTA SANTANA MARTINS",
+      "party": "PDT",
+      "sq_candidate": "260001669438",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PROFESSOR DUDU",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RUBENS MARQUES DE SOUSA",
+      "party": "PT",
+      "sq_candidate": "260001668310",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DR. SAMUEL CARVALHO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "SAMUEL CARVALHO DOS SANTOS JUNIOR",
+      "party": "CIDADANIA",
+      "sq_candidate": "260001600221",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "SANDRO BRASIL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SANDRO DA SILVA OLIVEIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712737",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "SHEILA MATOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SHEILA MATOS SANTOS LIMA",
+      "party": "PL",
+      "sq_candidate": "260001712260",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "SHEYLA GALBA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SHEYLA GALBA DA COSTA SANTOS",
+      "party": "CIDADANIA",
+      "sq_candidate": "260001600227",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "SIDICLEI FONSECA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SIDICLEI FONSECA ALVES",
+      "party": "PSD",
+      "sq_candidate": "260001636417",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "SIL RIBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SILVANEIDE RIBEIRO DE SOUZA",
+      "party": "PSD",
+      "sq_candidate": "260001733260",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "NINHAS BAR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SILVANIA MARIA SANTOS OLIVEIRA",
+      "party": "PODE",
+      "sq_candidate": "260001602593",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "SILVIA BEAUTY",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SILVIA HELENA DE SANTANA CARVALHO",
+      "party": "PATRIOTA",
+      "sq_candidate": "260001712738",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DRA SILVIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SILVIA MARIA DE VASCONCELOS PALMEIRA CRUZ",
+      "party": "PSB",
+      "sq_candidate": "260001669092",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "SIMONE LINHARES ",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "SIMONE SILVA FEITOSA",
+      "party": "PODE",
+      "sq_candidate": "260001602601",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "CABO SIRLEIDE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SIRLEIDE MARIA DA SILVA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001670483",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "SUELY BARRETO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SUELY CHAVES BARRETO",
+      "party": "CIDADANIA",
+      "sq_candidate": "260001600230",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "TACY QUEIROZ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "TACYRA CRUZ QUEIROZ",
+      "party": "PMN",
+      "sq_candidate": "260001691810",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "TANISE PIRES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "TANISE PIRES MENDONÇA",
+      "party": "PMN",
+      "sq_candidate": "260001691811",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "MISSIONARIA TATYANE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "TATIANE SILVA DOS SANTOS",
+      "party": "PTB",
+      "sq_candidate": "260001711847",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "THALLES COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "THALLES ANDRADE COSTA",
+      "party": "PL",
+      "sq_candidate": "260001712257",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "THASSIA MYLLENA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "THASSIA MYLLENA SILVEIRA BATISTA",
+      "party": "PSD",
+      "sq_candidate": "260001636412",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "THIAGO DA SUCESSO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "THIAGO JOSÉ MOURA BARBOSA DIAS",
+      "party": "PMN",
+      "sq_candidate": "260001691823",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "TOMZÉ CASTELO BRANCO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "TOMZÉ ABOIM FREIRE CASTELO BRANCO",
+      "party": "PL",
+      "sq_candidate": "260001712263",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ENG PROF ULYSSES CRUZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ULYSSES DE BRITO CRUZ",
+      "party": "PT",
+      "sq_candidate": "260001668321",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "VALDEVAN FERNANDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VALDEVAN FERNANDO SANTOS",
+      "party": "PSB",
+      "sq_candidate": "260001669081",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DRA. VALDILENE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VALDILENE OLIVEIRA MARTINS",
+      "party": "CIDADANIA",
+      "sq_candidate": "260001600210",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "VALDIR SANTOS",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "VALDIR DOS SANTOS",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646925",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "VANESSA SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VANESSA SOTERO DA SILVA",
+      "party": "PDT",
+      "sq_candidate": "260001669440",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PASTOR DIEGO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VITOR DIEGO LIMA FORTUNATO",
+      "party": "PP",
+      "sq_candidate": "260001644230",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "VIVI DOCINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VIVIANE DA SILVA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "260001618230",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "WAGNER VIEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WAGNER VIEIRA DOS SANTOS",
+      "party": "PMN",
+      "sq_candidate": "260001691824",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "WALDIR VIANNA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WALDIR PEREIRA VIANNA JUNIOR",
+      "party": "PMN",
+      "sq_candidate": "260001691800",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DR WALLACE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WALLACE HENRIQUE DOS SANTOS",
+      "party": "MDB",
+      "sq_candidate": "260001644524",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "BISPA WALTÉRCYA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WALTÉRCYA BEZERRA ARAÚJO",
+      "party": "PV",
+      "sq_candidate": "260001668313",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "WASHINGTON CHAPISTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WASHINGTON SANTOS",
+      "party": "PDT",
+      "sq_candidate": "260001669443",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "BU BARBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WENDELL DOS SANTOS",
+      "party": "CIDADANIA",
+      "sq_candidate": "260001600223",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "WILLIAMS MALA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WILLIAMS SOARES SANTANA",
+      "party": "UNIÃO",
+      "sq_candidate": "260001646926",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ENFERMEIRA WILZA CAMARA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WILZA CAMARA DOS SANTOS",
+      "party": "PDT",
+      "sq_candidate": "260001669453",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "POPÓ DO POVO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WOLNER DOS SANTOS",
+      "party": "MDB",
+      "sq_candidate": "260001644520",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PROFESSOR SADOTE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ÁVIDO SADOTE DE BARROS NETO",
+      "party": "PL",
+      "sq_candidate": "260001712268",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ÂNGELA MÃE DE JOÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ÂNGELA MARIA DE ALCANTARA",
+      "party": "PSD",
+      "sq_candidate": "260001636405",
+      "state": "SE"
+    }
+  ],
+  "count": 328,
+  "position": "deputado-estadual",
+  "uf": "SE"
+}

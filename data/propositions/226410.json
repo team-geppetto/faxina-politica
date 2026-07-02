@@ -1,0 +1,76 @@
+{
+  "count": 7,
+  "deputy_id": 226410,
+  "propositions": [
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 9.637, de 15 de maio de 1998, para criar regras específicas, aplicáveis às organizações sociais que atuam na área da Saúde (OSS).",
+      "id": 2392409,
+      "numero": 4784,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2392409"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 8.987, de 13 de fevereiro de 1995, para disciplinar os meios de pagamento de tarifas de pedágios em rodovias federais.",
+      "id": 2391416,
+      "numero": 4714,
+      "outcome": "archived",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391416"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta a Resolução n° 2, de 19 de setembro de 2023, do Conselho Nacional dos Direitos das Pessoas Lésbicas, Gays, Bissexuais, Travestis, Trans., Queers, Intersexos.",
+      "id": 2390075,
+      "numero": 337,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2390075"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 9.427, de 26 de dezembro de 1996, para dispor acerca da obrigação das concessionárias e permissionárias de distribuição de energia elétrica de providenciar o reparo de equipamentos que sofrerem danos elétricos em razão de falhas no fornecimento em baixa tensão.",
+      "id": 2387604,
+      "numero": 4463,
+      "outcome": "pending",
+      "theme": "Energia, Recursos Hídricos e Minerais",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2387604"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 11.947, de 16 de junho de 2009, que trata da alimentação escolar na educação básica para instituir o índice de reajuste anual no âmbito do Programa Nacional de Alimentação Escolar.",
+      "id": 2386917,
+      "numero": 4408,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2386917"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para incentivar a geração de empregos e contratação de mulheres vítimas de violência doméstica.",
+      "id": 2384512,
+      "numero": 4230,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2384512"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Cria o Roteiro Turístico Gastronômico Brasília – Goiânia na Região Perimetral da rodovia BR-060.",
+      "id": 2382085,
+      "numero": 4074,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2382085"
+    }
+  ]
+}

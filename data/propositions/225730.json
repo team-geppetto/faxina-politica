@@ -1,0 +1,356 @@
+{
+  "count": 35,
+  "deputy_id": 225730,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 7.498, de 25 de junho de 1986, para dispor sobre o dimensionamento de profissionais de Enfermagem.",
+      "id": 2611252,
+      "numero": 1331,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611252"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 7.498, de 25 de junho de 1986, para dispor sobre a responsabilidade técnica em serviços de Enfermagem.",
+      "id": 2611251,
+      "numero": 1330,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611251"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui o Programa Nacional de Soberania da Propriedade Intelectual (PNSPI), cria o Fundo de Investimento em Patentes Internacionais (FIPI) e estabelece mecanismos de incentivo fiscal para o suporte à inovação científica brasileira.",
+      "id": 2604328,
+      "numero": 732,
+      "outcome": "pending",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604328"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre o reconhecimento do tempo de serviço prestado em condições especiais por profissionais da saúde e autoriza sua contagem diferenciada para fins de aposentadoria, com possibilidade de aplicação retroativa.",
+      "id": 2599202,
+      "numero": 284,
+      "outcome": "pending",
+      "theme": "Previdência e Assistência Social",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599202"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 12.933, de 26 de dezembro de 2013, para incluir os professores da educação básica e superior como beneficiários do direito à meia-entrada.",
+      "id": 2598873,
+      "numero": 6608,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2598873"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 7.498, de 25 de junho de 1986, para dispor sobre a administração de medicamentos por via parenteral como atividade privativa do enfermeiro.",
+      "id": 2598439,
+      "numero": 6519,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2598439"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera os artigos 103-B e 130-A da Constituição Federal, para modificar a composição do Conselho Nacional de Justiça e do Conselho Nacional do Ministério Público.",
+      "id": 2598301,
+      "numero": 50,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2598301"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o inciso XVI do art. 37 da Constituição Federal para permitir a acumulação de cargos públicos por outros profissionais da área da educação.",
+      "id": 2595818,
+      "numero": 48,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2595818"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a obrigatoriedade da presença de intérpretes da Língua Brasileira de Sinais (Libras) nos serviços públicos e privados de saúde.",
+      "id": 2587597,
+      "numero": 5957,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2587597"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a obrigatoriedade da presença de socorristas habilitados em casas de show, eventos musicais e demais estabelecimentos de grande circulação e dá outras providências.",
+      "id": 2587593,
+      "numero": 5956,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2587593"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Cadastro Nacional de Doenças Raras (CNDR), destinado à identificação, registro, acompanhamento e referência de pacientes diagnosticados com doenças raras no território nacional, e dá outras providências.",
+      "id": 2581513,
+      "numero": 5657,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2581513"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui a Política de Proteção e Incentivo aos Profissionais de Saúde em Áreas de Conflito e Alta Periculosidade, bem como o Adicional Nacional de Risco por Exposição à Violência (ANRV).",
+      "id": 2581479,
+      "numero": 5654,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2581479"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a destinação de percentual dos royalties oriundos da exploração de petróleo e gás natural na Margem Equatorial ao Sistema Único de Saúde (SUS) e dá outras providências.",
+      "id": 2579171,
+      "numero": 5542,
+      "outcome": "pending",
+      "theme": "Energia, Recursos Hídricos e Minerais",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2579171"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a inclusão da atividade de profissionais de enfermagem forense no acolhimento às vítimas de violência sexual e de gênero, e dá outras providências.",
+      "id": 2579169,
+      "numero": 5541,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2579169"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o art. 13 da Lei nº 9.656, de 3 de junho de 1998, que dispõe sobre os planos e seguros privados de assistência à saúde, para modificar as regras de rescisão unilateral por inadimplência, aumentando o prazo de atraso e vedando a consideração de atrasos não consecutivos para fins de cancelamento.",
+      "id": 2575147,
+      "numero": 5370,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2575147"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a criação o 14º (décimo quarto) salário dos profissionais de enfermagem",
+      "id": 2573175,
+      "numero": 5268,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2573175"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para aumentar a pena para quem poluir praias e áreas costeiras.",
+      "id": 2572513,
+      "numero": 5211,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2572513"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui a tarifa zero no transporte coletivo urbano e intermunicipal para os profissionais de enfermagem regularmente inscritos no Conselho Regional de Enfermagem (COREN).",
+      "id": 2570993,
+      "numero": 5113,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2570993"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre o reconhecimento do tempo de serviço prestado em condições especiais por profissionais da saúde e autoriza sua contagem diferenciada para fins de aposentadoria, com possibilidade de aplicação retroativa.",
+      "id": 2570522,
+      "numero": 5078,
+      "outcome": "unknown",
+      "theme": "Previdência e Assistência Social",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2570522"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui a meia-entrada para os profissionais de enfermagem em meio artístico-culturais e esportivos, no âmbito nacional.",
+      "id": 2567207,
+      "numero": 4944,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2567207"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a legislação do imposto de renda, para instituir a isenção para proventos de aposentadoria dos profissionais de enfermagem.",
+      "id": 2567192,
+      "numero": 4941,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2567192"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Dia Nacional de Conscientização da Esofagite Eosinofílica (EoE), a ser celebrado anualmente no dia 22 de maio.",
+      "id": 2518160,
+      "numero": 2631,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2518160"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o Decreto-Lei nº 5.452, de 1º de maio de 1943 (Consolidação das Leis do Trabalho), e a Lei nº 8.213, de 24 de julho de 1991, para dispor sobre a prorrogação da licença-maternidade nos casos de parto prematuro.",
+      "id": 2506420,
+      "numero": 2169,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2506420"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera Lei a Lei nº 5.905, de 12 de julho de 1973, para dispor sobre o Exame de Proficiência em Enfermagem.",
+      "id": 2491110,
+      "numero": 1329,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2491110"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 7.498, de 25 de junho de 1986, para dispor sobre os critérios de reenquadramento de auxiliares de enfermagem em técnicos de enfermagem.",
+      "id": 2487440,
+      "numero": 1090,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487440"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940, para agravar pena por crime de ameaça quando praticado contra profissionais de enfermagem e dá outras providências.",
+      "id": 2384605,
+      "numero": 4237,
+      "outcome": "archived",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2384605"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940, para agravar pena por crime de lesão corporal praticado contra profissionais de enfermagem.",
+      "id": 2384603,
+      "numero": 4236,
+      "outcome": "archived",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2384603"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Denomina “Ala Eduardo Barbosa” o corredor de acesso às Comissões Permanentes da Câmara dos Deputados, na área limítrofe entre os Anexos 2 e 3, no pavimento térreo.",
+      "id": 2382571,
+      "numero": 106,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PRC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2382571"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940, para agravar pena por crime contra a honra de profissionais de enfermagem e dá outras providências.",
+      "id": 2380933,
+      "numero": 4023,
+      "outcome": "archived",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2380933"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Acrescenta dispositivo ao artigo 7º da  Lei nº 8.080, de 19 de setembro de 1990, que  dispõe sobre as condições para a promoção, proteção e recuperação da saúde, a organização dos serviços correspondentes e dá outras providências.",
+      "id": 2380929,
+      "numero": 4022,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2380929"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 7.498, de 25 de junho de 1986, para incluir a emissão de atestados de enfermagem como competência privativa do enfermeiro (a).",
+      "id": 2380900,
+      "numero": 4018,
+      "outcome": "pending",
+      "theme": "Trabalho e Emprego",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2380900"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei no 7.498, de 25 de junho de 1986, para estabelecer novas regras para a prescrição de medicamentos por enfermeiros autônomos em exercício em consultório ou clínica de enfermagem, bem como penalidades para o descumprimento da norma.",
+      "id": 2380173,
+      "numero": 3949,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2380173"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 8.745, de 9 de dezembro de 1993, e a Lei nº 13.019, de 31 de julho de 2014, para dispor sobre a reserva de vagas para profissionais da enfermagem recém-formados, nos processos seletivos para contratação temporária e nos contratos de gestão, na forma que especifica.",
+      "id": 2377172,
+      "numero": 3840,
+      "outcome": "pending",
+      "theme": "Trabalho e Emprego",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2377172"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 7.498, de 25 de junho de 1986, para estabelecer novas regras para a prescrição de medicamentos por profissionais da enfermagem, bem como penalidades para o descumprimento da norma.",
+      "id": 2369953,
+      "numero": 3122,
+      "outcome": "withdrawn",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2369953"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei n.º 11.340, de 7 de agosto de 2006 – Lei Maria da Penha, para estabelecer que a ofendida seja ouvida antes da extinção das medidas protetivas aplicadas em face de seu agressor, bem como permitir que essas medidas sejam mantidas após o arquivamento do inquérito ou da ação penal.",
+      "id": 2369874,
+      "numero": 3111,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2369874"
+    }
+  ]
+}

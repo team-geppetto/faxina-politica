@@ -1,0 +1,126 @@
+{
+  "count": 12,
+  "deputy_id": 74696,
+  "propositions": [
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o inciso VI ao art. 51 da Constituição Federal, para estabelecer competência privativa à Câmara dos Deputados relativa à fiscalização das atividades das agências reguladoras.",
+      "id": 2467670,
+      "numero": 42,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467670"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990, para criar sistema de regulação e transparência, no âmbito do Sistema Único de Saúde (SUS), e autorizar o credenciamento temporário simplificado de prestadores.",
+      "id": 2423685,
+      "numero": 992,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2423685"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o inciso X do § 22 e insere o § 21-A no art. 40 da Constituição, altera o art. 11 da Emenda Constitucional nº 103, de 12 de novembro de 2019 e revoga os §§ 1º-A, 1º-B e 1º-C do art. 149 da Constituição e o § 8º do art. 9º da Emenda Constitucional nº 103, de 2019.",
+      "id": 2419252,
+      "numero": 6,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419252"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o artigo 122 do Ato das Disposições Constitucionais Transitórias.",
+      "id": 2404706,
+      "numero": 62,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2404706"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei 14.620, de 13 de julho de 2023, que dispõe sobre o Programa Minha Casa, Minha Vida, para incluir normativos de segurança, qualidade e efetividade no atendimento às famílias beneficiárias.",
+      "id": 2375588,
+      "numero": 3727,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2375588"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990, para criar sistema de regulação e transparência, no âmbito do Sistema Único de Saúde (SUS), e autorizar o credenciamento temporário simplificado de prestadores.",
+      "id": 2372882,
+      "numero": 3441,
+      "outcome": "archived",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372882"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 12.871, de 22 de outubro de 2013, que institui o Programa Mais Médicos, para estimular a adesão a programas de residência em Medicina Geral de Família e Comunidade e modificar os critérios de abertura de novos cursos de Medicina.",
+      "id": 2372881,
+      "numero": 3440,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372881"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Programa Nacional de Proteção às Mulheres Gestantes em Razão de Violência Sexual.",
+      "id": 2361623,
+      "numero": 2495,
+      "outcome": "pending",
+      "theme": "Direito e Justiça",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2361623"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Cria o Cadastro Nacional de Habitação de Interesse Social com a finalidade de mapear e acompanhar as demandas habitacionais no País.",
+      "id": 2358918,
+      "numero": 2248,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358918"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Cria o sistema de demanda, regulação e transparência no SUS-(SIDERETRA-SUS) para monitorar a oferta de consultas e exames de alta complexidade, cirurgias eletivas e vagas de internação de emergência.",
+      "id": 2357630,
+      "numero": 2053,
+      "outcome": "archived",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2357630"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990, que “Dispõe sobre as condições para a promoção, proteção e recuperação da saúde, a organização e o funcionamento dos serviços correspondentes e dá outras providências”, para incluir dentre as fontes de financiamento do Sistema Único de Saúde.",
+      "id": 2351163,
+      "numero": 1075,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351163"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a Prorrogação da Vigência da Nova Lei de Licitações que especifica.",
+      "id": 2350355,
+      "numero": 934,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350355"
+    }
+  ]
+}

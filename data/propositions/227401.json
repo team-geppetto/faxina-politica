@@ -1,0 +1,56 @@
+{
+  "count": 5,
+  "deputy_id": 227401,
+  "propositions": [
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, para dispor sobre o ensino de música no currículo da educação básica.",
+      "id": 2426082,
+      "numero": 1224,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2426082"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a gratuidade do transporte público coletivo para as pessoas portadoras de doenças graves.",
+      "id": 2421735,
+      "numero": 833,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2421735"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a exclusão dos valores relativos à Conta de Desenvolvimento Energético - CDE das bases de cálculo da Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público - PIS/Pasep e da Contribuição para o Financiamento da Seguridade Social - Cofins.",
+      "id": 2417312,
+      "numero": 160,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2417312"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, para dispor sobre o ensino de primeiros socorros básicos no ensino médio.",
+      "id": 2416280,
+      "numero": 6170,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2416280"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui a Lei da Valorização dos Heróis da Saúde para conceder adicional de insalubridade de 40% (quarenta por cento) aos agentes comunitários de saúde (ACS) e agentes de combate a endemias (ACE).",
+      "id": 2416279,
+      "numero": 6169,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2416279"
+    }
+  ]
+}

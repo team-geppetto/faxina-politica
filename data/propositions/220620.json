@@ -1,0 +1,506 @@
+{
+  "count": 50,
+  "deputy_id": 220620,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 228 da Constituição Federal, para reduzir a idade mínima de imputabilidade penal, nas condições que estabelece.",
+      "id": 2623604,
+      "numero": 9,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623604"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 228 da Constituição Federal para admitir, em caráter excepcional, a redução da maioridade penal em casos de crimes hediondos e de crueldade extrema contra pessoas e animais.",
+      "id": 2623400,
+      "numero": 8,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623400"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre a obrigatoriedade de cobertura, pelos planos privados de assistência à saúde, de cirurgias robóticas indicadas para tratamento de neoplasias malignas (câncer), independentemente de previsão no rol de procedimentos da Agência Nacional de Saúde Suplementar (ANS), e dá outras providências.",
+      "id": 2616618,
+      "numero": 1851,
+      "outcome": "pending",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2616618"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), e a Lei nº 13.140, de 26 de junho de 2015 (Lei de Mediação), para dispor sobre a remuneração de conciliadores e mediadores judiciais, autorizar a criação de Varas de Conciliação no âmbito da Justiça Estadual e da Justiça Federal, e dá outras providências.",
+      "id": 2616617,
+      "numero": 1850,
+      "outcome": "unknown",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2616617"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui o Programa Nacional de Apoio à Recuperação de Mulheres Submetidas a Cirurgias Reparadoras no âmbito do Sistema Único de Saúde (SUS), para garantir o fornecimento de insumos pós-cirúrgicos essenciais, e dá outras providências. (Lei Ester Pontes)",
+      "id": 2613830,
+      "numero": 1643,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2613830"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre o marco regulatório das relações contratuais de correspondência bancária no País, estabelece diretrizes de proteção econômica, paridade de condições comerciais, transparência e devido processo sancionador, e dá outras providências.",
+      "id": 2613071,
+      "numero": 1571,
+      "outcome": "pending",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2613071"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 155 da Constituição Federal para estabelecer alíquota máxima e base de cálculo exclusiva do Imposto sobre a Propriedade de Veículos Automotores – IPVA, e acrescenta dispositivos ao Ato das Disposições Constitucionais Transitórias para limitar despesas com publicidade institucional e com o Poder Legislativo.",
+      "id": 2604173,
+      "numero": 3,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604173"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre a Política Nacional de Prevenção aos Riscos Psicossociais Relacionados ao Trabalho, estabelece diretrizes para promoção da saúde mental no ambiente laboral, prevê a participação de entidades do terceiro setor, e dá outras providências ( LEI NR1).",
+      "id": 2604019,
+      "numero": 678,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604019"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 13.756, de 12 de dezembro de 2018, e a Lei nº 5.768, de 20 de dezembro de 1971, para dispor sobre a identificação obrigatória do apostador nas apostas das Loterias Federais.",
+      "id": 2604018,
+      "numero": 677,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604018"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui e cria o Programa Nacional de Acompanhamento Anual Pediátrico/Médico e Emocional/Psicossocial da Infância e Adolescência - PNAPE, com o objetivo de colocar crianças e adolescentes, os filhos da sociedade brasileira, a salvo das mais  diversas forma de transtorno mental, negligência, discriminação, exploração, violência, automutilação, crueldade, opressão, tráfico humano e especialmente prevenindo abuso e exploração sexual (Lei Augusto Cury). A partir da Lei Augusto Cury o Estado brasileiro não será apenas o  responsável teórico pelo desenvolvimento saudável dos seus filhos, mas acompanhará anualmente este desenvolvimento! Os predadores sexuais, em destaque, saberão que o Estado Brasileiro estará de olho em suas crianças e adolescentes através de escuta ativa e periódica.",
+      "id": 2584437,
+      "numero": 5815,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2584437"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre critérios diferenciados de aposentadoria especial para os segurados do Regime Geral de Previdências Sociais (RGPS) expostos a risco vital e dá outras providências",
+      "id": 2582512,
+      "numero": 239,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2582512"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o art. 158 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para agravar a pena quando o crime de extorsão for cometido por milícia privada, organização criminosa ou sob pretexto de prestação de segurança não prevista em lei, e para dispor sobre a liberdade provisória condicionada ao monitoramento eletrônico.",
+      "id": 2575846,
+      "numero": 5403,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2575846"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta, nos termos do art. 49, inciso V, da Constituição Federal, os efeitos do Decreto nº 12.686, de 20 de outubro de 2025.",
+      "id": 2575839,
+      "numero": 896,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2575839"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta, nos termos do art. 49, inciso V, da Constituição Federal, os efeitos das Resoluções RDC nº 56, de 9 de novembro de 2009 e Resolução RE nº 1.260 de 1 de abril de 2025 ambos da Agência Nacional de Vigilância Sanitária – ANVISA",
+      "id": 2574769,
+      "numero": 848,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2574769"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a autorização e o reconhecimento do uso de dispositivo mecânico de acionamento para liberação controlada de agentes químicos incapacitantes não letais, destinados exclusivamente à segurança privada, e dá outras providências",
+      "id": 2571335,
+      "numero": 5127,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2571335"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 14.133, de 1º de abril de 2021, para dispor sobre a obrigatoriedade de observância da Convenção Coletiva de Trabalho, dos encargos sociais, da proporcionalidade remuneratória e da qualificação profissional nas contratações públicas de serviços de segurança privada, prevenção combate a incêndios e primeiros socorros realizados por órgãos públicos, e dá outras providências.",
+      "id": 2570587,
+      "numero": 5088,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2570587"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre as condições mínimas obrigatórias para a prestação de serviços de segurança privada, prevenção e combate a incêndios e primeiros socorros em estabelecimentos privados, shows, festas e eventos particulares, e dá outras providências",
+      "id": 2570586,
+      "numero": 5087,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2570586"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Constituição Federal para acrescentar os §§ 4º e 5º ao art. 164 para determinar que a criação, emissão e circulação de qualquer moeda digital do Banco Central (CBDC) ou outro ativo digital requer aprovação das duas Casas do Congresso Nacional, bem como para determinar que a extinção do papel-moeda forçada no território nacional é vedada, salvo se aprovada em cada uma das duas Casas do Congresso Nacional.",
+      "id": 2563273,
+      "numero": 35,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563273"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a instituição do uniforme nacional dos Profissionais da Segurança Privada e dá outras providências.",
+      "id": 2560558,
+      "numero": 4538,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2560558"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a instituição do uniforme nacional dos profissionais privados de combate e prevenção a incêndios, primeiros socorros, resgates, busca e salvamento, e dá outras providências.",
+      "id": 2560557,
+      "numero": 4537,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2560557"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o inciso IX ao art. 225, §º1 da Constituição Federal, a alínea “e” ao inciso II do art. 9º, §3º e o §14 ao art. 9º da Emenda Constitucional 132/2023 para corrigir o tratamento injusto concedido pela Reforma Tributária aos agentes que atuam no setor de reciclagem, desvalorizando os materiais recicláveis e desincentivando a economia circular.",
+      "id": 2557024,
+      "numero": 34,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2557024"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre vedações à atuação de magistrados no exercício da função jurisdicional, com o objetivo de preservar os princípios constitucionais do devido processo legal, imparcialidade, juiz natural, liberdade de expressão e separação de Poderes.",
+      "id": 2541173,
+      "numero": 3798,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2541173"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Assegura validade nacional de Identidade à Carteira Nacional do Conciliador e Mediador -CNACOM, emitida pela Federação Nacional dos Conciliadores e Mediadores Judiciais Extrajudiciais e Árbitros - FENAMEC , regula sua expedição e dá outras providências.",
+      "id": 2519922,
+      "numero": 2678,
+      "outcome": "pending",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2519922"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a Mediação nas Relações de Trabalho e dá outras providências.",
+      "id": 2519921,
+      "numero": 2677,
+      "outcome": "pending",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2519921"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Reconhece Nacionalmente a Profissão de Vigilante e Agente de Segurança Privada como atividade de risco para fins de aquisição de produtos e equipamentos destinados à sua própria segurança e defesa pessoal e dá outras providências.",
+      "id": 2515592,
+      "numero": 2480,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2515592"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre o reconhecimento do relevante interesse coletivo e a importância social das atividades desempenhadas pelo Conselho Nacional da Segurança Privada – CONASEP, seus Conselhos Comunitários de Segurança Privada – CONSEPRIs e seus filiados, incluindo atividades de Bombeiro Civil, e dá outras providências.",
+      "id": 2515590,
+      "numero": 2478,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2515590"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei Complementar nº 75, de 20 de maio de 1993, para incluir no rol de competência do Ministério Público da União a proteção dos direitos e interesses coletivos do nascituro.",
+      "id": 2497080,
+      "numero": 90,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2497080"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a criação do Programa Nacional de Expansão do Atendimento Oncológico no Sistema Único de Saúde (SUS) e dá outras providências.",
+      "id": 2482691,
+      "numero": 222,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482691"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Fundo Nacional de Energias Renováveis em Pequenas Propriedades Rurais (FNERP) e estabelece mecanismos de financiamento para a implantação de sistemas de geração de energia solar e eólica no setor agropecuário.",
+      "id": 2482690,
+      "numero": 221,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482690"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o art. 2º da Lei Complementar nº125, de 3 de janeiro de 2007, para incluir o Município de Antônio Dias, Belo Oriente, Bom Jesus do Galho, Bugre, Caratinga, Coronel Fabriciano, Córrego Novo, Dom Cavati, Entre Folhas, Iapu, Ipaba, Ipatinga, Jaguaraçu, Joanésia, Marliéria, Mesquita, Pingo-d’Água, Santana do Paraíso, Timóteo, Vargem Alegre do Estado de Minas Gerais, na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene).",
+      "id": 2478410,
+      "numero": 224,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2478410"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o inciso VI ao art. 51 da Constituição Federal, para estabelecer competência privativa à Câmara dos Deputados relativa à fiscalização das atividades das agências reguladoras.",
+      "id": 2467670,
+      "numero": 42,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467670"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui a Lei Orgânica da Segurança Privada – LOSEP, Extingue a Nomenclatura “Vigilante” e cria o Agente de Segurança Privada – AGESP,e altera as Leis nºs 10.826, de 22 de dezembro de 2003, 10.446, de 8 de maio de 2002, 10.637, de 30 de dezembro de 2002, 10.833, de 29 de dezembro de 2003, e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, Lei nº 8.072, de 25 de julho de 1990 (Lei de Crimes Hediondos) ; revoga a LEI Nº 14.967, DE 9 DE SETEMBRO DE 2024 (Estatuto da Segurança Privada)  e dá outras providências",
+      "id": 2458879,
+      "numero": 3655,
+      "outcome": "withdrawn",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458879"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Nomeação do Viaduto da BR-116, sob a Avenida Maria Catarina Cimini, em Caratinga, em Homenagem ao Senhor Humberto Luiz Salustiano Costa:",
+      "id": 2457687,
+      "numero": 3521,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2457687"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei Complementar nº79, de 7 de janeiro de 1994, e a Leinº 13.756, de 12 de dezembro de 2018, para dispor, expressamente, sobre a aplicação de recursos do Fundo Penitenciário Nacional (FUPEN) e do Fundo Nacional de Segurança Pública (FNSP) em órgãos e entidadesque implementam ações de prevenção e enfrentamento da violência contra a mulher nos âmbitos estadual e municipal.",
+      "id": 2454257,
+      "numero": 136,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2454257"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o “Dia Nacional dos Conciliadores e Mediadores Judiciais e Extrajudiciais”, a ser celebrado, em todo o território nacional, anualmente, em 23 de setembro e Cria a  “Comenda do Mérito da Conciliação” e “Comenda do Mérito da Mediação”",
+      "id": 2453849,
+      "numero": 3211,
+      "outcome": "pending",
+      "theme": "Direito e Justiça",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453849"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o Art. 32 da Lei 9.605, de 12 de fevereiro de 1998. Que visa sancionar as Empresas de aviação por maus tratos aos animais (LEI JOCA)",
+      "id": 2430390,
+      "numero": 1478,
+      "outcome": "unknown",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430390"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a disponibilização de informações sobre pressão sonora máxima a que está exposto o público em eventos esportivos, artísticos e culturais.",
+      "id": 2419625,
+      "numero": 613,
+      "outcome": "archived",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419625"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Cria o Dia Nacional do Agente de Polícia do Ministério Público",
+      "id": 2419621,
+      "numero": 610,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419621"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Assegura validade nacional de Identidade à Carteira Nacional da Segurança Privada - CNASP, emitida pelo Conselho Nacional da Segurança Privada-CONASEP, regula sua expedição e dá outras providências.",
+      "id": 2417279,
+      "numero": 151,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2417279"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Reconhece como de Utilidade Pública o Conselho Nacional da Segurança Privada – CONASEP",
+      "id": 2413239,
+      "numero": 6014,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2413239"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o “Dia Nacional dos Conciliadores e Mediadores Judiciais e Extrajudiciais”, a ser celebrado, em todo o território nacional, anualmente, em 23 de setembro.",
+      "id": 2413238,
+      "numero": 6013,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2413238"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o artigo 122 do Ato das Disposições Constitucionais Transitórias.",
+      "id": 2404706,
+      "numero": 62,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2404706"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre o acesso gratuito e universal à imunoterapia para pacientes com câncer e dá outras providências.",
+      "id": 2403963,
+      "numero": 5514,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2403963"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Define novos códigos na Classificação Nacional de Atividades Econômicas - CNAE para os serviços que especifica.",
+      "id": 2401166,
+      "numero": 5337,
+      "outcome": "pending",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2401166"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre o reconhecimento do risco da atividade profissional, exercida por vigilantes de empresas de segurança privada ou possuidoras de serviços orgânicos de segurança privada e dá outras providencias.",
+      "id": 2399979,
+      "numero": 5249,
+      "outcome": "pending",
+      "theme": "Trabalho e Emprego",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2399979"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui a política nacional de fomento ao voluntariado transformador.",
+      "id": 2396081,
+      "numero": 5010,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2396081"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Assegura o direito de pessoa jurídica ou pessoa física que possua unidade de geração  fotovoltaica e seja participante do Sistema de Compensação de Energia Elétrica - SCEE a doar sua sobra de energia elétrica para entidades sem fins lucrativos.",
+      "id": 2382618,
+      "numero": 4113,
+      "outcome": "pending",
+      "theme": "Energia, Recursos Hídricos e Minerais",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2382618"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a designação do Município de Ipatinga como a Capital Nacional do Aço e autoriza a instituição do Plano Nacional de Política para o Aço.",
+      "id": 2372137,
+      "numero": 3333,
+      "outcome": "pending",
+      "theme": "Energia, Recursos Hídricos e Minerais",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372137"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Proíbe a apreensão da Carteira Nacional de Habilitação (CNH) e do passaporte por decisão judicial em razão de dívida.",
+      "id": 2358835,
+      "numero": 2226,
+      "outcome": "pending",
+      "theme": "Viação, Transporte e Mobilidade",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358835"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Acrescenta § 4º-A ao art. 150 da Constituição Federal, para dispor sobre a imunidade tributária de que tratam as suas alíneas “b” e “c” do inciso VI.",
+      "id": 2351506,
+      "numero": 5,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506"
+    }
+  ]
+}

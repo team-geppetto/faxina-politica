@@ -1,0 +1,146 @@
+{
+  "count": 14,
+  "deputy_id": 220689,
+  "propositions": [
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o inciso IX ao art. 225, §º1 da Constituição Federal, a alínea “e” ao inciso II do art. 9º, §3º e o §14 ao art. 9º da Emenda Constitucional 132/2023 para corrigir o tratamento injusto concedido pela Reforma Tributária aos agentes que atuam no setor de reciclagem, desvalorizando os materiais recicláveis e desincentivando a economia circular.",
+      "id": 2557024,
+      "numero": 34,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2557024"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a isenção do Imposto de Importação (II) e do Imposto sobre Produtos Industrializados (IPI) para coletes, jaquetas e macacões de proteção equipados com sistema de bolsas de ar infláveis (airbag), destinados a condutores e passageiros de veículos automotores de duas, três ou quatro rodas.",
+      "id": 2556855,
+      "numero": 4403,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2556855"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a responsabilização civil e penal de familiares de autores de violência doméstica e familiar que pratiquem atos de revitimização da ofendida, especialmente por meio de ameaças, intimidações ou pressões ilegítimas.",
+      "id": 2542124,
+      "numero": 3857,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2542124"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui a Campanha Nacional de Conscientização sobre a Vacinação dos Prematuros.",
+      "id": 2473397,
+      "numero": 4615,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2473397"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui diretrizes para Programa de Combate a Violência em instituições de ensino.",
+      "id": 2461412,
+      "numero": 3850,
+      "outcome": "archived",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461412"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui Diretrizes para o Programa de Incentivo à utilização da Musicoterapia como Tratamento Terapêutico Complementar e dá outras providências.",
+      "id": 2447046,
+      "numero": 2763,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447046"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a veiculação de campanha nacional em canais de teledifusão para que pessoas surdas acessem conteúdo multimídia na Língua Brasileira de Sinais - Libras.",
+      "id": 2434115,
+      "numero": 1850,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2434115"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 10.257, de 2001, para determinar inclusão da acessibilidade às praias no plano de rotas acessíveis dos municípios.",
+      "id": 2426880,
+      "numero": 1259,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2426880"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Reconhece a \"Dança Portugues\" do Estado do Maranhão como manifestação da cultura nacional.",
+      "id": 2403536,
+      "numero": 5476,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2403536"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Estabelece a destinação pelos serviços sociais autônomos de aprendizagem profissional do “Sistema S” de cinco por cento das vagas gratuitas em cursos e programas de educação profissional a adolescentes órfãos e altera a Lei nº 8.069, de 13 de julho de 1990, que “dispõe sobre o Estatuto da Criança e do Adolescente e dá outras providências”, e a Lei nº 8.213, de 24 de julho de 1991, para dispor sobre o acesso dos adolescentes e dos jovens órfãos em instituições de acolhimento e guarda ou delas egressos ao mercado de trabalho.",
+      "id": 2403526,
+      "numero": 5474,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2403526"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Isenta as famílias em vulnerabilidade socioeconômica de pessoas portadoras de necessidades especiais do pagamento das tarifas de energia elétrica, água e esgoto, e dá outras providências.",
+      "id": 2359098,
+      "numero": 2265,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2359098"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Constitui o Círio de Nazaré, no Estado do Maranhão, em Patrimônio Cultural Imaterial do Brasil.",
+      "id": 2353391,
+      "numero": 1394,
+      "outcome": "became_law",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2353391"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Acrescenta § 4º-A ao art. 150 da Constituição Federal, para dispor sobre a imunidade tributária de que tratam as suas alíneas “b” e “c” do inciso VI.",
+      "id": 2351506,
+      "numero": 5,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui a Campanha \"Com a Força do Coração Lilás\" nas Unidades de Ensino da Rede Pública e Privada, no âmbito nacional e determina disponibilizar no ato da matrícula do aluno, ficha de dados com o intuito de obter informações como medida de prevenção à violência doméstica e familiar e dá outras providências.",
+      "id": 2348973,
+      "numero": 581,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2348973"
+    }
+  ]
+}

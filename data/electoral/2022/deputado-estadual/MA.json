@@ -1,0 +1,5038 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ABIGAIL",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ABIGAIL CUNHA DE ALMEIDA SOUSA",
+      "party": "PL",
+      "sq_candidate": "100001603152",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ABRAÃO NEVES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ABRAÃO AGUIAR NEVES",
+      "party": "PSD",
+      "sq_candidate": "100001607120",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ADELINO DE DEUS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADELINO DE DEUS CARVALHO FILHO",
+      "party": "AGIR",
+      "sq_candidate": "100001689578",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ADELMO SOARES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADELMO DE ANDRADE SOARES",
+      "party": "PSB",
+      "sq_candidate": "100001607087",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ADENÓLIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADENÓLIA PIRES SILVA RIBEIRO",
+      "party": "PSDB",
+      "sq_candidate": "100001619971",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ADIEL MOREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADIEL BALBINO MOREIRA COELHO",
+      "party": "PDT",
+      "sq_candidate": "100001599579",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROF ADROALDO COLETIVO VAMOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADROALDO JOSÉ SILVA ALMEIDA",
+      "party": "PSB",
+      "sq_candidate": "100001607066",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "AGNALDO ALVORADA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AGNALDO JUNIOR RODRIGUES SILVA",
+      "party": "AGIR",
+      "sq_candidate": "100001689576",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ALAN DA MARISSOL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALAN DOUGLAS DE OLIVEIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608135",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "COLETIVO_ ENFERMAGEM_ALAYNA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALAYNA DE ARAUJO ROCHA SOUZA",
+      "party": "PDT",
+      "sq_candidate": "100001599592",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LUCE COLETIVO MULHERES EM AÇÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALBERLUCE DE JESUS FURTADO DURANS",
+      "party": "PRTB",
+      "sq_candidate": "100001675662",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DONA BEBEL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALBERTINA SILVA ROCHA",
+      "party": "PSDB",
+      "sq_candidate": "100001619951",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "COMANDANTE ALCI MÁRIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALCI MÁRIO DE JESUS SOUZA COSTA",
+      "party": "PROS",
+      "sq_candidate": "100001599561",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MC ALCINO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALCINO SILVA DAVEMPORT",
+      "party": "PMB",
+      "sq_candidate": "100001689722",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ALDO ROGÉRIO COLETIVO DO POVO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALDO ROGERIO RIBEIRO FERREIRA",
+      "party": "PRTB",
+      "sq_candidate": "100001675665",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CANTORA ALECIANE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALECIANE DO NASCIMENTO LOPES",
+      "party": "PSOL",
+      "sq_candidate": "100001713950",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "BRUNO NUTRICIONISTA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ALEX BRUNO SERRA COSTA",
+      "party": "PSB",
+      "sq_candidate": "100001607062",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SOLDADO LEITE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALEXANDRE HENRIQUE RIOS LEITE",
+      "party": "PSC",
+      "sq_candidate": "100001620069",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ALEXSANDRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALEXSANDRA MELO ESTRELA",
+      "party": "PSOL",
+      "sq_candidate": "100001713949",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ALEX VASCONCELOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALEXSANDRO PINHEIRO VASCONCELOS",
+      "party": "PSC",
+      "sq_candidate": "100001620070",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "BRUNO LICAR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALLYSON BRUNO LICAR",
+      "party": "PRTB",
+      "sq_candidate": "100001675670",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ALONSO DA AGRICULTURA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALONSO DE JESUS CHAGAS",
+      "party": "PV",
+      "sq_candidate": "100001613733",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ALUIZIO SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ALUIZIO DE SOUZA SANTOS",
+      "party": "PL",
+      "sq_candidate": "100001603187",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "AMARILDO FILHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "AMARILDO SALES DE ALMEIDA FILHO",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608106",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "BEATRIZ VIEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANA BEATRIZ DOS SANTOS VIEIRA",
+      "party": "PL",
+      "sq_candidate": "100001603154",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ANA MELO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANA CATHARINE MELO SEKEFF",
+      "party": "PL",
+      "sq_candidate": "100001603182",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ANA DO GÁS",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "ANA DE NAZARÉ PEREIRA SILVA MACEDO MENDONÇA",
+      "party": "PC DO B",
+      "sq_candidate": "100001613728",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PASTOR ANDRE",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANDRE SANTOS SOUZA",
+      "party": "PL",
+      "sq_candidate": "100001603172",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ANDREIA MARTINS REZENDE",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ANDREIA LOPES MARTINS REZENDE",
+      "party": "PSB",
+      "sq_candidate": "100001607086",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ANDRIELE VIEGAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANDRIELE SOARES VIEGAS",
+      "party": "PROS",
+      "sq_candidate": "100001599555",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ANDRÉ BRAZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANDRÉ DE SOUSA BRAZ",
+      "party": "PSD",
+      "sq_candidate": "100001607119",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ANGELA MARIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANGELA MARIA LIMA DOS SANTOS",
+      "party": "PSOL",
+      "sq_candidate": "100001713951",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ALMIR DO MERCADO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO ALMIR RAMOS DE OLIVEIRA",
+      "party": "PSOL",
+      "sq_candidate": "100001725394",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ANTONIO DINHO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ANTONIO APARECIDO SOUZA DOS SANTOS",
+      "party": "PSTU",
+      "sq_candidate": "100001600022",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ARNALDO MELO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ANTONIO ARNALDO ALVES DE MELO",
+      "party": "PP",
+      "sq_candidate": "100001608090",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "BATALHA DO POVO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO DO NASCIMENTO BATALHA",
+      "party": "CIDADANIA",
+      "sq_candidate": "100001619978",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PASTOR ANTONIO FILHO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ANTONIO FERREIRA FILHO",
+      "party": "AGIR",
+      "sq_candidate": "100001689579",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ANTÕNIO JUNIOR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO JOAQUIM SOARES JUNIOR",
+      "party": "AGIR",
+      "sq_candidate": "100001689577",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CATULÉ JUNIOR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTONIO JOSE BITTENCOURT DE ALBUQUERQUE JUNIOR",
+      "party": "PP",
+      "sq_candidate": "100001608091",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NETIM SAUDE COLETIVO AVANÇAR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTONIO LOPES SILVA",
+      "party": "PSC",
+      "sq_candidate": "100001620071",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CORONEL MARKUS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO MARKUS DA SILVA LIMA",
+      "party": "PROS",
+      "sq_candidate": "100001599550",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ANTÔNIO PEREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "ANTONIO PEREIRA FILHO",
+      "party": "PSB",
+      "sq_candidate": "100001607063",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "VIEIRINHA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTONIO VIEIRA FILHO",
+      "party": "PL",
+      "sq_candidate": "100001603183",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ANTÔNIO JOSÉ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTÔNIO JOSÉ ALVES REIS",
+      "party": "DC",
+      "sq_candidate": "100001723190",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROFESSORA ARACELE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ARACELE DE JESUS FONSECA SILVA",
+      "party": "PL",
+      "sq_candidate": "100001603174",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ARISTON GONÇALO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "ARISTON RIBEIRO DE SOUSA",
+      "party": "PSB",
+      "sq_candidate": "100001607069",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ARLETE MOREIRA LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ARLETE SANTOS MOREIRA LIMA",
+      "party": "PSDB",
+      "sq_candidate": "100001619952",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ARMANDO BRANCO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ARMANDO TEIXEIRA BRANCO FILHO",
+      "party": "PRTB",
+      "sq_candidate": "100001675676",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ARNALDO BEREBÔ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ARNALDO NUNES CHAVES",
+      "party": "PMB",
+      "sq_candidate": "100001689729",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROF ARNALDO RODRIGUES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ARNALDO RODRIGUES DOS REIS",
+      "party": "PSOL",
+      "sq_candidate": "100001713952",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ARTENISA DO SINDICATO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ARTENISA CAETANO DA SILVA",
+      "party": "PSB",
+      "sq_candidate": "100001607081",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JÚNIOR CASCARIA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "AUGUSTO INÁCIO PINHEIRO JUNIOR",
+      "party": "PODE",
+      "sq_candidate": "100001614806",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "AURÉLIO BACABAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AURELIANO FRANCISCO DE LIMA",
+      "party": "AGIR",
+      "sq_candidate": "100001689537",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "AURELIO GOMES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "AURELIO GOMES DA SILVA",
+      "party": "PT",
+      "sq_candidate": "100001613724",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CAPELÃO CORREA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AVILSON JOSÉ CORREA DA SILVA",
+      "party": "DC",
+      "sq_candidate": "100001723191",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PEDRO DA PRAÇA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "BENEDITO DE LIMA",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608105",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARINA CABELEREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "BENTA MARINA FERREIRA ROCHA",
+      "party": "PT",
+      "sq_candidate": "100001613734",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "BETEL GOMES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "BETEL SANTANA RODRIGUES",
+      "party": "MDB",
+      "sq_candidate": "100001606617",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CARRINHO MUNIZ",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS ALBERTO LOPES PEREIRA",
+      "party": "PODE",
+      "sq_candidate": "100001614817",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "IRMÃO CARLOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CARLOS ALBERTO MIRANDA DA COSTA",
+      "party": "PSD",
+      "sq_candidate": "100001607096",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ALEX DO VASSOURAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS ALEX DA LUZ MELO",
+      "party": "DC",
+      "sq_candidate": "100001723187",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROF CARLÃO AMÉRICO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS AMÉRICO DE OLIVEIRA",
+      "party": "AGIR",
+      "sq_candidate": "100001689538",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CARLOS PEIXEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CARLOS AUGUSTO PINTO DINIZ",
+      "party": "PSB",
+      "sq_candidate": "100001607078",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SGT CÉSAR O AMIGÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CARLOS CESAR FREITAS",
+      "party": "PODE",
+      "sq_candidate": "100001614799",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CADU DO POVO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CARLOS EDUARDO ALVES PEREIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608107",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CARLOS LULA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "CARLOS EDUARDO DE OLIVEIRA LULA",
+      "party": "PSB",
+      "sq_candidate": "100001607073",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CADU MARQUES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS EDUARDO MARQUES MENDES",
+      "party": "PSOL",
+      "sq_candidate": "100001713953",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "IRMÃO NANDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS FERNANDES FREIRE RODRIGUES",
+      "party": "CIDADANIA",
+      "sq_candidate": "100001619953",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CARLOS QUILOMBOLA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS INÁCIO CORDEIRO DA CRUZ",
+      "party": "DC",
+      "sq_candidate": "100001723205",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "WELLINGTON DO CURSO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "CARLOS WELLINGTON DE CASTRO BEZERRA",
+      "party": "PSC",
+      "sq_candidate": "100001620072",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CAROL COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CAROLINA RAISSA DE MENEZES ARAÚJO COSTA",
+      "party": "MDB",
+      "sq_candidate": "100001606607",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CELIDA DE JESUS ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CELIDA DE JESUS PEREIRA DE JESUS",
+      "party": "PROS",
+      "sq_candidate": "100001599542",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CELSO SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CELSO HENRIQUE ROCHA DA SILVA",
+      "party": "PMB",
+      "sq_candidate": "100001689723",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CESINHA DO EGITO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CESAR DO EGITO LOPES GONCALVES FILHO",
+      "party": "PV",
+      "sq_candidate": "100001613731",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROFESSOR CHARLES",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "CHARLES DE SOUSA OLIVEIRA",
+      "party": "DC",
+      "sq_candidate": "100001723193",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FRED MAIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CHARLES FREDERICK MAIA FERNANDES",
+      "party": "PDT",
+      "sq_candidate": "100001599583",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CÉLIO REI DO CAVALO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CICERO CELIO DA SILVA",
+      "party": "AGIR",
+      "sq_candidate": "100001689539",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CICIN",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CICERO NECO MORAIS",
+      "party": "MDB",
+      "sq_candidate": "100001606618",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CIRO NETO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CIRO EVANGELISTA DE SOUZA NETO",
+      "party": "PDT",
+      "sq_candidate": "100001599575",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "COLETIVO PMBM TC CIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CIRO NUNES ALVES DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608122",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CLAUDIA COUTINHO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "CLAUDIA FABIANA VIEIRA SILVA",
+      "party": "PDT",
+      "sq_candidate": "100001599591",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CLAUDIA LIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLAUDIA GUILHERMINA BRITO LIRA",
+      "party": "PSC",
+      "sq_candidate": "100001620073",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CLAUDIA MELO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLAUDIA MELO LIMA",
+      "party": "UNIÃO",
+      "sq_candidate": "100001607488",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CLAUDIMIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLAUDIMIRO FREITAS LOPES",
+      "party": "PTB",
+      "sq_candidate": "100001648822",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NETO DA OFICINA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLAUDIO DE SOUSA RIBEIRO NETO",
+      "party": "PSC",
+      "sq_candidate": "100001620100",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CLAUDIO CUNHA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "CLAUDIO LUIZ LIMA CUNHA",
+      "party": "PL",
+      "sq_candidate": "100001603167",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RAPOSAO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLAUDIO ROGERIO SILVA RAPOSO",
+      "party": "PTB",
+      "sq_candidate": "100001648823",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NICINHA DURANS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLAUDIONICE ALVES DURANS",
+      "party": "PSTU",
+      "sq_candidate": "100001600023",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CLEIDIANE BRASIL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLEIDIANE DAS NEVES BRITO",
+      "party": "PL",
+      "sq_candidate": "100001603156",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "TEMA  CUNHA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLEOMAR TEMA CARVALHO CUNHA",
+      "party": "PODE",
+      "sq_candidate": "100001614794",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CLEONER",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLEONER UCHOA ARAUJO",
+      "party": "PROS",
+      "sq_candidate": "100001599553",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CLEONICE GONÇALVES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLEONICE DUTRA GONCALVES",
+      "party": "PDT",
+      "sq_candidate": "100001599589",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CLEONICE NUNES",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "CLEONICE NUNES PEREIRA",
+      "party": "PTB",
+      "sq_candidate": "100001648817",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CLEOR SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLEOR SANTOS OLIVEIRA",
+      "party": "CIDADANIA",
+      "sq_candidate": "100001732263",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CONCITA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CONCEICAO DE MARIA BEZERRA ALMEIDA",
+      "party": "AGIR",
+      "sq_candidate": "100001689540",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PIMENTA COLETIVO ACE  E ACS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CONCEIÇÃO DE MARIA AMORIM PIMENTA",
+      "party": "MDB",
+      "sq_candidate": "100001606628",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CREUZAMAR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CREUSAMAR DE PINHO",
+      "party": "PT",
+      "sq_candidate": "100001613750",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CRICIELLE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CRICIELLE AGUIAR MUNIZ",
+      "party": "PT",
+      "sq_candidate": "100001613749",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CRISTIANO BATALHA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "CRISTIANO ANTONY DE SOUSA BATALHA",
+      "party": "PSD",
+      "sq_candidate": "100001607097",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CRIS DO PRIMAVERA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CRISTYANE SOUSA SILVA",
+      "party": "PSB",
+      "sq_candidate": "100001607061",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CÉSAR PIRES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CÉSAR HENRIQUE SANTOS PIRES",
+      "party": "PSD",
+      "sq_candidate": "100001607121",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "IRMÃO DUQUINHA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CÍCERO JOSÉ PEREIRA",
+      "party": "CIDADANIA",
+      "sq_candidate": "100001619975",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DALTON ARRUDA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DALTON HUGOLINO ARRUDA DE SOUSA",
+      "party": "PSD",
+      "sq_candidate": "100001607098",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DANIELZINHO DA FARMÁCIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DANIEL CID ALMEIDA MARTINS",
+      "party": "PSB",
+      "sq_candidate": "100001607075",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DANIEL BRANDÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DANIEL DE JESUS COSTA BRANDAO",
+      "party": "PSC",
+      "sq_candidate": "100001620074",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DANIEL PAVÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DANIEL PAVAO ROCHA",
+      "party": "PSTU",
+      "sq_candidate": "100001600019",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PASTOR DANIEL VIEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DANIEL VIEIRA DE LIMA",
+      "party": "PSC",
+      "sq_candidate": "100001620075",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DANIELLA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "DANIELLA JADÃO MENESES",
+      "party": "PSB",
+      "sq_candidate": "100001607072",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LENE DO SALÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DARCILENE DA SILVA SOUZA",
+      "party": "PSC",
+      "sq_candidate": "100001620101",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DARIO SAMPAIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DARIONILDO DA SILVA SAMPAIO",
+      "party": "UNIÃO",
+      "sq_candidate": "100001607482",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DAVI ALVES SILVA JUNIOR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DAVI ALVES SILVA JUNIOR",
+      "party": "PL",
+      "sq_candidate": "100001603157",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DAVI BRANDÃO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "DAVI BRANDÃO FARIAS",
+      "party": "PSB",
+      "sq_candidate": "100001607064",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DEAN ARAÚJO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DEAN FRANKCIGIRLEY ARAÚJO COSTA",
+      "party": "CIDADANIA",
+      "sq_candidate": "100001619976",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DEMOSTENES SENA BROWN",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DEMOSTENES FERNANDES DE SENA",
+      "party": "PRTB",
+      "sq_candidate": "100001675681",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DENES DA PURURUCA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DENES MARINHO DA SILVA",
+      "party": "AGIR",
+      "sq_candidate": "100001689541",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DENISE CARVALHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DENISE CARVALHO GOMES",
+      "party": "PV",
+      "sq_candidate": "100001613735",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DENNISON  SODRÉ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DENNISON RODRIGO OLIVEIRA SODRÉ",
+      "party": "PODE",
+      "sq_candidate": "100001614811",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DEUSIMAR NASCIMENTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DEUSIMAR DO NASCIMENTO SÁ",
+      "party": "PSB",
+      "sq_candidate": "100001607068",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DEUZILENE BARROS",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DEUZILENE SOARES BARROS",
+      "party": "AGIR",
+      "sq_candidate": "100001689542",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DIEGO TWO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DIEGO ANDRETTE LIMA JACINTO",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608136",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DIEGO CRUZ",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DIEGO JESUS MARTINS CRUZ",
+      "party": "MDB",
+      "sq_candidate": "100001606608",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DILMA NASCIMENTO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "DILMA SILVA DO NASCIMENTO",
+      "party": "PDT",
+      "sq_candidate": "100001599585",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DINA SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DINA DIAS DA SILVA",
+      "party": "DC",
+      "sq_candidate": "100001723194",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CEL DIÓGENES AZEVEDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DIOGENES CLEON BARBOSA AZEVEDO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "100001602645",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DIOGO AVILA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DIOGO AVILA SILVA",
+      "party": "PSC",
+      "sq_candidate": "100001620076",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROFESSOR DOGIVAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DOGIVAL ALVES CORREIA",
+      "party": "CIDADANIA",
+      "sq_candidate": "100001619954",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DOMINGOS FILHO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DOMINGOS LOPES DA SILVA FILHO",
+      "party": "PSTU",
+      "sq_candidate": "100001600020",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DORALICE",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DORALICE LOPES SANTANA",
+      "party": "PROS",
+      "sq_candidate": "100001599559",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MISSIONÁRIO AMORIM",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DORIVAL DA HORA AMORIM",
+      "party": "PL",
+      "sq_candidate": "100001603188",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DYANE DE MORAIS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DYANE DE MORAIS",
+      "party": "PL",
+      "sq_candidate": "100001603186",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DR EDEMOR COELHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDEMOR COELHO OLIVEIRA DE SOUSA",
+      "party": "AGIR",
+      "sq_candidate": "100001689543",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "HILDES FREITAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDILENE DA SILVA FREITAS",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608108",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "AMADO EDILSON",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDILSON DA CONCEICAO",
+      "party": "AGIR",
+      "sq_candidate": "100001689544",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "EDMILSON VAZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDMILSON CRUZ VAZ",
+      "party": "MDB",
+      "sq_candidate": "100001606609",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "EDNA MONTEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDNA PIRES MONTEIRO MARTINS",
+      "party": "PODE",
+      "sq_candidate": "100001614795",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "EDNA SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "EDNA SANTOS SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608109",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "EDNALDO NEVES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDNALDO DARTAGNAN VERAS NEVES",
+      "party": "MDB",
+      "sq_candidate": "100001606610",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "EDINALDO CABEÇA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDNALDO PADILHA",
+      "party": "PSOL",
+      "sq_candidate": "100001713954",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DINO RIBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDNALDO RIBEIRO",
+      "party": "AGIR",
+      "sq_candidate": "100001689545",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "EDSON ARAUJO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDSON CUNHA DE ARAUJO",
+      "party": "PSB",
+      "sq_candidate": "100001607088",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "EDU ANDRADE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDUARDO BEZERRA ANDRADE",
+      "party": "PSC",
+      "sq_candidate": "100001620077",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "EDUARDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDUARDO DUTRA FERREIRA",
+      "party": "CIDADANIA",
+      "sq_candidate": "100001619972",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "EDUARDO MARANHÃO ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDUARDO ROBERTO MARANHAO DO LAGO",
+      "party": "PROS",
+      "sq_candidate": "100001599548",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ELANY ROSA TENTEHAR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELANY ROSA DE ASSIS",
+      "party": "REDE",
+      "sq_candidate": "100001713955",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ELENILDES BRAGA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELENILDES DA CONCEIÇÃO RIBEIRO BRAGA",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608110",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DR ELIAS HOLANDA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELIAS FERREIRA DE HOLANDA JUNIOR",
+      "party": "PSD",
+      "sq_candidate": "100001607099",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SARGENTO ELIEZIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELIEZIO RIBEIRO DE SOUZA",
+      "party": "PRTB",
+      "sq_candidate": "100001675663",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JANE DO PAÇO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELIJANE CÉLIA CUTRIM BARROS",
+      "party": "PSDB",
+      "sq_candidate": "100001619962",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ELI CARLA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELINE CARLA PINHEIRO CARDOSO",
+      "party": "PSDB",
+      "sq_candidate": "100001619963",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ABRANTES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELISOMAR SOUSA ABRANTES",
+      "party": "PDT",
+      "sq_candidate": "100001599586",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ELIZABETE AFONSO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELIZABETE DE MORAIS AFONSO",
+      "party": "AGIR",
+      "sq_candidate": "100001689546",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ZANINHA MARTINS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELIZANIA DO ESPIRITO SANTO FERNANDES",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608111",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ELPIDIO MARTINS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELPIDIO MARTINS DE OLIVEIRA NETO",
+      "party": "PSD",
+      "sq_candidate": "100001607114",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "EMÍLIA BARROS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EMÍLIA ROSA FIGUEIREDO BARROS",
+      "party": "PMB",
+      "sq_candidate": "100001689731",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "IRMÃO PAVÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ENELSON SANTOS PAVÃO",
+      "party": "DC",
+      "sq_candidate": "100001723206",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ENOS COSTA FERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ENOS HENRIQUE NOGUEIRA FERREIRA",
+      "party": "PODE",
+      "sq_candidate": "100001614796",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "HERBET FLASH",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ERBETE MASSAU ALVES DOS SANTOS",
+      "party": "CIDADANIA",
+      "sq_candidate": "100001619955",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ERINALVA GUAJAJARA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ERINALVA GUAJAJARA BARROS",
+      "party": "PSDB",
+      "sq_candidate": "100001619956",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NALDINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ERIONALDO COELHO BARBOSA",
+      "party": "PSC",
+      "sq_candidate": "100001620078",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ESTEFANIO CASTRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ESTEFANIO SOUZA CASTRO",
+      "party": "PSB",
+      "sq_candidate": "100001607070",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SARGENTO EDMILSON",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EUDIMILSON JOSE FERREIRA CARNEIRO",
+      "party": "REDE",
+      "sq_candidate": "100001713956",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NEBE TERRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EUZEBIO LESSA ATAÍDE",
+      "party": "MDB",
+      "sq_candidate": "100001606611",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "BAIANO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EVALDO DA SILVA LEAL",
+      "party": "PMB",
+      "sq_candidate": "100001728469",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "EVANDO VIANA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EVANDO VIANA DE ARAUJO",
+      "party": "PSD",
+      "sq_candidate": "100001607100",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "EVANDRO SIQUEIRA DO PT",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EVANDRO OLIVEIRA SIQUEIRA",
+      "party": "PT",
+      "sq_candidate": "100001613738",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "EZIO ROGERIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EZIO ROGERIO SANTOS CORREIA",
+      "party": "PTB",
+      "sq_candidate": "100001648820",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FABIANA RAMADA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FABIANA CRISTINA SILVA CUTRIM",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608112",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FABIANA VILAR",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "FABIANA VILAR RODRIGUES",
+      "party": "PL",
+      "sq_candidate": "100001603158",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROFESSOR CAVALCANTE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FABIANO CAVALCANTE DE OLIVEIRA",
+      "party": "PDT",
+      "sq_candidate": "100001599584",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SUB TENENTE FABIANO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FABIANO DOS SANTOS BRANDÃO",
+      "party": "PL",
+      "sq_candidate": "100001603159",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FABIO BRAGA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FABIO HENRIQUE RAMOS BRAGA",
+      "party": "PP",
+      "sq_candidate": "100001608086",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FABIO LISBOA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FABIO LUIS SANTOS LISBOA",
+      "party": "PL",
+      "sq_candidate": "100001603160",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FABRIZIO CORREA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FABRIZIO HENRIQUE GOULART DO COUTO CORREA",
+      "party": "CIDADANIA",
+      "sq_candidate": "100001619957",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FAGNER SOUSA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FAGNER SOUSA NASCIMENTO",
+      "party": "PSD",
+      "sq_candidate": "100001607101",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FELIPE DE CHICÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FELIPE DAYVISSON CARVALHO DA SILVA",
+      "party": "MDB",
+      "sq_candidate": "100001606612",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FELIX DA REVELAÇÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FELIX ANTONIO FERREIRA",
+      "party": "AGIR",
+      "sq_candidate": "100001689547",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FERNANDA GUERREIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FERNANDA KATHERINE AZEVEDO GUERREIRO MOTA",
+      "party": "PSD",
+      "sq_candidate": "100001607122",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FERNANDA ROCHA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "FERNANDA ROCHA BARBOSA",
+      "party": "PSD",
+      "sq_candidate": "100001607124",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FERNANDO IPIRANGA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FERNANDO ANTONIO VICENTE DOS SANTOS",
+      "party": "PROS",
+      "sq_candidate": "100001599540",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FERNANDO BRAIDE",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "FERNANDO SALIM BRAIDE",
+      "party": "PSC",
+      "sq_candidate": "100001620079",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FILIPE ARNON",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FILIPE ARNON MARQUES TAVARES",
+      "party": "PL",
+      "sq_candidate": "100001603161",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FIRMINO MARQUES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FIRMINO MARQUES DA SILVA NETO",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608113",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FLAESIO ALMEIDA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "FLAESIO ALMEIDA CASTRO",
+      "party": "PMB",
+      "sq_candidate": "100001689724",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FLAMARION FACUNDES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FLAMARION RIBEIRO SELARES FACUNDES",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608114",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FLÁVIA SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FLAVIANA ROCHA DA SILVA",
+      "party": "CIDADANIA",
+      "sq_candidate": "100001619960",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FLAVIO BGN",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FLAVIO DA SILVA BARBOSA",
+      "party": "PDT",
+      "sq_candidate": "100001599588",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FLOFLO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FLORENCIO ELEOTERIO FERREIRA NETO",
+      "party": "PRTB",
+      "sq_candidate": "100001675675",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NENÉM DO POVÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCINALDO FERREIRA DOS SANTOS",
+      "party": "PRTB",
+      "sq_candidate": "100001675673",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NIDDY ALMEIDA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCINIDY COSTA ALMEIDA",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608115",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NILSON ALENCAR",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "FRANCINILSON SILVA ALENCAR",
+      "party": "DC",
+      "sq_candidate": "100001723195",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NILTINHO BEZERRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCINILTON BEZERRA GONÇALVES",
+      "party": "PL",
+      "sq_candidate": "100001603170",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "AMÁLIA FERRAZ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCA AMÁLIA MACHADO FERRAZ",
+      "party": "PRTB",
+      "sq_candidate": "100001729508",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARCIA CARVALHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCA MARCIA DA CONCEIÇÃO",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608116",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FRANCISCA COLETIVO TODOSJUNTOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCA WELANE GOMES LOPES",
+      "party": "PRTB",
+      "sq_candidate": "100001675691",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "HANNYS MONTEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCO AGNALDO MONTEIRO",
+      "party": "PRTB",
+      "sq_candidate": "100001675669",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SARG SOUSA MARANHÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO AILTON SIQUEIRA DE SOUSA",
+      "party": "PSC",
+      "sq_candidate": "100001620080",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NEGO BOY",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO ALVES DO NASCIMENTO",
+      "party": "MDB",
+      "sq_candidate": "100001606629",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DOUTOR CARLOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO CARLOS FERREIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608117",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CHICO NOEL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCO CARLOS SERRA SILVA",
+      "party": "CIDADANIA",
+      "sq_candidate": "100001619967",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "VERAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCO CARLOS TRINDADE VERAS",
+      "party": "AGIR",
+      "sq_candidate": "100001689548",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NETO CARDOSO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO DA SILVA CARDOSO",
+      "party": "PL",
+      "sq_candidate": "100001603151",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CHAGUINHA MACEDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO DAS CHAGAS LIMA MACEDO",
+      "party": "PSD",
+      "sq_candidate": "100001607125",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DANILO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO DAS CHAGAS RAMOS VIEIRA",
+      "party": "PDT",
+      "sq_candidate": "100001599578",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CHICO COELHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO DE ASSIS MILHOMEM COELHO",
+      "party": "PL",
+      "sq_candidate": "100001603155",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CHIQUINHO BRINGEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO DE ASSIS SANDES BRINGEL JUNIOR",
+      "party": "UNIÃO",
+      "sq_candidate": "100001607487",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CHICO DA COHAB",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCO DE CARVALHO SOUZA",
+      "party": "PSOL",
+      "sq_candidate": "100001713957",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CHICO MIGUEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO DE JESUS SILVA",
+      "party": "PDT",
+      "sq_candidate": "100001599574",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROF FRANCISCO GOMES",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCO DE SOUSA GOMES",
+      "party": "PP",
+      "sq_candidate": "100001608089",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CHICO COLETIVO GUARNICÊ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO GONÇALVES DA CONCEIÇÃO",
+      "party": "PT",
+      "sq_candidate": "100001613737",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "VACA CEGA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCO HENRIQUE FERREIRA",
+      "party": "MDB",
+      "sq_candidate": "100001606630",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "KIM",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCO JOSÉ SILVA SANTOS",
+      "party": "DC",
+      "sq_candidate": "100001723209",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FRANCISCO NAGIB",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "FRANCISCO NAGIB BUZAR DE OLIVEIRA",
+      "party": "PSB",
+      "sq_candidate": "100001607085",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DEDÉ LOCUTOR",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "FRANCISCO PEREIRA DE SOUSA",
+      "party": "PDT",
+      "sq_candidate": "100001599577",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RAYLSON CARCARÁ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO RAILSON DO NASCIMENTO SILVA",
+      "party": "PSB",
+      "sq_candidate": "100001607065",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CHICO LEITOA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "FRANCISCO RODRIGUES DE SOUSA",
+      "party": "PDT",
+      "sq_candidate": "100001599576",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "GEISA MIRANDA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GEISA LOURDES MIRANDA DOS SANTOS",
+      "party": "PP",
+      "sq_candidate": "100001608094",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "GENILSON CUNHA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GENILSON DA SILVA CUNHA",
+      "party": "DC",
+      "sq_candidate": "100001723196",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "GENILSON ALVES ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GENILSON ROBERTO ALVES SILVA",
+      "party": "PT",
+      "sq_candidate": "100001613723",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "GEORGE DA SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GEORGE DA SILVA COSTA",
+      "party": "PMB",
+      "sq_candidate": "100001689733",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CORONEL LUNA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GEORGE HENRIQUE OLIVEIRA LUNA",
+      "party": "AGIR",
+      "sq_candidate": "100001689549",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "GEOVANE LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GEOVANE DA SILVA LIMA",
+      "party": "PSOL",
+      "sq_candidate": "100001713959",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "GERALDINHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GERALDO DE SOUZA FREITAS FILHO",
+      "party": "REDE",
+      "sq_candidate": "100001713958",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "GEYSE REIS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GEYSE REIS BORGES",
+      "party": "PODE",
+      "sq_candidate": "100001723432",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "GIL LOPES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GILVAN JOSÉ OLIVEIRA PEREIRA",
+      "party": "PSDB",
+      "sq_candidate": "100001619968",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "REPÓRTER PULIÇA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GLADSTON COSTA E SILVA",
+      "party": "PROS",
+      "sq_candidate": "100001599568",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "GLALBERT CUTRIM ",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "GLALBERT NASCIMENTO CUTRIM",
+      "party": "PDT",
+      "sq_candidate": "100001599573",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "GLAUDIANO CARDOSO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GLAUDIANO LINHARES LOPES",
+      "party": "PL",
+      "sq_candidate": "100001603162",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "GLEICIANNE NOGUEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GLEICIANNE DA SILVA NOGUEIRA",
+      "party": "PP",
+      "sq_candidate": "100001608095",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "TATA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "GLESLEN THAMYRES RIBEIRO AMARAL",
+      "party": "PSC",
+      "sq_candidate": "100001620068",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "GONZALES FILHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GONZALEZ FELIPE PEREIRA FILHO",
+      "party": "DC",
+      "sq_candidate": "100001723198",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "GUILHERME PAZ",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "GUILHERME FONSECA PAZ",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608121",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MILTINHO ARAGÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HAMILTON NOGUEIRA ARAGÃO",
+      "party": "PSB",
+      "sq_candidate": "100001607080",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "HAMURABI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "HAMURABI SIMPLICIO CUTRIM DA SILVA",
+      "party": "PRTB",
+      "sq_candidate": "100001675693",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "HAROLDO PEREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "HAROLDO PEREIRA DA SILVA",
+      "party": "PSOL",
+      "sq_candidate": "100001725386",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DR. HELENA DUAILIBE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HELENA MARIA DUAILIBE FERREIRA",
+      "party": "PP",
+      "sq_candidate": "100001608103",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "HEMETERIO WEBA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "HEMETERIO WEBA FILHO",
+      "party": "PP",
+      "sq_candidate": "100001608098",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "HERLANE RIBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "HERLANE JOSÉ SANTOS RIBEIRO",
+      "party": "PMB",
+      "sq_candidate": "100001725945",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MAGAL COLETIVO ZONA RURAL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HERMOGENES SENA CHAGAS",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608120",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "HILTON CARVALHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HILTON CARLOS MENDES DE CARVALHO",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608119",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "HILÁRIO NETO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HILÁRIO RODRIGUES NETO",
+      "party": "UNIÃO",
+      "sq_candidate": "100001607485",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SCHNNEYDER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HORMANN SCHNNEYDER ALMEIDA DA SILVA",
+      "party": "MDB",
+      "sq_candidate": "100001606613",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "HULDA MARTINS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "HULDA LEITE MARTINS",
+      "party": "AGIR",
+      "sq_candidate": "100001689550",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "IARLISSON SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "IARLISSON SOUSA SILVA",
+      "party": "PSOL",
+      "sq_candidate": "100001713941",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "INALDO DO GÁS",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "INALDO SERRA GOMES",
+      "party": "PROS",
+      "sq_candidate": "100001599543",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "INÁCIO MELO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "INÁCIO CAVALCANTE MELO NETO",
+      "party": "PSDB",
+      "sq_candidate": "100001619965",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "IRACEMA VALE",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "IRACEMA CRISTINA VALE LIMA",
+      "party": "PSB",
+      "sq_candidate": "100001607060",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DRA NEIDE CARVALHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "IRANEIDE DE ALBUQUERQUE CARVALHO",
+      "party": "MDB",
+      "sq_candidate": "100001606619",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NILDE DA JOANA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "IRANILDE SILVA DE CARVALHO",
+      "party": "MDB",
+      "sq_candidate": "100001606604",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ISABELLE PASSINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ISABELLE PASSINHO DA SILVA",
+      "party": "PSB",
+      "sq_candidate": "100001607082",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ISRAEL CARVALHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ISRAEL DE OLIVEIRA CARVALHO",
+      "party": "PSD",
+      "sq_candidate": "100001607123",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "IVALDO RICCI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "IVALDO DE OLIVEIRA RICCI JUNIOR",
+      "party": "PODE",
+      "sq_candidate": "100001614812",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "IVONALDO GUIMARAES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "IVONALDO RODRIGUES GUIMARAES",
+      "party": "PSC",
+      "sq_candidate": "100001620081",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROF. JACQUES ARANHA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JACQUES DOUGLAS OLIVEIRA ARANHA",
+      "party": "PSD",
+      "sq_candidate": "100001607094",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JAMES ONDA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JAMES FERNANDES GARCÊS",
+      "party": "PSD",
+      "sq_candidate": "100001607095",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JANAINA RAMOS",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JANAINA LIMA ARAÚJO RAMOS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "100001602653",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JARDEL MEDEIROS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JARDEL MEDEIROS BRITO",
+      "party": "AGIR",
+      "sq_candidate": "100001689551",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ALENCAR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JAREDE ALENCAR ALVES",
+      "party": "DC",
+      "sq_candidate": "100001723203",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JARSON ROCK",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JARSON MOREIRA LIMA",
+      "party": "PSC",
+      "sq_candidate": "100001620082",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JERONIMO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JERONIMO FERREIRA CAVALCANTE FILHO",
+      "party": "MDB",
+      "sq_candidate": "100001606606",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JUNIOR VERDE ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JESUINO CORDEIRO MENDES JUNIOR",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "100001602646",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JHENYFER SANTANA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JHENYFER PAULA DO NASCIMENTO",
+      "party": "AGIR",
+      "sq_candidate": "100001689552",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JOABE RODRIGUES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOABE DA SILVA RODRIGUES SOUSA",
+      "party": "AGIR",
+      "sq_candidate": "100001689553",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JOANEYDE DO SINDICATO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOANA NUNES PINHEIRO",
+      "party": "PSB",
+      "sq_candidate": "100001607067",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JOANICE RIOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOANICE DE OLIVEIRA RIOS",
+      "party": "PSOL",
+      "sq_candidate": "100001713942",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CABO DIAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOAO ADONIAS DIAS REIS",
+      "party": "PTB",
+      "sq_candidate": "100001648824",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NETO BOTELHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOAO BOTELHO NETO",
+      "party": "PTB",
+      "sq_candidate": "100001648825",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DR JOÃO PAVÃO JUNIOR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOAO JOSE PAVAO JUNIOR",
+      "party": "PROS",
+      "sq_candidate": "100001599545",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JOAQUIM VIANA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOAQUIM VIANA NETO",
+      "party": "PSOL",
+      "sq_candidate": "100001713943",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "IRMÃO JOCENILSON",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOCENILSON SILVA MARTINS",
+      "party": "AGIR",
+      "sq_candidate": "100001689554",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JOSY MATOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOCIANNE FERREIRA GOMES MATOS",
+      "party": "PROS",
+      "sq_candidate": "100001599560",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JOEL BRITO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOEL CARVALHO BRITO",
+      "party": "PMB",
+      "sq_candidate": "100001689732",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JOILAN BANDEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOILAN DE SOUSA BANDEIRA",
+      "party": "PSD",
+      "sq_candidate": "100001607110",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROFESSOR JOILSON CASTRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOILSON CASTRO MATOS",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608134",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JORGE TIKIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JORGE HENRIQUE ROCHA MELO",
+      "party": "PODE",
+      "sq_candidate": "100001614813",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JORIM FILHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JORIM WANDERLEY ITHAMAR",
+      "party": "PTB",
+      "sq_candidate": "100001648821",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ADRIANO VAZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSE ADRIANO VAZ DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608133",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "IRMÃO BALBINO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE BALBINO SEGUINS",
+      "party": "PRTB",
+      "sq_candidate": "100001675674",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JESUS VIEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE DE JESUS VIEIRA DIAS",
+      "party": "PMB",
+      "sq_candidate": "100001689719",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "AROUCHE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE DE RIBAMAR MENDES AROUCHE",
+      "party": "PSOL",
+      "sq_candidate": "100001725383",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "EDIMAR DA FARMÁCIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE EDIMAR MATOS",
+      "party": "PROS",
+      "sq_candidate": "100001599547",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "BARBOSA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOSE ENES BARBOSA FILHO",
+      "party": "PROS",
+      "sq_candidate": "100001599564",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FERNANDO SILVA LOCUTOR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE FERNANDO DA SILVA",
+      "party": "PMB",
+      "sq_candidate": "100001689718",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "GUGU SEBA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE FRANKLIN SEBA RODRIGUES",
+      "party": "PMB",
+      "sq_candidate": "100001689717",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CORONEL PEREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSE FREDERICO GOMES PEREIRA",
+      "party": "PSC",
+      "sq_candidate": "100001620083",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JUNIOR FRANÇA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "JOSE GEOVANI LOPES DE QUEIROZ JUNIOR",
+      "party": "PP",
+      "sq_candidate": "100001608097",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MAGUINO CUTRIM",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE MAGUINO CUTRIM",
+      "party": "PSOL",
+      "sq_candidate": "100001725387",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JOSÉ PEREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE PEREIRA GOMES DE OLIVEIRA",
+      "party": "PRTB",
+      "sq_candidate": "100001675677",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RAIMUNDO SEREJO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOSE RAIMUNDO SEREJO DE ALMEIDA",
+      "party": "PODE",
+      "sq_candidate": "100001614801",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RIBA DA PALMEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE RIBAMAR ARAUJO",
+      "party": "DC",
+      "sq_candidate": "100001723197",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SOEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE RIBAMAR SOEIRO MACHADO",
+      "party": "DC",
+      "sq_candidate": "100001723202",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SERGIO DELMIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSE SERGIO DELMIRO VALE",
+      "party": "PP",
+      "sq_candidate": "100001608092",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PINGUIM DO POVO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSENILSON PINHEIRO DA SILVA",
+      "party": "CIDADANIA",
+      "sq_candidate": "100001619973",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JOSIAS RABELO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSIAS RABELO",
+      "party": "PDT",
+      "sq_candidate": "100001599572",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JOSILDO DO PICOLE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSILDO DE SOUSA DA SILVA",
+      "party": "PSC",
+      "sq_candidate": "100001620084",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ENFERMEIRO SARGENTO JOSIMAR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSIMAR DE FRANCA RIBEIRO",
+      "party": "PSC",
+      "sq_candidate": "100001620085",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JOSUE DIAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSUELTON DIAS DE AROUCHE",
+      "party": "PSD",
+      "sq_candidate": "100001607102",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ADRIANO SARNEY",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ ADRIANO CORDEIRO SARNEY",
+      "party": "PV",
+      "sq_candidate": "100001613730",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "AIRTON MELO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ AIRTON SILVA MELO",
+      "party": "DC",
+      "sq_candidate": "100001723207",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NETO EVANGELISTA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "JOSÉ ARIMATEA LIMA NETO EVANGELISTA",
+      "party": "UNIÃO",
+      "sq_candidate": "100001607486",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JOTA PINTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ BENEDITO PINTO",
+      "party": "PODE",
+      "sq_candidate": "100001614800",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JOSÉ DA PENHA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ CARLOS LEAL PENHA",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608132",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FERNANDO CRENTE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ FERNANDO FERREIRA DA SILVA",
+      "party": "PL",
+      "sq_candidate": "100001603178",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ENFERMEIRO FLÁVIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ FLAVIO BORGES GOMES",
+      "party": "PSDB",
+      "sq_candidate": "100001619966",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ZÉ GENESIO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ GENESIO MENDES SOARES",
+      "party": "PROS",
+      "sq_candidate": "100001636777",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ZÉ INACIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ INACIO SODRÉ RODRIGUES",
+      "party": "PT",
+      "sq_candidate": "100001613748",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "GUIMARÃES JÚNIOR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ RAIMUNDO GUIMARÃES GARCÊS JUNIOR",
+      "party": "PRTB",
+      "sq_candidate": "100001675668",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROFESSOR RIBAMAR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ RIBAMAR SANTANA DA CRUZ",
+      "party": "DC",
+      "sq_candidate": "100001723188",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RIBA SOUSA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ RIBAMAR SOUSA SOEIRO",
+      "party": "PSB",
+      "sq_candidate": "100001607071",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ROBERTO COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JOSÉ ROBERTO COSTA SANTOS",
+      "party": "MDB",
+      "sq_candidate": "100001606627",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JOWBERTH ALVES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOWBERTH FRANK ALVES DA SILVA",
+      "party": "PT",
+      "sq_candidate": "100001613753",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JOHNNY BATISTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO BATISTA DE SOUSA SILVA",
+      "party": "PRTB",
+      "sq_candidate": "100001675678",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JOÃO BATISTA SEGUNDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOÃO BATISTA GONCALVES DE CASTRO SEGUNDO",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608118",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PASTOR BATTISTA SOAREZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOÃO BATISTA PESTANA SOARES",
+      "party": "PL",
+      "sq_candidate": "100001603173",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "BOSQUINHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO BOSCO COSTA SILVA",
+      "party": "PROS",
+      "sq_candidate": "100001599556",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "XOCOLATE",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOÃO FERREIRA NETO",
+      "party": "PRTB",
+      "sq_candidate": "100001675688",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JOÃO HÉLIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOÃO HÉLIO CARVALHO LIMA",
+      "party": "PV",
+      "sq_candidate": "100001613732",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "J. J. PEREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOÃO JOSÉ PEREIRA DOS SANTOS",
+      "party": "PL",
+      "sq_candidate": "100001603179",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RODRIGO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO RODRIGUES BITTENCOURT JUNIOR",
+      "party": "DC",
+      "sq_candidate": "100001723186",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SARGENTO MENDES ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO RONALDO DE SOUZA MENDES",
+      "party": "PROS",
+      "sq_candidate": "100001599567",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "IRMAO JUACY",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JUACY CANTANHEDE DE OLIVEIRA",
+      "party": "PSC",
+      "sq_candidate": "100001620086",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JUCILEIDE GASPAR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JUCILEIDE GASPAR CASTRO GOVEIA",
+      "party": "PTB",
+      "sq_candidate": "100001648819",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JULIANO SOARES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JULIANO DA CRUZ MENDES SOARES",
+      "party": "PRTB",
+      "sq_candidate": "100001675687",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JULIETE ANDRADE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JULIETE LIMA ANDRADE DOS SANTOS",
+      "party": "AGIR",
+      "sq_candidate": "100001689555",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROF. JULIO CÉSAR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JULIO CESAR FONSÊCA PINTO",
+      "party": "PSD",
+      "sq_candidate": "100001607115",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JÚLIO MENDONÇA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JULIO CESAR MENDONCA CORREA",
+      "party": "PC DO B",
+      "sq_candidate": "100001613752",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JUSCELINO MARRECA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "JUSCELINO DA CRUZ FILGUEIRA JUNIOR",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608131",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "KARINA LEDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "KARINA LEDA BORJAS",
+      "party": "PROS",
+      "sq_candidate": "100001599546",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "KARLA BATISTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "KARLA BATISTA CABRAL SOUZA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "100001602650",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PARÁ FIGUEIREDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "KARLOS PARABUCU SANTOS FIGUEIREDO DOS ANJOS",
+      "party": "PL",
+      "sq_candidate": "100001603171",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "KARLYANE CÃMARA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "KARLYANE FERREIRA CÃMARA",
+      "party": "PRTB",
+      "sq_candidate": "100001675682",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "KELLY  BRITO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "KELLY CRISTINA DE JESUS DE BRITO",
+      "party": "PODE",
+      "sq_candidate": "100001614814",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "KESIA RAQUEL",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "KESIA RAQUEL SANTOS SOUSA",
+      "party": "AGIR",
+      "sq_candidate": "100001689556",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "KESSIA NICOLLE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "KESSIA NICOLLE SÁ DE MENEZES",
+      "party": "UNIÃO",
+      "sq_candidate": "100001607489",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "KLEBER CAMPOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "KLEBER CAMPOS GARCIA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "100001602651",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LAURINHA COLETIVO MULHERTEMVOZ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LAURILENE MADEIRA BATISTA",
+      "party": "PRTB",
+      "sq_candidate": "100001675683",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PASTOR LAZARO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LAZARO BATISTA PINTO SANTOS",
+      "party": "MDB",
+      "sq_candidate": "100001606614",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DR SARGENTO LAÉCIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LAÉCIO PEREIRA DOS SANTOS",
+      "party": "AGIR",
+      "sq_candidate": "100001689557",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LEANDRO BELLO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "LEANDRO BELLO DE SÁ ROSAS COSTA",
+      "party": "PODE",
+      "sq_candidate": "100001614815",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LEIR CALDAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LEIR CALDAS DA SILVA PEREIRA",
+      "party": "PODE",
+      "sq_candidate": "100001669454",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LENICE ALVES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LENICE ALVES DOS SANTOS",
+      "party": "CIDADANIA",
+      "sq_candidate": "100001732264",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LENILTON OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LENILTON DA SILVA OLIVEIRA",
+      "party": "PRTB",
+      "sq_candidate": "100001675680",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROF. LEONARDO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LEONARDO ALESSANDRO TEIXEIRA DA SILVA",
+      "party": "PRTB",
+      "sq_candidate": "100001675690",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LEONARDO COE",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LEONARDO DE MATOS COE SOARES",
+      "party": "PDT",
+      "sq_candidate": "100001599571",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DR LEONARDO SÁ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LEONARDO SARMENTO PIRES DE SÁ",
+      "party": "PP",
+      "sq_candidate": "100001608102",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROF LEONEL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LEONEL PEREIRA TORRES",
+      "party": "PSOL",
+      "sq_candidate": "100001713944",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "COMPANHEIRA LINDALVA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LINDALVA SERRA BARROS",
+      "party": "PC DO B",
+      "sq_candidate": "100001613746",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LINDAURA LUCENA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LINDAURA CARDOSO LUCENA",
+      "party": "AGIR",
+      "sq_candidate": "100001689558",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LÉA LOPES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LINDERLÉA LOPES SOUSA",
+      "party": "PSD",
+      "sq_candidate": "100001607111",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LIZI CASTRO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "LIZIANE DE OLIVEIRA CASTRO ALMEIDA",
+      "party": "UNIÃO",
+      "sq_candidate": "100001607481",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LOURDINHA CUNHA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "LOURDES MARIA NOGUEIRA DA CUNHA",
+      "party": "PSB",
+      "sq_candidate": "100001607083",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DR LOURIVAL LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LOURIVAL DE LIMA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608130",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LOURIVAL SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LOURIVAL DE OLIVEIRA SANTOS",
+      "party": "PODE",
+      "sq_candidate": "100001614816",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LUANDA PALÁCIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUANDA CRUZ PALACIO",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608129",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LUCAS DO COLETIVO OCUPA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUCAS MORAES DE OLIVEIRA",
+      "party": "PC DO B",
+      "sq_candidate": "100001613754",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LUCIANO LEITOA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUCIANO FERREIRA DE SOUSA",
+      "party": "PDT",
+      "sq_candidate": "100001724765",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LUCILENE RODRIGUES",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "LUCILENE RODRIGUES DA SILVA",
+      "party": "AGIR",
+      "sq_candidate": "100001689559",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROF. LUDENDORF",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUDENDORF BRANDÃO MOREIRA",
+      "party": "UNIÃO",
+      "sq_candidate": "100001607484",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LUIS ALVES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIS ALVES DOS SANTOS",
+      "party": "PTB",
+      "sq_candidate": "100001648816",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LUIS CARLOS CIDADANIA COLETIVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIS CARLOS CHAVES LIMA",
+      "party": "CIDADANIA",
+      "sq_candidate": "100001619969",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROF LUIS CARLOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUIS CARLOS SENA DE FREITAS",
+      "party": "PP",
+      "sq_candidate": "100001608100",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LUIZ HENRIQUE LULA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUIS HENRIQUE SILVA DE SOUSA",
+      "party": "PT",
+      "sq_candidate": "100001613739",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "L CARLOS COLETIVO COCAIS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIZ CARLOS MOURA",
+      "party": "PMB",
+      "sq_candidate": "100001689725",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PASTOR PORTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIZ CARLOS PORTO",
+      "party": "CIDADANIA",
+      "sq_candidate": "100001619977",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LUIZ COLETIVO QUILOMBOLA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIZ RAIMUNDO PINHEIRO",
+      "party": "PMB",
+      "sq_candidate": "100001689726",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LUZINETE MOURA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUZINETE MARIA DE MOURA SANTOS",
+      "party": "DC",
+      "sq_candidate": "100001723201",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LUZIVANDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUZIVANDA DAMASCENO DA SILVA RAMOS",
+      "party": "PSTU",
+      "sq_candidate": "100001600021",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MEG PACHECO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MAGNA PACHECO COSTA",
+      "party": "PL",
+      "sq_candidate": "100001603163",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CANETA AZUL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MANOEL JARDIM GOMES",
+      "party": "PL",
+      "sq_candidate": "100001603164",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NETO PONTES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MANOEL MACHADO DA PONTE NETO",
+      "party": "AGIR",
+      "sq_candidate": "100001689560",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MANOEL RIBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MANOEL NUNES RIBEIRO FILHO",
+      "party": "MDB",
+      "sq_candidate": "100001606615",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MAH ARAUJO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCELA DE SOUSA ARAUJO",
+      "party": "PDT",
+      "sq_candidate": "100001599587",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CAPITÃ MARCELA MOUZINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCELA SOARES MOUZINHO DA SILVA",
+      "party": "PSD",
+      "sq_candidate": "100001641228",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CORONEL MARCELLO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCELLO SOARES SANTOS",
+      "party": "UNIÃO",
+      "sq_candidate": "100001607483",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARCELO POETA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCELO ASSAD DOS SANTOS",
+      "party": "PC DO B",
+      "sq_candidate": "100001613742",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARCELO BRINGEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCELO AUGUSTO BRINGEL LEITE",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608128",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARCELO PORTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCELO JOSE PORTO COSTA",
+      "party": "AGIR",
+      "sq_candidate": "100001689561",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARCELO PENHA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCELO THADEU PENHA CARDOSO",
+      "party": "PODE",
+      "sq_candidate": "100001614808",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARCIAL LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCIAL LIMA DE ARRUDA",
+      "party": "PODE",
+      "sq_candidate": "100001614802",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARCIO COUTINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCIO AUGUSTO VASCONCELOS COUTINHO",
+      "party": "MDB",
+      "sq_candidate": "100001606616",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARCIO GAIDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCIO LOBO LIMA",
+      "party": "PSC",
+      "sq_candidate": "100001620087",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARCO AURÉLIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCO AURELIO DA SILVA AZEVEDO",
+      "party": "PSB",
+      "sq_candidate": "100001607079",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARCOS CALDAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCOS ANTONIO DE CARVALHO CALDAS",
+      "party": "PROS",
+      "sq_candidate": "100001599551",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROFESSOR MARCOS FREITAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCOS ANTONIO FELIX FREITAS",
+      "party": "REDE",
+      "sq_candidate": "100001713945",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARCOS PIRÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCOS ANTÔNIO COSTA",
+      "party": "PSDB",
+      "sq_candidate": "100001619950",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "VINICIUS LOURO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCUS VINICIUS DE OLIVEIRA PEREIRA",
+      "party": "PL",
+      "sq_candidate": "100001603169",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARIA ALICE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA ALICE DA SILVA PEREIRA",
+      "party": "CIDADANIA",
+      "sq_candidate": "100001732265",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA ALVES DE SOUSA",
+      "party": "DC",
+      "sq_candidate": "100001723189",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ANTÔNIA CUTRIM",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA ANTÔNIA PINTO CUTRIM SOUSA",
+      "party": "PV",
+      "sq_candidate": "100001613747",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CIDA SOL PROTETORA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA APARECIDA PINTO PEREIRA",
+      "party": "PSDB",
+      "sq_candidate": "100001619964",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "BALBINA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA BALBINA DOS INOCENTES PEREIRA",
+      "party": "PSC",
+      "sq_candidate": "100001620088",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROF. BERNARDETE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA BERNARDETE DOS SANTOS DOS SANTOS",
+      "party": "PMB",
+      "sq_candidate": "100001725944",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CATARINA BRASIL ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA CATARINA DA CUNHA BRITO",
+      "party": "PP",
+      "sq_candidate": "100001608093",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROFESSORA CONCEIÇÃO AGUIAR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA DA CONCEIÇÃO DE AGUIAR LOPES",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608127",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "GRAÇA SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA DA GRAÇA COSTA DOS SANTOS",
+      "party": "PSC",
+      "sq_candidate": "100001620089",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "GRAÇA DINIZ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA DA GRAÇA DINIZ",
+      "party": "PRTB",
+      "sq_candidate": "100001675664",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DALVA CAMARÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA DALVA COSTA",
+      "party": "PMB",
+      "sq_candidate": "100001689728",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DALVA MATOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA DALVA DURANS MATOS",
+      "party": "PMB",
+      "sq_candidate": "100001689727",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DANY GOMES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA DANIELE GOMES DA SILVA",
+      "party": "PSD",
+      "sq_candidate": "100001607103",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "GRAÇA CARDIAL",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MARIA DAS GRAÇAS RODRIGUES CARDIAL",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "100001602654",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROFESSORA CÁSSIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA DE CÁSSIA PEREIRA",
+      "party": "PC DO B",
+      "sq_candidate": "100001613751",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FATIMA ROCHA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA DE FATIMA ROCHA DOS SANTOS",
+      "party": "PSC",
+      "sq_candidate": "100001620090",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CRISTAL BORGES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA DE JESUS BORGES ALVES FONTES",
+      "party": "PL",
+      "sq_candidate": "100001603185",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DE JESUS AGUIAR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA DE JESUS RODRIGUES DE AGUIAR",
+      "party": "PMB",
+      "sq_candidate": "100001689721",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NAZARÉ LEITÃO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MARIA DE NAZARÉ RODRIGUES LEITÃO",
+      "party": "PSDB",
+      "sq_candidate": "100001619974",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROFESSORA SOCORRO WAQUIM",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA DO SOCORRO ALMEIDA WAQUIM",
+      "party": "PP",
+      "sq_candidate": "100001608088",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "IRMÃ ELIETE SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA ELIETE SILVA PEREIRA",
+      "party": "AGIR",
+      "sq_candidate": "100001689562",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROFESSORA SIRLANY LIANDRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA LIANDRO DA SILVA CUTRIM",
+      "party": "AGIR",
+      "sq_candidate": "100001689563",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LUCIA CANTANHEDE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA LUCIA CANTANHEDE OLIVEIRA",
+      "party": "DC",
+      "sq_candidate": "100001723204",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARIA RUTHE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA RUTHE MENDES DO CARMO REGO",
+      "party": "CIDADANIA",
+      "sq_candidate": "100001732266",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SANDRA CORREA ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA SANDRA CORREA",
+      "party": "PROS",
+      "sq_candidate": "100001599558",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SILVANETE REI DO GADO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA SILVANETE SOUSA DAMASCENO",
+      "party": "PSOL",
+      "sq_candidate": "100001725395",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LOIRA DO SALÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA ZENILDE ARAUJO",
+      "party": "PROS",
+      "sq_candidate": "100001599570",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARILENE RIBEIRO FERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARILENE RIBEIRO FERREIRA",
+      "party": "PMB",
+      "sq_candidate": "100001689730",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARINA MARQUES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARINA CRISTINA DA SILVA MARQUES",
+      "party": "PSC",
+      "sq_candidate": "100001620091",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROFESSORA MARINILDE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARINILDE ALMEIDA COSTA",
+      "party": "REDE",
+      "sq_candidate": "100001713946",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARIO DO TURISMO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIO ANTONIO DOS SANTOS JUNIOR",
+      "party": "PSC",
+      "sq_candidate": "100001620092",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARISA ROSAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARISA REGINA DUARTE TEIXEIRA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "100001732977",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARLEIDY BERNABÉ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARLEIDY DO NASCIMENTO BERNABE",
+      "party": "MDB",
+      "sq_candidate": "100001606620",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARLENE MASCARENHAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARLENE DE ABREU MASCARENHAS MENDES",
+      "party": "AGIR",
+      "sq_candidate": "100001689564",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARLY ALVES AMADINHA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARLY ALVES COSTA",
+      "party": "AGIR",
+      "sq_candidate": "100001689565",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARTA SURAMA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARTA SURAMA VIEIRA COSTA",
+      "party": "PODE",
+      "sq_candidate": "100001614809",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MATHEUS MOTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MATHEUS MOTA GONÇALO",
+      "party": "PSDB",
+      "sq_candidate": "100001619970",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MAURA BARROSO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MAURA ROGÉRIA RODRIGUES BARROSO SANTOS",
+      "party": "PSD",
+      "sq_candidate": "100001607112",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MAURICIO DANTES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MAURICIO DANTES OLIVEIRA DE SANTANA",
+      "party": "AGIR",
+      "sq_candidate": "100001689566",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PR. MAURÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MAURO DA SILVA CRUZ",
+      "party": "PROS",
+      "sq_candidate": "100001599563",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MAURÍCIO GOLTZMAN",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MAURÍCIO CÉSAR GOLTZMAN ALVES",
+      "party": "PSD",
+      "sq_candidate": "100001607104",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MAYDRA LUPHIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MAYDRA LUPHIA BORGES PINTO MORAES",
+      "party": "PRTB",
+      "sq_candidate": "100001675686",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MELISSA CLAUDINO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MELISSA COSTA CLAUDINO SILVA",
+      "party": "PL",
+      "sq_candidate": "100001603165",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MICAL DAMASCENO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "MICAL SILVA DAMASCENO",
+      "party": "PSD",
+      "sq_candidate": "100001607113",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MILENA CALAFELL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MILENA DE OLIVEIRA SANTOS CALAFELL ARAUJO",
+      "party": "DC",
+      "sq_candidate": "100001723199",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MILLA ANDRADE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MILLENA ANDRADE DOS SANTOS",
+      "party": "MDB",
+      "sq_candidate": "100001606621",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "BEM-TI-VI ARAUJO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MOISES FELIX DE ARAUJO",
+      "party": "PL",
+      "sq_candidate": "100001603153",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MOCINHO DE PACAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MOSSANIEL CARLOS MENDES",
+      "party": "PSDB",
+      "sq_candidate": "100001619958",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MYKAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MYKAL RODRIGUES BEZERRA",
+      "party": "PSOL",
+      "sq_candidate": "100001713947",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MÁVIO ROCHA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MÁVIO MORAIS ROCHA",
+      "party": "PC DO B",
+      "sq_candidate": "100001613743",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MÉRCIA BORGES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MÉRCIA REJANE BORGES DA SILVA",
+      "party": "PODE",
+      "sq_candidate": "100001669456",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NADSON DO OVO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NADSON MUNIZ ARAUJO",
+      "party": "AGIR",
+      "sq_candidate": "100001689567",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROFESSORA GRAZI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NATHALIA GRAZIELLE DOS SANTOS  SILVA",
+      "party": "PSOL",
+      "sq_candidate": "100001725390",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NAYARA BORGES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "NAYARA PINHEIRO BORGES",
+      "party": "PODE",
+      "sq_candidate": "100001669455",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NEMIAS CARVALHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "NEMIAS CARVALHO DA SILVA",
+      "party": "MDB",
+      "sq_candidate": "100001606622",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NERI DE SOUZA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NERI DE SOUZA",
+      "party": "AGIR",
+      "sq_candidate": "100001689568",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "BARBOSINHA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NEWTON BARBOSA DA CONCEICAO",
+      "party": "PROS",
+      "sq_candidate": "100001599554",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NUBIA DO HERMES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "NUBIA SILVA DE CARVALHO",
+      "party": "PV",
+      "sq_candidate": "100001613736",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROF ODIVIO NETTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ODIVIO DA SILVA REZENDE NETO",
+      "party": "PSOL",
+      "sq_candidate": "100001713939",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "EGÍDIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ORLANDO EGÍDIO SILVA",
+      "party": "PL",
+      "sq_candidate": "100001603181",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NED LEÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ORLANDO VELOSO DOS SANTOS",
+      "party": "PODE",
+      "sq_candidate": "100001614797",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "OSEAS DE PAULA ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "OSEAS DE PAULA VIANA COSTA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "100001602652",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "OSMAR FILHO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "OSMAR GOMES DOS SANTOS FILHO",
+      "party": "PDT",
+      "sq_candidate": "100001599582",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "OTHELINO NETO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "OTHELINO NOVA ALVES NETO",
+      "party": "PC DO B",
+      "sq_candidate": "100001613745",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PABLO DA SAÚDE-SOMOS MARANHÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PABLO RICARDO FERNANDES DA SILVA AMODEO",
+      "party": "MDB",
+      "sq_candidate": "100001606623",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PASTOR PASCOAL CEDRAZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PASCOAL CEDRAZ DE MIRANDA",
+      "party": "PL",
+      "sq_candidate": "100001603180",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "BAIKO ILUMINADO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PATRIK CAMPOS DE JESUS",
+      "party": "PSD",
+      "sq_candidate": "100001607105",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PAULO CESAR GRANDE",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "PAULO CESAR RIBEIRO LOBATO",
+      "party": "AGIR",
+      "sq_candidate": "100001689569",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PAULO SOCIAL",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "PAULO DA SILVA CARVALHO",
+      "party": "PMB",
+      "sq_candidate": "100001689720",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PAULO DO COLETIVO LULAMARIELLE",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PAULO DE TASSO ALVES MARTINS",
+      "party": "PSOL",
+      "sq_candidate": "100001725389",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PAULO CAPOTE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PAULO RENATO DA SILVA MARQUES",
+      "party": "PP",
+      "sq_candidate": "100001608096",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PAULO ROMÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PAULO ROMÃO MEIRELES NETO",
+      "party": "PT",
+      "sq_candidate": "100001613727",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DR PAULO ARTE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PAULO SANTANA GALVÃO",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608126",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PAULO SERGIO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "PAULO SERGIO PEREIRA DOS SANTOS",
+      "party": "PROS",
+      "sq_candidate": "100001599549",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PEDRO BARROS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PEDRO BARROS CARVALHO",
+      "party": "PL",
+      "sq_candidate": "100001603168",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PR PEDRO CANDIDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PEDRO CANDIDO NETO",
+      "party": "AGIR",
+      "sq_candidate": "100001689570",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PEDRO NERES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PEDRO HENRIQUE PITOMBEIRA NERES",
+      "party": "PSD",
+      "sq_candidate": "100001607116",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PENALDINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PENALDON JORGE RIBEIRO MOREIRA FILHO",
+      "party": "PODE",
+      "sq_candidate": "100001614798",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PRISCILA DO COLETIVO ANDIROBAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PRISCILA DE FATIMA CARVALHO COSTA",
+      "party": "PSOL",
+      "sq_candidate": "100001725366",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PRISCILA SUANY ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PRISCILA SUANY OLIVEIRA SILVA",
+      "party": "PROS",
+      "sq_candidate": "100001599565",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RAFAEL LEITOA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "RAFAEL DE BRITO SOUSA",
+      "party": "PSB",
+      "sq_candidate": "100001607074",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RAFAEL PEROTI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RAFAEL PEROTI LIMA",
+      "party": "AGIR",
+      "sq_candidate": "100001689571",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CAPELÃO RAFAEL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RAFAEL SANTANA MARREIROS",
+      "party": "PRTB",
+      "sq_candidate": "100001675666",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "MARTILENE ALMEIDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RAIMUNDA MARTILENE DA CONCEIÇÃO DE ALMEIDA",
+      "party": "PRTB",
+      "sq_candidate": "100001675689",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RAIMUNDINHA DO POVO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAIMUNDA NONATA LIMA",
+      "party": "MDB",
+      "sq_candidate": "100001606624",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "VÂNIA LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAIMUNDA VÂNIA ALMEIDA LIMA",
+      "party": "PSD",
+      "sq_candidate": "100001732839",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RAIMUNDO GUAJAJARA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RAIMUNDO CARLOS DA SILVA GUAJAJARA",
+      "party": "PROS",
+      "sq_candidate": "100001599539",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SGT DA HORA ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RAIMUNDO CONSTANCIO CASTRO DA HORA",
+      "party": "PRTB",
+      "sq_candidate": "100001675679",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "VANGICO EVANGELISTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAIMUNDO EVANGELISTA AMORIM ALCANTARA",
+      "party": "PSD",
+      "sq_candidate": "100001607106",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FLORÊNCIO NETO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "RAIMUNDO FLORÊNCIO MONTEIRO NETO",
+      "party": "PSB",
+      "sq_candidate": "100001607077",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "FILHO COQUEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RAIMUNDO JOSE MENDES FILHO",
+      "party": "PRTB",
+      "sq_candidate": "100001675684",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RAIMUNDO OLIVEIRA ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAIMUNDO NONATO COSTA OLIVEIRA",
+      "party": "PT",
+      "sq_candidate": "100001613726",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NONATO CUNHA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAIMUNDO NONATO CUNHA NETO",
+      "party": "PODE",
+      "sq_candidate": "100001614810",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NONALT MORAES",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "RAIMUNDO NONATO MORAES DE JESUS BEZERRA",
+      "party": "AGIR",
+      "sq_candidate": "100001689572",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RAIMUNDO SOARES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAIMUNDO OLIVEIRA SOARES",
+      "party": "PSD",
+      "sq_candidate": "100001607117",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RAIMUNDO RIBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RAIMUNDO RIBEIRO SILVA FILHO",
+      "party": "REDE",
+      "sq_candidate": "100001725393",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ARU SANFONEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RAIMUNDO SILVA",
+      "party": "PSOL",
+      "sq_candidate": "100001725385",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RAIMUNDO CUTRIM",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAIMUNDO SOARES CUTRIM",
+      "party": "PODE",
+      "sq_candidate": "100001614807",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "NETO SOUSA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RAIMUNDO SOUSA DE JESUS",
+      "party": "AGIR",
+      "sq_candidate": "100001689573",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RAQUEL DO  VALE ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RAQUEL ALVES DA SILVA",
+      "party": "PROS",
+      "sq_candidate": "100001599562",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RAYMARA LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAYMARA CARVALHO LIMA CRUZ",
+      "party": "PODE",
+      "sq_candidate": "100001614803",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "REGINA DO SALÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "REGINA CELIA PENHA ABREU",
+      "party": "PSB",
+      "sq_candidate": "100001731346",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "REGINA LINS DA MUNDIAL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "REGINA LINS ROCHA DA SILVA",
+      "party": "PT",
+      "sq_candidate": "100001613725",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "REGINALDO FERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "REGINALDO FERREIRA",
+      "party": "DC",
+      "sq_candidate": "100001723208",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RENAN WAYNNE - FILHO DA TERRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RENAN WAYNNE RÊGO REIS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "100001602648",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RENATO BARROS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RENATO DOS SANTOS BARROS",
+      "party": "PL",
+      "sq_candidate": "100001603175",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SARGENTO CESAR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RENNE CESAR DE ARAUJO RIBEIRO",
+      "party": "PROS",
+      "sq_candidate": "100001599557",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RICARDO MURAD",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RICARDO JORGE MURAD",
+      "party": "PSC",
+      "sq_candidate": "100001620093",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RICARDO ARRUDA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "RICARDO JOSÉ SÁ FORTES DE ARRUDA",
+      "party": "MDB",
+      "sq_candidate": "100001606625",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RICARDO LOPES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RICARDO LOPES DE SOUSA",
+      "party": "AGIR",
+      "sq_candidate": "100001689574",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RICARDO SEIDEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RICARDO SEIDEL GUIMARÃES",
+      "party": "PSD",
+      "sq_candidate": "100001607107",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RICARDO RIOS",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "RICARDO TADEU RIBEIRO PEARCE",
+      "party": "PC DO B",
+      "sq_candidate": "100001613740",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RILDO AMARAL",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "RILDO DE OLIVEIRA AMARAL",
+      "party": "PP",
+      "sq_candidate": "100001608087",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RODRIGO LAGO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "RODRIGO PIRES FERREIRA LAGO",
+      "party": "PC DO B",
+      "sq_candidate": "100001613741",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ROGERIO CAFETEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROGERIO RODRIGUES LIMA",
+      "party": "PP",
+      "sq_candidate": "100001608101",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "RONALD DIORGENS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RONALD AGO ALMEIDA DIORGENS",
+      "party": "PROS",
+      "sq_candidate": "100001599541",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ROSÂNGELA AZEVEDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSÂNGELA DE JESUS VIEIRA AZEVEDO",
+      "party": "PSD",
+      "sq_candidate": "100001607108",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ROSÂNGELA VIDAL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSÂNGELA MARIA PEREIRA VIDAL OLIVEIRA",
+      "party": "PL",
+      "sq_candidate": "100001603176",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "BAIANO DO PARQUE JAIR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RUISER DA SILVA",
+      "party": "PODE",
+      "sq_candidate": "100001614804",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SAMANTHA COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SAMANTHA ALVES PAURA",
+      "party": "MDB",
+      "sq_candidate": "100001723014",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SAMARA MENDES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SAMARA MENDES SOUSA PEREIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608123",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SAMUEL EVANGELISTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SAMUEL DE ALMEIDA EVANGELISTA",
+      "party": "PSOL",
+      "sq_candidate": "100001725391",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SANDRA MARIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SANDRA MARIA ANDRADE DAVID",
+      "party": "PL",
+      "sq_candidate": "100001603177",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SANDRA OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SANDRA MARIA OLIVEIRA SILVA",
+      "party": "PSB",
+      "sq_candidate": "100001607084",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SERGIO NOGUEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SERGIO EDUARDO NOGUEIRA DE ARAUJO",
+      "party": "PL",
+      "sq_candidate": "100001603184",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SERGIO ALBUQUERQUE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SERGIO RICARDO DE ALBUQUERQUE BOGEA",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608125",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SERGIO VIEIRA ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SERGIO RICARDO OLIVEIRA VIEIRA",
+      "party": "PROS",
+      "sq_candidate": "100001599569",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JOHN SERVULO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SERVULO NAZARENO SANTOS",
+      "party": "AGIR",
+      "sq_candidate": "100001689575",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SHARLLAM",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SHARLLAM MACIEL VIANA",
+      "party": "PSOL",
+      "sq_candidate": "100001713940",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SHEYLON RAMOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SHEYLON CHRISTIAN RAMOS E RAMOS",
+      "party": "PSB",
+      "sq_candidate": "100001607089",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SHIRLEY JANE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SHIRLEY JANE COSTA BRITO",
+      "party": "PATRIOTA",
+      "sq_candidate": "100001608124",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "COLETIVO JUSTIÇA JUIZ SIDNEY",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SIDNEY CARDOSO RAMOS",
+      "party": "PDT",
+      "sq_candidate": "100001599590",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SILMARA ALVES ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SILMARA DO NASCIMENTO ALVES",
+      "party": "PROS",
+      "sq_candidate": "100001599566",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SILVANA CELULARES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SILVANA PEREIRA SILVA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "100001602647",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SILVIA LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SILVIA LIMA FERREIRA",
+      "party": "DC",
+      "sq_candidate": "100001723192",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SILVIA CARVALHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SILVIA MARIA CARVALHO",
+      "party": "PSDB",
+      "sq_candidate": "100001619959",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SIMONE ALENCAR",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SIMONE DA SILVA ARAUJO",
+      "party": "DC",
+      "sq_candidate": "100001737555",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SININGER VIDAL DE MADUREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SININGER VIDAL DE OLIVEIRA NETO",
+      "party": "MDB",
+      "sq_candidate": "100001606626",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SOLANGE BEZERRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SOLANGE BEZERRA DE OLIVEIRA",
+      "party": "PSC",
+      "sq_candidate": "100001620094",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SOLANGE ALMEIDA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "SOLANGE DE ARAUJO SOUSA",
+      "party": "PL",
+      "sq_candidate": "100001603166",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DR SONIA SOUSA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SONIA MARIA ALVES SOUSA",
+      "party": "PSC",
+      "sq_candidate": "100001620095",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SUELLEN ALMEIDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SUELLEN ALMEIDA DOS REIS",
+      "party": "CIDADANIA",
+      "sq_candidate": "100001732267",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SUZI SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SUZENILDE BRAGA SILVA",
+      "party": "PRTB",
+      "sq_candidate": "100001675692",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "IRMÃ TASSIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "TASSIA MARINHO MENDONÇA",
+      "party": "DC",
+      "sq_candidate": "100001723200",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "TELMINHA DO BOMBOM",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "TELMA MARIA LIMA BEZERRA",
+      "party": "PRTB",
+      "sq_candidate": "100001675667",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DR. THAIZA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "THAIZA DE AGUIAR HORTEGAL",
+      "party": "PDT",
+      "sq_candidate": "100001599581",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "THIAGO MARTINS ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "THIAGO MARTINS DE MELO",
+      "party": "PCO",
+      "sq_candidate": "100001666493",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "THITO FABIO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "THITO FABIO DE SOUZA MEDEIROS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "100001602655",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "URIARLE CAMPOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "URIARLE LIMA CAMPOS",
+      "party": "PROS",
+      "sq_candidate": "100001599552",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ASSUNÇÃO COLETIVO BRIG FALCÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VALBERDAN SANTOS DE ASSUNÇÃO",
+      "party": "PRTB",
+      "sq_candidate": "100001675685",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JUNIOR VIEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VALDECY VIEIRA JUNIOR",
+      "party": "PSC",
+      "sq_candidate": "100001620096",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VALDENIR ARAÚJO LIMA",
+      "party": "CIDADANIA",
+      "sq_candidate": "100001619961",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "BARROS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VALDENY BARROS",
+      "party": "PSOL",
+      "sq_candidate": "100001713948",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "VALDIRENE CHAGAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VALDIRENE CHAGAS",
+      "party": "PSD",
+      "sq_candidate": "100001607109",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "VALERIA MACEDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VALERIA MARIA SANTOS MACEDO",
+      "party": "PODE",
+      "sq_candidate": "100001614805",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "VALMIR GOMES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VALMIR GOMES DA SILVA",
+      "party": "PRTB",
+      "sq_candidate": "100001675671",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "VALTER CANTANHEDE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VALTER ELOI CANTANHEDE JUNIOR",
+      "party": "PSC",
+      "sq_candidate": "100001620097",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROFA. VANDA ROCHA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VANDA MARIA SOUSA ROCHA",
+      "party": "PC DO B",
+      "sq_candidate": "100001613744",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "VINOLIA SOARES ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VINOLIA DOS SANTOS SOARES",
+      "party": "PROS",
+      "sq_candidate": "100001599544",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "VITORIA ALMEIDA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VITORIA GABRIELA DIAS ALMEIDA",
+      "party": "PSC",
+      "sq_candidate": "100001620098",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DRA VIVIANNE",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "VIVIANNE MARTINS COELHO E SILVA",
+      "party": "PDT",
+      "sq_candidate": "100001599580",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "WAGNER SILVA ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WAGNER CARLOS SILVA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "100001602656",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROFESSOR WALTER MAIA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WALTER THEOPHILO MAIA NETO",
+      "party": "PSTU",
+      "sq_candidate": "100001600024",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "SARGENTO WALTERVIR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WALTERVIR MOURA MATOS",
+      "party": "PRTB",
+      "sq_candidate": "100001675672",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "WAL GOMES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WALTINEIA GOMES DOS SANTOS",
+      "party": "DC",
+      "sq_candidate": "100001723210",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "PROFESSOR  BROTHER",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WELLIGTON MELO DA SILVA",
+      "party": "PROS",
+      "sq_candidate": "100001599538",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "JAIRZINHO FILHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WELLINGTON LUIS MORAES DE ALBUQUERQUE",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "100001602649",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ERIC COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "WELLRYK OLIVEIRA COSTA DA SILVA",
+      "party": "PSD",
+      "sq_candidate": "100001607118",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "WENDELL LAGES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WENDELL LAUANDE FONSECA LAGES BARBOSA",
+      "party": "PV",
+      "sq_candidate": "100001613729",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "KEKE TEIXEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WEYKLEN COELHO TEIXEIRA",
+      "party": "MDB",
+      "sq_candidate": "100001606605",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "CIARA COLETIVO TODOS MARANHÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WLICIARA SILVA CORREA",
+      "party": "PSC",
+      "sq_candidate": "100001620099",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "DR. YGLÉSIO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "YGLESIO LUCIANO MOYSES SILVA DE SOUZA",
+      "party": "PSB",
+      "sq_candidate": "100001607076",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ENFERMEIRA ZILDA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ZILDA MARTINS FONSECA SIQUEIRA",
+      "party": "PP",
+      "sq_candidate": "100001608099",
+      "state": "MA"
+    },
+    {
+      "ballot_name": "ZILMARA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ZILMARA DE JESUS LIMA",
+      "party": "PTB",
+      "sq_candidate": "100001648818",
+      "state": "MA"
+    }
+  ],
+  "count": 559,
+  "position": "deputado-estadual",
+  "uf": "MA"
+}

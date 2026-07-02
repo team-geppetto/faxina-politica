@@ -1,0 +1,836 @@
+{
+  "count": 83,
+  "deputy_id": 178986,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 9º da Emenda Constitucional nº 132, de 20 de dezembro de 2023, para permitir a concessão de créditos do Imposto sobre Bens e Serviços através de fomento indireto a doadores e patrocinadores de projetos culturais e esportivos.",
+      "id": 2631190,
+      "numero": 13,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631190"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre a aposentadoria especial no âmbito do Regime Geral de Previdência Social, estabelece seus requisitos e critérios de comprovação, define penosidade, e dá tratamento específico aos motoristas profissionais do transporte rodoviário de cargas de longa distância.",
+      "id": 2630791,
+      "numero": 163,
+      "outcome": "pending",
+      "theme": "Previdência e Assistência Social",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630791"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para dispor sobre a dispensa do serviço de empregados públicos ou privados e servidores públicos que efetivamente exercerem a função de jurado.",
+      "id": 2628942,
+      "numero": 2715,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2628942"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui a Política Nacional de Cidadania Socioambiental e estabelece diretrizes para incentivo, rastreabilidade e corresponsabilidade na destinação correta de resíduos recicláveis.",
+      "id": 2623849,
+      "numero": 2330,
+      "outcome": "pending",
+      "theme": "Meio Ambiente e Desenvolvimento Sustentável",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623849"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Autoriza a União a instituir empresa estatal, ou subsidiária de sociedade de economia mista federal, para atuar na distribuição de combustíveis, biocombustíveis e gás liquefeito de petróleo (GLP), autoriza a recomposição da presença pública em ativos estratégicos do abastecimento nacional, e estabelece diretrizes para a soberania energética, a segurança do abastecimento, a modicidade de preços e a defesa do consumidor.",
+      "id": 2616663,
+      "numero": 1853,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2616663"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Proíbe a exploração, a oferta, a promoção e a facilitação de apostas de quota fixa em todo o território nacional, revoga dispositivos das Leis nº 13.756, de 12 de dezembro de 2018, e nº 14.790, de 29 de dezembro de 2023, estabelece medidas de bloqueio de acesso, remoção de aplicações, interrupção de fluxos financeiros, responsabilização de intermediários e proteção de conteúdos de interesse público, e dá outras providências.",
+      "id": 2615935,
+      "numero": 1808,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2615935"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui a Estratégia Nacional “Eles por Elas” de Engajamento de Homens na Prevenção da Violência contra Mulheres.",
+      "id": 2615559,
+      "numero": 1782,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2615559"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui a TerraBras, empresa pública destinada à defesa da soberania nacional e ao aproveitamento dos minerais críticos ou estratégicos; estabelece o regime de partilha da produção mineral; altera o Decreto-Lei nº 227, de 28 de fevereiro de 1967, a Lei nº 8.970, de 28 de dezembro de 1994, e a Lei nº 13.575, de 26 de dezembro de 2017; e dá outras providências.",
+      "id": 2615287,
+      "numero": 1754,
+      "outcome": "unknown",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2615287"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre a restrição da propaganda de produtos e serviços relacionados à exploração, refino, distribuição e comercialização de carvão, petróleo e gás natural.",
+      "id": 2615182,
+      "numero": 1748,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2615182"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 7.716, de 8 de janeiro de 1989, para instituir mecanismos de proteção e assistência integral à vítima de crimes resultantes de discriminação ou preconceito de raça, cor, etnia, religião ou procedência nacional, com foco no atendimento especializado e na não revitimização.",
+      "id": 2608871,
+      "numero": 1157,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2608871"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui a Política Nacional de Programas e Grupos Reflexivos sobre Masculinidades, Prevenção da Violência e Cultura de Paz, estabelece seus princípios, objetivos e diretrizes, e dá outras providências",
+      "id": 2608574,
+      "numero": 1138,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2608574"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui pensão especial para pessoas com deficiência decorrente de violência doméstica e familiar; altera a Lei nº 8.213, de 24 de julho de 1991, para dispensar do cumprimento de carência o requerente de auxílio por incapacidade temporária e aposentadoria por incapacidade permanente decorrente de violência doméstica e familiar; e altera a Lei nº 11.340, de 7 de agosto de 2006, a fim de dispor sobre determinação judicial de avaliação médica, para fins de instrução do pedido de pensão especial, em caso de violência doméstica e familiar que resulte em aquisição de deficiência permanente pela ofendida ou pelo ofendido.",
+      "id": 2608238,
+      "numero": 1107,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2608238"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui a Política de Atenção Integral e Proteção às Mulheres Sobreviventes de Tentativas de Feminicídio",
+      "id": 2607582,
+      "numero": 1042,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2607582"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Tipifica a promoção de misoginia e a incitação à violência ou discriminação contra mulheres, inclusive pela organização e propagação de ideologias ou teorias misóginas, inclusive as associadas a comunidades conhecidas como “red pill”, “incel”, “MGTOW” ou denominações equivalentes.",
+      "id": 2607439,
+      "numero": 1006,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2607439"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui a Lei Cidade Segura para Mulheres. Altera a Lei nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), para incluir, entre as diretrizes gerais da política urbana, a segurança urbana em perspectiva cidadã, com prioridade para a proteção das mulheres e de outros grupos em situação de vulnerabilidade; para prever a promoção de cidades seguras para as mulheres como conteúdo a ser incorporado ao plano diretor; para instituir a auditoria urbana de segurança cidadã como instrumento de planejamento, desenho e gestão dos espaços urbanos. Estabelece medidas de apoio técnico e financeiro, produção de informações e indução federativa pela União.",
+      "id": 2607156,
+      "numero": 965,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2607156"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui a Lei da Mobilidade Segura para as Mulheres, pessoas com deficiência e pessoas idosas. Altera a Lei nº 12.587, de 3 de janeiro de 2012, para instituir diretrizes de promoção da segurança no Sistema Nacional de Mobilidade Urbana, com especial atenção às mulheres, às pessoas com deficiência e às pessoas idosas, dispor sobre segurança nas paradas e no desembarque de transporte público coletivo, no transporte individual remunerado por táxi e por aplicativo e nos trajetos de bicicleta e a pé.",
+      "id": 2607155,
+      "numero": 964,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2607155"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe as condições de trabalho na atividade de distribuição de material publicitário (entregador de panfletos)",
+      "id": 2605417,
+      "numero": 823,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605417"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre o Programa Nacional de Longevidade Assistida – PNLA.",
+      "id": 2605416,
+      "numero": 822,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605416"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei n° 11.076, de 30 de dezembro de 2004, para aperfeiçoar a transparência e a publicidade das informações relativas ao lastro dos Certificados de Direitos Creditórios do Agronegócio (CDCA), das Letras de Crédito do Agronegócio (LCA) e dos Certificados de Recebíveis do Agronegócio (CRA).",
+      "id": 2605415,
+      "numero": 821,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605415"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Mapa do Caminho Brasileiro da Transição Justa para a Economia de Baixo Carbono e o Desmatamento Zero, como instrumento da Política Nacional sobre Mudança do Clima, e altera as Leis nºs 12.114, de 9 de dezembro de 2009, que cria o Fundo Nacional sobre Mudança do Clima; 12.187, de 29 de dezembro de 2009, que institui a Política Nacional sobre Mudança do Clima; e 12.351, de 22 de dezembro de 2010, que cria o Fundo Social, para compatibilizá-las ao novo instrumento e para viabilizá-lo financeiramente.",
+      "id": 2598954,
+      "numero": 6615,
+      "outcome": "pending",
+      "theme": "Energia, Recursos Hídricos e Minerais",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2598954"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o § 4º do art. 220 da Constituição Federal para dispor sobre restrições legais à propaganda de qualquer modalidade lotérica.",
+      "id": 2596372,
+      "numero": 49,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2596372"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre o atendimento de crianças e adolescentes vítimas de violência sexual e a garantia dos seus direitos",
+      "id": 2582519,
+      "numero": 5736,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2582519"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Estabelece moratória para implantação de usinas de incineração e outras formas de geração de energia a partir da queima de resíduos sólidos urbanos, e dá outras providências.",
+      "id": 2578811,
+      "numero": 5481,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2578811"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 13.756, de 12 de dezembro de 2018, que Dispõe sobre o Fundo Nacional de Segurança Pública (FNSP), sobre a destinação do produto da arrecadação das loterias e sobre a promoção comercial e a modalidade lotérica denominada apostas de quota fixa; altera as Leis n º 8.212, de 24 de julho de 1991, 9.615, de 24 março de 1998, 10.891, de 9 de julho de 2004, 11.473, de 10 de maio de 2007, e 13.675, de 11 de junho de 2018; e revoga dispositivos das Leis n º 6.168, de 9 de dezembro de 1974, 6.717, de 12 de novembro de 1979, 8.313, de 23 de dezembro de 1991, 9.649, de 27 de maio de 1998, 10.260, de 12 de julho de 2001, 11.345, de 14 de setembro de 2006, e 13.155, de 4 de agosto de 2015, da Lei Complementar nº 79, de 7 de janeiro de 1994, e dos Decretos-Leis n º 204, de 27 de fevereiro de 1967, e 594, de 27 de maio de 1969, as Leis n º 6.905, de 11 de maio de 1981, 9.092, de 12 de setembro de 1995, 9.999, de 30 de agosto de 2000, 10.201, de 14 de fevereiro de 2001, e 10.746, de 10 de outubro de 2003, e os Decretos-Leis n º 1.405, de 20 de junho de 1975, e 1.923, de 20 de janeiro de 1982.",
+      "id": 2570520,
+      "numero": 5076,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2570520"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o inciso IX ao art. 225, §º1 da Constituição Federal, a alínea “e” ao inciso II do art. 9º, §3º e o §14 ao art. 9º da Emenda Constitucional 132/2023 para corrigir o tratamento injusto concedido pela Reforma Tributária aos agentes que atuam no setor de reciclagem, desvalorizando os materiais recicláveis e desincentivando a economia circular.",
+      "id": 2557024,
+      "numero": 34,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2557024"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Regime Especial de Partilha de Produção de Petróleo e Gás Natural na Margem Equatorial Brasileira, com destinação exclusiva dos recursos públicos à proteção ambiental e ao desenvolvimento sustentável das regiões Norte e Nordeste.",
+      "id": 2551371,
+      "numero": 4184,
+      "outcome": "pending",
+      "theme": "Energia, Recursos Hídricos e Minerais",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2551371"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Disciplina, em âmbito nacional, a aplicação do limite máximo remuneratório mensal de agentes políticos e públicos de que tratam o inciso XI do caput e os § 9º e § 11 do art. 37 da Constituição.",
+      "id": 2536213,
+      "numero": 3401,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2536213"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para definir a duração normal de trabalho semanal, suas repercussões nas horas suplementares e no trabalho em regime de compensação ou de plantão.",
+      "id": 2531337,
+      "numero": 3197,
+      "outcome": "pending",
+      "theme": "Trabalho e Emprego",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2531337"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei Complementar nº 214 de 16 de janeiro de 2025, que Institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.",
+      "id": 2510376,
+      "numero": 117,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2510376"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei Complementar nº 214 de 16 de janeiro de 2025, que Institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.",
+      "id": 2507388,
+      "numero": 115,
+      "outcome": "withdrawn",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2507388"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Concede ao Sr. Russell Alan Mittermeier o título de cidadão honorário da República Federativa do Brasil.",
+      "id": 2496159,
+      "numero": 36,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PRC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2496159"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 12.305, de 2010, que institui a Política Nacional de Resíduos Sólidos, para dispor sobre o tratamento ou a destinação de resíduos sólidos e a disposição final de rejeitos.",
+      "id": 2490346,
+      "numero": 1260,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490346"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 14.785, de 29 de dezembro de 2023, para definir os órgãos federais responsáveis pelo setor da agricultura como registrantes de agrotóxicos, de produtos técnicos e afins, e dá outras providências.",
+      "id": 2490321,
+      "numero": 1258,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490321"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 8.171, de 1991 e a Lei nº 14.133, de 2021 para proibir concessão de recursos públicos para pessoa física ou jurídica, produtora rural, que, nos 5 (cinco) anos houver destruído ou descartado sua safra; e altera a Lei nº 14.016, de 2020 para criminalizar a prática de descarte de alimentos.",
+      "id": 2487904,
+      "numero": 1132,
+      "outcome": "unknown",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487904"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a identificação dos produtos nacionais colocados à venda em mercados, supermercados, hipermercados e estabelecimentos comerciais similares, e em plataformas digitais de vendas ao consumidor.",
+      "id": 2487902,
+      "numero": 1131,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487902"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui a Política de Reciprocidade Comercial em relação a países ou blocos econômicos estrangeiros",
+      "id": 2486789,
+      "numero": 971,
+      "outcome": "pending",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2486789"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dá nova redação ao inciso XIII, do artigo 7° da Constituição Federal para dispor sobre a redução da jornada de trabalho para quatro dias por semana no Brasil.",
+      "id": 2485341,
+      "numero": 8,
+      "outcome": "archived",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485341"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei Complementar nº 214 de 16 de janeiro de 2025, que Institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.",
+      "id": 2484046,
+      "numero": 34,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2484046"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei Complementar nº 214 de 16 de janeiro de 2025, que Institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.",
+      "id": 2484045,
+      "numero": 33,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2484045"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei Complementar nº 214 de 16 de janeiro de 2025, que Institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.",
+      "id": 2484044,
+      "numero": 32,
+      "outcome": "pending",
+      "theme": "Energia, Recursos Hídricos e Minerais",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2484044"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei Complementar nº 214 de 16 de janeiro de 2025, que Institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.",
+      "id": 2484043,
+      "numero": 31,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2484043"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei Complementar nº 214 de 16 de janeiro de 2025, que Institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.",
+      "id": 2484042,
+      "numero": 30,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2484042"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei Complementar nº 214 de 16 de janeiro de 2025, que Institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.",
+      "id": 2484041,
+      "numero": 29,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2484041"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei Complementar nº 214 de 16 de janeiro de 2025, que Institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.",
+      "id": 2484040,
+      "numero": 28,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2484040"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei Complementar nº 214 de 16 de janeiro de 2025, que Institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.",
+      "id": 2484039,
+      "numero": 27,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2484039"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Imposto Sobre a Propriedade de Arma de Fogo - IPAF, de competência da União, e dá outras providências.",
+      "id": 2482491,
+      "numero": 9,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482491"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o dia 19 de novembro como o Dia da Restauração Ecológica.",
+      "id": 2474883,
+      "numero": 4659,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2474883"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera as Leis nº 7.827, de 27 de setembro de 1989, nº 5.122, de 28 de setembro de 1966, nº 1.649, de 19 de julho de 1952, nº 4.595, de 31 de dezembro de 1964, nº 1.628, de 20 de setembro de 1952, e as Leis Complementares nº 124, de 3 de janeiro de 2007, nº 125, de 3 de janeiro de 2007, e nº 129, de 8 de janeiro de 2009, a fim de regulamentar a formulação das programações regionais do Fundo Constitucional de Financiamento do Norte - FNO, do Fundo Constitucional de Financiamento do Nordeste - FNE e do Fundo Constitucional de Financiamento do Centro-Oeste - FCO, e dá outras providências.",
+      "id": 2466394,
+      "numero": 176,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466394"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei Complementar nº 200, de 2023, para excluir dos limites do Novo Arcabouço Fiscal as despesas que especifica.",
+      "id": 2463235,
+      "numero": 165,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2463235"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998 que dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente, e dá outras providências; e a Lei nº 13.260, de 16 de março de 2016 que regulamenta o disposto no inciso XLIII do art. 5º da Constituição Federal, disciplinando o terrorismo, tratando de disposições investigatórias e processuais e reformulando o conceito de organização terrorista.",
+      "id": 2458711,
+      "numero": 3635,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458711"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 9.294, de 15 de julho de 1996, para dispor sobre restrições à propaganda de alimentos ultraprocessados.",
+      "id": 2458511,
+      "numero": 3593,
+      "outcome": "unknown",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458511"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei n° 14.790, de 29 de dezembro de 2023 que dispõe sobre a modalidade lotérica denominada apostas de quota fixa; e dá outras providências.",
+      "id": 2458297,
+      "numero": 3554,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458297"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 9.503, de 1997, que institui o Código de Trânsito Brasileiro, para dispor sobre o trânsito de veículos de ajuda humanitária e de resgate de animais.",
+      "id": 2454108,
+      "numero": 3232,
+      "outcome": "pending",
+      "theme": "Viação, Transporte e Mobilidade",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2454108"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui contribuição de intervenção no domínio econômico (CIDE-Pecuária) destinada a custear o Fundo da Pecuária Limpa (FUNPECLIMP), para o financiamento de programas e ações voltados para a adoção de técnicas de agricultura de baixo carbono.",
+      "id": 2452469,
+      "numero": 3144,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2452469"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui a Política Nacional de Proteção de Rios, cria o Sistema Nacional de Rios de Proteção Permanente e dá outras providências.",
+      "id": 2448755,
+      "numero": 2842,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2448755"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o inciso III do art. 15 da Lei nº 5.010, de 30 de março de 1966.",
+      "id": 2448287,
+      "numero": 2814,
+      "outcome": "pending",
+      "theme": "Direito e Justiça",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2448287"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Concede subvenção extraordinária aos produtores de leite enquadrados na Lei 11.326/2006, prorroga o pagamento de parcela de crédito rural e dá outras providências.",
+      "id": 2448230,
+      "numero": 2811,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2448230"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o Pacto Nacional pela Restauração da Natureza e dos Biomas do Brasil, e dá outras providências.",
+      "id": 2444155,
+      "numero": 120,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2444155"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a redação do Art. 11, da Lei nº 8.629, de 25 de fevereiro de 1993, regulamenta o parágrafo único do Art. 185 da Constituição Federal, e dá outras providências.",
+      "id": 2443688,
+      "numero": 2604,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2443688"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o dia 7 de maio como o Dia Nacional dos Anfíbios.",
+      "id": 2443483,
+      "numero": 2585,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2443483"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Proíbe o uso de mercúrio no aproveitamento de substâncias minerais.",
+      "id": 2441229,
+      "numero": 2417,
+      "outcome": "pending",
+      "theme": "Energia, Recursos Hídricos e Minerais",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2441229"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o Regime Extraordinário Fiscal, Financeiro e de Contratações destinado ao enfrentamento de calamidade pública e à reconstrução da infraestrutura física e social no Estado do Rio Grande do Sul, bem como ao suporte direto às famílias afetadas.",
+      "id": 2435133,
+      "numero": 20,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2435133"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre medidas emergenciais de amparo à agricultura familiar para mitigar os impactos socioeconômicos e ambientais decorrentes do evento climático extremo que atingiu o estado do Rio Grande do Sul no mês de maio de 2024, e dá outras providências.",
+      "id": 2434302,
+      "numero": 1875,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2434302"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui a Política Nacional dos Deslocados Ambientais e Climáticos – PNDAC, estabelecendo seus direitos e fornecendo diretrizes para que o Poder Público promova sua proteção.",
+      "id": 2431186,
+      "numero": 1594,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2431186"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre o transporte de animal de estimação e de animal de assistência emocional em veículos em linha regular de transporte terrestre, aquaviário ou aéreo em todo território nacional.",
+      "id": 2430305,
+      "numero": 1462,
+      "outcome": "unknown",
+      "theme": "Viação, Transporte e Mobilidade",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430305"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei 9.605, de 12 de fevereiro de 1998 (Lei de Crimes Ambientais) e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever duplicação de prazos prescricionais aplicáveis a este tipo de crimes.",
+      "id": 2430185,
+      "numero": 1457,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430185"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre sanções administrativas e penais aplicadas a grandes possuidores ou proprietários que ocupam ou invadem áreas públicas rurais e urbanas, em todo o território nacional.",
+      "id": 2428092,
+      "numero": 1322,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428092"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Proíbe a comercialização de animais silvestres e exóticos no Brasil com a finalidade de serem criados como animais de estimação.",
+      "id": 2424280,
+      "numero": 1045,
+      "outcome": "pending",
+      "theme": "Meio Ambiente e Desenvolvimento Sustentável",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2424280"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a incidência do imposto de exportação sobre as operações relativas a animais vivos.",
+      "id": 2421311,
+      "numero": 786,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2421311"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Proíbe a criação e a comercialização de cães braquicefálicos.",
+      "id": 2418661,
+      "numero": 433,
+      "outcome": "pending",
+      "theme": "Meio Ambiente e Desenvolvimento Sustentável",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418661"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Sapo-Cururu como Anfíbio Nacional do Brasil.",
+      "id": 2412547,
+      "numero": 5977,
+      "outcome": "pending",
+      "theme": "Meio Ambiente e Desenvolvimento Sustentável",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2412547"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei 9.795 de 27 de abril de 1999, que dispõe sobre a Política Nacional de Educação Ambiental, para instituir a Campanha Plante Uma Árvore.",
+      "id": 2404369,
+      "numero": 5550,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2404369"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Cria a lei Ana Benevides que dispõe sobre o fornecimento obrigatório e gratuito de água potável em eventos artísticos, shows e festivais de música.",
+      "id": 2404276,
+      "numero": 5539,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2404276"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Concede subvenção extraordinária aos produtores de leite enquadrados na Lei 11.326/2006, prorroga o pagamento de parcela de crédito rural e dá outras providências.",
+      "id": 2399527,
+      "numero": 5213,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2399527"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a proibição da aquisição de qualquer tipo de carne de cação para fins de abastecimento de unidades públicas federais diretas ou indiretas em todo território nacional, incluindo-se terceirizadas.",
+      "id": 2394030,
+      "numero": 4837,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2394030"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre as atividades ou operações de manutenção, demolição, descomissionamento de mina, remoção, transporte de resíduos e destinação final de materiais ou produtos contendo amianto/asbesto e minerais que o contenham como contaminantes em sua composição e dá outras providências.",
+      "id": 2375035,
+      "numero": 3684,
+      "outcome": "pending",
+      "theme": "Energia, Recursos Hídricos e Minerais",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2375035"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta as Resoluções Gecex n° 353, de 23 de maio de 2022 e nº 388, de 22 de agosto de 2022 emitidas pelo Ministério da Economia.",
+      "id": 2374372,
+      "numero": 191,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374372"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a redação do inciso XIII, do art. 32, do Regimento Interno da Câmara dos Deputados, para acrescentar direitos dos animais como campo temático da Comissão de Meio Ambiente e Desenvolvimento Sustentável.",
+      "id": 2363477,
+      "numero": 67,
+      "outcome": "pending",
+      "theme": "Meio Ambiente e Desenvolvimento Sustentável",
+      "type": "PRC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2363477"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre medidas emergenciais de amparo à agricultura familiar, para mitigar os impactos socioeconômicos remanescentes da Covid-19; altera as Leis nºs 13.340, de 28 de setembro de 2016, 13.606, de 9 de\njaneiro de 2018; e 14.284, de 29 de dezembro de 2021, e dá outras providências (Lei Assis Carvalho III).",
+      "id": 2358061,
+      "numero": 2119,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358061"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 12.249, de 11 de junho de 2010, quanto à Tabela de Taxas de Serviços Metrológicos.",
+      "id": 2353913,
+      "numero": 4,
+      "outcome": "became_law",
+      "theme": "Administração Pública",
+      "type": "PLV",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2353913"
+    },
+    {
+      "ano": 2023,
+      "ementa": "“Altera a Lei nº 7.474, de 8 de maio de 1986, que dispõe sobre medidas de segurança aos ex-Presidentes da República, para limitar o uso das prerrogativas, quando exercida no exterior e em interesse privado.",
+      "id": 2349754,
+      "numero": 775,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349754"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Denomina a BR-050, entre o Distrito Federal e a cidade de Santos, de \"Rodovia Rei Pelé\".",
+      "id": 2345673,
+      "numero": 30,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345673"
+    },
+    {
+      "ano": 2023,
+      "ementa": "\"Institui o dia nacional de defesa da democracia.\"",
+      "id": 2345660,
+      "numero": 21,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345660"
+    }
+  ]
+}

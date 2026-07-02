@@ -1,0 +1,356 @@
+{
+  "count": 35,
+  "deputy_id": 141456,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 101 da Lei nº 8.069, de 13 de julho de 1990 – Estatuto da Criança e do Adolescente, para disciplinar a aplicação da medida de proteção de encaminhamento mediante Termo de Proteção.",
+      "id": 2626434,
+      "numero": 2521,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2626434"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Autoriza a União a instituir empresa estatal, ou subsidiária de sociedade de economia mista federal, para atuar na distribuição de combustíveis, biocombustíveis e gás liquefeito de petróleo (GLP), autoriza a recomposição da presença pública em ativos estratégicos do abastecimento nacional, e estabelece diretrizes para a soberania energética, a segurança do abastecimento, a modicidade de preços e a defesa do consumidor.",
+      "id": 2616663,
+      "numero": 1853,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2616663"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Proíbe a exploração, a oferta, a promoção e a facilitação de apostas de quota fixa em todo o território nacional, revoga dispositivos das Leis nº 13.756, de 12 de dezembro de 2018, e nº 14.790, de 29 de dezembro de 2023, estabelece medidas de bloqueio de acesso, remoção de aplicações, interrupção de fluxos financeiros, responsabilização de intermediários e proteção de conteúdos de interesse público, e dá outras providências.",
+      "id": 2615935,
+      "numero": 1808,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2615935"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui a Estratégia Nacional “Eles por Elas” de Engajamento de Homens na Prevenção da Violência contra Mulheres.",
+      "id": 2615559,
+      "numero": 1782,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2615559"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui a TerraBras, empresa pública destinada à defesa da soberania nacional e ao aproveitamento dos minerais críticos ou estratégicos; estabelece o regime de partilha da produção mineral; altera o Decreto-Lei nº 227, de 28 de fevereiro de 1967, a Lei nº 8.970, de 28 de dezembro de 1994, e a Lei nº 13.575, de 26 de dezembro de 2017; e dá outras providências.",
+      "id": 2615287,
+      "numero": 1754,
+      "outcome": "unknown",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2615287"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre a regulamentação dos Centros de Atendimento Educacional  Especializado (CAEEI) e autoriza o recebimento de recursos públicos por meio de convênios, transferências voluntárias e emendas parlamentares.",
+      "id": 2614042,
+      "numero": 1668,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2614042"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre o reconhecimento, valorização, proteção previdenciária e salvaguarda do ofício, saberes e práticas das parteiras tradicionais como atividade essencial à reprodução social, cultural e comunitária, e dá outras providências, nos termos da Constituição Federal.",
+      "id": 2612861,
+      "numero": 1537,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612861"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui o Regime Especial de Incentivo à Renovação da Frota do Transporte Escolar (REIRTE) e dá outras providências.",
+      "id": 2612540,
+      "numero": 82,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612540"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui a Política Nacional de Programas e Grupos Reflexivos sobre Masculinidades, Prevenção da Violência e Cultura de Paz, estabelece seus princípios, objetivos e diretrizes, e dá outras providências",
+      "id": 2608574,
+      "numero": 1138,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2608574"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui pensão especial para pessoas com deficiência decorrente de violência doméstica e familiar; altera a Lei nº 8.213, de 24 de julho de 1991, para dispensar do cumprimento de carência o requerente de auxílio por incapacidade temporária e aposentadoria por incapacidade permanente decorrente de violência doméstica e familiar; e altera a Lei nº 11.340, de 7 de agosto de 2006, a fim de dispor sobre determinação judicial de avaliação médica, para fins de instrução do pedido de pensão especial, em caso de violência doméstica e familiar que resulte em aquisição de deficiência permanente pela ofendida ou pelo ofendido.",
+      "id": 2608238,
+      "numero": 1107,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2608238"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui a Política de Atenção Integral e Proteção às Mulheres Sobreviventes de Tentativas de Feminicídio",
+      "id": 2607582,
+      "numero": 1042,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2607582"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o § 4º do art. 220 da Constituição Federal para dispor sobre restrições legais à propaganda de qualquer modalidade lotérica.",
+      "id": 2596372,
+      "numero": 49,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2596372"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Programa Nacional de Tarifa Zero para o Transporte Urbano.",
+      "id": 2591038,
+      "numero": 6088,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2591038"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre o atendimento de crianças e adolescentes vítimas de violência sexual e a garantia dos seus direitos",
+      "id": 2582519,
+      "numero": 5736,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2582519"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 13.756, de 12 de dezembro de 2018, que Dispõe sobre o Fundo Nacional de Segurança Pública (FNSP), sobre a destinação do produto da arrecadação das loterias e sobre a promoção comercial e a modalidade lotérica denominada apostas de quota fixa; altera as Leis n º 8.212, de 24 de julho de 1991, 9.615, de 24 março de 1998, 10.891, de 9 de julho de 2004, 11.473, de 10 de maio de 2007, e 13.675, de 11 de junho de 2018; e revoga dispositivos das Leis n º 6.168, de 9 de dezembro de 1974, 6.717, de 12 de novembro de 1979, 8.313, de 23 de dezembro de 1991, 9.649, de 27 de maio de 1998, 10.260, de 12 de julho de 2001, 11.345, de 14 de setembro de 2006, e 13.155, de 4 de agosto de 2015, da Lei Complementar nº 79, de 7 de janeiro de 1994, e dos Decretos-Leis n º 204, de 27 de fevereiro de 1967, e 594, de 27 de maio de 1969, as Leis n º 6.905, de 11 de maio de 1981, 9.092, de 12 de setembro de 1995, 9.999, de 30 de agosto de 2000, 10.201, de 14 de fevereiro de 2001, e 10.746, de 10 de outubro de 2003, e os Decretos-Leis n º 1.405, de 20 de junho de 1975, e 1.923, de 20 de janeiro de 1982.",
+      "id": 2570520,
+      "numero": 5076,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2570520"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Art. 1º Fica instituído o Dia Nacional em homenagem ao Pier Giorgio Frassati,  a ser comemorado, anualmente, dia 06 de abril, em todo o território nacional.",
+      "id": 2561370,
+      "numero": 4619,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2561370"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 12.587, de 3 de janeiro de 2012, para dispor sobre a cobrança pelo uso excessivo do sistema viário pelos veículos do serviço de transporte remunerado privado individual de passageiros e pelos veículos de transporte individual motorizado, para financiar a implantação de Tarifa Zero no transporte público coletivo de passageiros.",
+      "id": 2551319,
+      "numero": 4177,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2551319"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 9.478, de 1997, e a Lei nº 12.351, de 2010, para destinar parcela dos royalties devidos pela produção de petróleo e de gás natural para o custeio de tarifa zero do transporte coletivo urbano de passageiros.",
+      "id": 2543049,
+      "numero": 3932,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2543049"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Disciplina, em âmbito nacional, a aplicação do limite máximo remuneratório mensal de agentes políticos e públicos de que tratam o inciso XI do caput e os § 9º e § 11 do art. 37 da Constituição.",
+      "id": 2536213,
+      "numero": 3401,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2536213"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para definir a duração normal de trabalho semanal, suas repercussões nas horas suplementares e no trabalho em regime de compensação ou de plantão.",
+      "id": 2531337,
+      "numero": 3197,
+      "outcome": "pending",
+      "theme": "Trabalho e Emprego",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2531337"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Cria o Programa de Acolhimento ao Migrante Retornado.",
+      "id": 2525665,
+      "numero": 2904,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525665"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a redação do art. 10 da Lei n° 8.029, de 12 de abril de 1990 e dá outras providências.",
+      "id": 2525009,
+      "numero": 2831,
+      "outcome": "pending",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525009"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Grupo Parlamentar Brasil- Sérvia e dá outras providências.",
+      "id": 2520078,
+      "numero": 48,
+      "outcome": "pending",
+      "theme": "Processo Legislativo e Atuação Parlamentar",
+      "type": "PRC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520078"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o artigo 134 do Estatuto da Criança e do Adolescente, Lei 8.069, de 13 de julho de 1990, para atribuir a natureza jurídica e os direitos dos Conselheiros Tutelares e dá outras providências.",
+      "id": 2494601,
+      "numero": 1497,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2494601"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera os arts. 20 e 21 da Lei nº 8.742, de 7 de dezembro de 1993 – Lei Orgânica da Assistência Social (Loas), para instituir adicional de 30% ao benefício de prestação continuada do titular que necessitar de ajuda permanente no desempenho de atividades básicas da vida diária",
+      "id": 2463499,
+      "numero": 4024,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2463499"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para permitir a remoção eletrônica de veículos",
+      "id": 2453912,
+      "numero": 3212,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453912"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 12.212, de 20 de janeiro de 2010, para conceder desconto de 100% (cem por cento) para as tarifas de energia elétrica dos consumidores de baixa renda cuja família tenha entre seus membros portador de doença ou patologia que requeira o uso continuado de aparelhos, equipamentos ou instrumentos que, para o seu funcionamento, demandem consumo de energia elétrica.",
+      "id": 2443374,
+      "numero": 2577,
+      "outcome": "pending",
+      "theme": "Energia, Recursos Hídricos e Minerais",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2443374"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 9.503, de 1997, Código de Trânsito Brasileiro, para dispor sobre a destinação da receita arrecadada com a cobrança das multas de trânsito.",
+      "id": 2418682,
+      "numero": 441,
+      "outcome": "pending",
+      "theme": "Viação, Transporte e Mobilidade",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418682"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe a ampliação dos benefícios do Cadastro Único para Programas Sociais do Governo Federal (CadÚnico) nas condições que especifica.",
+      "id": 2417094,
+      "numero": 105,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2417094"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Termo Territorial Coletivo como instrumento urbanístico de gestão territorial caracterizado pela gestão coletiva da propriedade da terra, pela titularidade individual das construções e pela autonomia de ingresso, visando à sustentabilidade da habitação de interesse social e da outras providências.",
+      "id": 2405321,
+      "numero": 5618,
+      "outcome": "pending",
+      "theme": "Estrutura Fundiária",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2405321"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o § 8º do Art. 8° da Lei Complementar nº 173, de 27 de maio de 2020, que estabelece o Programa Federativo de Enfrentamento ao Coronavírus SARSCoV-2 (Covid-19).",
+      "id": 2374958,
+      "numero": 162,
+      "outcome": "archived",
+      "theme": "Administração Pública",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374958"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que instituiu o Código de Trânsito Brasileiro (CTB), modificando o Artigo 61, que determina as velocidades em vias urbanas e rurais, o Artigo 218, que estabelece a fiscalização de velocidades e o Artigo 280, que prevê as autuações por excesso de velocidade.",
+      "id": 2365133,
+      "numero": 2789,
+      "outcome": "pending",
+      "theme": "Viação, Transporte e Mobilidade",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2365133"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 9.503, de 1997, que institui o Código de Trânsito Brasileiro, para dispor sobre a inspeção dos veículos de transporte escolar.",
+      "id": 2364511,
+      "numero": 2764,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2364511"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Programa Mobilidade Urbana Sustentável.",
+      "id": 2355351,
+      "numero": 1743,
+      "outcome": "pending",
+      "theme": "Viação, Transporte e Mobilidade",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2355351"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Programa Tarifa Zero.",
+      "id": 2352205,
+      "numero": 1280,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2352205"
+    }
+  ]
+}

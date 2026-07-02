@@ -1,0 +1,846 @@
+{
+  "count": 84,
+  "deputy_id": 80815,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera as Leis nº 13.643, de 3 de abril de 2018, e nº 13.869, de 5 de setembro de 2019, para dispor sobre o exercício das atividades de estética e cosmetologia, assegurar condições adequadas de atuação profissional e coibir restrições indevidas ao exercício da profissão.",
+      "id": 2634848,
+      "numero": 3268,
+      "outcome": "unknown",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2634848"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera os art. 150 Constituição Federal para incluir as entidades esportivas sem fins lucrativos.",
+      "id": 2633488,
+      "numero": 15,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2633488"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 228 da Constituição Federal para admitir, em caráter excepcional, a redução da maioridade penal em casos de crimes hediondos e de crueldade extrema contra pessoas e animais.",
+      "id": 2623400,
+      "numero": 8,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623400"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera as Leis nº 12.592, de 18 de janeiro de 2012, nº 13.643, de 3 de abril de 2018, e nº 13.869, de 5 de setembro de 2019, para dispor sobre o exercício das atividades de estética e cosmetologia, assegurar condições adequadas de atuação profissional e coibir restrições indevidas ao exercício da profissão.",
+      "id": 2620846,
+      "numero": 2142,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2620846"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre a regulamentação do downgrade operacional (substituição de aeronaves por capacidade inferior) em rotas regionais consolidadas e dá outras providências",
+      "id": 2618848,
+      "numero": 2021,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2618848"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre a proibição de cobrança de tarifa do Sistema Kiss & Fly e de estacionamento em áreas de embarque/desembarque para motoristas de aplicativos em aeroportos, e dá outras providências.",
+      "id": 2617082,
+      "numero": 1879,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617082"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente - ECA), para incluir a prática de atos de extrema crueldade ou violência grave contra animais como hipótese de internação",
+      "id": 2599937,
+      "numero": 4,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599937"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Propõe a implantação da tecnologia “Botão do Pânico” nas unidades de saúde públicas ou conveniadas",
+      "id": 2596427,
+      "numero": 6398,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2596427"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a concessão de vitaliciedade do BPC para pessoas com deficiência permanente e estabelecer um benefício de transição para herdeiros em situação de vulnerabilidade, diante do falecimento do beneficiário.",
+      "id": 2582865,
+      "numero": 5747,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2582865"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a transferência simbólica temporária da sede do Governo Federal para o município de Salvador, no Estado da Bahia, na data de 2 de julho de cada ano, e dá outras providências",
+      "id": 2581652,
+      "numero": 5672,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2581652"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a criação do Programa Cestão do Povo sob a gestão da Companhia Nacional de Abastecimento (Conab), visando garantir o acesso da população a produtos alimentícios e populares a preços acessíveis, em cumprimento ao direito social à alimentação",
+      "id": 2580840,
+      "numero": 5608,
+      "outcome": "unknown",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2580840"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui a Política Nacional de Atenção Integral à Saúde Mental dos Profissionais de Segurança Pública e Privada, e dá outras providências",
+      "id": 2579952,
+      "numero": 5585,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2579952"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Programa Nacional de Rastreamento e Detecção Precoce do Câncer Colorretal por Métodos Inovadores no âmbito do Sistema Único de Saúde (SUS), e dá outras providências",
+      "id": 2579826,
+      "numero": 5581,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2579826"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a regulamentação das profissões de Recreador Infantil e Animador Infantil, estabelece seus requisitos de formação e exercício profissional, define direitos e deveres e dá outras providências.",
+      "id": 2579214,
+      "numero": 5546,
+      "outcome": "pending",
+      "theme": "Trabalho e Emprego",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2579214"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 14.598, de 14 de junho de 2023, que dispõe sobre a realização de exames em gestantes, para tratar da indicação de ultrassonografias.",
+      "id": 2576185,
+      "numero": 5420,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2576185"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a obrigatoriedade de as empresas aéreas oferecerem a opção de transporte de animais domésticos de pequeno porte em assentos ao lado de seus tutores, mediante pagamento equivalente ao valor cobrado para crianças, e dá outras providências.",
+      "id": 2576182,
+      "numero": 5418,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2576182"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 12.587, de 3 de janeiro de 2012, para incluir dispositivos que garantam previsibilidade e segurança jurídica aos motoristas parceiros de plataformas de transporte por aplicativo",
+      "id": 2571402,
+      "numero": 5136,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2571402"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990, para disciplinar a cobrança de tarifas em estacionamentos privados",
+      "id": 2570555,
+      "numero": 5083,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2570555"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a proibição da cobrança de tarifas extras, pelas empresas aéreas, para bagagens de mão de passageiros em todo o território nacional",
+      "id": 2570350,
+      "numero": 5064,
+      "outcome": "archived",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2570350"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Programa de Amparo ao Produtor Rural (PAPR) e estabelece medidas de apoio a produtores rurais afetados por desastres climáticos",
+      "id": 2569135,
+      "numero": 5029,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2569135"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a prioridade de contemplação de famílias atípicas em programas habitacionais populares de caráter social do Governo Federal",
+      "id": 2569133,
+      "numero": 5028,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2569133"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Programa de Recuperação da Autoestima e Saúde Mental de Vítimas de Violência (PRAESME) e altera a Lei nº 13.239, de 30 de dezembro de 2015, para incluir procedimentos estéticos e ampliar o acesso a cirurgias reparadoras no âmbito do Sistema Único de Saúde (SUS).",
+      "id": 2569130,
+      "numero": 5027,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2569130"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a instalação de salas sensoriais em arenas desportivas para o atendimento e a inclusão de pessoas com Transtorno do Espectro Autista (TEA), e dá outras providências",
+      "id": 2569128,
+      "numero": 5026,
+      "outcome": "unknown",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2569128"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Estabelece à obrigatoriedade de venda de lugares exclusivamente sentados em voos, proibindo a venda para viagens em pé em aviões de carreira no Brasil",
+      "id": 2562192,
+      "numero": 4651,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2562192"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 14.725, de 16 de novembro de 2023, para instituir o piso salarial nacional dos sanitaristas.",
+      "id": 2557607,
+      "numero": 4467,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2557607"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a proteção da atividade de dublagem no Brasil, estabelece regras para contratação de profissionais e empresas nacionais, regulamenta o uso de inteligência artificial na dublagem e dá outras providências.",
+      "id": 2547251,
+      "numero": 4041,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2547251"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a inclusão da vacina contra o vírus da herpes zóster no Calendário Nacional de Vacinação do SUS para pacientes oncológicos em tratamento",
+      "id": 2542004,
+      "numero": 3839,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2542004"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para obrigar o Sistema Único de Saúde a disponibilizar testes automatizados de rastreamento ocular para detecção do transtorno do espectro autista.",
+      "id": 2542003,
+      "numero": 3838,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2542003"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para obrigar o Sistema Único de Saúde a disponibilizar testes automatizados de rastreamento ocular para detecção do transtorno do espectro autista",
+      "id": 2536567,
+      "numero": 3408,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2536567"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre Programa de combate ao cyberbuling contra pessoas com deficiência",
+      "id": 2516126,
+      "numero": 2534,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2516126"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Confere o título de “Capital Nacional do Abacaxi” à cidade de Itaberaba, no Estado da Bahia",
+      "id": 2516125,
+      "numero": 2533,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2516125"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui Auxílio Emergencial Financeiro, para fins de que trata a Lei 13.153, de 2015, destinado a socorrer e assistir produtores afetados por desastres, especialmente a seca ou estiagem extremas, nos municípios da Região Centro-Norte do Estado da Bahia.",
+      "id": 2501401,
+      "numero": 1927,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2501401"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a suspensão temporária de pagamento de financiamentos relacionados à atividade agropecuária em virtude da seca na Região de Irecê - Bahia",
+      "id": 2501399,
+      "numero": 1926,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2501399"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para incluir, a conversão de multas ambientais também à proteção, acolhimento e manejo de animais domésticos abandonados",
+      "id": 2498427,
+      "numero": 1755,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2498427"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a criação da Política de Saúde Mental para a Agricultura Rural, visando à prevenção de transtornos mentais e a redução dos índices de suicídio no campo.",
+      "id": 2498371,
+      "numero": 1751,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2498371"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei Complementar 123 de 2006 e a Lei 12.815 de 2013 para reajustar limite de receita para o transportador autônomo de carga e para tornar obrigatório a disponibilização de infraestrutura de apoio para os caminhoneiros que operam nos portos brasileiros e terminais de carga",
+      "id": 2485958,
+      "numero": 55,
+      "outcome": "pending",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485958"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o art. 25 da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), para dispor sobre as hipóteses de dispensa da demonstração de exigências para transferências voluntárias em situações de emergência ou calamidade pública.",
+      "id": 2485415,
+      "numero": 50,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485415"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual, para determinar requisitos mínimos de transparência aos destinatários de recursos públicos decorrentes de emendas parlamentares",
+      "id": 2482110,
+      "numero": 1,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482110"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui Programa de Bolsa Alimentação para Pacientes Diabéticos",
+      "id": 2482108,
+      "numero": 12,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482108"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre o fornecimento gratuito de dispositivos de monitoramento contínuo de glicose – SMCG para crianças com deficiência ou com transtorno do espectro autista e dá outras providências",
+      "id": 2482106,
+      "numero": 11,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482106"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o art. 3º da Lei Complementar nº 210, de 25 de novembro de 2024, para priorizar Municípios afetados por desastres climáticos na indicação de emendas parlamentares de bancada.",
+      "id": 2480459,
+      "numero": 231,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2480459"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o §9º do artigo 166 da Constituição Federal para destinar parte dos recursos oriundos das emendas individuais a programas e ações relacionados ao Esporte.",
+      "id": 2471383,
+      "numero": 44,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2471383"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera as leis n.º 13.756, de 12 de  dezembro de 2018 e 14.790, de 29 de dezembro de 2023, para regular a publicidade de apostas esportivas e jogos on-line em outdoors em todo o território nacional e da outras providências",
+      "id": 2459379,
+      "numero": 3738,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459379"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 9.656, de 3 de junho de 1998, que dispõe sobre a saúde suplementar, para estabelecer regras para os reajustes dos planos de saúde de autogestão.",
+      "id": 2458739,
+      "numero": 3642,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458739"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Estabelece que as Operadoras de Plano de Assistência à Saúde prestem cobertura integral de todas as especialidades terapêuticas ao tratamento de saúde mental.",
+      "id": 2442867,
+      "numero": 2536,
+      "outcome": "pending",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2442867"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Autoriza a criação de linha emergencial de crédito rural e a renegociação e prorrogação de operações de crédito rural de custeio e investimento para produtores rurais de arroz, que tenham sido prejudicados pela quebra da produção em virtude de catástrofes climáticas.",
+      "id": 2441482,
+      "numero": 2434,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2441482"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Estabelece a obrigatoriedade de disponibilidade de acesso à internet em voos no espaço aéreo brasileiro, e dá outras providências",
+      "id": 2441481,
+      "numero": 2433,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2441481"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a suspensão de pagamento de financiamentos relacionados à atividade agropecuária em virtude da seca e dos incêndios no Estado da Bahia, Piauí, Maranhão e Tocantins.",
+      "id": 2436542,
+      "numero": 2062,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2436542"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 8.036, de 11 de maio de 1990, para permitir o uso do FGTS para pagamento de dívida do trabalhador inscrito no CadÚniconas condições que específica.",
+      "id": 2435149,
+      "numero": 1960,
+      "outcome": "pending",
+      "theme": "Previdência e Assistência Social",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2435149"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui a Política Nacional de Resiliência Psicossocial em resposta a desastres ambientais, dispondo de orientações sobre a prevenção, promoção e pósvenção em saúde mental. Altera a Lei 12.608, de 10 de abril de 2012, e a Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943 e dá outras providências.",
+      "id": 2434380,
+      "numero": 1883,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2434380"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Propõe a criação do Sistema Único de Saúde Animal - SUS ANIMAL destinado à promoção, proteção e recuperação da saúde e do bem-estar animal.",
+      "id": 2424099,
+      "numero": 1029,
+      "outcome": "pending",
+      "theme": "Meio Ambiente e Desenvolvimento Sustentável",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2424099"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre o reajuste periódico dos valores de remuneração dos serviços prestados ao Sistema Único de Assistência Social - SUAS, com garantia da qualidade e do equilíbrio econômico-financeiro.",
+      "id": 2418532,
+      "numero": 408,
+      "outcome": "pending",
+      "theme": "Previdência e Assistência Social",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418532"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 14.572, de 8 de maio de 2023, para dispor sobre tratamento diferenciado da saúde bucal para pessoas com deficiência",
+      "id": 2418062,
+      "numero": 313,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418062"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o inciso XIV do art. 6º da Lei n.º 7.713, de 22 de dezembro de 1988, para isentar do Imposto de Renda os proventos percebidos pelos portadores de diabetes mellitus e Lúpus.",
+      "id": 2418061,
+      "numero": 312,
+      "outcome": "pending",
+      "theme": "Previdência e Assistência Social",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418061"
+    },
+    {
+      "ano": 2024,
+      "ementa": "“Propõe a ampliação do acesso à saúde mental no Brasil no pós-pandemia, incorporando profissionais da saúde mental como psicólogos, psiquiatras, terapeutas ocupacionais, assistentes sociais, oficineiros, enfermeiros e educadores físicos e também ações articuladas que promovam saúde mental nas comunidades.”.",
+      "id": 2418060,
+      "numero": 311,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418060"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Autoriza o Poder Executivo a tornar obrigatório o ensino de Noções Básicas de Primeiros Socorros nas escolas de Ensino Médio em todo o território nacional.",
+      "id": 2418059,
+      "numero": 310,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418059"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 7.565, de 1986,para atribuir direitos, no transporte aéreo, impedindo que pessoas com até doze anos de idade incompletos paguem preço integral da passagem aérea.",
+      "id": 2391661,
+      "numero": 4739,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391661"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Estabelece políticas públicas de prevenção e promoção de saúde mental voltados aos profissionais de saúde e altera as leis nº 13.819, de 26 de abril de 2019 e nº 8.080, de 19 de setembro de 1990, a Lei Complementar nº 187, de 16 de dezembro de 2021 e o Decreto-Lei nº 5.452, de 1º de maio de 1943.",
+      "id": 2391490,
+      "numero": 4724,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391490"
+    },
+    {
+      "ano": 2023,
+      "ementa": "\"Confere o título de \"Capital Nacional do Acarajé\" à cidade de Salvador, no Estado da Bahia\".",
+      "id": 2388126,
+      "numero": 4505,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2388126"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a contratação de estagiários universitários no âmbito dos gabinetes da Câmara dos Deputados",
+      "id": 2387858,
+      "numero": 111,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PRC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2387858"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 7.565, de 1986, e a Lei nº 11.182, de 2005, para permitir que pessoas jurídicas sem sede administrativa no País operem o serviço aéreo de transporte doméstico em caráter emergencial, em rotas aéreas inoperantes.",
+      "id": 2385886,
+      "numero": 4320,
+      "outcome": "pending",
+      "theme": "Viação, Transporte e Mobilidade",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2385886"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 10.048, de 8 de novembro de 2000, que dá prioridade de atendimento às pessoas que especifica, para garantir esse direito às pessoas convalescentes em pós-operatório de cirurgias de grande porte.",
+      "id": 2376945,
+      "numero": 3827,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2376945"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Cria o Programa Ponto de Ônibus Guarnecido e dá outras providências.",
+      "id": 2374949,
+      "numero": 3673,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374949"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Acrescenta parágrafo ao art. 50 da lei nº 8.069, de 13 de julho de 1990, que “dispõe sobre o Estatuto da Criança e do Adolescente e dá outras providências” (ECA), de forma a garantir à família cadastrada em programa de acolhimento familiar prioridade na adoção de criança ou adolescente que esteja sob sua guarda.",
+      "id": 2374686,
+      "numero": 3656,
+      "outcome": "pending",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374686"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o inciso XIV da Lei nº 7.713, de 22 de dezembro de 1988, para incluir entre os rendimentos isentos do imposto de renda os proventos percebidos por pessoas portadoras de anemia falciforme.",
+      "id": 2374331,
+      "numero": 3606,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374331"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre incentivos fiscais para produção e comercialização de ônibus e demais veículos de transporte urbano elétrico ou híbrido.",
+      "id": 2372106,
+      "numero": 138,
+      "outcome": "pending",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372106"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Autoriza a União Federal a criar linha de crédito destinado ao financiamento e aquisição de veículos elétricos produzidos em território nacional.",
+      "id": 2372100,
+      "numero": 137,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372100"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Cria e regulamenta as profissões de Cuidador de Pessoa Idosa, Cuidador Infantil, Cuidador de Pessoa com Deficiência e Cuidador de Pessoa com Doença Rara e dá outras providências",
+      "id": 2368461,
+      "numero": 3004,
+      "outcome": "pending",
+      "theme": "Trabalho e Emprego",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2368461"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre o exercício da atividade profissional de salva-vidas ou guarda-vidas.",
+      "id": 2353930,
+      "numero": 1476,
+      "outcome": "pending",
+      "theme": "Trabalho e Emprego",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2353930"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Propõe federalizar Regiões de Saúde Interestaduais, como a Rede Interestadual de Atenção à Saúde do Vale do Médio São Francisco - REDE PEBA.",
+      "id": 2352186,
+      "numero": 1277,
+      "outcome": "archived",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2352186"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Acrescenta o art. 41-A à Lei nº 11.340, de 7 de agosto de 2006, para proibir de prestar concursos públicos ou assumir cargos, empregos ou funções públicas, o condenado por crimes de violência sexual virtual contra mulher",
+      "id": 2349401,
+      "numero": 691,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349401"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui política de regulamentação e linhas de crédito para estímulo à profissionalização do vendedor ambulante e dá outras providências.",
+      "id": 2349150,
+      "numero": 630,
+      "outcome": "pending",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349150"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a concessão de benefício assistencial para desabrigados decorrentes de calamidades públicas, denominado “SEGURO CALAMIDADE”, e dá outras providências",
+      "id": 2349149,
+      "numero": 629,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349149"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a possibilidade de dedução do imposto de renda (IR) de pessoas físicas e jurídicas a fundos controlados por Conselhos Municipais, Estaduais e Nacional da pessoa com deficiência, e dá outras providências",
+      "id": 2347095,
+      "numero": 290,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347095"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Concede isenção do Imposto sobre Produtos Industrializados (IPI) sobre os instrumentos e aparelhos médico-hospitalares de fabricação estrangeira, sem similares nacionais, quando adquiridos por hospitais, clínicas e consultórios, públicos ou privados",
+      "id": 2347094,
+      "numero": 289,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347094"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a obrigatoriedade de remoção dos cabos e fiação aérea, excedentes e sem uso, instalados por concessionárias que operam ou utilizam rede aérea, e dá outras providências",
+      "id": 2347093,
+      "numero": 288,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347093"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Autoriza a pessoa física ou jurídica a realizar doações, de modo facultativo, para os fundos Municipais, Estaduais e Nacional do Animal doméstico diretamente em sua Declaração de Ajuste Anual do Imposto sobre a Renda da Pessoa Física ou Jurídica, e dá outras providências",
+      "id": 2347092,
+      "numero": 287,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347092"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Dia Nacional das Pessoas com Paralisia Cerebral, a ser realizado anualmente no dia 20 de outubro, e dá outras providências",
+      "id": 2347091,
+      "numero": 286,
+      "outcome": "archived",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347091"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Dia Nacional de Atenção aos Portadores de Hidrocefalia, a ser comemorado, anualmente, no dia 25 de outubro, e dá outras providências",
+      "id": 2347090,
+      "numero": 285,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347090"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre regras de segurança para os motoristas por aplicativos, e dá outras providências",
+      "id": 2347089,
+      "numero": 284,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347089"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a vedação de benefício tributário ou de incentivos fiscais a pessoas jurídicas condenadas por crimes ambientais, e dá outras providências",
+      "id": 2347088,
+      "numero": 283,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347088"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a vedação de benefício tributário ou de incentivos fiscais a pessoas jurídicas condenadas por utilizarem mão-de-obra em condições análoga à escravidão, e dá outras providências",
+      "id": 2347087,
+      "numero": 282,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347087"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o §1º do art. 25 da Lei n° 14.113 de 25 de dezembro de 2020, que regulamenta o Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb), e dá outras providências",
+      "id": 2347086,
+      "numero": 281,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347086"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera dispositivos da Lei n° 9.715, de 25 de novembro de 1998, que dispõe sobre as contribuições para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público - PIS/PASEP e da Lei n° 7.998, de 11 de janeiro de 1990, que regula o Programa do Seguro-Desemprego, o Abono Salarial, institui o Fundo de Amparo ao Trabalhador (FAT), e dá outras providências",
+      "id": 2347085,
+      "numero": 280,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347085"
+    }
+  ]
+}

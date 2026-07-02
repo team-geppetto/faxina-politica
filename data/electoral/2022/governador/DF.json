@@ -1,0 +1,115 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "KEKA BAGNO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLEMENTINA ARAÚJO BAGNO DA SILVA",
+      "party": "PSOL",
+      "sq_candidate": "70001601117",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "CORONEL MORENO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELZIOVAN MATIAS MORENO LIMA",
+      "party": "PTB",
+      "sq_candidate": "70001667057",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "IBANEIS ROCHA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "IBANEIS ROCHA BARROS JÚNIOR",
+      "party": "MDB",
+      "sq_candidate": "70001651044",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "IZALCI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "IZALCI LUCAS FERREIRA",
+      "party": "PSDB",
+      "sq_candidate": "70001651176",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "LEANDRO GRASS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LEANDRO ANTÔNIO GRASS PEIXOTO",
+      "party": "PV",
+      "sq_candidate": "70001597108",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "LEILA DO VÔLEI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LEILA GOMES DE BARROS RÊGO",
+      "party": "PDT",
+      "sq_candidate": "70001615674",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "LUCAS SALLES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIZ CARLOS LUCAS SALLES",
+      "party": "DC",
+      "sq_candidate": "70001653885",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "PAULO OCTÁVIO PO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PAULO OCTÁVIO ALVES PEREIRA",
+      "party": "PSD",
+      "sq_candidate": "70001723172",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "PARENTE",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "RAFAEL DE CARVALHO PULLEN PARENTE",
+      "party": "PSB",
+      "sq_candidate": "70001652850",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "RENAN ARRUDA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RENAN ROSA DE ARRUDA",
+      "party": "PCO",
+      "sq_candidate": "70001676409",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "ROBSON",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROBSON RAYMUNDO DA SILVA",
+      "party": "PSTU",
+      "sq_candidate": "70001611377",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "TEODORO DA CRUZ TÉO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "TEODORO ANTONIO DA CRUZ FILHO",
+      "party": "PCB",
+      "sq_candidate": "70001699367",
+      "state": "DF"
+    }
+  ],
+  "count": 12,
+  "position": "governador",
+  "uf": "DF"
+}

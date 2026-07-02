@@ -1,0 +1,6296 @@
+{
+  "count": 478,
+  "generated_at": "2026-06-23T03:21:50.399180+00:00",
+  "matched_emenda_count": 4832,
+  "records": [
+    {
+      "deputy_id": 62881,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Saúde",
+        "Urbanismo",
+        "Agricultura",
+        "Cultura",
+        "Assistência social"
+      ],
+      "valor_empenhado": 23727019.0,
+      "valor_liquidado": 27219169.0,
+      "valor_pago": 27219169.0
+    },
+    {
+      "deputy_id": 66385,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Segurança pública",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36876024.08,
+      "valor_liquidado": 36694605.08,
+      "valor_pago": 36694605.08
+    },
+    {
+      "deputy_id": 66828,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Defesa nacional",
+        "Segurança pública",
+        "Assistência social"
+      ],
+      "valor_empenhado": 23854383.35,
+      "valor_liquidado": 17138061.0,
+      "valor_pago": 17138061.0
+    },
+    {
+      "deputy_id": 69871,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 32190970.68,
+      "valor_liquidado": 29076605.08,
+      "valor_pago": 29076605.08
+    },
+    {
+      "deputy_id": 72442,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Segurança pública",
+        "Urbanismo",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 18577518.41,
+      "valor_liquidado": 17174634.47,
+      "valor_pago": 17173146.13
+    },
+    {
+      "deputy_id": 73433,
+      "emendas_count": 16,
+      "top_funcoes": [
+        "Educação",
+        "Saúde",
+        "Encargos especiais",
+        "Assistência social",
+        "Direitos da cidadania"
+      ],
+      "valor_empenhado": 33657775.67,
+      "valor_liquidado": 20274949.26,
+      "valor_pago": 20241664.2
+    },
+    {
+      "deputy_id": 73441,
+      "emendas_count": 14,
+      "top_funcoes": [
+        "Defesa nacional",
+        "Saúde",
+        "Assistência social",
+        "Segurança pública",
+        "Direitos da cidadania"
+      ],
+      "valor_empenhado": 30302860.39,
+      "valor_liquidado": 15664963.75,
+      "valor_pago": 15627364.66
+    },
+    {
+      "deputy_id": 73486,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 20264442.08,
+      "valor_liquidado": 20096873.08,
+      "valor_pago": 20096873.08
+    },
+    {
+      "deputy_id": 73579,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Defesa nacional",
+        "Administração",
+        "Direitos da cidadania",
+        "Desporto e lazer",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 12378107.64,
+      "valor_liquidado": 6281425.59,
+      "valor_pago": 6266850.39
+    },
+    {
+      "deputy_id": 73604,
+      "emendas_count": 17,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Educação",
+        "Cultura",
+        "Saúde",
+        "Administração"
+      ],
+      "valor_empenhado": 15328129.24,
+      "valor_liquidado": 11980405.15,
+      "valor_pago": 11980405.15
+    },
+    {
+      "deputy_id": 73692,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Defesa nacional",
+        "Saúde",
+        "Agricultura",
+        "Transporte",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 32078448.0,
+      "valor_liquidado": 34078037.82,
+      "valor_pago": 33928037.82
+    },
+    {
+      "deputy_id": 73701,
+      "emendas_count": 16,
+      "top_funcoes": [
+        "Educação",
+        "Saúde",
+        "Direitos da cidadania",
+        "Cultura",
+        "Trabalho"
+      ],
+      "valor_empenhado": 28276760.3,
+      "valor_liquidado": 16573882.0,
+      "valor_pago": 16573840.0
+    },
+    {
+      "deputy_id": 73768,
+      "emendas_count": 15,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Educação",
+        "Encargos especiais",
+        "Ciência e Tecnologia"
+      ],
+      "valor_empenhado": 26828482.99,
+      "valor_liquidado": 23120207.0,
+      "valor_pago": 23120207.0
+    },
+    {
+      "deputy_id": 73778,
+      "emendas_count": 16,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Encargos especiais",
+        "Assistência social",
+        "Educação"
+      ],
+      "valor_empenhado": 25806622.3,
+      "valor_liquidado": 21610358.0,
+      "valor_pago": 21610358.0
+    },
+    {
+      "deputy_id": 73788,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Organização agrária",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 29748273.15,
+      "valor_liquidado": 25952285.15,
+      "valor_pago": 25952285.15
+    },
+    {
+      "deputy_id": 73801,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Comércio e serviços",
+        "Ciência e Tecnologia",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 35776114.08,
+      "valor_liquidado": 35604605.08,
+      "valor_pago": 35604605.08
+    },
+    {
+      "deputy_id": 73808,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde",
+        "Segurança pública",
+        "Defesa nacional"
+      ],
+      "valor_empenhado": 32934547.11,
+      "valor_liquidado": 36965576.45,
+      "valor_pago": 36870993.97
+    },
+    {
+      "deputy_id": 74041,
+      "emendas_count": 18,
+      "top_funcoes": [
+        "Organização agrária",
+        "Saúde",
+        "Educação",
+        "Cultura",
+        "Defesa nacional"
+      ],
+      "valor_empenhado": 29032705.73,
+      "valor_liquidado": 16959221.47,
+      "valor_pago": 16558058.35
+    },
+    {
+      "deputy_id": 74043,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Urbanismo",
+        "Assistência social",
+        "Agricultura"
+      ],
+      "valor_empenhado": 30155539.94,
+      "valor_liquidado": 29006591.81,
+      "valor_pago": 35691591.81
+    },
+    {
+      "deputy_id": 74057,
+      "emendas_count": 25,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde",
+        "Segurança pública",
+        "Agricultura",
+        "Trabalho"
+      ],
+      "valor_empenhado": 9478760.74,
+      "valor_liquidado": 12552185.0,
+      "valor_pago": 12552185.0
+    },
+    {
+      "deputy_id": 74060,
+      "emendas_count": 15,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Ciência e Tecnologia",
+        "Segurança pública",
+        "Urbanismo"
+      ],
+      "valor_empenhado": 19353018.21,
+      "valor_liquidado": 16647648.88,
+      "valor_pago": 16409666.12
+    },
+    {
+      "deputy_id": 74075,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37225970.08,
+      "valor_liquidado": 36839591.08,
+      "valor_pago": 36839591.08
+    },
+    {
+      "deputy_id": 74079,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275984.08,
+      "valor_liquidado": 37089605.08,
+      "valor_pago": 37089605.08
+    },
+    {
+      "deputy_id": 74084,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde"
+      ],
+      "valor_empenhado": 36776033.83,
+      "valor_liquidado": 37089605.08,
+      "valor_pago": 37089605.08
+    },
+    {
+      "deputy_id": 74090,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Indústria",
+        "Urbanismo"
+      ],
+      "valor_empenhado": 32373683.46,
+      "valor_liquidado": 2522458.15,
+      "valor_pago": 2211539.09
+    },
+    {
+      "deputy_id": 74156,
+      "emendas_count": 13,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Agricultura",
+        "Comércio e serviços",
+        "Organização agrária"
+      ],
+      "valor_empenhado": 34818727.0,
+      "valor_liquidado": 34225525.17,
+      "valor_pago": 34225361.94
+    },
+    {
+      "deputy_id": 74158,
+      "emendas_count": 12,
+      "top_funcoes": [
+        "Saúde",
+        "Cultura",
+        "Educação",
+        "Organização agrária",
+        "Direitos da cidadania"
+      ],
+      "valor_empenhado": 29873846.98,
+      "valor_liquidado": 25690515.88,
+      "valor_pago": 25403904.46
+    },
+    {
+      "deputy_id": 74160,
+      "emendas_count": 23,
+      "top_funcoes": [
+        "Educação",
+        "Saúde",
+        "Assistência social",
+        "Agricultura",
+        "Direitos da cidadania"
+      ],
+      "valor_empenhado": 32808263.52,
+      "valor_liquidado": 22751458.55,
+      "valor_pago": 22383378.9
+    },
+    {
+      "deputy_id": 74161,
+      "emendas_count": 21,
+      "top_funcoes": [
+        "Educação",
+        "Saúde",
+        "Assistência social",
+        "Cultura",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 36759048.2,
+      "valor_liquidado": 30193529.19,
+      "valor_pago": 29262586.07
+    },
+    {
+      "deputy_id": 74171,
+      "emendas_count": 25,
+      "top_funcoes": [
+        "Educação",
+        "Saúde",
+        "Cultura",
+        "Direitos da cidadania",
+        "Organização agrária"
+      ],
+      "valor_empenhado": 27593019.57,
+      "valor_liquidado": 13076708.26,
+      "valor_pago": 7187482.78
+    },
+    {
+      "deputy_id": 74253,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275983.08,
+      "valor_liquidado": 37089604.08,
+      "valor_pago": 37089604.08
+    },
+    {
+      "deputy_id": 74262,
+      "emendas_count": 13,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Assistência social",
+        "Defesa nacional",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 28545430.21,
+      "valor_liquidado": 27246448.37,
+      "valor_pago": 27220096.97
+    },
+    {
+      "deputy_id": 74270,
+      "emendas_count": 20,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Defesa nacional",
+        "Encargos especiais",
+        "Organização agrária"
+      ],
+      "valor_empenhado": 8778402.01,
+      "valor_liquidado": 7957221.88,
+      "valor_pago": 7957221.88
+    },
+    {
+      "deputy_id": 74273,
+      "emendas_count": 22,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Segurança pública",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 19377739.92,
+      "valor_liquidado": 18537395.08,
+      "valor_pago": 18537395.08
+    },
+    {
+      "deputy_id": 74317,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36791710.08,
+      "valor_liquidado": 35512360.08,
+      "valor_pago": 35512360.08
+    },
+    {
+      "deputy_id": 74371,
+      "emendas_count": 21,
+      "top_funcoes": [
+        "Educação",
+        "Saúde",
+        "Desporto e lazer",
+        "Segurança pública",
+        "Transporte"
+      ],
+      "valor_empenhado": 25896487.69,
+      "valor_liquidado": 26215221.91,
+      "valor_pago": 26177640.15
+    },
+    {
+      "deputy_id": 74374,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Educação",
+        "Segurança pública",
+        "Saúde",
+        "Agricultura",
+        "Assistência social"
+      ],
+      "valor_empenhado": 33069579.04,
+      "valor_liquidado": 21058849.65,
+      "valor_pago": 21058849.65
+    },
+    {
+      "deputy_id": 74376,
+      "emendas_count": 17,
+      "top_funcoes": [
+        "Educação",
+        "Cultura",
+        "Segurança pública",
+        "Saúde",
+        "Defesa nacional"
+      ],
+      "valor_empenhado": 21589761.77,
+      "valor_liquidado": 16660198.9,
+      "valor_pago": 17875138.64
+    },
+    {
+      "deputy_id": 74398,
+      "emendas_count": 24,
+      "top_funcoes": [
+        "Educação",
+        "Direitos da cidadania",
+        "Saúde",
+        "Agricultura",
+        "Assistência social"
+      ],
+      "valor_empenhado": 26976913.13,
+      "valor_liquidado": 20668008.19,
+      "valor_pago": 20666264.66
+    },
+    {
+      "deputy_id": 74428,
+      "emendas_count": 13,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Encargos especiais",
+        "Segurança pública",
+        "Cultura"
+      ],
+      "valor_empenhado": 24626155.4,
+      "valor_liquidado": 23878550.09,
+      "valor_pago": 23755795.59
+    },
+    {
+      "deputy_id": 74454,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37198966.36,
+      "valor_liquidado": 35627307.08,
+      "valor_pago": 35627307.08
+    },
+    {
+      "deputy_id": 74467,
+      "emendas_count": 15,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Defesa nacional",
+        "Assistência social",
+        "Gestão ambiental"
+      ],
+      "valor_empenhado": 37187538.76,
+      "valor_liquidado": 27385246.95,
+      "valor_pago": 27385246.95
+    },
+    {
+      "deputy_id": 74478,
+      "emendas_count": 13,
+      "top_funcoes": [
+        "Defesa nacional",
+        "Saúde",
+        "Educação",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 17225305.78,
+      "valor_liquidado": 16060648.28,
+      "valor_pago": 16038696.28
+    },
+    {
+      "deputy_id": 74537,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais",
+        "Urbanismo"
+      ],
+      "valor_empenhado": 14917633.36,
+      "valor_liquidado": 9004819.07,
+      "valor_pago": 8776669.33
+    },
+    {
+      "deputy_id": 74554,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Urbanismo",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37248786.96,
+      "valor_liquidado": 33227210.22,
+      "valor_pago": 33206910.22
+    },
+    {
+      "deputy_id": 74574,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36215984.09,
+      "valor_liquidado": 35648104.09,
+      "valor_pago": 35648104.09
+    },
+    {
+      "deputy_id": 74585,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Segurança pública",
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 30426417.4,
+      "valor_liquidado": 35600485.0,
+      "valor_pago": 35600485.0
+    },
+    {
+      "deputy_id": 74646,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Urbanismo",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 28889780.98,
+      "valor_liquidado": 26351932.02,
+      "valor_pago": 26300896.82
+    },
+    {
+      "deputy_id": 74784,
+      "emendas_count": 18,
+      "top_funcoes": [
+        "Educação",
+        "Direitos da cidadania",
+        "Saúde",
+        "Organização agrária",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 23952060.9,
+      "valor_liquidado": 11166824.13,
+      "valor_pago": 11155113.0
+    },
+    {
+      "deputy_id": 74848,
+      "emendas_count": 24,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Cultura",
+        "Encargos especiais",
+        "Direitos da cidadania"
+      ],
+      "valor_empenhado": 31225723.07,
+      "valor_liquidado": 13130437.01,
+      "valor_pago": 11797077.4
+    },
+    {
+      "deputy_id": 74856,
+      "emendas_count": 18,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Cultura",
+        "Defesa nacional",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 28176766.31,
+      "valor_liquidado": 20360022.31,
+      "valor_pago": 20108525.31
+    },
+    {
+      "deputy_id": 74858,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Cultura",
+        "Saúde",
+        "Gestão ambiental",
+        "Encargos especiais",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 29895905.9,
+      "valor_liquidado": 23450319.07,
+      "valor_pago": 22683835.12
+    },
+    {
+      "deputy_id": 80815,
+      "emendas_count": 15,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Encargos especiais",
+        "Educação",
+        "Direitos da cidadania"
+      ],
+      "valor_empenhado": 26931293.44,
+      "valor_liquidado": 16382716.97,
+      "valor_pago": 15988012.0
+    },
+    {
+      "deputy_id": 81055,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Ciência e Tecnologia",
+        "Desporto e lazer",
+        "Agricultura",
+        "Urbanismo"
+      ],
+      "valor_empenhado": 19957581.31,
+      "valor_liquidado": 14170789.6,
+      "valor_pago": 14162725.86
+    },
+    {
+      "deputy_id": 88256,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36929425.15,
+      "valor_liquidado": 36743046.15,
+      "valor_pago": 36743046.15
+    },
+    {
+      "deputy_id": 91228,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Gestão ambiental",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36556056.08,
+      "valor_liquidado": 36054065.08,
+      "valor_pago": 36054065.08
+    },
+    {
+      "deputy_id": 92102,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Segurança pública",
+        "Assistência social",
+        "Urbanismo",
+        "Encargos especiais",
+        "Saúde"
+      ],
+      "valor_empenhado": 36273083.09,
+      "valor_liquidado": 36042158.19,
+      "valor_pago": 36037859.41
+    },
+    {
+      "deputy_id": 92699,
+      "emendas_count": 17,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Ciência e Tecnologia",
+        "Educação",
+        "Administração"
+      ],
+      "valor_empenhado": 32105527.95,
+      "valor_liquidado": 26733067.23,
+      "valor_pago": 26729126.65
+    },
+    {
+      "deputy_id": 92776,
+      "emendas_count": 19,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde",
+        "Assistência social",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 2579455.0,
+      "valor_liquidado": 3456367.0,
+      "valor_pago": 3456367.0
+    },
+    {
+      "deputy_id": 98057,
+      "emendas_count": 19,
+      "top_funcoes": [
+        "Cultura",
+        "Saúde",
+        "Defesa nacional",
+        "Educação",
+        "Essencial à justiça"
+      ],
+      "valor_empenhado": 36867755.66,
+      "valor_liquidado": 30349867.81,
+      "valor_pago": 30229967.4
+    },
+    {
+      "deputy_id": 98148,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Ciência e Tecnologia",
+        "Saúde",
+        "Transporte",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 32183425.07,
+      "valor_liquidado": 31165946.07,
+      "valor_pago": 31165946.07
+    },
+    {
+      "deputy_id": 98615,
+      "emendas_count": 11,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Assistência social",
+        "Cultura"
+      ],
+      "valor_empenhado": 32225686.0,
+      "valor_liquidado": 31104058.0,
+      "valor_pago": 31104058.0
+    },
+    {
+      "deputy_id": 104552,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais",
+        "Agricultura"
+      ],
+      "valor_empenhado": 20276768.97,
+      "valor_liquidado": 35521406.8,
+      "valor_pago": 35521406.8
+    },
+    {
+      "deputy_id": 107283,
+      "emendas_count": 19,
+      "top_funcoes": [
+        "Direitos da cidadania",
+        "Educação",
+        "Cultura",
+        "Assistência social",
+        "Organização agrária"
+      ],
+      "valor_empenhado": 27971474.05,
+      "valor_liquidado": 24875977.97,
+      "valor_pago": 24875576.81
+    },
+    {
+      "deputy_id": 107970,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Agricultura",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 18574314.0,
+      "valor_liquidado": 32010288.99,
+      "valor_pago": 31863009.08
+    },
+    {
+      "deputy_id": 109429,
+      "emendas_count": 15,
+      "top_funcoes": [
+        "Saúde",
+        "Agricultura",
+        "Educação",
+        "Segurança pública",
+        "Indústria"
+      ],
+      "valor_empenhado": 29627307.54,
+      "valor_liquidado": 27902014.91,
+      "valor_pago": 27887813.02
+    },
+    {
+      "deputy_id": 121948,
+      "emendas_count": 14,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 32546346.25,
+      "valor_liquidado": 33701572.25,
+      "valor_pago": 33701572.25
+    },
+    {
+      "deputy_id": 122158,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais",
+        "Educação"
+      ],
+      "valor_empenhado": 33268602.86,
+      "valor_liquidado": 24022884.42,
+      "valor_pago": 24022884.42
+    },
+    {
+      "deputy_id": 122974,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Segurança pública",
+        "Cultura",
+        "Encargos especiais",
+        "Saúde"
+      ],
+      "valor_empenhado": 37251009.55,
+      "valor_liquidado": 36582958.94,
+      "valor_pago": 36569708.94
+    },
+    {
+      "deputy_id": 123086,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Segurança pública",
+        "Agricultura",
+        "Educação",
+        "Encargos especiais",
+        "Saúde"
+      ],
+      "valor_empenhado": 37271554.72,
+      "valor_liquidado": 35923314.71,
+      "valor_pago": 35810290.11
+    },
+    {
+      "deputy_id": 123756,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37259573.79,
+      "valor_liquidado": 37076194.79,
+      "valor_pago": 37076194.79
+    },
+    {
+      "deputy_id": 133439,
+      "emendas_count": 18,
+      "top_funcoes": [
+        "Saúde",
+        "Urbanismo",
+        "Segurança pública",
+        "Defesa nacional",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 30121799.71,
+      "valor_liquidado": 20702668.8,
+      "valor_pago": 19832743.23
+    },
+    {
+      "deputy_id": 133810,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 26490066.23,
+      "valor_liquidado": 16721004.0,
+      "valor_pago": 16721004.0
+    },
+    {
+      "deputy_id": 136811,
+      "emendas_count": 11,
+      "top_funcoes": [
+        "Saúde",
+        "Agricultura",
+        "Educação",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 35474165.0,
+      "valor_liquidado": 33433072.67,
+      "valor_pago": 33430615.67
+    },
+    {
+      "deputy_id": 137070,
+      "emendas_count": 13,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Segurança pública",
+        "Encargos especiais",
+        "Agricultura"
+      ],
+      "valor_empenhado": 22731946.36,
+      "valor_liquidado": 32477134.02,
+      "valor_pago": 32477134.02
+    },
+    {
+      "deputy_id": 139285,
+      "emendas_count": 25,
+      "top_funcoes": [
+        "Saúde",
+        "Cultura",
+        "Direitos da cidadania",
+        "Educação",
+        "Assistência social"
+      ],
+      "valor_empenhado": 27491931.54,
+      "valor_liquidado": 11189478.41,
+      "valor_pago": 11109096.27
+    },
+    {
+      "deputy_id": 141391,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 27516882.0,
+      "valor_liquidado": 25736163.0,
+      "valor_pago": 25736163.0
+    },
+    {
+      "deputy_id": 141398,
+      "emendas_count": 15,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Educação",
+        "Organização agrária",
+        "Direitos da cidadania"
+      ],
+      "valor_empenhado": 32578092.62,
+      "valor_liquidado": 28498053.15,
+      "valor_pago": 28198053.15
+    },
+    {
+      "deputy_id": 141408,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Desporto e lazer",
+        "Educação",
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36576054.15,
+      "valor_liquidado": 35524505.15,
+      "valor_pago": 35524505.15
+    },
+    {
+      "deputy_id": 141411,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 28876821.09,
+      "valor_liquidado": 26630392.09,
+      "valor_pago": 26630392.09
+    },
+    {
+      "deputy_id": 141421,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Assistência social"
+      ],
+      "valor_empenhado": 36276085.0,
+      "valor_liquidado": 35925985.0,
+      "valor_pago": 35925985.0
+    },
+    {
+      "deputy_id": 141431,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Agricultura",
+        "Urbanismo"
+      ],
+      "valor_empenhado": 35275739.85,
+      "valor_liquidado": 16026389.67,
+      "valor_pago": 16006123.5
+    },
+    {
+      "deputy_id": 141450,
+      "emendas_count": 11,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Agricultura",
+        "Direitos da cidadania",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 26876255.0,
+      "valor_liquidado": 18431044.55,
+      "valor_pago": 18320516.78
+    },
+    {
+      "deputy_id": 141456,
+      "emendas_count": 16,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Direitos da cidadania",
+        "Encargos especiais",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 36322044.92,
+      "valor_liquidado": 32044256.4,
+      "valor_pago": 32019011.02
+    },
+    {
+      "deputy_id": 141458,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 29176593.08,
+      "valor_liquidado": 28790215.08,
+      "valor_pago": 28790215.08
+    },
+    {
+      "deputy_id": 141459,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Assistência social",
+        "Educação"
+      ],
+      "valor_empenhado": 36275740.21,
+      "valor_liquidado": 36096311.21,
+      "valor_pago": 36096311.21
+    },
+    {
+      "deputy_id": 141464,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Educação",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37274119.04,
+      "valor_liquidado": 37033830.85,
+      "valor_pago": 37033830.85
+    },
+    {
+      "deputy_id": 141485,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 26876816.08,
+      "valor_liquidado": 26681718.08,
+      "valor_pago": 26681718.08
+    },
+    {
+      "deputy_id": 141487,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Defesa nacional",
+        "Educação",
+        "Comércio e serviços"
+      ],
+      "valor_empenhado": 37266342.6,
+      "valor_liquidado": 34618566.83,
+      "valor_pago": 34618566.83
+    },
+    {
+      "deputy_id": 141516,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Assistência social",
+        "Encargos especiais",
+        "Saúde",
+        "Cultura",
+        "Urbanismo"
+      ],
+      "valor_empenhado": 33976314.07,
+      "valor_liquidado": 34092799.03,
+      "valor_pago": 34030494.26
+    },
+    {
+      "deputy_id": 141518,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 33276385.0,
+      "valor_liquidado": 30891385.0,
+      "valor_pago": 30891385.0
+    },
+    {
+      "deputy_id": 141531,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Cultura",
+        "Urbanismo",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 32775682.0,
+      "valor_liquidado": 30826607.24,
+      "valor_pago": 30747657.23
+    },
+    {
+      "deputy_id": 141533,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Direitos da cidadania",
+        "Desporto e lazer",
+        "Cultura"
+      ],
+      "valor_empenhado": 13178288.79,
+      "valor_liquidado": 5013782.0,
+      "valor_pago": 5012390.0
+    },
+    {
+      "deputy_id": 141555,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Defesa nacional",
+        "Direitos da cidadania",
+        "Cultura"
+      ],
+      "valor_empenhado": 2235505.63,
+      "valor_liquidado": 1593958.0,
+      "valor_pago": 1593958.0
+    },
+    {
+      "deputy_id": 143084,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Agricultura",
+        "Urbanismo",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37253775.46,
+      "valor_liquidado": 34425433.4,
+      "valor_pago": 34416556.31
+    },
+    {
+      "deputy_id": 143632,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275201.11,
+      "valor_liquidado": 36916293.6,
+      "valor_pago": 36789460.6
+    },
+    {
+      "deputy_id": 150418,
+      "emendas_count": 11,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Encargos especiais",
+        "Urbanismo",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 25525676.45,
+      "valor_liquidado": 15848532.97,
+      "valor_pago": 15554947.54
+    },
+    {
+      "deputy_id": 152605,
+      "emendas_count": 21,
+      "top_funcoes": [
+        "Educação",
+        "Direitos da cidadania",
+        "Saúde",
+        "Cultura",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 24315011.94,
+      "valor_liquidado": 10376156.0,
+      "valor_pago": 10376056.0
+    },
+    {
+      "deputy_id": 153423,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 23503762.23,
+      "valor_liquidado": 22292257.48,
+      "valor_pago": 22292257.48
+    },
+    {
+      "deputy_id": 156190,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Educação",
+        "Comércio e serviços"
+      ],
+      "valor_empenhado": 36845756.72,
+      "valor_liquidado": 16789043.94,
+      "valor_pago": 16789043.94
+    },
+    {
+      "deputy_id": 157130,
+      "emendas_count": 14,
+      "top_funcoes": [
+        "Saúde",
+        "Direitos da cidadania",
+        "Educação",
+        "Gestão ambiental",
+        "Cultura"
+      ],
+      "valor_empenhado": 30972594.23,
+      "valor_liquidado": 26941850.08,
+      "valor_pago": 26941850.08
+    },
+    {
+      "deputy_id": 160161,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Defesa nacional",
+        "Desporto e lazer",
+        "Cultura"
+      ],
+      "valor_empenhado": 34275827.96,
+      "valor_liquidado": 14324973.78,
+      "valor_pago": 13923173.78
+    },
+    {
+      "deputy_id": 160508,
+      "emendas_count": 25,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 10878625.0,
+      "valor_liquidado": 10801525.0,
+      "valor_pago": 10801525.0
+    },
+    {
+      "deputy_id": 160512,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Ciência e Tecnologia",
+        "Educação",
+        "Direitos da cidadania"
+      ],
+      "valor_empenhado": 26376893.74,
+      "valor_liquidado": 26092259.74,
+      "valor_pago": 25846161.76
+    },
+    {
+      "deputy_id": 160517,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Comércio e serviços",
+        "Agricultura",
+        "Organização agrária",
+        "Assistência social"
+      ],
+      "valor_empenhado": 12578404.15,
+      "valor_liquidado": 11468545.15,
+      "valor_pago": 11468545.15
+    },
+    {
+      "deputy_id": 160518,
+      "emendas_count": 2,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde"
+      ],
+      "valor_empenhado": 37275984.08,
+      "valor_liquidado": 37089605.08,
+      "valor_pago": 37089605.08
+    },
+    {
+      "deputy_id": 160527,
+      "emendas_count": 12,
+      "top_funcoes": [
+        "Saúde",
+        "Agricultura",
+        "Defesa nacional",
+        "Segurança pública",
+        "Assistência social"
+      ],
+      "valor_empenhado": 34807386.78,
+      "valor_liquidado": 34050728.91,
+      "valor_pago": 34050728.91
+    },
+    {
+      "deputy_id": 160535,
+      "emendas_count": 17,
+      "top_funcoes": [
+        "Organização agrária",
+        "Saúde",
+        "Trabalho",
+        "Educação",
+        "Agricultura"
+      ],
+      "valor_empenhado": 17974727.41,
+      "valor_liquidado": 15223856.17,
+      "valor_pago": 14823875.0
+    },
+    {
+      "deputy_id": 160538,
+      "emendas_count": 22,
+      "top_funcoes": [
+        "Educação",
+        "Agricultura",
+        "Saúde",
+        "Direitos da cidadania",
+        "Trabalho"
+      ],
+      "valor_empenhado": 26911228.33,
+      "valor_liquidado": 18899978.79,
+      "valor_pago": 18054047.69
+    },
+    {
+      "deputy_id": 160541,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Urbanismo",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 32251547.39,
+      "valor_liquidado": 8025310.78,
+      "valor_pago": 8024633.51
+    },
+    {
+      "deputy_id": 160545,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Educação",
+        "Segurança pública",
+        "Urbanismo"
+      ],
+      "valor_empenhado": 22178117.58,
+      "valor_liquidado": 3308253.0,
+      "valor_pago": 3308253.0
+    },
+    {
+      "deputy_id": 160548,
+      "emendas_count": 11,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Cultura",
+        "Organização agrária",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 27626920.08,
+      "valor_liquidado": 26876781.08,
+      "valor_pago": 26876781.08
+    },
+    {
+      "deputy_id": 160552,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37265444.08,
+      "valor_liquidado": 34378626.08,
+      "valor_pago": 34378626.08
+    },
+    {
+      "deputy_id": 160553,
+      "emendas_count": 15,
+      "top_funcoes": [
+        "Saúde",
+        "Agricultura",
+        "Segurança pública",
+        "Encargos especiais",
+        "Cultura"
+      ],
+      "valor_empenhado": 27566100.21,
+      "valor_liquidado": 24945418.26,
+      "valor_pago": 24925533.76
+    },
+    {
+      "deputy_id": 160556,
+      "emendas_count": 23,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Direitos da cidadania",
+        "Agricultura",
+        "Assistência social"
+      ],
+      "valor_empenhado": 34093743.79,
+      "valor_liquidado": 19714448.6,
+      "valor_pago": 19312203.16
+    },
+    {
+      "deputy_id": 160558,
+      "emendas_count": 12,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Cultura",
+        "Direitos da cidadania",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 24109602.0,
+      "valor_liquidado": 20734277.0,
+      "valor_pago": 20734277.0
+    },
+    {
+      "deputy_id": 160559,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Agricultura",
+        "Urbanismo",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 35673041.09,
+      "valor_liquidado": 34470220.09,
+      "valor_pago": 34470220.09
+    },
+    {
+      "deputy_id": 160569,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Urbanismo",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 17527625.36,
+      "valor_liquidado": 17453432.63,
+      "valor_pago": 17426136.01
+    },
+    {
+      "deputy_id": 160575,
+      "emendas_count": 15,
+      "top_funcoes": [
+        "Direitos da cidadania",
+        "Cultura",
+        "Saúde",
+        "Assistência social",
+        "Comunicações"
+      ],
+      "valor_empenhado": 30397868.94,
+      "valor_liquidado": 3753171.67,
+      "valor_pago": 3752761.67
+    },
+    {
+      "deputy_id": 160588,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde",
+        "Transporte",
+        "Segurança pública",
+        "Urbanismo",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 35166639.05,
+      "valor_liquidado": 34434851.05,
+      "valor_pago": 34422941.62
+    },
+    {
+      "deputy_id": 160591,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Educação",
+        "Assistência social",
+        "Urbanismo"
+      ],
+      "valor_empenhado": 29013646.0,
+      "valor_liquidado": 25754622.0,
+      "valor_pago": 25754622.0
+    },
+    {
+      "deputy_id": 160592,
+      "emendas_count": 16,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Organização agrária",
+        "Assistência social",
+        "Direitos da cidadania"
+      ],
+      "valor_empenhado": 13927201.71,
+      "valor_liquidado": 8961983.15,
+      "valor_pago": 8914330.57
+    },
+    {
+      "deputy_id": 160598,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 33578351.91,
+      "valor_liquidado": 31937249.99,
+      "valor_pago": 31934189.89
+    },
+    {
+      "deputy_id": 160599,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 34456069.33,
+      "valor_liquidado": 30938780.12,
+      "valor_pago": 30938780.12
+    },
+    {
+      "deputy_id": 160600,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Urbanismo"
+      ],
+      "valor_empenhado": 33775396.88,
+      "valor_liquidado": 19083149.81,
+      "valor_pago": 18657031.43
+    },
+    {
+      "deputy_id": 160601,
+      "emendas_count": 18,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 13028408.08,
+      "valor_liquidado": 13439000.0,
+      "valor_pago": 13439000.0
+    },
+    {
+      "deputy_id": 160604,
+      "emendas_count": 25,
+      "top_funcoes": [
+        "Educação",
+        "Direitos da cidadania",
+        "Saúde",
+        "Cultura",
+        "Essencial à justiça"
+      ],
+      "valor_empenhado": 37025771.74,
+      "valor_liquidado": 18453090.11,
+      "valor_pago": 17795199.09
+    },
+    {
+      "deputy_id": 160610,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 19577725.86,
+      "valor_liquidado": 18156322.08,
+      "valor_pago": 18156322.08
+    },
+    {
+      "deputy_id": 160621,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Educação",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 20553532.76,
+      "valor_liquidado": 17580387.8,
+      "valor_pago": 17508802.3
+    },
+    {
+      "deputy_id": 160629,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 11778535.0,
+      "valor_liquidado": 11578519.0,
+      "valor_pago": 11578519.0
+    },
+    {
+      "deputy_id": 160632,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Agricultura",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37075892.1,
+      "valor_liquidado": 36596715.47,
+      "valor_pago": 36596715.47
+    },
+    {
+      "deputy_id": 160635,
+      "emendas_count": 23,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Defesa nacional",
+        "Segurança pública",
+        "Educação"
+      ],
+      "valor_empenhado": 12635419.52,
+      "valor_liquidado": 16990482.54,
+      "valor_pago": 16803397.87
+    },
+    {
+      "deputy_id": 160640,
+      "emendas_count": 13,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Cultura",
+        "Educação",
+        "Assistência social"
+      ],
+      "valor_empenhado": 19563306.7,
+      "valor_liquidado": 12184882.08,
+      "valor_pago": 12184882.08
+    },
+    {
+      "deputy_id": 160642,
+      "emendas_count": 13,
+      "top_funcoes": [
+        "Defesa nacional",
+        "Direitos da cidadania",
+        "Encargos especiais",
+        "Saúde",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 24449119.02,
+      "valor_liquidado": 31377968.28,
+      "valor_pago": 31377960.09
+    },
+    {
+      "deputy_id": 160665,
+      "emendas_count": 20,
+      "top_funcoes": [
+        "Educação",
+        "Saúde",
+        "Segurança pública",
+        "Defesa nacional",
+        "Urbanismo"
+      ],
+      "valor_empenhado": 17074594.04,
+      "valor_liquidado": 17105562.25,
+      "valor_pago": 17101419.74
+    },
+    {
+      "deputy_id": 160666,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Defesa nacional",
+        "Saúde",
+        "Educação",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36087875.46,
+      "valor_liquidado": 34261988.93,
+      "valor_pago": 34082808.93
+    },
+    {
+      "deputy_id": 160673,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Saúde",
+        "Transporte",
+        "Segurança pública",
+        "Direitos da cidadania",
+        "Assistência social"
+      ],
+      "valor_empenhado": 35723987.32,
+      "valor_liquidado": 31309860.08,
+      "valor_pago": 31309860.08
+    },
+    {
+      "deputy_id": 160674,
+      "emendas_count": 12,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Assistência social",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 36180663.07,
+      "valor_liquidado": 35344993.07,
+      "valor_pago": 35344993.07
+    },
+    {
+      "deputy_id": 160758,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Segurança pública",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 26124258.25,
+      "valor_liquidado": 20057994.46,
+      "valor_pago": 20054592.93
+    },
+    {
+      "deputy_id": 160976,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Comércio e serviços"
+      ],
+      "valor_empenhado": 37275985.0,
+      "valor_liquidado": 34275000.0,
+      "valor_pago": 34275000.0
+    },
+    {
+      "deputy_id": 161440,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36975984.08,
+      "valor_liquidado": 36592605.08,
+      "valor_pago": 36592605.08
+    },
+    {
+      "deputy_id": 161550,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Agricultura",
+        "Encargos especiais",
+        "Assistência social"
+      ],
+      "valor_empenhado": 35016146.18,
+      "valor_liquidado": 32484499.93,
+      "valor_pago": 32427776.61
+    },
+    {
+      "deputy_id": 162067,
+      "emendas_count": 20,
+      "top_funcoes": [
+        "Educação",
+        "Direitos da cidadania",
+        "Saúde",
+        "Urbanismo",
+        "Cultura"
+      ],
+      "valor_empenhado": 32038880.1,
+      "valor_liquidado": 10900077.1,
+      "valor_pago": 10827939.1
+    },
+    {
+      "deputy_id": 162332,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Saúde",
+        "Ciência e Tecnologia",
+        "Agricultura",
+        "Educação",
+        "Comércio e serviços"
+      ],
+      "valor_empenhado": 32643030.3,
+      "valor_liquidado": 30197301.0,
+      "valor_pago": 30197301.0
+    },
+    {
+      "deputy_id": 165470,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Encargos especiais",
+        "Assistência social"
+      ],
+      "valor_empenhado": 19277309.47,
+      "valor_liquidado": 32110848.32,
+      "valor_pago": 32084117.39
+    },
+    {
+      "deputy_id": 166402,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 30926430.39,
+      "valor_liquidado": 31341806.39,
+      "valor_pago": 31341806.39
+    },
+    {
+      "deputy_id": 171617,
+      "emendas_count": 23,
+      "top_funcoes": [
+        "Saúde",
+        "Direitos da cidadania",
+        "Cultura",
+        "Segurança pública",
+        "Educação"
+      ],
+      "valor_empenhado": 26558699.56,
+      "valor_liquidado": 22450813.31,
+      "valor_pago": 22446357.67
+    },
+    {
+      "deputy_id": 171623,
+      "emendas_count": 15,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais",
+        "Educação",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 35073985.21,
+      "valor_liquidado": 29037386.54,
+      "valor_pago": 29004235.66
+    },
+    {
+      "deputy_id": 171786,
+      "emendas_count": 14,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Administração",
+        "Trabalho",
+        "Urbanismo"
+      ],
+      "valor_empenhado": 22950934.5,
+      "valor_liquidado": 30132198.97,
+      "valor_pago": 30121156.88
+    },
+    {
+      "deputy_id": 178829,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social"
+      ],
+      "valor_empenhado": 19277785.0,
+      "valor_liquidado": 19277785.0,
+      "valor_pago": 19277785.0
+    },
+    {
+      "deputy_id": 178831,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde"
+      ],
+      "valor_empenhado": 22236784.15,
+      "valor_liquidado": 22119605.15,
+      "valor_pago": 22119605.15
+    },
+    {
+      "deputy_id": 178832,
+      "emendas_count": 12,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Educação",
+        "Desporto e lazer",
+        "Agricultura"
+      ],
+      "valor_empenhado": 28340457.17,
+      "valor_liquidado": 29545521.83,
+      "valor_pago": 29545521.83
+    },
+    {
+      "deputy_id": 178835,
+      "emendas_count": 14,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Assistência social",
+        "Defesa nacional",
+        "Ciência e Tecnologia"
+      ],
+      "valor_empenhado": 21127255.15,
+      "valor_liquidado": 20348519.67,
+      "valor_pago": 20325108.41
+    },
+    {
+      "deputy_id": 178843,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 27276985.0,
+      "valor_liquidado": 27090985.0,
+      "valor_pago": 27090985.0
+    },
+    {
+      "deputy_id": 178854,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Agricultura",
+        "Direitos da cidadania",
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 21123297.7,
+      "valor_liquidado": 19705455.08,
+      "valor_pago": 19705455.08
+    },
+    {
+      "deputy_id": 178857,
+      "emendas_count": 13,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Cultura",
+        "Organização agrária",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 27875573.68,
+      "valor_liquidado": 25351272.58,
+      "valor_pago": 25323176.4
+    },
+    {
+      "deputy_id": 178858,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 33676345.0,
+      "valor_liquidado": 33490345.0,
+      "valor_pago": 33490345.0
+    },
+    {
+      "deputy_id": 178860,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Assistência social",
+        "Urbanismo",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 34962405.34,
+      "valor_liquidado": 32004081.98,
+      "valor_pago": 31711811.98
+    },
+    {
+      "deputy_id": 178866,
+      "emendas_count": 20,
+      "top_funcoes": [
+        "Direitos da cidadania",
+        "Saúde",
+        "Trabalho",
+        "Assistência social",
+        "Organização agrária"
+      ],
+      "valor_empenhado": 23317523.82,
+      "valor_liquidado": 16410612.0,
+      "valor_pago": 16410612.0
+    },
+    {
+      "deputy_id": 178871,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde",
+        "Desporto e lazer",
+        "Assistência social"
+      ],
+      "valor_empenhado": 33776333.08,
+      "valor_liquidado": 32234855.08,
+      "valor_pago": 32234855.08
+    },
+    {
+      "deputy_id": 178873,
+      "emendas_count": 23,
+      "top_funcoes": [
+        "Saúde",
+        "Direitos da cidadania",
+        "Organização agrária",
+        "Gestão ambiental",
+        "Assistência social"
+      ],
+      "valor_empenhado": 35047589.45,
+      "valor_liquidado": 26500386.9,
+      "valor_pago": 26500386.9
+    },
+    {
+      "deputy_id": 178876,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde",
+        "Cultura",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 29376775.0,
+      "valor_liquidado": 33066016.9,
+      "valor_pago": 33066016.9
+    },
+    {
+      "deputy_id": 178881,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Educação",
+        "Urbanismo",
+        "Saúde"
+      ],
+      "valor_empenhado": 37275985.0,
+      "valor_liquidado": 32376729.85,
+      "valor_pago": 32346403.36
+    },
+    {
+      "deputy_id": 178882,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275589.99,
+      "valor_liquidado": 35726490.0,
+      "valor_pago": 35726490.0
+    },
+    {
+      "deputy_id": 178887,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Educação",
+        "Saúde",
+        "Agricultura",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 31776508.7,
+      "valor_liquidado": 30118698.37,
+      "valor_pago": 30023113.95
+    },
+    {
+      "deputy_id": 178895,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 16778034.15,
+      "valor_liquidado": 16615275.15,
+      "valor_pago": 16615275.15
+    },
+    {
+      "deputy_id": 178896,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Urbanismo",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 23475764.08,
+      "valor_liquidado": 22564506.08,
+      "valor_pago": 22237706.08
+    },
+    {
+      "deputy_id": 178905,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 17277985.0,
+      "valor_liquidado": 32343452.0,
+      "valor_pago": 32343452.0
+    },
+    {
+      "deputy_id": 178908,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275860.93,
+      "valor_liquidado": 36153795.02,
+      "valor_pago": 36150694.52
+    },
+    {
+      "deputy_id": 178910,
+      "emendas_count": 12,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Defesa nacional",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 12128009.0,
+      "valor_liquidado": 24403527.0,
+      "valor_pago": 24403527.0
+    },
+    {
+      "deputy_id": 178927,
+      "emendas_count": 17,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais",
+        "Direitos da cidadania",
+        "Gestão ambiental"
+      ],
+      "valor_empenhado": 25122853.94,
+      "valor_liquidado": 24492396.4,
+      "valor_pago": 24492396.4
+    },
+    {
+      "deputy_id": 178929,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Ciência e Tecnologia",
+        "Desporto e lazer",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 33721996.4,
+      "valor_liquidado": 24784620.16,
+      "valor_pago": 24784620.16
+    },
+    {
+      "deputy_id": 178931,
+      "emendas_count": 13,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Direitos da cidadania",
+        "Comércio e serviços",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 22277485.0,
+      "valor_liquidado": 33204589.53,
+      "valor_pago": 33204589.53
+    },
+    {
+      "deputy_id": 178933,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Ciência e Tecnologia",
+        "Desporto e lazer",
+        "Educação"
+      ],
+      "valor_empenhado": 30782138.92,
+      "valor_liquidado": 28210823.97,
+      "valor_pago": 28210794.72
+    },
+    {
+      "deputy_id": 178934,
+      "emendas_count": 15,
+      "top_funcoes": [
+        "Educação",
+        "Saúde",
+        "Defesa nacional",
+        "Assistência social",
+        "Essencial à justiça"
+      ],
+      "valor_empenhado": 25163214.48,
+      "valor_liquidado": 15617928.98,
+      "valor_pago": 15534289.78
+    },
+    {
+      "deputy_id": 178937,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Educação",
+        "Saúde",
+        "Assistência social",
+        "Urbanismo",
+        "Cultura"
+      ],
+      "valor_empenhado": 36061204.94,
+      "valor_liquidado": 33521632.0,
+      "valor_pago": 33521632.0
+    },
+    {
+      "deputy_id": 178943,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 36625993.08,
+      "valor_liquidado": 34633088.0,
+      "valor_pago": 34632671.65
+    },
+    {
+      "deputy_id": 178945,
+      "emendas_count": 13,
+      "top_funcoes": [
+        "Educação",
+        "Assistência social",
+        "Encargos especiais",
+        "Desporto e lazer",
+        "Saúde"
+      ],
+      "valor_empenhado": 28016757.27,
+      "valor_liquidado": 25775380.49,
+      "valor_pago": 25775380.49
+    },
+    {
+      "deputy_id": 178946,
+      "emendas_count": 12,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Assistência social",
+        "Educação",
+        "Direitos da cidadania"
+      ],
+      "valor_empenhado": 23675037.67,
+      "valor_liquidado": 11002564.0,
+      "valor_pago": 11002564.0
+    },
+    {
+      "deputy_id": 178947,
+      "emendas_count": 22,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Desporto e lazer",
+        "Assistência social",
+        "Educação"
+      ],
+      "valor_empenhado": 14763073.34,
+      "valor_liquidado": 3125104.43,
+      "valor_pago": 3096869.43
+    },
+    {
+      "deputy_id": 178954,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 35050612.08,
+      "valor_liquidado": 20248560.08,
+      "valor_pago": 20248560.08
+    },
+    {
+      "deputy_id": 178962,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Assistência social",
+        "Saúde",
+        "Segurança pública",
+        "Agricultura",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 15580134.15,
+      "valor_liquidado": 15448010.96,
+      "valor_pago": 15448010.96
+    },
+    {
+      "deputy_id": 178964,
+      "emendas_count": 15,
+      "top_funcoes": [
+        "Saúde",
+        "Agricultura",
+        "Organização agrária",
+        "Cultura",
+        "Comércio e serviços"
+      ],
+      "valor_empenhado": 19153382.91,
+      "valor_liquidado": 15963437.96,
+      "valor_pago": 15259531.99
+    },
+    {
+      "deputy_id": 178966,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Educação",
+        "Desporto e lazer",
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 33276384.35,
+      "valor_liquidado": 28058271.35,
+      "valor_pago": 27958271.35
+    },
+    {
+      "deputy_id": 178970,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Educação",
+        "Organização agrária",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 34986200.7,
+      "valor_liquidado": 32205191.68,
+      "valor_pago": 32203191.68
+    },
+    {
+      "deputy_id": 178972,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 16578054.15,
+      "valor_liquidado": 16411165.15,
+      "valor_pago": 16411165.15
+    },
+    {
+      "deputy_id": 178975,
+      "emendas_count": 11,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Assistência social",
+        "Cultura",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 22240737.22,
+      "valor_liquidado": 18558023.63,
+      "valor_pago": 18545323.63
+    },
+    {
+      "deputy_id": 178983,
+      "emendas_count": 23,
+      "top_funcoes": [
+        "Assistência social",
+        "Saúde",
+        "Desporto e lazer",
+        "Educação",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 21777429.0,
+      "valor_liquidado": 20281501.0,
+      "valor_pago": 20281501.0
+    },
+    {
+      "deputy_id": 178985,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Encargos especiais",
+        "Assistência social"
+      ],
+      "valor_empenhado": 21680520.0,
+      "valor_liquidado": 20736870.0,
+      "valor_pago": 20736870.0
+    },
+    {
+      "deputy_id": 178986,
+      "emendas_count": 22,
+      "top_funcoes": [
+        "Saúde",
+        "Organização agrária",
+        "Educação",
+        "Cultura",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 10753022.31,
+      "valor_liquidado": 6922102.59,
+      "valor_pago": 6920470.31
+    },
+    {
+      "deputy_id": 178987,
+      "emendas_count": 15,
+      "top_funcoes": [
+        "Direitos da cidadania",
+        "Saúde",
+        "Educação",
+        "Desporto e lazer",
+        "Gestão ambiental"
+      ],
+      "valor_empenhado": 12528397.9,
+      "valor_liquidado": 7698639.89,
+      "valor_pago": 7297005.4
+    },
+    {
+      "deputy_id": 178989,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Gestão ambiental",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 29249199.23,
+      "valor_liquidado": 29188673.0,
+      "valor_pago": 29188673.0
+    },
+    {
+      "deputy_id": 178992,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Ciência e Tecnologia",
+        "Saúde",
+        "Assistência social",
+        "Gestão ambiental",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 34695727.15,
+      "valor_liquidado": 29259672.15,
+      "valor_pago": 29259672.15
+    },
+    {
+      "deputy_id": 178993,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Assistência social",
+        "Saúde",
+        "Comércio e serviços",
+        "Educação",
+        "Cultura"
+      ],
+      "valor_empenhado": 36676033.08,
+      "valor_liquidado": 35351345.08,
+      "valor_pago": 35351345.08
+    },
+    {
+      "deputy_id": 178997,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Agricultura",
+        "Saúde",
+        "Organização agrária"
+      ],
+      "valor_empenhado": 23601355.0,
+      "valor_liquidado": 24852748.0,
+      "valor_pago": 23535298.0
+    },
+    {
+      "deputy_id": 179000,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Defesa nacional",
+        "Segurança pública",
+        "Urbanismo",
+        "Saúde"
+      ],
+      "valor_empenhado": 34065901.09,
+      "valor_liquidado": 36078052.08,
+      "valor_pago": 36053177.38
+    },
+    {
+      "deputy_id": 179001,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais",
+        "Indústria",
+        "Urbanismo"
+      ],
+      "valor_empenhado": 25579134.48,
+      "valor_liquidado": 25225732.0,
+      "valor_pago": 25225732.0
+    },
+    {
+      "deputy_id": 180214,
+      "emendas_count": 19,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde",
+        "Segurança pública",
+        "Educação",
+        "Defesa nacional"
+      ],
+      "valor_empenhado": 25685511.26,
+      "valor_liquidado": 23701784.66,
+      "valor_pago": 23409508.66
+    },
+    {
+      "deputy_id": 188097,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde",
+        "Educação",
+        "Cultura",
+        "Agricultura"
+      ],
+      "valor_empenhado": 35325870.1,
+      "valor_liquidado": 31974530.26,
+      "valor_pago": 31917600.91
+    },
+    {
+      "deputy_id": 191923,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Segurança pública",
+        "Saúde",
+        "Defesa nacional",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275412.53,
+      "valor_liquidado": 36251039.08,
+      "valor_pago": 36251039.08
+    },
+    {
+      "deputy_id": 198197,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36374181.15,
+      "valor_liquidado": 27938698.15,
+      "valor_pago": 27938698.15
+    },
+    {
+      "deputy_id": 198783,
+      "emendas_count": 13,
+      "top_funcoes": [
+        "Saúde",
+        "Agricultura",
+        "Desporto e lazer",
+        "Cultura",
+        "Direitos da cidadania"
+      ],
+      "valor_empenhado": 28560431.85,
+      "valor_liquidado": 24908070.56,
+      "valor_pago": 24907965.93
+    },
+    {
+      "deputy_id": 204351,
+      "emendas_count": 15,
+      "top_funcoes": [
+        "Defesa nacional",
+        "Saúde",
+        "Encargos especiais",
+        "Segurança pública",
+        "Assistência social"
+      ],
+      "valor_empenhado": 28726137.54,
+      "valor_liquidado": 29109670.46,
+      "valor_pago": 29086774.32
+    },
+    {
+      "deputy_id": 204353,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Encargos especiais",
+        "Direitos da cidadania",
+        "Agricultura"
+      ],
+      "valor_empenhado": 20739265.8,
+      "valor_liquidado": 2175345.0,
+      "valor_pago": 2175345.0
+    },
+    {
+      "deputy_id": 204355,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Educação",
+        "Desporto e lazer",
+        "Comércio e serviços"
+      ],
+      "valor_empenhado": 22566107.0,
+      "valor_liquidado": 21855769.0,
+      "valor_pago": 21855769.0
+    },
+    {
+      "deputy_id": 204356,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Desporto e lazer",
+        "Cultura",
+        "Encargos especiais",
+        "Saúde"
+      ],
+      "valor_empenhado": 36276048.0,
+      "valor_liquidado": 31172024.15,
+      "valor_pago": 31172024.15
+    },
+    {
+      "deputy_id": 204358,
+      "emendas_count": 11,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Encargos especiais",
+        "Comércio e serviços",
+        "Assistência social"
+      ],
+      "valor_empenhado": 8878824.09,
+      "valor_liquidado": 8101645.59,
+      "valor_pago": 8101645.59
+    },
+    {
+      "deputy_id": 204360,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275477.72,
+      "valor_liquidado": 26438707.72,
+      "valor_pago": 26438707.72
+    },
+    {
+      "deputy_id": 204361,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Ciência e Tecnologia",
+        "Educação",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 32270956.85,
+      "valor_liquidado": 28358776.08,
+      "valor_pago": 28358776.08
+    },
+    {
+      "deputy_id": 204362,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Ciência e Tecnologia",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 32154807.08,
+      "valor_liquidado": 29821005.08,
+      "valor_pago": 29821005.08
+    },
+    {
+      "deputy_id": 204364,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Educação",
+        "Trabalho",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36768033.99,
+      "valor_liquidado": 31188077.0,
+      "valor_pago": 31188077.0
+    },
+    {
+      "deputy_id": 204365,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Educação",
+        "Gestão ambiental",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 36879432.7,
+      "valor_liquidado": 25348925.0,
+      "valor_pago": 25348925.0
+    },
+    {
+      "deputy_id": 204367,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde"
+      ],
+      "valor_empenhado": 31484484.15,
+      "valor_liquidado": 28381720.15,
+      "valor_pago": 28381720.15
+    },
+    {
+      "deputy_id": 204368,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Defesa nacional",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 33711487.79,
+      "valor_liquidado": 30886948.08,
+      "valor_pago": 30886948.08
+    },
+    {
+      "deputy_id": 204369,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 32276482.32,
+      "valor_liquidado": 31786605.1,
+      "valor_pago": 31786605.1
+    },
+    {
+      "deputy_id": 204372,
+      "emendas_count": 14,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Direitos da cidadania",
+        "Desporto e lazer",
+        "Gestão ambiental"
+      ],
+      "valor_empenhado": 26176500.69,
+      "valor_liquidado": 16889643.92,
+      "valor_pago": 16881509.85
+    },
+    {
+      "deputy_id": 204374,
+      "emendas_count": 17,
+      "top_funcoes": [
+        "Direitos da cidadania",
+        "Defesa nacional",
+        "Desporto e lazer",
+        "Agricultura",
+        "Educação"
+      ],
+      "valor_empenhado": 29357845.63,
+      "valor_liquidado": 5194551.28,
+      "valor_pago": 3997501.28
+    },
+    {
+      "deputy_id": 204378,
+      "emendas_count": 11,
+      "top_funcoes": [
+        "Defesa nacional",
+        "Saúde",
+        "Desporto e lazer",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 29474016.68,
+      "valor_liquidado": 19026853.67,
+      "valor_pago": 18864103.33
+    },
+    {
+      "deputy_id": 204379,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Direitos da cidadania",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 8648823.0,
+      "valor_liquidado": 23368417.0,
+      "valor_pago": 23368417.0
+    },
+    {
+      "deputy_id": 204387,
+      "emendas_count": 15,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Assistência social",
+        "Segurança pública",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 33328289.64,
+      "valor_liquidado": 26745919.22,
+      "valor_pago": 26676210.39
+    },
+    {
+      "deputy_id": 204388,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 31717410.08,
+      "valor_liquidado": 26075547.08,
+      "valor_pago": 26075547.08
+    },
+    {
+      "deputy_id": 204390,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 30576654.99,
+      "valor_liquidado": 11981013.0,
+      "valor_pago": 11981013.0
+    },
+    {
+      "deputy_id": 204391,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Encargos especiais",
+        "Assistência social"
+      ],
+      "valor_empenhado": 18277551.96,
+      "valor_liquidado": 17279028.91,
+      "valor_pago": 17228001.15
+    },
+    {
+      "deputy_id": 204394,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 24265187.08,
+      "valor_liquidado": 21287756.08,
+      "valor_pago": 21287756.08
+    },
+    {
+      "deputy_id": 204395,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36781607.16,
+      "valor_liquidado": 34378348.16,
+      "valor_pago": 34378348.16
+    },
+    {
+      "deputy_id": 204396,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Assistência social",
+        "Educação",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 26018862.66,
+      "valor_liquidado": 19982385.5,
+      "valor_pago": 19924435.0
+    },
+    {
+      "deputy_id": 204398,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde"
+      ],
+      "valor_empenhado": 26165096.0,
+      "valor_liquidado": 28449745.0,
+      "valor_pago": 28449745.0
+    },
+    {
+      "deputy_id": 204404,
+      "emendas_count": 13,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Assistência social",
+        "Desporto e lazer",
+        "Gestão ambiental"
+      ],
+      "valor_empenhado": 29986959.77,
+      "valor_liquidado": 26039905.36,
+      "valor_pago": 26039905.36
+    },
+    {
+      "deputy_id": 204406,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Direitos da cidadania",
+        "Educação",
+        "Defesa nacional",
+        "Assistência social"
+      ],
+      "valor_empenhado": 36268603.98,
+      "valor_liquidado": 35826023.0,
+      "valor_pago": 35626023.0
+    },
+    {
+      "deputy_id": 204407,
+      "emendas_count": 25,
+      "top_funcoes": [
+        "Educação",
+        "Saúde",
+        "Cultura",
+        "Desporto e lazer",
+        "Direitos da cidadania"
+      ],
+      "valor_empenhado": 21626113.58,
+      "valor_liquidado": 13694898.67,
+      "valor_pago": 12846743.43
+    },
+    {
+      "deputy_id": 204408,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 34256284.07,
+      "valor_liquidado": 34089905.08,
+      "valor_pago": 34089905.08
+    },
+    {
+      "deputy_id": 204409,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Agricultura",
+        "Segurança pública",
+        "Defesa nacional",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36224966.0,
+      "valor_liquidado": 35029736.26,
+      "valor_pago": 34962996.97
+    },
+    {
+      "deputy_id": 204410,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde",
+        "Assistência social"
+      ],
+      "valor_empenhado": 37231845.07,
+      "valor_liquidado": 36503476.07,
+      "valor_pago": 36503476.07
+    },
+    {
+      "deputy_id": 204411,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Defesa nacional",
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37271620.87,
+      "valor_liquidado": 32771881.18,
+      "valor_pago": 32377756.93
+    },
+    {
+      "deputy_id": 204412,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Educação",
+        "Assistência social"
+      ],
+      "valor_empenhado": 33873646.08,
+      "valor_liquidado": 30271458.08,
+      "valor_pago": 30368890.42
+    },
+    {
+      "deputy_id": 204416,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Comércio e serviços",
+        "Segurança pública",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 30980254.0,
+      "valor_liquidado": 34021134.0,
+      "valor_pago": 34021134.0
+    },
+    {
+      "deputy_id": 204419,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 32858864.0,
+      "valor_liquidado": 31969785.0,
+      "valor_pago": 31969785.0
+    },
+    {
+      "deputy_id": 204423,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Comércio e serviços",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275926.09,
+      "valor_liquidado": 35535605.09,
+      "valor_pago": 35535605.09
+    },
+    {
+      "deputy_id": 204426,
+      "emendas_count": 13,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Encargos especiais",
+        "Segurança pública",
+        "Essencial à justiça"
+      ],
+      "valor_empenhado": 31046137.24,
+      "valor_liquidado": 29454896.43,
+      "valor_pago": 29450016.61
+    },
+    {
+      "deputy_id": 204427,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Educação"
+      ],
+      "valor_empenhado": 34326000.91,
+      "valor_liquidado": 27643521.05,
+      "valor_pago": 27643521.05
+    },
+    {
+      "deputy_id": 204431,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 31276450.32,
+      "valor_liquidado": 31092072.32,
+      "valor_pago": 31092072.32
+    },
+    {
+      "deputy_id": 204436,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36531049.65,
+      "valor_liquidado": 29715624.65,
+      "valor_pago": 29715624.65
+    },
+    {
+      "deputy_id": 204441,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Direitos da cidadania",
+        "Saúde",
+        "Cultura",
+        "Assistência social",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 26276100.0,
+      "valor_liquidado": 25000106.0,
+      "valor_pago": 25000106.0
+    },
+    {
+      "deputy_id": 204444,
+      "emendas_count": 12,
+      "top_funcoes": [
+        "Defesa nacional",
+        "Saúde",
+        "Assistência social",
+        "Ciência e Tecnologia",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 24819316.89,
+      "valor_liquidado": 18109555.66,
+      "valor_pago": 18108025.66
+    },
+    {
+      "deputy_id": 204445,
+      "emendas_count": 23,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Organização agrária",
+        "Trabalho",
+        "Assistência social"
+      ],
+      "valor_empenhado": 32585802.17,
+      "valor_liquidado": 23094470.92,
+      "valor_pago": 21841052.44
+    },
+    {
+      "deputy_id": 204449,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde",
+        "Cultura",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 26896664.8,
+      "valor_liquidado": 20246299.0,
+      "valor_pago": 20246299.0
+    },
+    {
+      "deputy_id": 204450,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Direitos da cidadania",
+        "Assistência social",
+        "Desporto e lazer",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 32523926.54,
+      "valor_liquidado": 27274760.0,
+      "valor_pago": 27274760.0
+    },
+    {
+      "deputy_id": 204453,
+      "emendas_count": 19,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Assistência social",
+        "Organização agrária",
+        "Direitos da cidadania"
+      ],
+      "valor_empenhado": 25623837.04,
+      "valor_liquidado": 16176928.45,
+      "valor_pago": 15644915.83
+    },
+    {
+      "deputy_id": 204455,
+      "emendas_count": 11,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 11458566.15,
+      "valor_liquidado": 19279432.19,
+      "valor_pago": 19279432.19
+    },
+    {
+      "deputy_id": 204456,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Desporto e lazer",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 16147855.06,
+      "valor_liquidado": 14073843.47,
+      "valor_pago": 14073843.47
+    },
+    {
+      "deputy_id": 204457,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Assistência social",
+        "Saúde",
+        "Direitos da cidadania",
+        "Cultura",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 35846128.0,
+      "valor_liquidado": 18859252.0,
+      "valor_pago": 18859252.0
+    },
+    {
+      "deputy_id": 204459,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Defesa nacional",
+        "Assistência social",
+        "Gestão ambiental"
+      ],
+      "valor_empenhado": 33276316.84,
+      "valor_liquidado": 31724023.0,
+      "valor_pago": 31724023.0
+    },
+    {
+      "deputy_id": 204460,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Cultura",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 20777577.38,
+      "valor_liquidado": 217169.0,
+      "valor_pago": 49169.0
+    },
+    {
+      "deputy_id": 204462,
+      "emendas_count": 22,
+      "top_funcoes": [
+        "Defesa nacional",
+        "Educação",
+        "Saúde",
+        "Segurança pública",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 21893146.31,
+      "valor_liquidado": 11245773.32,
+      "valor_pago": 10918953.24
+    },
+    {
+      "deputy_id": 204464,
+      "emendas_count": 18,
+      "top_funcoes": [
+        "Educação",
+        "Saúde",
+        "Direitos da cidadania",
+        "Cultura",
+        "Gestão ambiental"
+      ],
+      "valor_empenhado": 23787759.73,
+      "valor_liquidado": 7315968.16,
+      "valor_pago": 6585657.82
+    },
+    {
+      "deputy_id": 204472,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Urbanismo",
+        "Assistência social",
+        "Cultura",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 24027310.0,
+      "valor_liquidado": 23377310.0,
+      "valor_pago": 23377310.0
+    },
+    {
+      "deputy_id": 204473,
+      "emendas_count": 18,
+      "top_funcoes": [
+        "Defesa nacional",
+        "Saúde",
+        "Desporto e lazer",
+        "Segurança pública",
+        "Assistência social"
+      ],
+      "valor_empenhado": 37171662.6,
+      "valor_liquidado": 29938426.0,
+      "valor_pago": 29930134.06
+    },
+    {
+      "deputy_id": 204474,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275977.09,
+      "valor_liquidado": 37089985.0,
+      "valor_pago": 37089985.0
+    },
+    {
+      "deputy_id": 204479,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Agricultura",
+        "Educação",
+        "Segurança pública",
+        "Defesa nacional",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275753.53,
+      "valor_liquidado": 35542424.62,
+      "valor_pago": 35461763.38
+    },
+    {
+      "deputy_id": 204480,
+      "emendas_count": 24,
+      "top_funcoes": [
+        "Educação",
+        "Saúde",
+        "Direitos da cidadania",
+        "Organização agrária",
+        "Trabalho"
+      ],
+      "valor_empenhado": 11650912.26,
+      "valor_liquidado": 10390889.57,
+      "valor_pago": 9522279.41
+    },
+    {
+      "deputy_id": 204481,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 19277785.0,
+      "valor_liquidado": 19277767.0,
+      "valor_pago": 19277767.0
+    },
+    {
+      "deputy_id": 204485,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36279985.0,
+      "valor_liquidado": 29036759.0,
+      "valor_pago": 29036759.0
+    },
+    {
+      "deputy_id": 204486,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Assistência social",
+        "Desporto e lazer",
+        "Urbanismo",
+        "Educação",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36133072.14,
+      "valor_liquidado": 31056626.63,
+      "valor_pago": 31056626.63
+    },
+    {
+      "deputy_id": 204488,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Gestão ambiental",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 26914818.54,
+      "valor_liquidado": 26550339.51,
+      "valor_pago": 26550339.51
+    },
+    {
+      "deputy_id": 204489,
+      "emendas_count": 25,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 19377088.07,
+      "valor_liquidado": 22080420.08,
+      "valor_pago": 22080420.08
+    },
+    {
+      "deputy_id": 204491,
+      "emendas_count": 11,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Assistência social",
+        "Relações exteriores",
+        "Defesa nacional"
+      ],
+      "valor_empenhado": 22512538.39,
+      "valor_liquidado": 19626993.87,
+      "valor_pago": 19626993.87
+    },
+    {
+      "deputy_id": 204492,
+      "emendas_count": 11,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Urbanismo",
+        "Organização agrária",
+        "Educação"
+      ],
+      "valor_empenhado": 16269054.73,
+      "valor_liquidado": 21378424.37,
+      "valor_pago": 20714504.97
+    },
+    {
+      "deputy_id": 204494,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Urbanismo",
+        "Gestão ambiental"
+      ],
+      "valor_empenhado": 35005302.78,
+      "valor_liquidado": 31955089.58,
+      "valor_pago": 31837925.74
+    },
+    {
+      "deputy_id": 204495,
+      "emendas_count": 16,
+      "top_funcoes": [
+        "Direitos da cidadania",
+        "Saúde",
+        "Agricultura",
+        "Trabalho",
+        "Assistência social"
+      ],
+      "valor_empenhado": 28664336.69,
+      "valor_liquidado": 24727002.49,
+      "valor_pago": 24728214.59
+    },
+    {
+      "deputy_id": 204496,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Segurança pública",
+        "Saúde"
+      ],
+      "valor_empenhado": 37275932.06,
+      "valor_liquidado": 35241026.06,
+      "valor_pago": 35237105.08
+    },
+    {
+      "deputy_id": 204497,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde"
+      ],
+      "valor_empenhado": 37256935.08,
+      "valor_liquidado": 34700712.08,
+      "valor_pago": 34700712.08
+    },
+    {
+      "deputy_id": 204498,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 29776735.0,
+      "valor_liquidado": 29591735.0,
+      "valor_pago": 29591735.0
+    },
+    {
+      "deputy_id": 204501,
+      "emendas_count": 22,
+      "top_funcoes": [
+        "Educação",
+        "Saúde",
+        "Encargos especiais",
+        "Assistência social",
+        "Direitos da cidadania"
+      ],
+      "valor_empenhado": 21247829.19,
+      "valor_liquidado": 16009002.48,
+      "valor_pago": 15853809.12
+    },
+    {
+      "deputy_id": 204504,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Essencial à justiça",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 23427370.0,
+      "valor_liquidado": 6437875.0,
+      "valor_pago": 6437875.0
+    },
+    {
+      "deputy_id": 204506,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 15274143.0,
+      "valor_liquidado": 11885887.0,
+      "valor_pago": 11885887.0
+    },
+    {
+      "deputy_id": 204508,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Urbanismo",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275559.69,
+      "valor_liquidado": 34100202.53,
+      "valor_pago": 33619486.18
+    },
+    {
+      "deputy_id": 204511,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Assistência social",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 21747488.44,
+      "valor_liquidado": 33624928.0,
+      "valor_pago": 33624928.0
+    },
+    {
+      "deputy_id": 204512,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Assistência social",
+        "Urbanismo",
+        "Saúde",
+        "Desporto e lazer",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 18677814.64,
+      "valor_liquidado": 13058392.64,
+      "valor_pago": 13058392.64
+    },
+    {
+      "deputy_id": 204515,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Cultura",
+        "Encargos especiais",
+        "Saúde",
+        "Desporto e lazer",
+        "Educação"
+      ],
+      "valor_empenhado": 25996211.18,
+      "valor_liquidado": 20746517.95,
+      "valor_pago": 20746517.95
+    },
+    {
+      "deputy_id": 204517,
+      "emendas_count": 17,
+      "top_funcoes": [
+        "Agricultura",
+        "Saúde",
+        "Comércio e serviços",
+        "Encargos especiais",
+        "Gestão ambiental"
+      ],
+      "valor_empenhado": 26516251.62,
+      "valor_liquidado": 18867004.77,
+      "valor_pago": 18758279.42
+    },
+    {
+      "deputy_id": 204518,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 35176191.07,
+      "valor_liquidado": 35006815.08,
+      "valor_pago": 35006815.08
+    },
+    {
+      "deputy_id": 204520,
+      "emendas_count": 15,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Urbanismo",
+        "Cultura",
+        "Direitos da cidadania"
+      ],
+      "valor_empenhado": 33776215.45,
+      "valor_liquidado": 30496498.74,
+      "valor_pago": 30478543.96
+    },
+    {
+      "deputy_id": 204524,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde"
+      ],
+      "valor_empenhado": 30272820.63,
+      "valor_liquidado": 12278467.0,
+      "valor_pago": 12278467.0
+    },
+    {
+      "deputy_id": 204525,
+      "emendas_count": 15,
+      "top_funcoes": [
+        "Cultura",
+        "Saúde",
+        "Defesa nacional",
+        "Desporto e lazer",
+        "Direitos da cidadania"
+      ],
+      "valor_empenhado": 18461103.34,
+      "valor_liquidado": 20169443.26,
+      "valor_pago": 20187440.26
+    },
+    {
+      "deputy_id": 204526,
+      "emendas_count": 21,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Educação",
+        "Cultura",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 15682608.42,
+      "valor_liquidado": 2048201.0,
+      "valor_pago": 2048201.0
+    },
+    {
+      "deputy_id": 204528,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Urbanismo",
+        "Saúde",
+        "Desporto e lazer",
+        "Cultura",
+        "Ciência e Tecnologia"
+      ],
+      "valor_empenhado": 31446520.21,
+      "valor_liquidado": 21876691.74,
+      "valor_pago": 21854101.39
+    },
+    {
+      "deputy_id": 204533,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275984.1,
+      "valor_liquidado": 32235645.1,
+      "valor_pago": 32235645.1
+    },
+    {
+      "deputy_id": 204534,
+      "emendas_count": 23,
+      "top_funcoes": [
+        "Direitos da cidadania",
+        "Saúde",
+        "Desporto e lazer",
+        "Educação",
+        "Indústria"
+      ],
+      "valor_empenhado": 32504165.56,
+      "valor_liquidado": 14416267.5,
+      "valor_pago": 14368319.55
+    },
+    {
+      "deputy_id": 204535,
+      "emendas_count": 21,
+      "top_funcoes": [
+        "Educação",
+        "Saúde",
+        "Assistência social",
+        "Direitos da cidadania",
+        "Organização agrária"
+      ],
+      "valor_empenhado": 27144311.74,
+      "valor_liquidado": 18693299.92,
+      "valor_pago": 17541382.8
+    },
+    {
+      "deputy_id": 204536,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Agricultura",
+        "Cultura",
+        "Assistência social"
+      ],
+      "valor_empenhado": 32724917.0,
+      "valor_liquidado": 30007362.98,
+      "valor_pago": 29965949.88
+    },
+    {
+      "deputy_id": 204539,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 25377129.08,
+      "valor_liquidado": 33543645.08,
+      "valor_pago": 33543645.08
+    },
+    {
+      "deputy_id": 204540,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Educação",
+        "Cultura",
+        "Direitos da cidadania"
+      ],
+      "valor_empenhado": 28939708.96,
+      "valor_liquidado": 27654073.68,
+      "valor_pago": 27654073.68
+    },
+    {
+      "deputy_id": 204541,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Segurança pública",
+        "Comércio e serviços"
+      ],
+      "valor_empenhado": 35275403.0,
+      "valor_liquidado": 34211968.0,
+      "valor_pago": 34160720.0
+    },
+    {
+      "deputy_id": 204549,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37274873.08,
+      "valor_liquidado": 35888494.08,
+      "valor_pago": 35888494.08
+    },
+    {
+      "deputy_id": 204553,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Segurança pública",
+        "Encargos especiais",
+        "Saúde"
+      ],
+      "valor_empenhado": 37275983.06,
+      "valor_liquidado": 36743105.08,
+      "valor_pago": 36743105.08
+    },
+    {
+      "deputy_id": 204557,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275741.08,
+      "valor_liquidado": 36844862.08,
+      "valor_pago": 36844862.08
+    },
+    {
+      "deputy_id": 204559,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Segurança pública",
+        "Direitos da cidadania",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 23871754.54,
+      "valor_liquidado": 22349325.08,
+      "valor_pago": 22335377.51
+    },
+    {
+      "deputy_id": 204560,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Segurança pública",
+        "Encargos especiais",
+        "Saúde",
+        "Urbanismo"
+      ],
+      "valor_empenhado": 33220753.5,
+      "valor_liquidado": 28859919.71,
+      "valor_pago": 28765958.46
+    },
+    {
+      "deputy_id": 204563,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde"
+      ],
+      "valor_empenhado": 24777233.96,
+      "valor_liquidado": 24682231.0,
+      "valor_pago": 24682231.0
+    },
+    {
+      "deputy_id": 204566,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 24277284.15,
+      "valor_liquidado": 23728525.15,
+      "valor_pago": 23728525.15
+    },
+    {
+      "deputy_id": 204567,
+      "emendas_count": 11,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Encargos especiais",
+        "Desporto e lazer",
+        "Assistência social"
+      ],
+      "valor_empenhado": 30376111.94,
+      "valor_liquidado": 29290572.07,
+      "valor_pago": 29290572.07
+    },
+    {
+      "deputy_id": 204570,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 33776233.08,
+      "valor_liquidado": 33599855.08,
+      "valor_pago": 33599855.08
+    },
+    {
+      "deputy_id": 204572,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Transporte",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275983.15,
+      "valor_liquidado": 37094225.15,
+      "valor_pago": 37094225.15
+    },
+    {
+      "deputy_id": 204574,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde",
+        "Assistência social"
+      ],
+      "valor_empenhado": 29276783.08,
+      "valor_liquidado": 29100405.08,
+      "valor_pago": 29100405.08
+    },
+    {
+      "deputy_id": 205550,
+      "emendas_count": 16,
+      "top_funcoes": [
+        "Defesa nacional",
+        "Saúde",
+        "Relações exteriores",
+        "Desporto e lazer",
+        "Assistência social"
+      ],
+      "valor_empenhado": 19934337.8,
+      "valor_liquidado": 16602219.59,
+      "valor_pago": 16660571.68
+    },
+    {
+      "deputy_id": 206018,
+      "emendas_count": 24,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Direitos da cidadania",
+        "Gestão ambiental",
+        "Organização agrária"
+      ],
+      "valor_empenhado": 31825774.07,
+      "valor_liquidado": 12813812.06,
+      "valor_pago": 12223431.73
+    },
+    {
+      "deputy_id": 209189,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais",
+        "Educação",
+        "Urbanismo"
+      ],
+      "valor_empenhado": 29474307.08,
+      "valor_liquidado": 29745682.49,
+      "valor_pago": 29589620.88
+    },
+    {
+      "deputy_id": 209787,
+      "emendas_count": 12,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Educação",
+        "Cultura",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 36776475.23,
+      "valor_liquidado": 32687803.37,
+      "valor_pago": 32623094.59
+    },
+    {
+      "deputy_id": 210989,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275985.0,
+      "valor_liquidado": 34263165.0,
+      "valor_pago": 34263165.0
+    },
+    {
+      "deputy_id": 213762,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Segurança pública",
+        "Cultura",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 35276179.15,
+      "valor_liquidado": 28474116.08,
+      "valor_pago": 28474116.08
+    },
+    {
+      "deputy_id": 214694,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Ciência e Tecnologia",
+        "Transporte",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37180036.15,
+      "valor_liquidado": 36668126.15,
+      "valor_pago": 36668126.15
+    },
+    {
+      "deputy_id": 215043,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Agricultura",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 22177494.68,
+      "valor_liquidado": 33507700.0,
+      "valor_pago": 33507700.0
+    },
+    {
+      "deputy_id": 220526,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Encargos especiais",
+        "Educação",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 24084360.47,
+      "valor_liquidado": 19908591.76,
+      "valor_pago": 19908591.76
+    },
+    {
+      "deputy_id": 220527,
+      "emendas_count": 12,
+      "top_funcoes": [
+        "Saúde",
+        "Direitos da cidadania",
+        "Desporto e lazer",
+        "Cultura",
+        "Assistência social"
+      ],
+      "valor_empenhado": 22217854.68,
+      "valor_liquidado": 12138992.0,
+      "valor_pago": 12138992.0
+    },
+    {
+      "deputy_id": 220528,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 24776290.51,
+      "valor_liquidado": 22629717.15,
+      "valor_pago": 22629717.15
+    },
+    {
+      "deputy_id": 220529,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Transporte",
+        "Gestão ambiental",
+        "Assistência social"
+      ],
+      "valor_empenhado": 34247077.61,
+      "valor_liquidado": 31094997.0,
+      "valor_pago": 31094997.0
+    },
+    {
+      "deputy_id": 220530,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Assistência social",
+        "Cultura",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 21973167.99,
+      "valor_liquidado": 28827165.77,
+      "valor_pago": 28827165.77
+    },
+    {
+      "deputy_id": 220532,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Desporto e lazer",
+        "Cultura",
+        "Educação",
+        "Urbanismo",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 30776534.08,
+      "valor_liquidado": 31007643.73,
+      "valor_pago": 31005557.7
+    },
+    {
+      "deputy_id": 220533,
+      "emendas_count": 19,
+      "top_funcoes": [
+        "Saúde",
+        "Direitos da cidadania",
+        "Desporto e lazer",
+        "Assistência social",
+        "Agricultura"
+      ],
+      "valor_empenhado": 30001013.54,
+      "valor_liquidado": 6644195.22,
+      "valor_pago": 5764924.02
+    },
+    {
+      "deputy_id": 220534,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Direitos da cidadania",
+        "Defesa nacional",
+        "Cultura",
+        "Saúde",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 30597212.16,
+      "valor_liquidado": 17285673.04,
+      "valor_pago": 17285673.04
+    },
+    {
+      "deputy_id": 220536,
+      "emendas_count": 13,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Educação",
+        "Assistência social",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 31875709.98,
+      "valor_liquidado": 27268923.01,
+      "valor_pago": 27129193.01
+    },
+    {
+      "deputy_id": 220537,
+      "emendas_count": 13,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Assistência social",
+        "Agricultura",
+        "Cultura"
+      ],
+      "valor_empenhado": 31363332.32,
+      "valor_liquidado": 16140593.79,
+      "valor_pago": 16136422.79
+    },
+    {
+      "deputy_id": 220538,
+      "emendas_count": 11,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Direitos da cidadania",
+        "Segurança pública",
+        "Organização agrária"
+      ],
+      "valor_empenhado": 21761834.69,
+      "valor_liquidado": 13803685.9,
+      "valor_pago": 13685315.15
+    },
+    {
+      "deputy_id": 220539,
+      "emendas_count": 22,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde",
+        "Cultura",
+        "Desporto e lazer",
+        "Trabalho"
+      ],
+      "valor_empenhado": 34817985.04,
+      "valor_liquidado": 26839124.99,
+      "valor_pago": 26539108.99
+    },
+    {
+      "deputy_id": 220540,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36875989.05,
+      "valor_liquidado": 36095643.1,
+      "valor_pago": 36095643.1
+    },
+    {
+      "deputy_id": 220542,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Agricultura",
+        "Segurança pública",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37066980.15,
+      "valor_liquidado": 35136280.85,
+      "valor_pago": 34977395.53
+    },
+    {
+      "deputy_id": 220543,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275961.16,
+      "valor_liquidado": 32061749.16,
+      "valor_pago": 32061749.16
+    },
+    {
+      "deputy_id": 220544,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36777570.08,
+      "valor_liquidado": 30022174.08,
+      "valor_pago": 30022174.08
+    },
+    {
+      "deputy_id": 220545,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Agricultura",
+        "Segurança pública",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 17935954.15,
+      "valor_liquidado": 15341162.15,
+      "valor_pago": 15301174.15
+    },
+    {
+      "deputy_id": 220546,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde",
+        "Assistência social"
+      ],
+      "valor_empenhado": 32775939.15,
+      "valor_liquidado": 32054813.15,
+      "valor_pago": 32054813.15
+    },
+    {
+      "deputy_id": 220547,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37124506.49,
+      "valor_liquidado": 29707511.08,
+      "valor_pago": 29707419.59
+    },
+    {
+      "deputy_id": 220548,
+      "emendas_count": 17,
+      "top_funcoes": [
+        "Educação",
+        "Saúde",
+        "Direitos da cidadania",
+        "Organização agrária",
+        "Agricultura"
+      ],
+      "valor_empenhado": 13128628.46,
+      "valor_liquidado": 10568901.94,
+      "valor_pago": 10155576.81
+    },
+    {
+      "deputy_id": 220549,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Desporto e lazer",
+        "Educação",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37106912.91,
+      "valor_liquidado": 27610183.15,
+      "valor_pago": 27610183.15
+    },
+    {
+      "deputy_id": 220550,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Gestão ambiental",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275979.35,
+      "valor_liquidado": 35726351.35,
+      "valor_pago": 35726351.35
+    },
+    {
+      "deputy_id": 220551,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 18288085.81,
+      "valor_liquidado": 16065625.15,
+      "valor_pago": 16065625.15
+    },
+    {
+      "deputy_id": 220552,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Segurança pública",
+        "Agricultura",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 31170406.36,
+      "valor_liquidado": 28114254.89,
+      "valor_pago": 28114254.89
+    },
+    {
+      "deputy_id": 220553,
+      "emendas_count": 25,
+      "top_funcoes": [
+        "Saúde",
+        "Direitos da cidadania",
+        "Assistência social",
+        "Trabalho",
+        "Organização agrária"
+      ],
+      "valor_empenhado": 24560964.68,
+      "valor_liquidado": 19521244.42,
+      "valor_pago": 18590644.42
+    },
+    {
+      "deputy_id": 220554,
+      "emendas_count": 17,
+      "top_funcoes": [
+        "Educação",
+        "Saúde",
+        "Organização agrária",
+        "Trabalho",
+        "Direitos da cidadania"
+      ],
+      "valor_empenhado": 32779842.11,
+      "valor_liquidado": 23824042.95,
+      "valor_pago": 23757494.79
+    },
+    {
+      "deputy_id": 220555,
+      "emendas_count": 14,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Direitos da cidadania",
+        "Ciência e Tecnologia",
+        "Organização agrária"
+      ],
+      "valor_empenhado": 16054388.25,
+      "valor_liquidado": 6943248.26,
+      "valor_pago": 6913948.26
+    },
+    {
+      "deputy_id": 220556,
+      "emendas_count": 23,
+      "top_funcoes": [
+        "Direitos da cidadania",
+        "Educação",
+        "Saúde",
+        "Assistência social",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 28708654.43,
+      "valor_liquidado": 13215610.9,
+      "valor_pago": 12447544.76
+    },
+    {
+      "deputy_id": 220557,
+      "emendas_count": 12,
+      "top_funcoes": [
+        "Saúde",
+        "Ciência e Tecnologia",
+        "Agricultura",
+        "Educação",
+        "Defesa nacional"
+      ],
+      "valor_empenhado": 30276684.11,
+      "valor_liquidado": 29290125.18,
+      "valor_pago": 29288798.02
+    },
+    {
+      "deputy_id": 220558,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde"
+      ],
+      "valor_empenhado": 32276484.14,
+      "valor_liquidado": 30223918.15,
+      "valor_pago": 30223918.15
+    },
+    {
+      "deputy_id": 220559,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Assistência social",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 35275967.79,
+      "valor_liquidado": 34915588.08,
+      "valor_pago": 34915588.08
+    },
+    {
+      "deputy_id": 220560,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275400.0,
+      "valor_liquidado": 36019613.0,
+      "valor_pago": 36019613.0
+    },
+    {
+      "deputy_id": 220561,
+      "emendas_count": 15,
+      "top_funcoes": [
+        "Assistência social",
+        "Direitos da cidadania",
+        "Defesa nacional",
+        "Desporto e lazer",
+        "Saúde"
+      ],
+      "valor_empenhado": 35475832.5,
+      "valor_liquidado": 35651205.07,
+      "valor_pago": 35644224.63
+    },
+    {
+      "deputy_id": 220563,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Assistência social",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 19364971.0,
+      "valor_liquidado": 34922011.0,
+      "valor_pago": 34922011.0
+    },
+    {
+      "deputy_id": 220564,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36235258.08,
+      "valor_liquidado": 31545305.08,
+      "valor_pago": 31545305.08
+    },
+    {
+      "deputy_id": 220565,
+      "emendas_count": 23,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Trabalho",
+        "Gestão ambiental",
+        "Cultura"
+      ],
+      "valor_empenhado": 26915814.67,
+      "valor_liquidado": 20750420.44,
+      "valor_pago": 19716444.31
+    },
+    {
+      "deputy_id": 220566,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 35261678.08,
+      "valor_liquidado": 32705714.08,
+      "valor_pago": 32705714.08
+    },
+    {
+      "deputy_id": 220567,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Gestão ambiental",
+        "Defesa nacional",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 34256848.88,
+      "valor_liquidado": 33417778.23,
+      "valor_pago": 33417778.23
+    },
+    {
+      "deputy_id": 220569,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 8638849.0,
+      "valor_liquidado": 8638833.0,
+      "valor_pago": 8638833.0
+    },
+    {
+      "deputy_id": 220570,
+      "emendas_count": 13,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Segurança pública",
+        "Desporto e lazer",
+        "Urbanismo"
+      ],
+      "valor_empenhado": 31011451.99,
+      "valor_liquidado": 30487245.37,
+      "valor_pago": 30462124.74
+    },
+    {
+      "deputy_id": 220571,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Assistência social",
+        "Educação",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37267480.2,
+      "valor_liquidado": 35865451.33,
+      "valor_pago": 35865451.33
+    },
+    {
+      "deputy_id": 220572,
+      "emendas_count": 11,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Gestão ambiental",
+        "Segurança pública",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36373609.08,
+      "valor_liquidado": 32508157.08,
+      "valor_pago": 32508157.08
+    },
+    {
+      "deputy_id": 220573,
+      "emendas_count": 15,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Defesa nacional",
+        "Urbanismo",
+        "Direitos da cidadania"
+      ],
+      "valor_empenhado": 29653301.74,
+      "valor_liquidado": 25460173.34,
+      "valor_pago": 25386310.11
+    },
+    {
+      "deputy_id": 220574,
+      "emendas_count": 12,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Defesa nacional",
+        "Segurança pública",
+        "Ciência e Tecnologia"
+      ],
+      "valor_empenhado": 28001224.47,
+      "valor_liquidado": 17038445.88,
+      "valor_pago": 16898970.43
+    },
+    {
+      "deputy_id": 220576,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Assistência social",
+        "Saúde",
+        "Desporto e lazer",
+        "Segurança pública",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 27276323.56,
+      "valor_liquidado": 25400720.88,
+      "valor_pago": 25370759.67
+    },
+    {
+      "deputy_id": 220578,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275902.08,
+      "valor_liquidado": 35239541.08,
+      "valor_pago": 35239541.08
+    },
+    {
+      "deputy_id": 220581,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275984.36,
+      "valor_liquidado": 27276975.0,
+      "valor_pago": 27276975.0
+    },
+    {
+      "deputy_id": 220582,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Educação",
+        "Agricultura",
+        "Segurança pública",
+        "Encargos especiais",
+        "Saúde"
+      ],
+      "valor_empenhado": 27975943.61,
+      "valor_liquidado": 24783063.56,
+      "valor_pago": 24636665.93
+    },
+    {
+      "deputy_id": 220583,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Segurança pública",
+        "Saúde",
+        "Agricultura",
+        "Defesa nacional",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 37271357.33,
+      "valor_liquidado": 35211054.39,
+      "valor_pago": 35211054.39
+    },
+    {
+      "deputy_id": 220585,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Educação",
+        "Urbanismo",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 27872142.31,
+      "valor_liquidado": 24293691.0,
+      "valor_pago": 24293691.0
+    },
+    {
+      "deputy_id": 220586,
+      "emendas_count": 11,
+      "top_funcoes": [
+        "Saúde",
+        "Direitos da cidadania",
+        "Assistência social",
+        "Segurança pública",
+        "Cultura"
+      ],
+      "valor_empenhado": 20377537.15,
+      "valor_liquidado": 19390179.15,
+      "valor_pago": 19390179.15
+    },
+    {
+      "deputy_id": 220588,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 31976457.05,
+      "valor_liquidado": 34914099.05,
+      "valor_pago": 34914099.05
+    },
+    {
+      "deputy_id": 220589,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Urbanismo"
+      ],
+      "valor_empenhado": 25138388.0,
+      "valor_liquidado": 21523903.0,
+      "valor_pago": 21523903.0
+    },
+    {
+      "deputy_id": 220590,
+      "emendas_count": 12,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Comércio e serviços",
+        "Defesa nacional",
+        "Desporto e lazer",
+        "Cultura"
+      ],
+      "valor_empenhado": 28926778.99,
+      "valor_liquidado": 22371649.56,
+      "valor_pago": 22357423.76
+    },
+    {
+      "deputy_id": 220591,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 21176529.0,
+      "valor_liquidado": 6972154.43,
+      "valor_pago": 6972154.43
+    },
+    {
+      "deputy_id": 220592,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Defesa nacional",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36627336.3,
+      "valor_liquidado": 33669708.01,
+      "valor_pago": 33663475.42
+    },
+    {
+      "deputy_id": 220594,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Defesa nacional",
+        "Desporto e lazer",
+        "Cultura"
+      ],
+      "valor_empenhado": 16576245.39,
+      "valor_liquidado": 15184456.0,
+      "valor_pago": 15001126.0
+    },
+    {
+      "deputy_id": 220595,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Educação"
+      ],
+      "valor_empenhado": 27957667.47,
+      "valor_liquidado": 25976914.0,
+      "valor_pago": 25976914.0
+    },
+    {
+      "deputy_id": 220597,
+      "emendas_count": 14,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Segurança pública",
+        "Previdência social",
+        "Organização agrária"
+      ],
+      "valor_empenhado": 27844753.98,
+      "valor_liquidado": 17545837.08,
+      "valor_pago": 17545837.08
+    },
+    {
+      "deputy_id": 220598,
+      "emendas_count": 25,
+      "top_funcoes": [
+        "Educação",
+        "Saúde",
+        "Direitos da cidadania",
+        "Cultura",
+        "Organização agrária"
+      ],
+      "valor_empenhado": 27439261.06,
+      "valor_liquidado": 7990218.8,
+      "valor_pago": 5943457.73
+    },
+    {
+      "deputy_id": 220599,
+      "emendas_count": 21,
+      "top_funcoes": [
+        "Assistência social",
+        "Saúde",
+        "Educação",
+        "Desporto e lazer",
+        "Gestão ambiental"
+      ],
+      "valor_empenhado": 14565908.47,
+      "valor_liquidado": 4627186.4,
+      "valor_pago": 4498749.4
+    },
+    {
+      "deputy_id": 220602,
+      "emendas_count": 14,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Desporto e lazer",
+        "Direitos da cidadania",
+        "Cultura"
+      ],
+      "valor_empenhado": 32969932.14,
+      "valor_liquidado": 5244667.98,
+      "valor_pago": 5018693.13
+    },
+    {
+      "deputy_id": 220603,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Encargos especiais",
+        "Comércio e serviços",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 21077605.0,
+      "valor_liquidado": 21077331.92,
+      "valor_pago": 21077331.92
+    },
+    {
+      "deputy_id": 220604,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 26277085.0,
+      "valor_liquidado": 17638113.0,
+      "valor_pago": 17638113.0
+    },
+    {
+      "deputy_id": 220605,
+      "emendas_count": 16,
+      "top_funcoes": [
+        "Saúde",
+        "Gestão ambiental",
+        "Direitos da cidadania",
+        "Desporto e lazer",
+        "Trabalho"
+      ],
+      "valor_empenhado": 14075029.79,
+      "valor_liquidado": 21410608.64,
+      "valor_pago": 21410608.64
+    },
+    {
+      "deputy_id": 220606,
+      "emendas_count": 19,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Cultura",
+        "Assistência social",
+        "Direitos da cidadania"
+      ],
+      "valor_empenhado": 16928934.5,
+      "valor_liquidado": 12793232.0,
+      "valor_pago": 12248232.0
+    },
+    {
+      "deputy_id": 220607,
+      "emendas_count": 14,
+      "top_funcoes": [
+        "Assistência social",
+        "Educação",
+        "Saúde",
+        "Desporto e lazer",
+        "Cultura"
+      ],
+      "valor_empenhado": 27366498.0,
+      "valor_liquidado": 26987638.0,
+      "valor_pago": 26787638.0
+    },
+    {
+      "deputy_id": 220608,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Assistência social",
+        "Defesa nacional",
+        "Comunicações"
+      ],
+      "valor_empenhado": 30436725.08,
+      "valor_liquidado": 32054798.08,
+      "valor_pago": 32054798.08
+    },
+    {
+      "deputy_id": 220609,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Educação",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 35605591.27,
+      "valor_liquidado": 27917689.08,
+      "valor_pago": 27917689.08
+    },
+    {
+      "deputy_id": 220610,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Assistência social",
+        "Saúde",
+        "Organização agrária",
+        "Encargos especiais",
+        "Gestão ambiental"
+      ],
+      "valor_empenhado": 35871645.0,
+      "valor_liquidado": 25632521.34,
+      "valor_pago": 25630022.83
+    },
+    {
+      "deputy_id": 220611,
+      "emendas_count": 17,
+      "top_funcoes": [
+        "Defesa nacional",
+        "Saúde",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 26492128.14,
+      "valor_liquidado": 19982002.47,
+      "valor_pago": 18882093.12
+    },
+    {
+      "deputy_id": 220612,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Educação"
+      ],
+      "valor_empenhado": 37275985.0,
+      "valor_liquidado": 23491985.0,
+      "valor_pago": 23491985.0
+    },
+    {
+      "deputy_id": 220613,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Segurança pública",
+        "Desporto e lazer",
+        "Cultura",
+        "Direitos da cidadania",
+        "Saúde"
+      ],
+      "valor_empenhado": 32492341.34,
+      "valor_liquidado": 14077514.73,
+      "valor_pago": 13102985.0
+    },
+    {
+      "deputy_id": 220614,
+      "emendas_count": 14,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Cultura"
+      ],
+      "valor_empenhado": 30686624.0,
+      "valor_liquidado": 27323803.71,
+      "valor_pago": 24323803.71
+    },
+    {
+      "deputy_id": 220615,
+      "emendas_count": 23,
+      "top_funcoes": [
+        "Cultura",
+        "Educação",
+        "Saúde",
+        "Direitos da cidadania",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 30735388.81,
+      "valor_liquidado": 7618557.33,
+      "valor_pago": 6155661.95
+    },
+    {
+      "deputy_id": 220617,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Educação"
+      ],
+      "valor_empenhado": 35275508.0,
+      "valor_liquidado": 19975834.0,
+      "valor_pago": 19975834.0
+    },
+    {
+      "deputy_id": 220618,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde",
+        "Assistência social",
+        "Trabalho",
+        "Direitos da cidadania"
+      ],
+      "valor_empenhado": 7458967.0,
+      "valor_liquidado": 7251495.0,
+      "valor_pago": 7251493.0
+    },
+    {
+      "deputy_id": 220620,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Encargos especiais",
+        "Assistência social",
+        "Agricultura"
+      ],
+      "valor_empenhado": 33526360.0,
+      "valor_liquidado": 32955261.0,
+      "valor_pago": 32955261.0
+    },
+    {
+      "deputy_id": 220621,
+      "emendas_count": 14,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Assistência social",
+        "Cultura",
+        "Defesa nacional"
+      ],
+      "valor_empenhado": 37124091.44,
+      "valor_liquidado": 32415088.32,
+      "valor_pago": 32415088.32
+    },
+    {
+      "deputy_id": 220622,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Desporto e lazer",
+        "Urbanismo",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 32476383.16,
+      "valor_liquidado": 31970733.9,
+      "valor_pago": 31883638.01
+    },
+    {
+      "deputy_id": 220623,
+      "emendas_count": 23,
+      "top_funcoes": [
+        "Educação",
+        "Gestão ambiental",
+        "Saúde",
+        "Direitos da cidadania",
+        "Ciência e Tecnologia"
+      ],
+      "valor_empenhado": 26708209.73,
+      "valor_liquidado": 18779017.44,
+      "valor_pago": 18779017.44
+    },
+    {
+      "deputy_id": 220624,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Desporto e lazer",
+        "Segurança pública",
+        "Assistência social"
+      ],
+      "valor_empenhado": 35835040.39,
+      "valor_liquidado": 34501765.09,
+      "valor_pago": 34501765.09
+    },
+    {
+      "deputy_id": 220625,
+      "emendas_count": 12,
+      "top_funcoes": [
+        "Saúde",
+        "Urbanismo",
+        "Assistência social",
+        "Educação",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 32000820.91,
+      "valor_liquidado": 28836983.9,
+      "valor_pago": 28832983.9
+    },
+    {
+      "deputy_id": 220626,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Agricultura",
+        "Defesa nacional",
+        "Educação",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 34374496.58,
+      "valor_liquidado": 34060010.08,
+      "valor_pago": 34403726.86
+    },
+    {
+      "deputy_id": 220628,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde",
+        "Desporto e lazer",
+        "Direitos da cidadania",
+        "Urbanismo"
+      ],
+      "valor_empenhado": 25627598.7,
+      "valor_liquidado": 33801956.08,
+      "valor_pago": 33690456.08
+    },
+    {
+      "deputy_id": 220629,
+      "emendas_count": 18,
+      "top_funcoes": [
+        "Direitos da cidadania",
+        "Saúde",
+        "Educação",
+        "Assistência social",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 23200752.76,
+      "valor_liquidado": 14284540.39,
+      "valor_pago": 14020156.08
+    },
+    {
+      "deputy_id": 220630,
+      "emendas_count": 13,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Educação",
+        "Segurança pública",
+        "Assistência social"
+      ],
+      "valor_empenhado": 21762549.2,
+      "valor_liquidado": 32225583.0,
+      "valor_pago": 32225583.0
+    },
+    {
+      "deputy_id": 220631,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Urbanismo",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 35726122.06,
+      "valor_liquidado": 36059187.96,
+      "valor_pago": 35926241.38
+    },
+    {
+      "deputy_id": 220632,
+      "emendas_count": 25,
+      "top_funcoes": [
+        "Educação",
+        "Saúde",
+        "Direitos da cidadania",
+        "Cultura",
+        "Organização agrária"
+      ],
+      "valor_empenhado": 23163600.26,
+      "valor_liquidado": 23002762.34,
+      "valor_pago": 22905425.43
+    },
+    {
+      "deputy_id": 220633,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Assistência social"
+      ],
+      "valor_empenhado": 34286092.0,
+      "valor_liquidado": 13570007.0,
+      "valor_pago": 13570007.0
+    },
+    {
+      "deputy_id": 220635,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde",
+        "Transporte",
+        "Segurança pública",
+        "Gestão ambiental"
+      ],
+      "valor_empenhado": 36875744.61,
+      "valor_liquidado": 23589622.27,
+      "valor_pago": 23275814.29
+    },
+    {
+      "deputy_id": 220638,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Cultura",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 21277585.0,
+      "valor_liquidado": 20528915.0,
+      "valor_pago": 20528915.0
+    },
+    {
+      "deputy_id": 220640,
+      "emendas_count": 24,
+      "top_funcoes": [
+        "Saúde",
+        "Direitos da cidadania",
+        "Educação",
+        "Assistência social",
+        "Trabalho"
+      ],
+      "valor_empenhado": 22879644.15,
+      "valor_liquidado": 5708450.78,
+      "valor_pago": 5516317.68
+    },
+    {
+      "deputy_id": 220641,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275950.0,
+      "valor_liquidado": 34961450.0,
+      "valor_pago": 34961450.0
+    },
+    {
+      "deputy_id": 220642,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Gestão ambiental"
+      ],
+      "valor_empenhado": 14278221.86,
+      "valor_liquidado": 4853605.4,
+      "valor_pago": 4853605.4
+    },
+    {
+      "deputy_id": 220644,
+      "emendas_count": 13,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Defesa nacional",
+        "Saúde",
+        "Desporto e lazer",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 33146300.5,
+      "valor_liquidado": 31233748.0,
+      "valor_pago": 31216970.2
+    },
+    {
+      "deputy_id": 220645,
+      "emendas_count": 12,
+      "top_funcoes": [
+        "Direitos da cidadania",
+        "Saúde",
+        "Educação",
+        "Desporto e lazer",
+        "Cultura"
+      ],
+      "valor_empenhado": 22842967.87,
+      "valor_liquidado": 9546862.6,
+      "valor_pago": 8143766.45
+    },
+    {
+      "deputy_id": 220646,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde"
+      ],
+      "valor_empenhado": 25277185.0,
+      "valor_liquidado": 25277185.0,
+      "valor_pago": 25277185.0
+    },
+    {
+      "deputy_id": 220647,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 34276284.08,
+      "valor_liquidado": 34121405.08,
+      "valor_pago": 34121405.08
+    },
+    {
+      "deputy_id": 220648,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Gestão ambiental",
+        "Assistência social"
+      ],
+      "valor_empenhado": 18646674.0,
+      "valor_liquidado": 30911958.0,
+      "valor_pago": 30911958.0
+    },
+    {
+      "deputy_id": 220649,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde",
+        "Direitos da cidadania",
+        "Assistência social",
+        "Cultura",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 33369600.22,
+      "valor_liquidado": 19596221.2,
+      "valor_pago": 19596221.2
+    },
+    {
+      "deputy_id": 220650,
+      "emendas_count": 15,
+      "top_funcoes": [
+        "Saúde",
+        "Cultura",
+        "Desporto e lazer",
+        "Assistência social",
+        "Comércio e serviços"
+      ],
+      "valor_empenhado": 34666086.94,
+      "valor_liquidado": 30148060.22,
+      "valor_pago": 30148060.22
+    },
+    {
+      "deputy_id": 220651,
+      "emendas_count": 16,
+      "top_funcoes": [
+        "Assistência social",
+        "Desporto e lazer",
+        "Gestão ambiental",
+        "Defesa nacional",
+        "Comércio e serviços"
+      ],
+      "valor_empenhado": 11021317.69,
+      "valor_liquidado": 7161340.08,
+      "valor_pago": 7158292.14
+    },
+    {
+      "deputy_id": 220652,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Segurança pública",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 11652457.44,
+      "valor_liquidado": 18586390.0,
+      "valor_pago": 18586390.0
+    },
+    {
+      "deputy_id": 220653,
+      "emendas_count": 2,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde"
+      ],
+      "valor_empenhado": 11278534.65,
+      "valor_liquidado": 11165775.65,
+      "valor_pago": 11165775.65
+    },
+    {
+      "deputy_id": 220654,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Segurança pública",
+        "Defesa nacional",
+        "Saúde",
+        "Assistência social",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 8969827.92,
+      "valor_liquidado": 7149132.56,
+      "valor_pago": 7149132.56
+    },
+    {
+      "deputy_id": 220655,
+      "emendas_count": 12,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Defesa nacional",
+        "Gestão ambiental",
+        "Agricultura"
+      ],
+      "valor_empenhado": 34220777.89,
+      "valor_liquidado": 26317720.45,
+      "valor_pago": 26267815.95
+    },
+    {
+      "deputy_id": 220656,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Urbanismo",
+        "Agricultura",
+        "Segurança pública",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 21956953.89,
+      "valor_liquidado": 21866630.54,
+      "valor_pago": 21864316.2
+    },
+    {
+      "deputy_id": 220658,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Indústria",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 32275466.0,
+      "valor_liquidado": 28276380.0,
+      "valor_pago": 28276380.0
+    },
+    {
+      "deputy_id": 220659,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde",
+        "Cultura",
+        "Direitos da cidadania",
+        "Desporto e lazer",
+        "Agricultura"
+      ],
+      "valor_empenhado": 21777535.0,
+      "valor_liquidado": 35468505.77,
+      "valor_pago": 35468505.77
+    },
+    {
+      "deputy_id": 220660,
+      "emendas_count": 13,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde"
+      ],
+      "valor_empenhado": 28776834.08,
+      "valor_liquidado": 33719942.08,
+      "valor_pago": 33719942.08
+    },
+    {
+      "deputy_id": 220661,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275984.07,
+      "valor_liquidado": 37089605.08,
+      "valor_pago": 37089605.08
+    },
+    {
+      "deputy_id": 220662,
+      "emendas_count": 11,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Segurança pública",
+        "Agricultura",
+        "Urbanismo"
+      ],
+      "valor_empenhado": 16077987.37,
+      "valor_liquidado": 14727131.2,
+      "valor_pago": 14680664.82
+    },
+    {
+      "deputy_id": 220663,
+      "emendas_count": 18,
+      "top_funcoes": [
+        "Segurança pública",
+        "Direitos da cidadania",
+        "Saúde",
+        "Defesa nacional",
+        "Cultura"
+      ],
+      "valor_empenhado": 34779461.33,
+      "valor_liquidado": 31029106.55,
+      "valor_pago": 30996949.39
+    },
+    {
+      "deputy_id": 220664,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36975976.91,
+      "valor_liquidado": 35689605.08,
+      "valor_pago": 35689605.08
+    },
+    {
+      "deputy_id": 220665,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Assistência social",
+        "Saúde",
+        "Defesa nacional",
+        "Desporto e lazer",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 9478717.45,
+      "valor_liquidado": 7378721.0,
+      "valor_pago": 7378721.0
+    },
+    {
+      "deputy_id": 220666,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Educação"
+      ],
+      "valor_empenhado": 36271605.06,
+      "valor_liquidado": 26438085.0,
+      "valor_pago": 26438085.0
+    },
+    {
+      "deputy_id": 220667,
+      "emendas_count": 17,
+      "top_funcoes": [
+        "Educação",
+        "Saúde",
+        "Direitos da cidadania",
+        "Segurança pública",
+        "Comércio e serviços"
+      ],
+      "valor_empenhado": 15275857.62,
+      "valor_liquidado": 8979770.37,
+      "valor_pago": 8901624.4
+    },
+    {
+      "deputy_id": 220668,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Assistência social",
+        "Comunicações",
+        "Direitos da cidadania",
+        "Cultura"
+      ],
+      "valor_empenhado": 35326179.15,
+      "valor_liquidado": 32692105.15,
+      "valor_pago": 32692105.15
+    },
+    {
+      "deputy_id": 220669,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Gestão ambiental",
+        "Saúde",
+        "Educação",
+        "Urbanismo"
+      ],
+      "valor_empenhado": 36476065.0,
+      "valor_liquidado": 34457985.0,
+      "valor_pago": 34457985.0
+    },
+    {
+      "deputy_id": 220670,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Saúde",
+        "Direitos da cidadania",
+        "Educação",
+        "Urbanismo",
+        "Agricultura"
+      ],
+      "valor_empenhado": 21055703.25,
+      "valor_liquidado": 34598278.28,
+      "valor_pago": 34598278.28
+    },
+    {
+      "deputy_id": 220671,
+      "emendas_count": 2,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37075984.15,
+      "valor_liquidado": 36890225.15,
+      "valor_pago": 36890225.15
+    },
+    {
+      "deputy_id": 220672,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Defesa nacional",
+        "Comunicações"
+      ],
+      "valor_empenhado": 36275780.08,
+      "valor_liquidado": 35223358.08,
+      "valor_pago": 35223358.08
+    },
+    {
+      "deputy_id": 220673,
+      "emendas_count": 11,
+      "top_funcoes": [
+        "Defesa nacional",
+        "Educação",
+        "Segurança pública",
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37182664.41,
+      "valor_liquidado": 18168205.46,
+      "valor_pago": 18165442.31
+    },
+    {
+      "deputy_id": 220674,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275984.08,
+      "valor_liquidado": 36337255.08,
+      "valor_pago": 36337255.08
+    },
+    {
+      "deputy_id": 220675,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Segurança pública",
+        "Encargos especiais",
+        "Saúde"
+      ],
+      "valor_empenhado": 37275985.0,
+      "valor_liquidado": 36810985.0,
+      "valor_pago": 36810985.0
+    },
+    {
+      "deputy_id": 220676,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275984.15,
+      "valor_liquidado": 32523430.15,
+      "valor_pago": 32523430.15
+    },
+    {
+      "deputy_id": 220677,
+      "emendas_count": 11,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Organização agrária",
+        "Desporto e lazer",
+        "Cultura"
+      ],
+      "valor_empenhado": 30361785.17,
+      "valor_liquidado": 21182037.85,
+      "valor_pago": 21177037.85
+    },
+    {
+      "deputy_id": 220681,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37223325.15,
+      "valor_liquidado": 37042175.18,
+      "valor_pago": 37042175.18
+    },
+    {
+      "deputy_id": 220682,
+      "emendas_count": 23,
+      "top_funcoes": [
+        "Educação",
+        "Saúde",
+        "Organização agrária",
+        "Desporto e lazer",
+        "Assistência social"
+      ],
+      "valor_empenhado": 19546275.6,
+      "valor_liquidado": 7659324.04,
+      "valor_pago": 7633236.14
+    },
+    {
+      "deputy_id": 220683,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Assistência social"
+      ],
+      "valor_empenhado": 34948522.0,
+      "valor_liquidado": 24728022.0,
+      "valor_pago": 24728022.0
+    },
+    {
+      "deputy_id": 220684,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Assistência social",
+        "Saúde",
+        "Agricultura",
+        "Defesa nacional",
+        "Educação"
+      ],
+      "valor_empenhado": 2539449.0,
+      "valor_liquidado": 14365864.0,
+      "valor_pago": 14365864.0
+    },
+    {
+      "deputy_id": 220685,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Desporto e lazer",
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 33276384.08,
+      "valor_liquidado": 33088456.08,
+      "valor_pago": 33088456.08
+    },
+    {
+      "deputy_id": 220686,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275983.08,
+      "valor_liquidado": 37089605.08,
+      "valor_pago": 37089605.08
+    },
+    {
+      "deputy_id": 220687,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Educação",
+        "Segurança pública",
+        "Agricultura"
+      ],
+      "valor_empenhado": 33265201.15,
+      "valor_liquidado": 32691763.68,
+      "valor_pago": 32573111.06
+    },
+    {
+      "deputy_id": 220688,
+      "emendas_count": 17,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Agricultura",
+        "Defesa nacional",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 19469406.96,
+      "valor_liquidado": 25585432.68,
+      "valor_pago": 25089787.77
+    },
+    {
+      "deputy_id": 220689,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275983.08,
+      "valor_liquidado": 37089605.08,
+      "valor_pago": 37089605.08
+    },
+    {
+      "deputy_id": 220690,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Segurança pública",
+        "Comércio e serviços",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 29710015.63,
+      "valor_liquidado": 19702210.03,
+      "valor_pago": 19697452.81
+    },
+    {
+      "deputy_id": 220691,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Defesa nacional",
+        "Direitos da cidadania",
+        "Urbanismo",
+        "Saúde"
+      ],
+      "valor_empenhado": 33376311.76,
+      "valor_liquidado": 33799013.01,
+      "valor_pago": 33666163.01
+    },
+    {
+      "deputy_id": 220692,
+      "emendas_count": 3,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 37275984.15,
+      "valor_liquidado": 37089605.15,
+      "valor_pago": 37089605.15
+    },
+    {
+      "deputy_id": 220693,
+      "emendas_count": 14,
+      "top_funcoes": [
+        "Saúde",
+        "Agricultura",
+        "Encargos especiais",
+        "Assistência social",
+        "Defesa nacional"
+      ],
+      "valor_empenhado": 34276062.42,
+      "valor_liquidado": 29333303.03,
+      "valor_pago": 28570047.51
+    },
+    {
+      "deputy_id": 220694,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Segurança pública",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 32526458.08,
+      "valor_liquidado": 32347480.08,
+      "valor_pago": 32347480.08
+    },
+    {
+      "deputy_id": 220695,
+      "emendas_count": 13,
+      "top_funcoes": [
+        "Defesa nacional",
+        "Segurança pública",
+        "Direitos da cidadania",
+        "Saúde",
+        "Relações exteriores"
+      ],
+      "valor_empenhado": 25483115.8,
+      "valor_liquidado": 18103155.37,
+      "valor_pago": 18101485.08
+    },
+    {
+      "deputy_id": 220696,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Encargos especiais",
+        "Saúde",
+        "Organização agrária",
+        "Agricultura",
+        "Direitos da cidadania"
+      ],
+      "valor_empenhado": 28576732.08,
+      "valor_liquidado": 26389149.08,
+      "valor_pago": 26381456.77
+    },
+    {
+      "deputy_id": 220697,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Segurança pública",
+        "Encargos especiais",
+        "Agricultura",
+        "Assistência social",
+        "Saúde"
+      ],
+      "valor_empenhado": 32276316.91,
+      "valor_liquidado": 30209803.08,
+      "valor_pago": 30209803.08
+    },
+    {
+      "deputy_id": 220698,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 31188382.17,
+      "valor_liquidado": 30854623.17,
+      "valor_pago": 30854623.17
+    },
+    {
+      "deputy_id": 220699,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Segurança pública",
+        "Defesa nacional",
+        "Organização agrária",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36769653.01,
+      "valor_liquidado": 36230662.59,
+      "valor_pago": 35730662.59
+    },
+    {
+      "deputy_id": 220700,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 25559645.0,
+      "valor_liquidado": 25063226.62,
+      "valor_pago": 25063226.62
+    },
+    {
+      "deputy_id": 220701,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Gestão ambiental"
+      ],
+      "valor_empenhado": 30276388.12,
+      "valor_liquidado": 21417256.75,
+      "valor_pago": 21417256.75
+    },
+    {
+      "deputy_id": 220703,
+      "emendas_count": 8,
+      "top_funcoes": [
+        "Assistência social",
+        "Saúde",
+        "Encargos especiais",
+        "Defesa nacional",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 7648947.15,
+      "valor_liquidado": 19797305.15,
+      "valor_pago": 19797305.15
+    },
+    {
+      "deputy_id": 220704,
+      "emendas_count": 24,
+      "top_funcoes": [
+        "Educação",
+        "Direitos da cidadania",
+        "Saúde",
+        "Cultura",
+        "Assistência social"
+      ],
+      "valor_empenhado": 24594983.08,
+      "valor_liquidado": 12727669.9,
+      "valor_pago": 12197433.49
+    },
+    {
+      "deputy_id": 220707,
+      "emendas_count": 5,
+      "top_funcoes": [
+        "Saúde",
+        "Comércio e serviços",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 36276083.8,
+      "valor_liquidado": 31210600.0,
+      "valor_pago": 31210600.0
+    },
+    {
+      "deputy_id": 220708,
+      "emendas_count": 9,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Direitos da cidadania",
+        "Segurança pública",
+        "Urbanismo"
+      ],
+      "valor_empenhado": 20665154.25,
+      "valor_liquidado": 21188235.25,
+      "valor_pago": 21188235.25
+    },
+    {
+      "deputy_id": 220713,
+      "emendas_count": 4,
+      "top_funcoes": [
+        "Saúde",
+        "Agricultura",
+        "Defesa nacional"
+      ],
+      "valor_empenhado": 37273402.0,
+      "valor_liquidado": 36114808.77,
+      "valor_pago": 36114425.12
+    },
+    {
+      "deputy_id": 220714,
+      "emendas_count": 2,
+      "top_funcoes": [
+        "Saúde"
+      ],
+      "valor_empenhado": 37275985.0,
+      "valor_liquidado": 37275985.0,
+      "valor_pago": 37275985.0
+    },
+    {
+      "deputy_id": 220715,
+      "emendas_count": 17,
+      "top_funcoes": [
+        "Educação",
+        "Saúde",
+        "Direitos da cidadania",
+        "Segurança pública",
+        "Assistência social"
+      ],
+      "valor_empenhado": 34635056.72,
+      "valor_liquidado": 22549659.74,
+      "valor_pago": 22396151.84
+    },
+    {
+      "deputy_id": 221148,
+      "emendas_count": 15,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Assistência social",
+        "Trabalho",
+        "Agricultura"
+      ],
+      "valor_empenhado": 25776711.0,
+      "valor_liquidado": 20287212.52,
+      "valor_pago": 20281884.23
+    },
+    {
+      "deputy_id": 221328,
+      "emendas_count": 11,
+      "top_funcoes": [
+        "Saúde",
+        "Defesa nacional",
+        "Encargos especiais",
+        "Desporto e lazer",
+        "Assistência social"
+      ],
+      "valor_empenhado": 31076458.11,
+      "valor_liquidado": 29411873.16,
+      "valor_pago": 29362483.64
+    },
+    {
+      "deputy_id": 221338,
+      "emendas_count": 21,
+      "top_funcoes": [
+        "Direitos da cidadania",
+        "Saúde",
+        "Cultura",
+        "Educação",
+        "Desporto e lazer"
+      ],
+      "valor_empenhado": 18964167.22,
+      "valor_liquidado": 7054803.73,
+      "valor_pago": 6915427.1
+    },
+    {
+      "deputy_id": 224117,
+      "emendas_count": 7,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Segurança pública"
+      ],
+      "valor_empenhado": 37010197.03,
+      "valor_liquidado": 30640445.08,
+      "valor_pago": 30640445.08
+    },
+    {
+      "deputy_id": 224333,
+      "emendas_count": 16,
+      "top_funcoes": [
+        "Saúde",
+        "Educação",
+        "Organização agrária",
+        "Encargos especiais",
+        "Ciência e Tecnologia"
+      ],
+      "valor_empenhado": 21776772.67,
+      "valor_liquidado": 21928792.02,
+      "valor_pago": 22326035.41
+    },
+    {
+      "deputy_id": 226837,
+      "emendas_count": 6,
+      "top_funcoes": [
+        "Saúde",
+        "Cultura",
+        "Assistência social",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 17217812.18,
+      "valor_liquidado": 16754528.18,
+      "valor_pago": 16754528.18
+    },
+    {
+      "deputy_id": 230765,
+      "emendas_count": 11,
+      "top_funcoes": [
+        "Saúde",
+        "Direitos da cidadania",
+        "Encargos especiais",
+        "Organização agrária",
+        "Comércio e serviços"
+      ],
+      "valor_empenhado": 22691004.68,
+      "valor_liquidado": 9507005.0,
+      "valor_pago": 9507005.0
+    },
+    {
+      "deputy_id": 230767,
+      "emendas_count": 13,
+      "top_funcoes": [
+        "Saúde",
+        "Desporto e lazer",
+        "Encargos especiais"
+      ],
+      "valor_empenhado": 30614594.0,
+      "valor_liquidado": 1432150.0,
+      "valor_pago": 1432150.0
+    },
+    {
+      "deputy_id": 230768,
+      "emendas_count": 10,
+      "top_funcoes": [
+        "Saúde",
+        "Encargos especiais",
+        "Organização agrária",
+        "Segurança pública",
+        "Agricultura"
+      ],
+      "valor_empenhado": 23386232.31,
+      "valor_liquidado": 16770711.09,
+      "valor_pago": 16615611.09
+    },
+    {
+      "deputy_id": 233592,
+      "emendas_count": 14,
+      "top_funcoes": [
+        "Defesa nacional",
+        "Saúde",
+        "Segurança pública",
+        "Direitos da cidadania",
+        "Educação"
+      ],
+      "valor_empenhado": 23438198.1,
+      "valor_liquidado": 13895178.13,
+      "valor_pago": 10893082.38
+    }
+  ],
+  "source": "portal_transparencia",
+  "source_url": "https://api.portaldatransparencia.gov.br/api-de-dados/emendas",
+  "total_emenda_count": 6310,
+  "year": 2025
+}

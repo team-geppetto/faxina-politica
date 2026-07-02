@@ -1,0 +1,97 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ALEXANDRE BALDY",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALEXANDRE BALDY DE SANT ANNA BRAGA",
+      "party": "PP",
+      "sq_candidate": "90001609092",
+      "state": "GO"
+    },
+    {
+      "ballot_name": "ANTÔNIO PAIXÃO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ANTÔNIO CARLOS DA PAIXÃO",
+      "party": "PCO",
+      "sq_candidate": "90001695865",
+      "state": "GO"
+    },
+    {
+      "ballot_name": "DENISE CARVALHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DENISE APARECIDA CARVALHO",
+      "party": "PC DO B",
+      "sq_candidate": "90001649070",
+      "state": "GO"
+    },
+    {
+      "ballot_name": "MANU JACOB",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "HEMANUELLE DI LARA SIQUEIRA JACOB",
+      "party": "PSOL",
+      "sq_candidate": "90001674954",
+      "state": "GO"
+    },
+    {
+      "ballot_name": "JOÃO CAMPOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO CAMPOS DE ARAÚJO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "90001647805",
+      "state": "GO"
+    },
+    {
+      "ballot_name": "LEONARDO RIZZO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LEONARDO CAIRO RIZZO",
+      "party": "NOVO",
+      "sq_candidate": "90001649968",
+      "state": "GO"
+    },
+    {
+      "ballot_name": "MARCONI PERILLO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCONI FERREIRA PERILLO JUNIOR",
+      "party": "PSDB",
+      "sq_candidate": "90001615126",
+      "state": "GO"
+    },
+    {
+      "ballot_name": "VILMAR ROCHA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VILMAR DA SILVA ROCHA",
+      "party": "PSD",
+      "sq_candidate": "90001653327",
+      "state": "GO"
+    },
+    {
+      "ballot_name": "DELEGADO WALDIR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WALDIR SOARES DE OLIVEIRA",
+      "party": "UNIÃO",
+      "sq_candidate": "90001614075",
+      "state": "GO"
+    },
+    {
+      "ballot_name": "WILDER MORAIS",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "WILDER PEDRO DE MORAIS",
+      "party": "PL",
+      "sq_candidate": "90001652051",
+      "state": "GO"
+    }
+  ],
+  "count": 10,
+  "position": "senador",
+  "uf": "GO"
+}

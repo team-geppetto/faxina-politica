@@ -1,0 +1,97 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "KALIL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALEXANDRE KALIL",
+      "party": "PSD",
+      "sq_candidate": "130001621812",
+      "state": "MG"
+    },
+    {
+      "ballot_name": "CARLOS VIANA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS ALBERTO DIAS VIANA",
+      "party": "PL",
+      "sq_candidate": "130001650894",
+      "state": "MG"
+    },
+    {
+      "ballot_name": "INDIRA XAVIER",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "INDIRA IVANISE XAVIER",
+      "party": "UP",
+      "sq_candidate": "130001693598",
+      "state": "MG"
+    },
+    {
+      "ballot_name": "LORENE FIGUEIREDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LORENE FIGUEIREDO DE OLIVEIRA",
+      "party": "PSOL",
+      "sq_candidate": "130001615084",
+      "state": "MG"
+    },
+    {
+      "ballot_name": "LOURDES FRANCISCO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LOURDES FRANCISCO DA COSTA",
+      "party": "PCO",
+      "sq_candidate": "130001713407",
+      "state": "MG"
+    },
+    {
+      "ballot_name": "MARCUS PESTANA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCUS VINÍCIUS CAETANO PESTANA DA SILVA",
+      "party": "PSDB",
+      "sq_candidate": "130001633534",
+      "state": "MG"
+    },
+    {
+      "ballot_name": "CABO TRISTAO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PAULO TRISTAO PINTO",
+      "party": "PMB",
+      "sq_candidate": "130001713602",
+      "state": "MG"
+    },
+    {
+      "ballot_name": "RENATA REGINA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RENATA REGINA DE ABREU RODRIGUES",
+      "party": "PCB",
+      "sq_candidate": "130001615039",
+      "state": "MG"
+    },
+    {
+      "ballot_name": "ZEMA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "ROMEU ZEMA NETO",
+      "party": "NOVO",
+      "sq_candidate": "130001701690",
+      "state": "MG"
+    },
+    {
+      "ballot_name": "VANESSA PORTUGAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VANESSA PORTUGAL BARBOSA",
+      "party": "PSTU",
+      "sq_candidate": "130001644653",
+      "state": "MG"
+    }
+  ],
+  "count": 10,
+  "position": "governador",
+  "uf": "MG"
+}

@@ -1,0 +1,817 @@
+{
+  "records": [
+    {
+      "absence_rate": 0.2639,
+      "absences": 109,
+      "deputy_id": 5672,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.7361,
+      "party_divergence_rate": null,
+      "votes_cast": 304
+    },
+    {
+      "absence_rate": 0.4383,
+      "absences": 181,
+      "deputy_id": 5982,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.5617,
+      "party_divergence_rate": null,
+      "votes_cast": 232
+    },
+    {
+      "absence_rate": 0.3601,
+      "absences": 148,
+      "deputy_id": 6358,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 411,
+      "participation_rate": 0.6399,
+      "party_divergence_rate": null,
+      "votes_cast": 263
+    },
+    {
+      "absence_rate": 0.293,
+      "absences": 121,
+      "deputy_id": 5967,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.707,
+      "party_divergence_rate": null,
+      "votes_cast": 292
+    },
+    {
+      "absence_rate": 0.2954,
+      "absences": 122,
+      "deputy_id": 6009,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.7046,
+      "party_divergence_rate": null,
+      "votes_cast": 291
+    },
+    {
+      "absence_rate": 0.0726,
+      "absences": 30,
+      "deputy_id": 4639,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.9274,
+      "party_divergence_rate": null,
+      "votes_cast": 383
+    },
+    {
+      "absence_rate": 0.1724,
+      "absences": 10,
+      "deputy_id": 6336,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 58,
+      "participation_rate": 0.8276,
+      "party_divergence_rate": null,
+      "votes_cast": 48
+    },
+    {
+      "absence_rate": 0.3429,
+      "absences": 24,
+      "deputy_id": 6295,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 70,
+      "participation_rate": 0.6571,
+      "party_divergence_rate": null,
+      "votes_cast": 46
+    },
+    {
+      "absence_rate": 0.4189,
+      "absences": 173,
+      "deputy_id": 5936,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.5811,
+      "party_divergence_rate": null,
+      "votes_cast": 240
+    },
+    {
+      "absence_rate": 0.3543,
+      "absences": 141,
+      "deputy_id": 5990,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 398,
+      "participation_rate": 0.6457,
+      "party_divergence_rate": null,
+      "votes_cast": 257
+    },
+    {
+      "absence_rate": 0.2228,
+      "absences": 92,
+      "deputy_id": 470,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.7772,
+      "party_divergence_rate": null,
+      "votes_cast": 321
+    },
+    {
+      "absence_rate": 0.5206,
+      "absences": 215,
+      "deputy_id": 5973,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.4794,
+      "party_divergence_rate": null,
+      "votes_cast": 198
+    },
+    {
+      "absence_rate": 0.3995,
+      "absences": 165,
+      "deputy_id": 739,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.6005,
+      "party_divergence_rate": null,
+      "votes_cast": 248
+    },
+    {
+      "absence_rate": 0.0969,
+      "absences": 40,
+      "deputy_id": 6337,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.9031,
+      "party_divergence_rate": null,
+      "votes_cast": 373
+    },
+    {
+      "absence_rate": 0.2107,
+      "absences": 87,
+      "deputy_id": 475,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.7893,
+      "party_divergence_rate": null,
+      "votes_cast": 326
+    },
+    {
+      "absence_rate": 0.0799,
+      "absences": 33,
+      "deputy_id": 6335,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.9201,
+      "party_divergence_rate": null,
+      "votes_cast": 380
+    },
+    {
+      "absence_rate": 0.5375,
+      "absences": 222,
+      "deputy_id": 5998,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.4625,
+      "party_divergence_rate": null,
+      "votes_cast": 191
+    },
+    {
+      "absence_rate": 0.4165,
+      "absences": 172,
+      "deputy_id": 3830,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.5835,
+      "party_divergence_rate": null,
+      "votes_cast": 241
+    },
+    {
+      "absence_rate": 0.3027,
+      "absences": 125,
+      "deputy_id": 5793,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.6973,
+      "party_divergence_rate": null,
+      "votes_cast": 288
+    },
+    {
+      "absence_rate": null,
+      "absences": 0,
+      "deputy_id": 5906,
+      "has_sufficient_sample": false,
+      "nominal_voting_count": 0,
+      "participation_rate": null,
+      "party_divergence_rate": null,
+      "votes_cast": 0
+    },
+    {
+      "absence_rate": 0.4116,
+      "absences": 170,
+      "deputy_id": 4994,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.5884,
+      "party_divergence_rate": null,
+      "votes_cast": 243
+    },
+    {
+      "absence_rate": 0.1889,
+      "absences": 78,
+      "deputy_id": 5976,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.8111,
+      "party_divergence_rate": null,
+      "votes_cast": 335
+    },
+    {
+      "absence_rate": 0.3632,
+      "absences": 150,
+      "deputy_id": 3777,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.6368,
+      "party_divergence_rate": null,
+      "votes_cast": 263
+    },
+    {
+      "absence_rate": 0.2409,
+      "absences": 93,
+      "deputy_id": 4642,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 386,
+      "participation_rate": 0.7591,
+      "party_divergence_rate": null,
+      "votes_cast": 293
+    },
+    {
+      "absence_rate": 0.5425,
+      "absences": 217,
+      "deputy_id": 5718,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 400,
+      "participation_rate": 0.4575,
+      "party_divergence_rate": null,
+      "votes_cast": 183
+    },
+    {
+      "absence_rate": 0.0533,
+      "absences": 22,
+      "deputy_id": 22,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.9467,
+      "party_divergence_rate": null,
+      "votes_cast": 391
+    },
+    {
+      "absence_rate": 0.2542,
+      "absences": 105,
+      "deputy_id": 5953,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.7458,
+      "party_divergence_rate": null,
+      "votes_cast": 308
+    },
+    {
+      "absence_rate": 0.3971,
+      "absences": 164,
+      "deputy_id": 5917,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.6029,
+      "party_divergence_rate": null,
+      "votes_cast": 249
+    },
+    {
+      "absence_rate": null,
+      "absences": 0,
+      "deputy_id": 345,
+      "has_sufficient_sample": false,
+      "nominal_voting_count": 0,
+      "participation_rate": null,
+      "party_divergence_rate": null,
+      "votes_cast": 0
+    },
+    {
+      "absence_rate": 0.2179,
+      "absences": 90,
+      "deputy_id": 5894,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.7821,
+      "party_divergence_rate": null,
+      "votes_cast": 323
+    },
+    {
+      "absence_rate": 0.5496,
+      "absences": 227,
+      "deputy_id": 6008,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.4504,
+      "party_divergence_rate": null,
+      "votes_cast": 186
+    },
+    {
+      "absence_rate": 0.0751,
+      "absences": 31,
+      "deputy_id": 6341,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.9249,
+      "party_divergence_rate": null,
+      "votes_cast": 382
+    },
+    {
+      "absence_rate": 0.0,
+      "absences": 0,
+      "deputy_id": 6381,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 14,
+      "participation_rate": 1.0,
+      "party_divergence_rate": null,
+      "votes_cast": 14
+    },
+    {
+      "absence_rate": 0.3801,
+      "absences": 157,
+      "deputy_id": 5008,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.6199,
+      "party_divergence_rate": null,
+      "votes_cast": 256
+    },
+    {
+      "absence_rate": 0.6174,
+      "absences": 255,
+      "deputy_id": 5385,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.3826,
+      "party_divergence_rate": null,
+      "votes_cast": 158
+    },
+    {
+      "absence_rate": 0.1802,
+      "absences": 71,
+      "deputy_id": 6010,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 394,
+      "participation_rate": 0.8198,
+      "party_divergence_rate": null,
+      "votes_cast": 323
+    },
+    {
+      "absence_rate": 0.1574,
+      "absences": 65,
+      "deputy_id": 4770,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.8426,
+      "party_divergence_rate": null,
+      "votes_cast": 348
+    },
+    {
+      "absence_rate": null,
+      "absences": 0,
+      "deputy_id": 35,
+      "has_sufficient_sample": false,
+      "nominal_voting_count": 0,
+      "participation_rate": null,
+      "party_divergence_rate": null,
+      "votes_cast": 0
+    },
+    {
+      "absence_rate": 0.2203,
+      "absences": 91,
+      "deputy_id": 6340,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.7797,
+      "party_divergence_rate": null,
+      "votes_cast": 322
+    },
+    {
+      "absence_rate": 0.1695,
+      "absences": 70,
+      "deputy_id": 581,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.8305,
+      "party_divergence_rate": null,
+      "votes_cast": 343
+    },
+    {
+      "absence_rate": 0.1937,
+      "absences": 80,
+      "deputy_id": 4531,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.8063,
+      "party_divergence_rate": null,
+      "votes_cast": 333
+    },
+    {
+      "absence_rate": 0.3487,
+      "absences": 144,
+      "deputy_id": 5895,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.6513,
+      "party_divergence_rate": null,
+      "votes_cast": 269
+    },
+    {
+      "absence_rate": 0.134,
+      "absences": 52,
+      "deputy_id": 6369,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 388,
+      "participation_rate": 0.866,
+      "party_divergence_rate": null,
+      "votes_cast": 336
+    },
+    {
+      "absence_rate": 0.2058,
+      "absences": 85,
+      "deputy_id": 4811,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.7942,
+      "party_divergence_rate": null,
+      "votes_cast": 328
+    },
+    {
+      "absence_rate": null,
+      "absences": 0,
+      "deputy_id": 5979,
+      "has_sufficient_sample": false,
+      "nominal_voting_count": 0,
+      "participation_rate": null,
+      "party_divergence_rate": null,
+      "votes_cast": 0
+    },
+    {
+      "absence_rate": 0.23,
+      "absences": 95,
+      "deputy_id": 5926,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.77,
+      "party_divergence_rate": null,
+      "votes_cast": 318
+    },
+    {
+      "absence_rate": 0.2069,
+      "absences": 78,
+      "deputy_id": 1186,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 377,
+      "participation_rate": 0.7931,
+      "party_divergence_rate": null,
+      "votes_cast": 299
+    },
+    {
+      "absence_rate": 0.4576,
+      "absences": 189,
+      "deputy_id": 631,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.5424,
+      "party_divergence_rate": null,
+      "votes_cast": 224
+    },
+    {
+      "absence_rate": 0.6344,
+      "absences": 262,
+      "deputy_id": 5376,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.3656,
+      "party_divergence_rate": null,
+      "votes_cast": 151
+    },
+    {
+      "absence_rate": 0.2373,
+      "absences": 98,
+      "deputy_id": 742,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.7627,
+      "party_divergence_rate": null,
+      "votes_cast": 315
+    },
+    {
+      "absence_rate": 0.4116,
+      "absences": 170,
+      "deputy_id": 285,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.5884,
+      "party_divergence_rate": null,
+      "votes_cast": 243
+    },
+    {
+      "absence_rate": 0.1654,
+      "absences": 63,
+      "deputy_id": 5422,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 381,
+      "participation_rate": 0.8346,
+      "party_divergence_rate": null,
+      "votes_cast": 318
+    },
+    {
+      "absence_rate": 0.4431,
+      "absences": 183,
+      "deputy_id": 5942,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.5569,
+      "party_divergence_rate": null,
+      "votes_cast": 230
+    },
+    {
+      "absence_rate": 0.3487,
+      "absences": 144,
+      "deputy_id": 5985,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.6513,
+      "party_divergence_rate": null,
+      "votes_cast": 269
+    },
+    {
+      "absence_rate": 0.293,
+      "absences": 121,
+      "deputy_id": 5525,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.707,
+      "party_divergence_rate": null,
+      "votes_cast": 292
+    },
+    {
+      "absence_rate": 0.4189,
+      "absences": 173,
+      "deputy_id": 5924,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.5811,
+      "party_divergence_rate": null,
+      "votes_cast": 240
+    },
+    {
+      "absence_rate": 0.1065,
+      "absences": 44,
+      "deputy_id": 5523,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.8935,
+      "party_divergence_rate": null,
+      "votes_cast": 369
+    },
+    {
+      "absence_rate": null,
+      "absences": 0,
+      "deputy_id": 825,
+      "has_sufficient_sample": false,
+      "nominal_voting_count": 0,
+      "participation_rate": null,
+      "party_divergence_rate": null,
+      "votes_cast": 0
+    },
+    {
+      "absence_rate": 0.1695,
+      "absences": 70,
+      "deputy_id": 5502,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.8305,
+      "party_divergence_rate": null,
+      "votes_cast": 343
+    },
+    {
+      "absence_rate": 0.1889,
+      "absences": 78,
+      "deputy_id": 5386,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.8111,
+      "party_divergence_rate": null,
+      "votes_cast": 335
+    },
+    {
+      "absence_rate": 0.1162,
+      "absences": 48,
+      "deputy_id": 5012,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.8838,
+      "party_divergence_rate": null,
+      "votes_cast": 365
+    },
+    {
+      "absence_rate": null,
+      "absences": 0,
+      "deputy_id": 70,
+      "has_sufficient_sample": false,
+      "nominal_voting_count": 0,
+      "participation_rate": null,
+      "party_divergence_rate": null,
+      "votes_cast": 0
+    },
+    {
+      "absence_rate": 0.4333,
+      "absences": 26,
+      "deputy_id": 5207,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 60,
+      "participation_rate": 0.5667,
+      "party_divergence_rate": null,
+      "votes_cast": 34
+    },
+    {
+      "absence_rate": 0.087,
+      "absences": 4,
+      "deputy_id": 6025,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 46,
+      "participation_rate": 0.913,
+      "party_divergence_rate": null,
+      "votes_cast": 42
+    },
+    {
+      "absence_rate": 0.3511,
+      "absences": 145,
+      "deputy_id": 5732,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.6489,
+      "party_divergence_rate": null,
+      "votes_cast": 268
+    },
+    {
+      "absence_rate": 0.2876,
+      "absences": 109,
+      "deputy_id": 4694,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 379,
+      "participation_rate": 0.7124,
+      "party_divergence_rate": null,
+      "votes_cast": 270
+    },
+    {
+      "absence_rate": 0.184,
+      "absences": 76,
+      "deputy_id": 5352,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.816,
+      "party_divergence_rate": null,
+      "votes_cast": 337
+    },
+    {
+      "absence_rate": 0.4036,
+      "absences": 159,
+      "deputy_id": 5322,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 394,
+      "participation_rate": 0.5964,
+      "party_divergence_rate": null,
+      "votes_cast": 235
+    },
+    {
+      "absence_rate": null,
+      "absences": 0,
+      "deputy_id": 6331,
+      "has_sufficient_sample": false,
+      "nominal_voting_count": 0,
+      "participation_rate": null,
+      "party_divergence_rate": null,
+      "votes_cast": 0
+    },
+    {
+      "absence_rate": 0.3075,
+      "absences": 127,
+      "deputy_id": 5988,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.6925,
+      "party_divergence_rate": null,
+      "votes_cast": 286
+    },
+    {
+      "absence_rate": 0.2397,
+      "absences": 99,
+      "deputy_id": 5959,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.7603,
+      "party_divergence_rate": null,
+      "votes_cast": 314
+    },
+    {
+      "absence_rate": null,
+      "absences": 0,
+      "deputy_id": 4560,
+      "has_sufficient_sample": false,
+      "nominal_voting_count": 0,
+      "participation_rate": null,
+      "party_divergence_rate": null,
+      "votes_cast": 0
+    },
+    {
+      "absence_rate": 0.1816,
+      "absences": 75,
+      "deputy_id": 6338,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.8184,
+      "party_divergence_rate": null,
+      "votes_cast": 338
+    },
+    {
+      "absence_rate": 0.1985,
+      "absences": 82,
+      "deputy_id": 5736,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.8015,
+      "party_divergence_rate": null,
+      "votes_cast": 331
+    },
+    {
+      "absence_rate": 0.3668,
+      "absences": 128,
+      "deputy_id": 5899,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 349,
+      "participation_rate": 0.6332,
+      "party_divergence_rate": null,
+      "votes_cast": 221
+    },
+    {
+      "absence_rate": 0.2712,
+      "absences": 112,
+      "deputy_id": 5748,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.7288,
+      "party_divergence_rate": null,
+      "votes_cast": 301
+    },
+    {
+      "absence_rate": 0.3563,
+      "absences": 119,
+      "deputy_id": 1173,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 334,
+      "participation_rate": 0.6437,
+      "party_divergence_rate": null,
+      "votes_cast": 215
+    },
+    {
+      "absence_rate": null,
+      "absences": 0,
+      "deputy_id": 5411,
+      "has_sufficient_sample": false,
+      "nominal_voting_count": 0,
+      "participation_rate": null,
+      "party_divergence_rate": null,
+      "votes_cast": 0
+    },
+    {
+      "absence_rate": 0.4165,
+      "absences": 172,
+      "deputy_id": 5070,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.5835,
+      "party_divergence_rate": null,
+      "votes_cast": 241
+    },
+    {
+      "absence_rate": 0.1017,
+      "absences": 42,
+      "deputy_id": 5783,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.8983,
+      "party_divergence_rate": null,
+      "votes_cast": 371
+    },
+    {
+      "absence_rate": 0.2034,
+      "absences": 84,
+      "deputy_id": 3806,
+      "has_sufficient_sample": true,
+      "nominal_voting_count": 413,
+      "participation_rate": 0.7966,
+      "party_divergence_rate": null,
+      "votes_cast": 329
+    }
+  ],
+  "summary": {
+    "nominal_voting_count": 27554
+  }
+}

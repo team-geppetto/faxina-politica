@@ -1,0 +1,36 @@
+{
+  "count": 3,
+  "deputy_id": 204476,
+  "propositions": [
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a contribuição previdenciária do preso.",
+      "id": 2404794,
+      "numero": 5588,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2404794"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a redação da Lei Complementar nº 78, de 30 de dezembro de 1993.",
+      "id": 2388127,
+      "numero": 194,
+      "outcome": "pending",
+      "theme": "Política, Partidos e Eleições",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2388127"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 9.096, de 1995 – Lei dos Partidos Políticos- estabelecendo que os detentores de cargo eletivo, desde a sua eleição até o fim dos mandatos, tornam-se automaticamente membros efetivos dos diretórios partidários e insere novas modalidades de justa causa para a desfiliação partidária.",
+      "id": 2357143,
+      "numero": 1993,
+      "outcome": "pending",
+      "theme": "Política, Partidos e Eleições",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2357143"
+    }
+  ]
+}

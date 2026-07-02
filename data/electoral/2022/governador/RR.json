@@ -1,0 +1,88 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ANTONIA PEDROSA VIEIRA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ANTONIA PEDROSA VIEIRA",
+      "party": "PT",
+      "sq_candidate": "230002529902",
+      "state": "RR"
+    },
+    {
+      "ballot_name": "ANTONIO DENARIUM",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "ANTONIO OLIVERIO GARCIA DE ALMEIDA",
+      "party": "PP",
+      "sq_candidate": "230001604255",
+      "state": "RR"
+    },
+    {
+      "ballot_name": "ARTHUR HENRIQUE",
+      "candidacy_status": "APTO",
+      "election_result": "#NULO",
+      "name": "ARTHUR HENRIQUE BRANDÃO MACHADO",
+      "party": "PL",
+      "sq_candidate": "230002529896",
+      "state": "RR"
+    },
+    {
+      "ballot_name": "SOLDADO SAMPAIO",
+      "candidacy_status": "APTO",
+      "election_result": "#NULO",
+      "name": "FRANCISCO DOS SANTOS SAMPAIO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "230002529860",
+      "state": "RR"
+    },
+    {
+      "ballot_name": "FÁBIO ALMEIDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FÁBIO GONÇALVES DE ALMEIDA",
+      "party": "PSOL",
+      "sq_candidate": "230001610641",
+      "state": "RR"
+    },
+    {
+      "ballot_name": "JURACI ESCURINHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JURACI FRANCISCO DOS SANTOS",
+      "party": "PDT",
+      "sq_candidate": "230001670967",
+      "state": "RR"
+    },
+    {
+      "ballot_name": "TERESA SURITA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA TERESA SAENZ SURITA GUIMARÂES",
+      "party": "MDB",
+      "sq_candidate": "230001602186",
+      "state": "RR"
+    },
+    {
+      "ballot_name": "NELITA FRANK",
+      "candidacy_status": "APTO",
+      "election_result": "#NULO",
+      "name": "NELITA FRANK",
+      "party": "PT",
+      "sq_candidate": "230002529954",
+      "state": "RR"
+    },
+    {
+      "ballot_name": "RUDSON LEITE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RUDSON LEITE DA SILVA",
+      "party": "PV",
+      "sq_candidate": "230001610816",
+      "state": "RR"
+    }
+  ],
+  "count": 9,
+  "position": "governador",
+  "uf": "RR"
+}

@@ -1,0 +1,79 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "DAVI",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "DAVID SAMUEL ALCOLUMBRE TOBELEM",
+      "party": "UNIÃO",
+      "sq_candidate": "30001607748",
+      "state": "AP"
+    },
+    {
+      "ballot_name": "GILBERTO LAURINDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GILBERTO LAURINDO",
+      "party": "PATRIOTA",
+      "sq_candidate": "30001621619",
+      "state": "AP"
+    },
+    {
+      "ballot_name": "GUARACY",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GUARACY BATISTA DA SILVEIRA JUNIOR",
+      "party": "PTB",
+      "sq_candidate": "30001712605",
+      "state": "AP"
+    },
+    {
+      "ballot_name": "CAPI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOAO ALBERTO RODRIGUES CAPIBERIBE",
+      "party": "PSB",
+      "sq_candidate": "30001608736",
+      "state": "AP"
+    },
+    {
+      "ballot_name": "MARINALDO DE SOUSA SILVA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARINALDO DE SOUSA SILVA",
+      "party": "PCO",
+      "sq_candidate": "30001718482",
+      "state": "AP"
+    },
+    {
+      "ballot_name": "RAYSSA FURLAN",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RAYSSA CADENA FURLAN",
+      "party": "MDB",
+      "sq_candidate": "30001619820",
+      "state": "AP"
+    },
+    {
+      "ballot_name": "SUELI PINI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SUELI PEREIRA PINI",
+      "party": "PRTB",
+      "sq_candidate": "30001695478",
+      "state": "AP"
+    },
+    {
+      "ballot_name": "VALDENOR GUEDES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VALDENOR GUEDES SOARES",
+      "party": "AVANTE",
+      "sq_candidate": "30001723017",
+      "state": "AP"
+    }
+  ],
+  "count": 8,
+  "position": "senador",
+  "uf": "AP"
+}

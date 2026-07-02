@@ -1,0 +1,46 @@
+{
+  "count": 4,
+  "deputy_id": 204353,
+  "propositions": [
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 13.146, de 6 de julho de 2015, Estatuto da Pessoa com Deficiência, para incluir ações voltadas ao reconhecimento precoce de deficiências e à facilitação do acesso aos serviços de saúde.",
+      "id": 2563702,
+      "numero": 4733,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563702"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui a Política Nacional de Atenção em Oftalmologia no âmbito do Sistema Único de Saúde.",
+      "id": 2563700,
+      "numero": 4732,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563700"
+    },
+    {
+      "ano": 2025,
+      "ementa": "“Institui o Cadastro Nacional de Pedófilos e Agressores Sexuais”.",
+      "id": 2561171,
+      "numero": 4588,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2561171"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 11.959, de 29 de junho de 2009, que \"Dispõe sobre Política Nacional de Desenvolvimento Sustentável da Aquicultura e da Pesca\", para incluir entre as competências do Poder Público, as ações de repovoamento com alevinos nas águas interiores e continentais.",
+      "id": 2549696,
+      "numero": 4110,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2549696"
+    }
+  ]
+}

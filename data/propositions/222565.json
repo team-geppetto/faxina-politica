@@ -1,0 +1,56 @@
+{
+  "count": 5,
+  "deputy_id": 222565,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 14.965, de 9 de setembro de 2024, para dispor sobre a obrigatoriedade de inclusão de questões relativas às prerrogativas da advocacia nos concursos públicos em que especifica.",
+      "id": 2611604,
+      "numero": 1373,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611604"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui o Cadastro Nacional de Vítimas da Violência de Facções (CADVIT) e dá outras providências.",
+      "id": 2609091,
+      "numero": 1188,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609091"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 14.967, de 9 de setembro de 2024, que institui o Estatuto da Segurança Privada e da Segurança das Instituições Financeiras, para incentivar e estabelecer benefícios às pessoas jurídicas que doarem veículos blindados para os órgãos integrantes do Sistema Único de Segurança Pública (Susp), e dá outras providências.",
+      "id": 2604032,
+      "numero": 685,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604032"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para aumenta as penas dos crimes de receptação e receptação qualificada.",
+      "id": 2604025,
+      "numero": 680,
+      "outcome": "unknown",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604025"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Acrescenta os parágrafos 1º a 5º ao art. 24 do Decreto-Lei nº 667, de 2 de julho de 1969, para assegurar aos policiais militares e bombeiros militares a carga horária de 144 horas mensais, bem como a remuneração extraordinária no trabalho realizado que extrapole a carga horária vigente, remuneração em dobro nos feriados e dá outras providências.",
+      "id": 2412181,
+      "numero": 5967,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2412181"
+    }
+  ]
+}

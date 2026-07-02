@@ -1,0 +1,76 @@
+{
+  "count": 7,
+  "deputy_id": 204563,
+  "propositions": [
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o inciso IX ao art. 225, §º1 da Constituição Federal, a alínea “e” ao inciso II do art. 9º, §3º e o §14 ao art. 9º da Emenda Constitucional 132/2023 para corrigir o tratamento injusto concedido pela Reforma Tributária aos agentes que atuam no setor de reciclagem, desvalorizando os materiais recicláveis e desincentivando a economia circular.",
+      "id": 2557024,
+      "numero": 34,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2557024"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 10.257, de 10 de julho de 2001, para dispor sobre sustentabilidade ambiental, inclusão social e gestão democrática nas cidades.",
+      "id": 2503894,
+      "numero": 2088,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2503894"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 13.364, de 29 de novembro de 2016, para prever práticas voltadas ao bem-estar animal.",
+      "id": 2490058,
+      "numero": 1238,
+      "outcome": "pending",
+      "theme": "Meio Ambiente e Desenvolvimento Sustentável",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490058"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui diretrizes para Programa de Combate a Violência em instituições de ensino.",
+      "id": 2461412,
+      "numero": 3850,
+      "outcome": "archived",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461412"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui linha especial de crédito rural.",
+      "id": 2441060,
+      "numero": 2402,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2441060"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre o acesso de clientes às cozinhas de estabelecimentos que comercializam alimentos preparados para consumo e dá outras providências.",
+      "id": 2402145,
+      "numero": 5393,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2402145"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a obrigatoriedade do fornecimento de fraldas descartáveis aos idosos em estado de vulnerabilidade social.",
+      "id": 2387807,
+      "numero": 4473,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2387807"
+    }
+  ]
+}

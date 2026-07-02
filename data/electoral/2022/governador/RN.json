@@ -1,0 +1,88 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "BENTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO BENTO DA SILVA",
+      "party": "PRTB",
+      "sq_candidate": "200001668305",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "CLORISA LINHARES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLORISA LINHARES DE VASCONCELOS VALE",
+      "party": "PMB",
+      "sq_candidate": "200001613165",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "DANNIEL MORAIS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DANNIEL ALEXANDRE FERREIRA DE MORAIS",
+      "party": "PSOL",
+      "sq_candidate": "200001712602",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "CAPITÃO STYVENSON",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EANN STYVENSON VALENTIM MENDES",
+      "party": "PODE",
+      "sq_candidate": "200001696301",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "FABIO DANTAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FÁBIO BERCKMANS VERAS DANTAS",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "200001613178",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "NAZARENO NERIS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ NAZARENO EDSON DA SILVA",
+      "party": "PMN",
+      "sq_candidate": "200001608705",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "RODRIGO VIEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "KARLO RODRIGO LUCIO VIEIRA",
+      "party": "DC",
+      "sq_candidate": "200001695666",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "FATIMA BEZERRA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "MARIA DE FATIMA BEZERRA",
+      "party": "PT",
+      "sq_candidate": "200001608810",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ROSÁLIA FERNANDES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROSÁLIA MARIA FERNANDES",
+      "party": "PSTU",
+      "sq_candidate": "200001651786",
+      "state": "RN"
+    }
+  ],
+  "count": 9,
+  "position": "governador",
+  "uf": "RN"
+}

@@ -1,0 +1,106 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "AIRTO FERRONATO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "AIRTO JOAO FERRONATO",
+      "party": "PSB",
+      "sq_candidate": "210001604624",
+      "state": "RS"
+    },
+    {
+      "ballot_name": "ANA AMÉLIA LEMOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANA AMÉLIA DE LEMOS",
+      "party": "PSD",
+      "sq_candidate": "210001615551",
+      "state": "RS"
+    },
+    {
+      "ballot_name": "HAMILTON MOURÃO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "ANTONIO HAMILTON MARTINS MOURÃO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "210001610438",
+      "state": "RS"
+    },
+    {
+      "ballot_name": "FABIANA SANGUINÉ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FABIANA DA SILVA SANGUINÉ",
+      "party": "PSTU",
+      "sq_candidate": "210001605949",
+      "state": "RS"
+    },
+    {
+      "ballot_name": "FRANCISCO SETTINERI",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCO FRANKE SETTINERI",
+      "party": "PCO",
+      "sq_candidate": "210001698075",
+      "state": "RS"
+    },
+    {
+      "ballot_name": "MARISTELA ZANOTTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARISTELA ZANOTTO",
+      "party": "PSC",
+      "sq_candidate": "210001610033",
+      "state": "RS"
+    },
+    {
+      "ballot_name": "COMANDANTE NÁDIA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NÁDIA RODRIGUES SILVEIRA GERHARD",
+      "party": "PP",
+      "sq_candidate": "210001619885",
+      "state": "RS"
+    },
+    {
+      "ballot_name": "OLÍVIO DUTRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "OLÍVIO DE OLIVEIRA DUTRA",
+      "party": "PT",
+      "sq_candidate": "210001619906",
+      "state": "RS"
+    },
+    {
+      "ballot_name": "PAULO ROSA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PAULO ROBERTO DA ROSA",
+      "party": "DC",
+      "sq_candidate": "210001723665",
+      "state": "RS"
+    },
+    {
+      "ballot_name": "PROFESSOR NADO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RONALDO TEIXEIRA DA SILVA",
+      "party": "AVANTE",
+      "sq_candidate": "210001615283",
+      "state": "RS"
+    },
+    {
+      "ballot_name": "SANNY FIGUEIREDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SANDRA FIGUEIREDO",
+      "party": "PSB",
+      "sq_candidate": "210001737092",
+      "state": "RS"
+    }
+  ],
+  "count": 11,
+  "position": "senador",
+  "uf": "RS"
+}

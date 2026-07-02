@@ -1,0 +1,846 @@
+{
+  "count": 84,
+  "deputy_id": 220565,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 9º da Emenda Constitucional nº 132, de 20 de dezembro de 2023, para permitir a concessão de créditos do Imposto sobre Bens e Serviços através de fomento indireto a doadores e patrocinadores de projetos culturais e esportivos.",
+      "id": 2631190,
+      "numero": 13,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631190"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui a Política Nacional dos Direitos das Pessoas LGBTQIA+ e dá outras providências.",
+      "id": 2619274,
+      "numero": 2054,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2619274"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Autoriza a União a instituir empresa estatal, ou subsidiária de sociedade de economia mista federal, para atuar na distribuição de combustíveis, biocombustíveis e gás liquefeito de petróleo (GLP), autoriza a recomposição da presença pública em ativos estratégicos do abastecimento nacional, e estabelece diretrizes para a soberania energética, a segurança do abastecimento, a modicidade de preços e a defesa do consumidor.",
+      "id": 2616663,
+      "numero": 1853,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2616663"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Proíbe a exploração, a oferta, a promoção e a facilitação de apostas de quota fixa em todo o território nacional, revoga dispositivos das Leis nº 13.756, de 12 de dezembro de 2018, e nº 14.790, de 29 de dezembro de 2023, estabelece medidas de bloqueio de acesso, remoção de aplicações, interrupção de fluxos financeiros, responsabilização de intermediários e proteção de conteúdos de interesse público, e dá outras providências.",
+      "id": 2615935,
+      "numero": 1808,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2615935"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui a TerraBras, empresa pública destinada à defesa da soberania nacional e ao aproveitamento dos minerais críticos ou estratégicos; estabelece o regime de partilha da produção mineral; altera o Decreto-Lei nº 227, de 28 de fevereiro de 1967, a Lei nº 8.970, de 28 de dezembro de 1994, e a Lei nº 13.575, de 26 de dezembro de 2017; e dá outras providências.",
+      "id": 2615287,
+      "numero": 1754,
+      "outcome": "unknown",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2615287"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui a Política Nacional de Programas e Grupos Reflexivos sobre Masculinidades, Prevenção da Violência e Cultura de Paz, estabelece seus princípios, objetivos e diretrizes, e dá outras providências",
+      "id": 2608574,
+      "numero": 1138,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2608574"
+    },
+    {
+      "ano": 2025,
+      "ementa": "ACRESCENTA DISPOSITIVOS À LEI Nº 11.340, DE 7 DE AGOSTO DE 2006 (LEI MARIA DA PENHA), PARA INSTITUIR O MARCO LEGAL DAS RONDAS MARIA DA PENHA, DESTINADAS À FISCALIZAÇÃO DO CUMPRIMENTO DAS MEDIDAS PROTETIVAS DE URGÊNCIA E À PREVENÇÃO DA VIOLÊNCIA DOMÉSTICA E FAMILIAR CONTRA A MULHER.",
+      "id": 2589505,
+      "numero": 6043,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2589505"
+    },
+    {
+      "ano": 2025,
+      "ementa": "DISPÕE SOBRE A OBRIGATORIEDADE NO ÂMBITO DA EDUCAÇÃO BÁSICA DA INCLUSÃO DE CONTEÚDOS E ATIVIDADES VOLTADOS À PREVENÇÃO DA MISOGINIA E À PROMOÇÃO DA EQUIDADE DE GÊNERO, COM ÊNFASE NA CONSTRUÇÃO DE MODELOS DE MASCULINIDADE POSITIVA, NO CURRÍCULO DAS REDES PÚBLICA E PRIVADA DE ENSINO.",
+      "id": 2589471,
+      "numero": 6039,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2589471"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre o atendimento de crianças e adolescentes vítimas de violência sexual e a garantia dos seus direitos",
+      "id": 2582519,
+      "numero": 5736,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2582519"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui a Plataforma Escola Cuidada e dispõe sobre a transparência e o planejamento da adaptação das escolas da educação básica às mudanças climáticas.",
+      "id": 2578344,
+      "numero": 5462,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2578344"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 13.756, de 12 de dezembro de 2018, que Dispõe sobre o Fundo Nacional de Segurança Pública (FNSP), sobre a destinação do produto da arrecadação das loterias e sobre a promoção comercial e a modalidade lotérica denominada apostas de quota fixa; altera as Leis n º 8.212, de 24 de julho de 1991, 9.615, de 24 março de 1998, 10.891, de 9 de julho de 2004, 11.473, de 10 de maio de 2007, e 13.675, de 11 de junho de 2018; e revoga dispositivos das Leis n º 6.168, de 9 de dezembro de 1974, 6.717, de 12 de novembro de 1979, 8.313, de 23 de dezembro de 1991, 9.649, de 27 de maio de 1998, 10.260, de 12 de julho de 2001, 11.345, de 14 de setembro de 2006, e 13.155, de 4 de agosto de 2015, da Lei Complementar nº 79, de 7 de janeiro de 1994, e dos Decretos-Leis n º 204, de 27 de fevereiro de 1967, e 594, de 27 de maio de 1969, as Leis n º 6.905, de 11 de maio de 1981, 9.092, de 12 de setembro de 1995, 9.999, de 30 de agosto de 2000, 10.201, de 14 de fevereiro de 2001, e 10.746, de 10 de outubro de 2003, e os Decretos-Leis n º 1.405, de 20 de junho de 1975, e 1.923, de 20 de janeiro de 1982.",
+      "id": 2570520,
+      "numero": 5076,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2570520"
+    },
+    {
+      "ano": 2025,
+      "ementa": "INSTITUI, NO ÂMBITO DA UNIÃO, O PROGRAMA NACIONAL DE APOIO À CRIAÇÃO, MANUTENÇÃO E FORTALECIMENTO DE CENTROS ESPECIALIZADOS DE ATENDIMENTO ÀS MULHERES EM SITUAÇÃO DE VIOLÊNCIA DOMÉSTICA E FAMILIAR, E DÁ OUTRAS PROVIDÊNCIAS.",
+      "id": 2545295,
+      "numero": 3990,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2545295"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera os arts. 5º e 10 da Emenda Constitucional nº 103, de 12 de novembro de 2019, para reduzir a idade de aposentadoria da mulher ocupante de cargo de agente penitenciário, agente socioeducativo ou de policial dos órgãos referidos.",
+      "id": 2544926,
+      "numero": 31,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2544926"
+    },
+    {
+      "ano": 2025,
+      "ementa": "DISPÕE SOBRE A PROTEÇÃO DE CRIANÇAS E ADOLESCENTES NO AMBIENTE DIGITAL, ESTABELECE RESTRIÇÕES À EXIBIÇÃO, PARTICIPAÇÃO E MONETIZAÇÃO DE CONTEÚDOS EM PLATAFORMAS DIGITAIS, IMPÕE DEVERES ÀS PLATAFORMAS E DÁ OUTRAS PROVIDÊNCIAS.",
+      "id": 2541104,
+      "numero": 3790,
+      "outcome": "pending",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2541104"
+    },
+    {
+      "ano": 2025,
+      "ementa": "AUTORIZA, EM ÂMBITO NACIONAL, O ACESSO EXCEPCIONAL POR MULHERES A INFORMAÇÕES SOBRE CONDENAÇÕES PENAIS POR VIOLÊNCIA DOMÉSTICA, PARA FINS DE PROTEÇÃO PESSOAL E PREVENÇÃO.",
+      "id": 2541022,
+      "numero": 3773,
+      "outcome": "unknown",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2541022"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Disciplina, em âmbito nacional, a aplicação do limite máximo remuneratório mensal de agentes políticos e públicos de que tratam o inciso XI do caput e os § 9º e § 11 do art. 37 da Constituição.",
+      "id": 2536213,
+      "numero": 3401,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2536213"
+    },
+    {
+      "ano": 2025,
+      "ementa": "DISPÕE SOBRE A PROTEÇÃO DE PESSOAS IDOSAS CONTRA FRAUDES FINANCEIRAS EM INSTITUIÇÕES FINANCEIRAS E DÁ OUTRAS PROVIDÊNCIAS",
+      "id": 2534298,
+      "numero": 3332,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2534298"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para definir a duração normal de trabalho semanal, suas repercussões nas horas suplementares e no trabalho em regime de compensação ou de plantão.",
+      "id": 2531337,
+      "numero": 3197,
+      "outcome": "pending",
+      "theme": "Trabalho e Emprego",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2531337"
+    },
+    {
+      "ano": 2025,
+      "ementa": "INSTITUI A POLÍTICA NACIONAL DE IDENTIFICAÇÃO BIOMÉTRICA xNEONATAL NO ÂMBITO DO SISTEMA ÚNICO DE SAÚDE (SUS), COM O OBJETIVO DE FORTALECER A PROTEÇÃO À INFÂNCIA E A PREVENÇÃO AO DESAPARECIMENTO DE CRIANÇAS, E DÁ OUTRAS PROVIDÊNCIAS.",
+      "id": 2528058,
+      "numero": 3049,
+      "outcome": "unknown",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2528058"
+    },
+    {
+      "ano": 2025,
+      "ementa": "ALTERA A LEI Nº 11.340, DE 7 DE AGOSTO DE 2006 (LEI MARIA DA PENHA), PARA TORNAR OBRIGATÓRIA A CRIAÇÃO E O FUNCIONAMENTO DE CENTROS DE REFERÊNCIA DE ATENDIMENTO À MULHER (CRAM) NOS ESTADOS, NO DISTRITO FEDERAL E NOS MUNICÍPIOS.",
+      "id": 2528054,
+      "numero": 3048,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2528054"
+    },
+    {
+      "ano": 2025,
+      "ementa": "DISPÕE SOBRE A OBRIGATORIEDADE DE ADVERTÊNCIAS ILUSTRADAS NAS EMBALAGENS DE ALIMENTOS ULTRAPROCESSADOS, BEBIDAS GASEIFICADAS E SUCOS INDUSTRIALIZADOS, E DÁ OUTRAS PROVIDÊNCIAS.",
+      "id": 2526483,
+      "numero": 2924,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2526483"
+    },
+    {
+      "ano": 2025,
+      "ementa": "A PROÍBE A COMERCIALIZAÇÃO, DISTRIBUIÇÃO GRATUITA E PUBLICIDADE DE ALIMENTOS ULTRAPROCESSADOS, BEBIDAS GASEIFICADAS E SUCOS INDUSTRIALIZADOS NO INTERIOR DE INSTITUIÇÕES DE ENSINO, E DÁ OUTRAS PROVIDÊNCIAS",
+      "id": 2526482,
+      "numero": 2923,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2526482"
+    },
+    {
+      "ano": 2025,
+      "ementa": "DISPÕE SOBRE A PROIBIÇÃO DA UTILIZAÇÃO DE CORANTES ARTIFICIAIS SINTÉTICOS DERIVADOS DE PETRÓLEO EM ALIMENTOS, SUPLEMENTOS, BEBIDAS, MEDICAMENTOS E DEMAIS PRODUTOS DESTINADOS AO CONSUMO HUMANO, E DÁ OUTRAS PROVIDÊNCIAS",
+      "id": 2526452,
+      "numero": 2922,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2526452"
+    },
+    {
+      "ano": 2025,
+      "ementa": "ALTERA A LEI Nº 6.360, DE 23 DE SETEMBRO DE 1976, PARA MODIFICAR A DEFINIÇÃO DE BIOEQUIVALÊNCIA, ESTABELECENDO NOVOS CRITÉRIOS PARA A APROVAÇÃO DE MEDICAMENTOS GENÉRICOS.",
+      "id": 2526442,
+      "numero": 2921,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2526442"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o inciso LXXX ao artigo 5º da Constituição Federal para tornar imprescritível os crimes sexuais quando cometidos contra menores de doze anos de idade.",
+      "id": 2504516,
+      "numero": 21,
+      "outcome": "pending",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2504516"
+    },
+    {
+      "ano": 2025,
+      "ementa": "INSTITUI O DIA NACIONAL DA CONSCIENTIZAÇÃO SOBRE O HERPES-ZÓSTER E DÁ OUTRAS PROVIDÊNCIAS.",
+      "id": 2501347,
+      "numero": 1922,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2501347"
+    },
+    {
+      "ano": 2025,
+      "ementa": "ALTERA A LEI Nº 8.078, DE 11 DE SETEMBRO DE 1990 (CÓDIGO DE DEFESA DO CONSUMIDOR), PARA DISPOR SOBRE A OBRIGATORIEDADE DE TRANSPARÊNCIA NA NOMENCLATURA DE PRODUTOS ALIMENTÍCIOS COM COMPOSIÇÃO ALTERADA E PARA VEDAR O USO DE TERMOS QUE POSSAM INDUZIR O CONSUMIDOR A ERRO",
+      "id": 2500298,
+      "numero": 1865,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2500298"
+    },
+    {
+      "ano": 2025,
+      "ementa": "DISPÕE SOBRE O ATENDIMENTO PRIORITÁRIO E ESPECIALIZADO NA SAÚDE PARA MULHERES, CRIANÇAS E ADOLESCENTES VÍTIMAS DE VIOLÊNCIA E DÁ OUTRAS PROVIDÊNCIAS.",
+      "id": 2486826,
+      "numero": 980,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2486826"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dá nova redação ao inciso XIII, do artigo 7° da Constituição Federal para dispor sobre a redução da jornada de trabalho para quatro dias por semana no Brasil.",
+      "id": 2485341,
+      "numero": 8,
+      "outcome": "archived",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485341"
+    },
+    {
+      "ano": 2025,
+      "ementa": "ALTERA A LEI Nº 9.807, DE 13 DE JULHO DE 1999, PARA FEDERALIZAR O PROGRAMA DE PROTEÇÃO A TESTEMUNHAS E DÁ OUTRAS PROVIDÊNCIAS. O CONGRESSO NACIONAL DECRETA: ART. 1º A LEI Nº 9.807, DE 13 DE JULHO DE 1999, PASSA A VIGORAR COM AS SEGUINTES ALTERAÇÕES",
+      "id": 2485101,
+      "numero": 613,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485101"
+    },
+    {
+      "ano": 2025,
+      "ementa": "DISPÕE SOBRE A PERMANÊNCIA DE CRIANÇAS NO AMBIENTE PRISIONAL EM RAZÃO DA MATERNIDADE E DO DESENVOLVIMENTO INFANTIL, E ESTABELECE DIRETRIZES PARA O ACOLHIMENTO E BEM-ESTAR DESSAS CRIANÇAS E SUAS MÃES NO SISTEMA PRISIONAL.",
+      "id": 2485100,
+      "numero": 612,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485100"
+    },
+    {
+      "ano": 2025,
+      "ementa": "DISPÕE SOBRE A DISPENSA DE MULTA CONTRATUAL POR RESCISÃO ANTECIPADA DE CONTRATO DE ALUGUEL EM FAVOR DE MULHERES EM SITUAÇÃO DE VIOLÊNCIA DOMÉSTICA OU AMEAÇA À INTEGRIDADE FÍSICA OU PSICOLÓGICA.",
+      "id": 2485099,
+      "numero": 611,
+      "outcome": "pending",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485099"
+    },
+    {
+      "ano": 2025,
+      "ementa": "ALTERA A LEI Nº 14.790, DE 29 DE DEZEMBRO DE 2023, PARA PROIBIR A PARTICIPAÇÃO DE INFLUENCIADORES DIGITAIS, CELEBRIDADES E OUTRAS PERSONALIDADES PÚBLICAS EM CAMPANHAS PUBLICITÁRIAS DE JOGOS DE AZAR E APOSTAS, INCLUINDO AÇÕES REALIZADAS EM CANAIS NÃO CONVENCIONAIS DE COMUNICAÇÃO.",
+      "id": 2485098,
+      "numero": 610,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485098"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera os artigos 304, 305 e 312 da Lei nº 9.503, de 1997, Código de Trânsito Brasileiro, para aumentar as penas e criar qualificadoras em casos de sinistros com resultado morte.",
+      "id": 2485097,
+      "numero": 609,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485097"
+    },
+    {
+      "ano": 2025,
+      "ementa": "DISPÕE SOBRE A OBRIGATORIEDADE DE QUE A PUBLICIDADE DE OBRAS, BENS OU SERVIÇOS PÚBLICOS FINANCIADOS COM RECURSOS DE DIFERENTES ESFERAS FEDERATIVAS RESPEITE A PROPORCIONALIDADE DA PARTICIPAÇÃO FINANCEIRA DE CADA ENTE FEDERATIVO, BEM COMO ESTABELECE REGRAS PARA A FISCALIZAÇÃO E SANÇÕES PELO DESCUMPRIMENTO.",
+      "id": 2485096,
+      "numero": 608,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485096"
+    },
+    {
+      "ano": 2025,
+      "ementa": "ALTERA O ARTIGO 31 DA LEI Nº 12.305, DE 2 DE AGOSTO DE 2010, ACRESCENTANDO A PADRONIZAÇÃO DE CORES EM PRODUTOS E EMBALAGENS RECICLÁVEIS, COM O OBJETIVO DE FACILITAR A TRIAGEM, SEPARAÇÃO E REAPROVEITAMENTO DOS RESÍDUOS SÓLIDOS RECICLÁVEIS, BEM COMO MELHORAR A EFICIÊNCIA DO PROCESSO DE RECICLAGEM.",
+      "id": 2483358,
+      "numero": 343,
+      "outcome": "pending",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483358"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a obrigatoriedade da exibição do filme \"Ainda Estou Aqui\" nas escolas de ensino médio da rede pública e privada em todo o território nacional, com atividades pedagógicas complementares.",
+      "id": 2483297,
+      "numero": 338,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483297"
+    },
+    {
+      "ano": 2024,
+      "ementa": "INSTITUI A IMPLEMENTAÇÃO DE DELEGACIAS DA MULHER EM EVENTOS ESPORTIVOS",
+      "id": 2467811,
+      "numero": 4314,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467811"
+    },
+    {
+      "ano": 2024,
+      "ementa": "INSTITUI A POLÍTICA NACIONAL DE INCENTIVO À PRODUÇÃO DE LÚPULO DE QUALIDADE.",
+      "id": 2467213,
+      "numero": 4275,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467213"
+    },
+    {
+      "ano": 2024,
+      "ementa": "INSTITUI PENSÃO ESPECIAL AO GUARDIÃO OU TUTOR DE CRIANÇA OU ADOLESCENTE AFASTADO DO CONVÍVIO FAMILIAR EM RAZÃO DO USO ABUSIVO DE DROGAS OU ÁLCOOL POR PARTE DO PAI OU DA MÃE.",
+      "id": 2467212,
+      "numero": 4274,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467212"
+    },
+    {
+      "ano": 2024,
+      "ementa": "DISPÕE SOBRE O PROTOCOLO INDIVIDUALIZADO DE AVALIAÇÃO (PIA) PARA OS ALUNOS COM TRANSTORNOS GLOBAIS DO DESENVOLVIMENTO, INCLUINDO-SE O TRANSTORNO DO ESPECTRO AUTISTA (TEA), NAS INSTITUIÇÕES DE ENSINO NO TERRITÓRIO NACIONAL.",
+      "id": 2467211,
+      "numero": 4273,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467211"
+    },
+    {
+      "ano": 2024,
+      "ementa": "ALTERA A LEI Nº 8.069, DE 13 DE JULHO DE 1990, ESTATUTO DA CRIANÇA E DO ADOLESCENTE (ECA).",
+      "id": 2467208,
+      "numero": 4271,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467208"
+    },
+    {
+      "ano": 2024,
+      "ementa": "ALTERA A LEI Nº 8.069, DE 13 DE JULHO DE 1990, PARA TORNAR OBRIGATÓRIA A FORMAÇÃO CONTINUADA DOS CONSELHEIROS TUTELARES.",
+      "id": 2467204,
+      "numero": 4270,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467204"
+    },
+    {
+      "ano": 2024,
+      "ementa": "DISPÕE SOBRE  A IMPRESCRITIBILIDADE DA PRETENSÃO DE REPARAÇÃO CIVIL DECORRENTE DE CRIMES CONTRA A DIGNIDADE SEXUAL, QUANDO A VÍTIMA FOR CRIANÇA OU ADOLESCENTE.",
+      "id": 2467203,
+      "numero": 4269,
+      "outcome": "pending",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467203"
+    },
+    {
+      "ano": 2024,
+      "ementa": "INSTITUI O PROGRAMA “PEQUENO CIDADÃO”, NAS ESCOLAS DE TODO O TERRITÓRIO NACIONAL.",
+      "id": 2467201,
+      "numero": 4268,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467201"
+    },
+    {
+      "ano": 2024,
+      "ementa": "ALTERA A LEI Nº 8.906, DE 4 DE JULHO DE 1994, PARA INSTITUIR ISENÇÃO DA CONTRIBUIÇÃO ANUAL PARA ADVOGADOS RECÉM-INSCRITOS.",
+      "id": 2467200,
+      "numero": 4267,
+      "outcome": "pending",
+      "theme": "Trabalho e Emprego",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467200"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 13.812, de 2019, que institui a Política Nacional de Busca de Pessoas Desaparecidas e cria o Cadastro Nacional de Pessoas Desaparecidas, em conjunto com o Estatuto da Criança e do Adolescente.",
+      "id": 2467171,
+      "numero": 4265,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467171"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta dispositivo à Lei nº 12.711, de 2012, para priorizar mães solo e mulheres vítimas de violência doméstica na reserva de vagas para ingresso em instituições federais de ensino.",
+      "id": 2467169,
+      "numero": 4264,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467169"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei Complementar nº79, de 7 de janeiro de 1994, e a Leinº 13.756, de 12 de dezembro de 2018, para dispor, expressamente, sobre a aplicação de recursos do Fundo Penitenciário Nacional (FUPEN) e do Fundo Nacional de Segurança Pública (FNSP) em órgãos e entidadesque implementam ações de prevenção e enfrentamento da violência contra a mulher nos âmbitos estadual e municipal.",
+      "id": 2454257,
+      "numero": 136,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2454257"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o §2º no Art. 4º da Constituição para acrescentar a integração dos países de língua portuguesa entre os princípios que regem as relações internacionais da República Federativa do Brasil.",
+      "id": 2436619,
+      "numero": 23,
+      "outcome": "pending",
+      "theme": "Relações Internacionais e Comércio Exterior",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2436619"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o art. 198 da Constituição Federal, para promover o enquadramento dos servidores públicos federais ocupantes do cargo de auxiliar de enfermagem para a carreira dos técnicos de enfermagem.",
+      "id": 2436224,
+      "numero": 21,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2436224"
+    },
+    {
+      "ano": 2024,
+      "ementa": "DISPÕE SOBRE OFERTA DE MATERIAL ESCOLAR DE USO PESSOAL ADAPTADO ÀS ESPECIFICIDADES DOS ESTUDANTES COM DEFICIÊNCIA.",
+      "id": 2433030,
+      "numero": 1780,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2433030"
+    },
+    {
+      "ano": 2024,
+      "ementa": "ALTERA A LEI Nº 8.069, DE 13 DE JULHO DE 1990 – ESTATUTO DA CRIANÇA E DO ADOLESCENTE (ECA),  A CRIMINALIZAÇÃO DA EXPOSIÇÃO DE CRIANÇAS E ADOLESCENTES NAS REDES SOCIAIS E MEIOS DE COMUNIÇÃO.",
+      "id": 2433029,
+      "numero": 1779,
+      "outcome": "unknown",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2433029"
+    },
+    {
+      "ano": 2024,
+      "ementa": "ALTERA A LEI Nº 7.713, DE 22 DE DEZEMBRO DE 1988, PARA ISENTAR DO IMPOSTO DE RENDA AS APOSENTADORIAS, AS PENSÕES E OS RENDIMENTOS PROVENIENTES DE TRANSFERÊNCIA PARA A RESERVA REMUNERADA OU REFORMA.",
+      "id": 2433028,
+      "numero": 1778,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2433028"
+    },
+    {
+      "ano": 2024,
+      "ementa": "ALTERA A LEI Nº 12.711, DE 29 DE AGOSTO DE 2012, PARA DISPOR SOBRE A PROMOÇÃO DE POLÍTICAS DE AÇÕES AFIRMATIVAS PARA INCLUSÃO DE PRETOS, PARDOS, INDÍGENAS E QUILOMBOLAS E DE PESSOAS COM DEFICIÊNCIA NOS PROCESSOS INTERNOS DE SELEÇÃO DE ALUNOS NAS INSTITUIÇÕES FEDERAIS DE ENSINO SUPERIOR.",
+      "id": 2433010,
+      "numero": 1776,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2433010"
+    },
+    {
+      "ano": 2024,
+      "ementa": "MODIFICA AS LEIS Nº 7.716, DE 5 DE JANEIRO DE 1989 E 14.344, DE 24 DE MAIO DE 2022 PARA ESTABELECER E DISSEMINAR A ESTRATÉGIA DE GRUPOS REFLEXIVOS COMO MEDIDA PROTETIVA NOS CASOS DE CRIMES DE VIOLÊNCIA E DISCRIMINAÇÃO RACISTA, HOMOTRANSFÓBICA E CONTRA CRIANÇAS E ADOLESCENTES.",
+      "id": 2433008,
+      "numero": 1775,
+      "outcome": "unknown",
+      "theme": "Direito e Justiça",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2433008"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui a Política Nacional dos Deslocados Ambientais e Climáticos – PNDAC, estabelecendo seus direitos e fornecendo diretrizes para que o Poder Público promova sua proteção.",
+      "id": 2431186,
+      "numero": 1594,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2431186"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o art. 6º da Constituição Federal, para positivar o direito aos cuidados no rol de direitos sociais.",
+      "id": 2428346,
+      "numero": 14,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428346"
+    },
+    {
+      "ano": 2024,
+      "ementa": "INSTITUI A POLÍTICA NACIONAL DE APOIO E HUMANIZAÇÃO ÀS MULHERES EM SITUAÇÃO DE PRIVAÇÃO DE LIBERDADE E EGRESSAS DO SISTEMA PRISIONAL E SEUS FAMILIARES.",
+      "id": 2419960,
+      "numero": 661,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419960"
+    },
+    {
+      "ano": 2024,
+      "ementa": "ALTERA A LEI Nº 14.070, DE 13 DE OUTUBRO DE 2020, PARA ESTENDER O TRATAMENTO ALI PREVISTO PARA AS CARTEIRAS DE IDENTIDADE FUNCIONAL DE POLICIAL LEGISLATIVO EMITIDAS PELAS ASSEMBLEIAS LEGISLATIVAS DOS ESTADOS, PELA CÂMARA LEGISLATIVA DO DISTRITO FEDERAL E PELAS CÂMARAS MUNICIPAIS PARA OS SERVIDORES DOS RESPECTIVOS QUADROS DE PESSOAL.",
+      "id": 2419858,
+      "numero": 645,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419858"
+    },
+    {
+      "ano": 2024,
+      "ementa": "CRIA O PROGRAMA CENSO DE PESSOAS COM TRANSTORNO DO ESPECTRO AUTISTA E DE SEUS FAMILIARES (TEA) E SEUS FAMILIARES.",
+      "id": 2419852,
+      "numero": 643,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419852"
+    },
+    {
+      "ano": 2024,
+      "ementa": "REVOGA A LEI NO 12.318, DE 26 DE AGOSTO DE 2010 – LEI DE ALIENAÇÃO PARENTA",
+      "id": 2419851,
+      "numero": 642,
+      "outcome": "unknown",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419851"
+    },
+    {
+      "ano": 2024,
+      "ementa": "ASSEGURA ÀS VÍTIMAS DE VIOLÊNCIA DOMÉSTICA E FAMILIAR O DIREITO À COMUNICAÇÃO PRÉVIA QUANDO HOUVER RELAXAMENTO DA MEDIDA DE PRIVAÇÃO DE LIBERDADE OU DA MEDIDA PROTETIVA DE URGÊNCIA APLICADA CONTRA QUEM DEU CAUSA À VIOLÊNCIA E DÁ OUTRAS PROVIDENCIAS.",
+      "id": 2419847,
+      "numero": 640,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419847"
+    },
+    {
+      "ano": 2024,
+      "ementa": "CONFERE AO MUNICIO DE GOIANIA, NO ESTADO DE GOIÁS, O TÍTULO DE CAPITAL NACIONAL DA ARTE DECÓ",
+      "id": 2419844,
+      "numero": 639,
+      "outcome": "archived",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419844"
+    },
+    {
+      "ano": 2024,
+      "ementa": "DISPÕE SOBRE PENALIDADES ADMINISTRATIVAS A SEREM APLICADAS PELA PRÁTICA DE ATOS DE DISCRIMINAÇÃO AO CABELO NATURALDE PESSOAS NEGRAS.",
+      "id": 2417909,
+      "numero": 253,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2417909"
+    },
+    {
+      "ano": 2024,
+      "ementa": "DISPÕE SOBRE A PRODUÇÃO DE CACHAÇA E AGUARDENTE DE CANA-DE-AÇÚCAR POR ESTABELECIMENTO FAMILIAR RURAL.",
+      "id": 2417663,
+      "numero": 225,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2417663"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a concessão de bolsas de pesquisa, em instituições públicas de ensino superior, para descoberta de novos fitorremediadores capazes de dissolver rejeitos minerais em barragens de minério.",
+      "id": 2414422,
+      "numero": 6069,
+      "outcome": "pending",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2414422"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera leis que instituiu o Fundo Nacional de Segurança Pública (FNSP), sobre a destinação do produto da arrecadação das loterias, sobre a promoção comercial e a modalidade lotérica denominadas apostas de quota fixa para segurança pública.",
+      "id": 2413196,
+      "numero": 6009,
+      "outcome": "archived",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2413196"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o artigo 122 do Ato das Disposições Constitucionais Transitórias.",
+      "id": 2404706,
+      "numero": 62,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2404706"
+    },
+    {
+      "ano": 2023,
+      "ementa": "DISPÕE SOBRE A RESERVA DE VAGAS DE EMPREGOS ÀS MULHERES VÍTIMAS DE VIOLÊNCIA DOMÉSTICA E FAMILIAR NAS EMPRESAS PRESTADORAS DE SERVIÇOS, EM ORGÃOS PÚBLCOS E DÁ OUTRAS PROVIDÊNCIAS.",
+      "id": 2404628,
+      "numero": 5573,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2404628"
+    },
+    {
+      "ano": 2023,
+      "ementa": "CRIA A LEI ANA CLARA BENEVIDES QUE DISPÕES SOBRE A OBRIGATORIEDADE DO FORNECIMENTO GRATUITO DE ÁGUA POTÁVEL E ESTRUTURA ADEQUADA NOS FESTIVAIS, SHOWS E EVENTOS COM AGLOMERAÇÃO DE PESSOAS.",
+      "id": 2404624,
+      "numero": 5572,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2404624"
+    },
+    {
+      "ano": 2023,
+      "ementa": "INSERE O ART. 3º-A NA LEI Nº 14.432, DE 3 DE AGOSTO DE 2022, QUE INSTITUI A CAMPANHA MAIO LARANJA, A SER REALIZADA NO MÊS DE MAIO DE CADA ANO, EM TODO O TERRITÓRIO NACIONAL, COM AÇÕES EFETIVAS DE COMBATE AO ABUSO E À EXPLORAÇÃO SEXUAL DE CRIANÇAS E ADOLESCENTES, PARA INSTITUIR A FLOR MARGARIDA COMO O SÍMBOLO DO COMBATE AO ABUSO E À EXPLORAÇÃO SEXUAL DE CRIANÇAS E DE ADOLESCENTES NO BRASIL.",
+      "id": 2397449,
+      "numero": 5047,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2397449"
+    },
+    {
+      "ano": 2023,
+      "ementa": "INSERE O ART. 3º-A NA LEI Nº 14.432, DE 3 DE AGOSTO DE 2022, QUE INSTITUI A CAMPANHA MAIO LARANJA, A SER REALIZADA NO MÊS DE MAIO DE CADA ANO, EM TODO O TERRITÓRIO NACIONAL, COM AÇÕES EFETIVAS DE COMBATE AO ABUSO E À EXPLORAÇÃO SEXUAL DE CRIANÇAS E ADOLESCENTES, PARA INSTITUIR A FLOR MARGARIDA COMO O SÍMBOLO DO COMBATE AO ABUSO E À EXPLORAÇÃO SEXUAL DE CRIANÇAS E DE ADOLESCENTES NO BRASIL.",
+      "id": 2395811,
+      "numero": 4987,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2395811"
+    },
+    {
+      "ano": 2023,
+      "ementa": "ALTERA A LEI Nº 14.541, DE 3 DE ABRIL DE 2023, PARA PREVER SALAS DE APOIO 24 HORAS EM MUNICÍPIOS QUE NÃO DISPONHA DE DELEGACIA ESPECIALIZADA DE ATENDIMENTO À MULHER.",
+      "id": 2395810,
+      "numero": 4986,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2395810"
+    },
+    {
+      "ano": 2023,
+      "ementa": "ALTERA A LEI Nº 11.664, DE 29 DE ABRIL DE 2008, PARA DISPOR SOBRE O ACESSO DAS MULHERES DO CAMPO, DA FLORESTA E DAS ÁGUAS, E DAS PRIVADAS DE LIBERDADE, ÀS AÇÕES DE SAÚDE QUE ASSEGUREM A PREVENÇÃO, A DETECÇÃO, O TRATAMENTO E O SEGUIMENTO DOS CÂNCERES DO COLO UTERINO, DE MAMA E COLORRETAL NO ÂMBITO DO SISTEMA ÚNICO DE SAÚDE.",
+      "id": 2391928,
+      "numero": 4752,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391928"
+    },
+    {
+      "ano": 2023,
+      "ementa": "ESTABELECE A OBRIGATORIEDADE DAS EMPRESAS FORNECEDORAS DE ÁGUA A INDICAÇÃO EXPRESSA NA CONTA, DA PRESENÇA DE AGROTÓXICOS E DEMONSTRE RESULTADOS DA CONTAMINAÇÃO ENCONTRADOS NO SISTEMA DE ABASTECIMENTO DE ÁGUA NOS MUNICIPIOS, ESTADOS E DF.",
+      "id": 2383390,
+      "numero": 4180,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2383390"
+    },
+    {
+      "ano": 2023,
+      "ementa": "ALTERA A LEI Nº 13.146, DE 6 DE JULHO DE 2015, PARA ESTABELECER, NO ESTATUTO DA PESSOA COM DEFICIÊNCIA, RESERVA DE VAGAS PARA AS PESSOAS COM DEFICIÊNCIA EM CONCURSOS PÚBLICOS E PROCESSOS SELETIVOS SIMPLIFICADOS.",
+      "id": 2378869,
+      "numero": 3894,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2378869"
+    },
+    {
+      "ano": 2023,
+      "ementa": "INSTITUI A CAMPANHA PERMANENTE DE COMBATE VIOLENCIA DE GENERO E VALORIZAÇÃO DAS MULHERES NA REDES PÚBLICAS MUNICIPAIS, ESTADAIS E FEDERIAS DE ENSINO E DÁ OUTRAS PROVIDÊNCIAS.",
+      "id": 2370026,
+      "numero": 3133,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2370026"
+    },
+    {
+      "ano": 2023,
+      "ementa": "MODIFICA CÓDIGO DE PROCESSO CIVIL - LEI N° 13.105, DE 13 DE MARÇO DE 2015, DE MODO A ASSEGURAR À ADVOGADA A SUSPENSÃO DOS PROCESSOS POR 120 (CENTO E VINTE) DIAS EM RAZÃO DE PARTO OU DE ADOÇÃO.",
+      "id": 2370023,
+      "numero": 3130,
+      "outcome": "archived",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2370023"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Obriga a instalação de “Salas Lilás” em todas as Delegacias Especializadas no Atendimento à Mulher e Núcleos Regionais de Polícia Técnico-Cientifica (PRPTC) dos Estados",
+      "id": 2348898,
+      "numero": 561,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2348898"
+    },
+    {
+      "ano": 2023,
+      "ementa": "DISPÕE SOBRE A POLÍTICA DE PROTEÇÃO DAS MULHERES SURDAS, VÍTIMAS DE VIOLÊNCIA DOMÉSTICA E FAMILIAR A SEREM ATENDIDAS NAS DELEGACIAS DA MULHER POR PROFISSIONAIS HABILITADOS EM LÍNGUA BRASILEIRA DE SINAIS (LIBRAS)",
+      "id": 2348897,
+      "numero": 560,
+      "outcome": "unknown",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2348897"
+    },
+    {
+      "ano": 2023,
+      "ementa": "DETERMINA QUE SEJA DISPONIBILIZADO EM SITES E APLICATIVOS DE ÓRGÃOS PÚBLICOS UM ÍCONE DESTINADO A REALIZAÇÃO DE DENÚNCIAS RELACIONADAS AOS CRIMES COMETIDOS CONTRA MULHERES.",
+      "id": 2348895,
+      "numero": 558,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2348895"
+    },
+    {
+      "ano": 2023,
+      "ementa": "\"Institui o dia nacional de defesa da democracia.\"",
+      "id": 2345660,
+      "numero": 21,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345660"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Cria o Protocolo Não é Não de atendimento à mulher vítima de violência sexual ou assédio em discotecas ou estabelecimentos noturnos, eventos festivos, bares, restaurantes ou qualquer outro estabelecimento de grande circulação de pessoas. \r\n\r\nNOVA EMENTA: Cria o protocolo \"Não é Não\", para prevenção ao constrangimento e à violência contra a mulher e para proteção à vítima; institui o selo \"Não é Não - Mulheres Seguras\"; e altera a Lei nº 14.597, de 14 de junho de 2023 (Lei Geral do Esporte).",
+      "id": 2345625,
+      "numero": 3,
+      "outcome": "became_law",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345625"
+    }
+  ]
+}

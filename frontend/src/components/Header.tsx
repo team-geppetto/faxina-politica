@@ -39,7 +39,7 @@ export function Header({
       <div className="header-top">
         <div className="brand">
           <span className="dot" />
-          Score dos Políticos
+          Faxina Política
         </div>
         <div className="header-top-right">
           <div className="office-switch" role="tablist" aria-label="Cargo">
@@ -67,10 +67,10 @@ export function Header({
         </div>
       </div>
       {simplified ? (
-        <h1>Score dos Políticos · 🇧🇷 Presidente da República</h1>
+        <h1>Faxina Política · 🇧🇷 Presidente da República</h1>
       ) : (
         <>
-          <h1>Score dos Políticos · {meta.label}</h1>
+          <h1>Faxina Política · {meta.label}</h1>
           <p className="lead">
             Score de Integridade (0–1000) de {subject} brasileiros, calculado de forma automatizada
             a partir de dados públicos — fiscal, jurídico, ineficiência e incoerência.

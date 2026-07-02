@@ -1,0 +1,76 @@
+{
+  "count": 7,
+  "deputy_id": 204408,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera os art. 150 Constituição Federal para incluir as entidades esportivas sem fins lucrativos.",
+      "id": 2633488,
+      "numero": 15,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2633488"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui a Política de Estímulo à Comercialização em Feiras Livres por Agricultores Familiares e Pequenos Produtores Rurais.",
+      "id": 2612893,
+      "numero": 1540,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612893"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui medidas de adaptação da jornada de trabalho e licença para os empregados responsáveis por cuidado continuado e dá outras providências.",
+      "id": 2612889,
+      "numero": 1539,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612889"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o § 2º do art. 32 da Lei nº 5.172, de 25 de outubro de 1966 – Código Tributário Nacional, para explicitar que a qualificação, por lei municipal, de áreas urbanizáveis ou de expansão urbana, para fins de incidência do IPTU, está condicionada ao requisito mínimo previsto no § 1º do referido artigo.",
+      "id": 2603196,
+      "numero": 29,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2603196"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dá nova redação ao inciso XIII, do artigo 7° da Constituição Federal para dispor sobre a redução da jornada de trabalho para quatro dias por semana no Brasil.",
+      "id": 2485341,
+      "numero": 8,
+      "outcome": "archived",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485341"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Aumenta a pena dos crimes de falsificação de mercadorias e de produtos alimentícios, na hipótese de utilização de marca ilicitamente reproduzida ou imitada.",
+      "id": 2469274,
+      "numero": 4373,
+      "outcome": "archived",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2469274"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Concede anistia aos participantes das manifestações reivindicatórias de motivação política ocorridas entre o dia 30 de outubro de 2022 e o dia de entrada em vigor desta Lei, e dá outras providências.",
+      "id": 2358548,
+      "numero": 2162,
+      "outcome": "became_law",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358548"
+    }
+  ]
+}

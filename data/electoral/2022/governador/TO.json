@@ -1,0 +1,79 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "CARMEN HANNUD",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARMEN HANNUD CARBALLEDA ADSUARA",
+      "party": "PCO",
+      "sq_candidate": "270001644066",
+      "state": "TO"
+    },
+    {
+      "ballot_name": "IRAJÁ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "IRAJÁ SILVESTRE FILHO",
+      "party": "PSD",
+      "sq_candidate": "270001697127",
+      "state": "TO"
+    },
+    {
+      "ballot_name": "KAROL CHAVES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "KAROLINE SOARES CHAVES",
+      "party": "PSOL",
+      "sq_candidate": "270001621506",
+      "state": "TO"
+    },
+    {
+      "ballot_name": "DR LUCIANO DO OSWALDO CRUZ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUCIANO DE CASTRO TEIXEIRA",
+      "party": "DC",
+      "sq_candidate": "270001697141",
+      "state": "TO"
+    },
+    {
+      "ballot_name": "PAULO MOURÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PAULO SARDINHA MOURÃO",
+      "party": "PT",
+      "sq_candidate": "270001651884",
+      "state": "TO"
+    },
+    {
+      "ballot_name": "CORONEL RICARDO MACEDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RICARDO IGNACIO DE MACEDO",
+      "party": "PMB",
+      "sq_candidate": "270001676047",
+      "state": "TO"
+    },
+    {
+      "ballot_name": "RONALDO DIMAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RONALDO DIMAS NOGUEIRA PEREIRA",
+      "party": "PL",
+      "sq_candidate": "270001649556",
+      "state": "TO"
+    },
+    {
+      "ballot_name": "WANDERLEI BARBOSA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "WANDERLEI BARBOSA CASTRO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "270001652198",
+      "state": "TO"
+    }
+  ],
+  "count": 8,
+  "position": "governador",
+  "uf": "TO"
+}

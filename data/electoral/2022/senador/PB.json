@@ -1,0 +1,79 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ALEXANDRE SOARES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALEXANDRE SOARES DE MELO",
+      "party": "PSOL",
+      "sq_candidate": "150001621549",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ANDRE RIBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANDRE RIBEIRO BARBOSA",
+      "party": "PDT",
+      "sq_candidate": "150001723668",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "BRUNO ROBERTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "BRUNO FIGUEIREDO ROBERTO",
+      "party": "PL",
+      "sq_candidate": "150001718240",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "EFRAIM FILHO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "EFRAIM DE ARAÚJO MORAIS FILHO",
+      "party": "UNIÃO",
+      "sq_candidate": "150001621390",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MANOEL MESSIAS",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MANOEL MESSIAS DE PONTES",
+      "party": "PCO",
+      "sq_candidate": "150001718245",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "RICARDO COUTINHO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RICARDO VIEIRA COUTINHO",
+      "party": "PT",
+      "sq_candidate": "150001643372",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "SERGIO QUEIROZ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SERGIO AUGUSTO DE QUEIROZ",
+      "party": "PRTB",
+      "sq_candidate": "150001636649",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "POLLYANNA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "YASNAIA POLLYANNA WERTON DUTRA",
+      "party": "PSB",
+      "sq_candidate": "150001718470",
+      "state": "PB"
+    }
+  ],
+  "count": 8,
+  "position": "senador",
+  "uf": "PB"
+}

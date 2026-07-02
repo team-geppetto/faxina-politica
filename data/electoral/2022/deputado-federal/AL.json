@@ -1,0 +1,1663 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ADEMARIO JACÓ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADEMARIO DE OLIVEIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "20001719177",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ADRIANO SANTOS",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ADRIANO SANTOS JUNIOR",
+      "party": "PROS",
+      "sq_candidate": "20001724823",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ALAN BALBINO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALAN HELTON DE OMENA BALBINO",
+      "party": "PSD",
+      "sq_candidate": "20001652303",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ALDAIR A FORÇA DA GENTE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALDAIR GONÇALVES DA FONSECA",
+      "party": "AVANTE",
+      "sq_candidate": "20001621228",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ALFREDO GASPAR",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "ALFREDO GASPAR DE MENDONÇA NETO",
+      "party": "UNIÃO",
+      "sq_candidate": "20001611726",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ALINE PINHEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALINE VANESSA PINHEIRO SANTOS",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "20001605782",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ALYCIA BANCADA NEGRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALYCIA EDUARDA OLIVEIRA DA SILVA",
+      "party": "PSOL",
+      "sq_candidate": "20001653836",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "AMADEU MOVEIS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AMADEU JOSE FERREIRA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "20001605779",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "AMANDA MENDONÇA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AMANDA KAROLINE DE ANUCENA MENDONÇA",
+      "party": "PSB",
+      "sq_candidate": "20001652755",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "MÁRIO FAROFA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AMARO ELIAS DOS SANTOS",
+      "party": "PSD",
+      "sq_candidate": "20001652304",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "PROFESSORA CAROL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANA CAROLINA BELTRÃO PEIXOTO",
+      "party": "PSD",
+      "sq_candidate": "20001652298",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ANINHA DE BACUCA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANA CRISTINA GONZAGA PEREIRA",
+      "party": "PSOL",
+      "sq_candidate": "20001653835",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ANA COSTA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ANA LUCIA SOARES COSTA",
+      "party": "PMB",
+      "sq_candidate": "20001718558",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ANA HORA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANA MARIA PEREIRA HORA",
+      "party": "PSDB",
+      "sq_candidate": "20001716829",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ANDREA LUZ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANDREA LUZ DA SILVA",
+      "party": "PDT",
+      "sq_candidate": "20001698524",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "JORGE DA SORTE",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ANTONIO JORGE GOMES",
+      "party": "PRTB",
+      "sq_candidate": "20001726066",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ROCHA LIMA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO MARCOS DA ROCHA LIMA",
+      "party": "AVANTE",
+      "sq_candidate": "20001621229",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "PALMERY",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTONIO PALMERY MELO NETO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "20001652455",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "APOLONIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "APOLONIA GOMES DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "20001738740",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ARIANA CAVALCANTI",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ARIANA CAVALCANTI DOS SANTOS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "20001652458",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ARIELLE FERNANDES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ARIELLE FERNANDES DUARTE",
+      "party": "PATRIOTA",
+      "sq_candidate": "20001719173",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ARTHUR LIRA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ARTHUR CESAR PEREIRA DE LIRA",
+      "party": "PP",
+      "sq_candidate": "20001614175",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ARYANA SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ARYANA LALESKA SANTOS BARRETO",
+      "party": "PROS",
+      "sq_candidate": "20001724819",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "VAL AMELIO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "AUDIVAL AMELIO DA SILVA NETO",
+      "party": "AVANTE",
+      "sq_candidate": "20001621221",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "TIAGO HOLANDA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "AUGUSTO TIAGO DANTAS BUARQUE DE HOLANDA",
+      "party": "PROS",
+      "sq_candidate": "20001698997",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "BRUNNO LOPES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "BRUNNO LEONARDO VEIGA LOPES",
+      "party": "PV",
+      "sq_candidate": "20001610336",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "RODRIGO VALENÇA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "BRUNO RODRIGO VALENÇA DE ARAUJO",
+      "party": "UNIÃO",
+      "sq_candidate": "20001611721",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "CAIO LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CAIO LIMA DOS SANTOS",
+      "party": "AVANTE",
+      "sq_candidate": "20001621227",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "CARLOS PISCA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS ANTONIO ALVES DE SOUZA",
+      "party": "PDT",
+      "sq_candidate": "20001698523",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "SANDRO FREIRE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS SANDRO FERREIRA FREIRE",
+      "party": "PATRIOTA",
+      "sq_candidate": "20001719174",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "TITA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CICERO AURELIANO",
+      "party": "PDT",
+      "sq_candidate": "20001698519",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "CLAUDIA GUEDES",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLAUDIA GUEDES DA SILVA",
+      "party": "AVANTE",
+      "sq_candidate": "20001621223",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "CAL MOREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLAUDIO MOREIRA DA SILVA",
+      "party": "PV",
+      "sq_candidate": "20001610337",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "DR CLEBER",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLEBER COSTA DE OLIVEIRA",
+      "party": "PSB",
+      "sq_candidate": "20001652748",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ALVES CORREIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "COSME ALVES CORDEIRO",
+      "party": "PV",
+      "sq_candidate": "20001610338",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "CÍCERO MENEZES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CÍCERO EDINALDO DE MENEZES",
+      "party": "PATRIOTA",
+      "sq_candidate": "20001719175",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "DANIEL BARBOSA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "DANIEL BARBOSA DE ALMEIDA SILVA",
+      "party": "PP",
+      "sq_candidate": "20001614181",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "DANUBIA BARBOSA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DANUBIA KARLA DA SILVA BARBOSA",
+      "party": "AVANTE",
+      "sq_candidate": "20001621226",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "DAYSE LINS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DAYSE VANDERLEI LINS",
+      "party": "PTB",
+      "sq_candidate": "20001697456",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "COLETIVO PELA EDUCAÇÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DEIVIDY CARLOS SANTOS FERREIRA",
+      "party": "AVANTE",
+      "sq_candidate": "20001621224",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "CAPITÃO SALES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EBER CARLOS GOES SALES LEÃO DE OLIVEIRA",
+      "party": "PTB",
+      "sq_candidate": "20001697452",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "EDIERSON GOMES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDIERSON GOMES DA SILVA",
+      "party": "DC",
+      "sq_candidate": "20001653949",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "EDILEIDE CARMO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "EDILEIDE FERREIRA DO CARMO",
+      "party": "PROS",
+      "sq_candidate": "20001698995",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "EDINALDO LINS O VIGILANTE",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "EDINALDO LEOPOLDINO LINS",
+      "party": "PROS",
+      "sq_candidate": "20001698996",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "NEM BRASIL",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "EDNA ALVES BRASIL",
+      "party": "PATRIOTA",
+      "sq_candidate": "20001719178",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "EDNEUSA GADI",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "EDNEUSA VIEIRA GADI",
+      "party": "PROS",
+      "sq_candidate": "20001698991",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "NICOLE CALHEIROS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDUARDA NICOLE SÁ CALHEIROS",
+      "party": "PSB",
+      "sq_candidate": "20001729163",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ÍTALO BASTOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDUARDO ÍTALO BASTOS DE OLIVEIRA",
+      "party": "PSD",
+      "sq_candidate": "20001652299",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ELEUZA BARROS",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELEUZA BARROS DA SILVA",
+      "party": "DC",
+      "sq_candidate": "20001653948",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "TIA ELIELZA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELIELZA MELQUIADES DOS SANTOS",
+      "party": "PSDB",
+      "sq_candidate": "20001716826",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ERALDO HENRIQUE",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ERALDO HENRIQUE DA SILVA",
+      "party": "PROS",
+      "sq_candidate": "20001698992",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ERICLES SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ERICLES WAGNER DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "20001719170",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ERIVALDO PAULINO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ERIVALDO PAULINO DA SILVA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "20001605783",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "EUCENIA VIEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EUCENIA MARIA VIEIRA",
+      "party": "PDT",
+      "sq_candidate": "20001698526",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "EUCLYDES MELLO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EUCLYDES AFFONSO DE MELLO NETO",
+      "party": "PTB",
+      "sq_candidate": "20001697453",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "FABIANA OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FABIANA OLIVEIRA DE SOUZA",
+      "party": "PROS",
+      "sq_candidate": "20001724821",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "DELEGADO FABIO COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "FABIO MICHEY COSTA DA SILVA",
+      "party": "PP",
+      "sq_candidate": "20001614182",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "FERNANDO HOLLANDA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FERNANDO ANTÔNIO MACEDO HOLANDA",
+      "party": "MDB",
+      "sq_candidate": "20001653886",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "FLAVIO MORENO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FLAVIO ANTONIO MORENO DA SILVA",
+      "party": "PP",
+      "sq_candidate": "20001614176",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "CHICO DA CAPIAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCO DE SOUZA IRMÃO",
+      "party": "PTB",
+      "sq_candidate": "20001697454",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "CHICÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO JOÃO CARVALHO BELTRÃO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "20001652454",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "DALLYA PONTES",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "GEDALIA DA SILVA PONTES",
+      "party": "AGIR",
+      "sq_candidate": "20001697700",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "JÚNIOR LISBOA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GEORGE LISBOA JÚNIOR",
+      "party": "PSB",
+      "sq_candidate": "20001652749",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "GERALDO CARDOSO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GERALDO CARDOSO DE OLIVEIRA",
+      "party": "AVANTE",
+      "sq_candidate": "20001621225",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "GERALDO CARVALHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GERALDO CARVALHO DE OLIVEIRA NETO",
+      "party": "PDT",
+      "sq_candidate": "20001698525",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "GILVAN MENEZES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GILVAN DA SILVA MENEZES",
+      "party": "PMB",
+      "sq_candidate": "20001718554",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "GILVAN BARROS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GILVAN GOMES BARROS",
+      "party": "PP",
+      "sq_candidate": "20001614177",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "PASTOR GLAUCO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GLAUCO MOREIRA LEITÃO",
+      "party": "PSDB",
+      "sq_candidate": "20001716823",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "DR HEMERSON CASADO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "HEMERSON CASADO GAMA",
+      "party": "PSDB",
+      "sq_candidate": "20001716824",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "HEMERSON TAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "HEMERSON LEITE DOS SANTOS",
+      "party": "AGIR",
+      "sq_candidate": "20001697701",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ILDO RAFAEL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ILDO RAFAEL DE VASCONCELOS",
+      "party": "PSD",
+      "sq_candidate": "20001652300",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "PASTOR ILSON",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ILSON SEBASTIÃO DA SILVA",
+      "party": "PMN",
+      "sq_candidate": "20001698712",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ISAAC LIMA + COLETIVO DA SAÚDE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ISAAC SILVA DE LIMA",
+      "party": "PDT",
+      "sq_candidate": "20001698517",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ISABELLA GOUVEIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ISABELLA CARLA SILVA GOUVEIA",
+      "party": "CIDADANIA",
+      "sq_candidate": "20001716827",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ISABELLA LARANJEIRAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ISABELLA REGUEIRA ALVES LARANJEIRAS",
+      "party": "PSD",
+      "sq_candidate": "20001652301",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "TENENTE DG",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ISMAEL DA GUIA SILVA",
+      "party": "PTB",
+      "sq_candidate": "20001697457",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "PROFESSOR ISMAEL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ISMAEL DAMIÃO DE OLIVEIRA",
+      "party": "PMN",
+      "sq_candidate": "20001698711",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ISNALDO BULHÕES JR",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ISNALDO BULHÕES BARROS JÚNIOR",
+      "party": "MDB",
+      "sq_candidate": "20001653892",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "IZAILDA MELO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "IZAILDA MELO DA SILVA",
+      "party": "PROS",
+      "sq_candidate": "20001725823",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "SARGENTO JAMERSON FERNANDES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JAMERSON FERNANDES BEZERRA FRANÇA",
+      "party": "PTB",
+      "sq_candidate": "20001697451",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "JAMMES SOBREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JAMMES STENIO SOBREIRA",
+      "party": "PMB",
+      "sq_candidate": "20001718555",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "JANAINA OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JANAINA DE OLIVEIRA SILVA",
+      "party": "AGIR",
+      "sq_candidate": "20001697694",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "JANE DUARTE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JANILENE DUARTE DOS SANTOS",
+      "party": "PMB",
+      "sq_candidate": "20001718557",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "JOAO CATUNDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOAO VICTOR LOUREIRO PESSOA CATUNDA",
+      "party": "PP",
+      "sq_candidate": "20001614183",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "JOSAN",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSAN LEITE PEREIRA BARROS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "20001652449",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ANDRÉ PASCOAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE ANDRÉ DOS SANTOS",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "20001605777",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ANILDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE ANILDO DOS SANTOS",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "20001605780",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ZE AURELIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSE AURELIO DE OLIVEIRA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "20001652452",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "DAMASIO FERREIRA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE DAMASIO FERREIRA NUNES",
+      "party": "PROS",
+      "sq_candidate": "20001608380",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "JOSE EVANDRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE EVANDRO DOS SANTOS JUNIOR",
+      "party": "PROS",
+      "sq_candidate": "20001725821",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "LEIDE CARVALHO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOSILEIDE CARVALHO DOS SANTOS",
+      "party": "PATRIOTA",
+      "sq_candidate": "20001719176",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "JOSIMAR FIRMINO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSIMAR FIRMINO DA SILVA",
+      "party": "DC",
+      "sq_candidate": "20001653947",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "JOSUÉ SILVA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOSUÉ ANTÔNIO DO CARMO SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "20001719171",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "EDUARDO CANUTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ EDUARDO ACCIOLY CANUTO",
+      "party": "PV",
+      "sq_candidate": "20001610330",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "SARGENTO FERNANDO ALVES",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOSÉ FERNANDO ALVES DE LIMA",
+      "party": "AGIR",
+      "sq_candidate": "20001697695",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "JÚNIOR DÂMASO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ GILVAN RIBEIRO DE ALMEIDA FILHO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "20001652453",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "THEO ALVES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ GOMES ALVES",
+      "party": "AGIR",
+      "sq_candidate": "20001697696",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "OLIVEIRA LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ NILTON LIMA DE OLIVEIRA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "20001652451",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "RÉGIS CAVALCANTE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ REGIS BARROS CAVALCANTE",
+      "party": "CIDADANIA",
+      "sq_candidate": "20001716821",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ROBSON AMORIM",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ ROBSON DOS SANTOS AMORIM",
+      "party": "AGIR",
+      "sq_candidate": "20001697692",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "SIDERLANE MENDONÇA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ SIDERLANE ARAÚJO DE MENDONÇA",
+      "party": "PSB",
+      "sq_candidate": "20001652751",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "PROFESSOR WELLISON LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ WELLISON DE LIMA LIRA",
+      "party": "PSOL",
+      "sq_candidate": "20001653834",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "JOYCE MELLO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOYCE SUELLEN NASCIMENTO SILVA",
+      "party": "PTB",
+      "sq_candidate": "20001697450",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "DR JHC",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO ANTÔNIO HOLANDA CALDAS",
+      "party": "PSB",
+      "sq_candidate": "20001652750",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "JOÃOZINHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO GABRIEL COSTA LINS",
+      "party": "PSD",
+      "sq_candidate": "20001652305",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "JULLYENE LINS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JULLYENE CRISTINE LINS ROCHA",
+      "party": "MDB",
+      "sq_candidate": "20001653889",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "LAÍS BRANDÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LAISE LIMA VIEIRA",
+      "party": "MDB",
+      "sq_candidate": "20001653890",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "LARA OMENA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LARA LIRA DE OMENA",
+      "party": "PP",
+      "sq_candidate": "20001614178",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "LEILA LESSA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LEILA ANDRÉA LESSA LIMA DE MEDEIROS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "20001728098",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "LENILDA LUNA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LENILDA LUNA DE ALMEIDA",
+      "party": "UP",
+      "sq_candidate": "20001653097",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "LEONARDO FILHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LEONARDO ARMANDO NUNES SOARES FILHO",
+      "party": "PCO",
+      "sq_candidate": "20001700144",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "LERIDA LOBO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LERIDA LOBO GOMES VITORINO",
+      "party": "AVANTE",
+      "sq_candidate": "20001621222",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "LINDDA FLÁVIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LINDDA FLÁVIA MACHADO CANUTO CHAVES",
+      "party": "PDT",
+      "sq_candidate": "20001698522",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "LINDOMAR DA DEFESA CIVIL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LINDOMAR FERREIRA DE QUEIROZ",
+      "party": "AVANTE",
+      "sq_candidate": "20001737729",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "LUCIANO AMARAL",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "LUCIANO SURUAGY DO AMARAL FILHO",
+      "party": "PV",
+      "sq_candidate": "20001610335",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "MAJOR DIEGO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIZ DIEGO RAMOS RODRIGUES",
+      "party": "PSB",
+      "sq_candidate": "20001729164",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "JUNIOR ALVES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIZ FERNANDES ALVES JÚNIOR",
+      "party": "PDT",
+      "sq_candidate": "20001698521",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "PROFESSOR LUIZ GALDINO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIZ GALDINO DA SILVA",
+      "party": "PSOL",
+      "sq_candidate": "20001653832",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "GUSTAVO LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIZ GUSTAVO DA SILVA LIMA",
+      "party": "PSD",
+      "sq_candidate": "20001652302",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "GEO CRUZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MANOEL GERAERTES ALVES CRUZ",
+      "party": "MDB",
+      "sq_candidate": "20001653887",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "MARCELLA SOARES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCELLA SOARES DIAS FERNANDES",
+      "party": "PSB",
+      "sq_candidate": "20001652752",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "MARCELO ALBUQUERQUE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCELO ANTÔNIO DE ALBUQUERQUE CAVALCANTE",
+      "party": "PMN",
+      "sq_candidate": "20001698713",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "MARCELO ARADO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MARCELO JOSÉ ARADO",
+      "party": "PROS",
+      "sq_candidate": "20001698993",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "TENENTE CORONEL DANIELLI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCIA DANIELLI SILVA DE ASSUNÇÃO",
+      "party": "PT",
+      "sq_candidate": "20001610331",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "MÁRCIO JAMBO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MARCIO FERREIRA JAMBO SOBRINHO",
+      "party": "PMB",
+      "sq_candidate": "20001718556",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "DR MÁRCIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCIO HENRIQUE DE CARVALHO LIMA",
+      "party": "UNIÃO",
+      "sq_candidate": "20001611725",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "MARCIUS BELTRÃO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MARCIUS BELTRÃO SIQUEIRA",
+      "party": "UNIÃO",
+      "sq_candidate": "20001611727",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "MARCOS RAMALHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCOS ANDRÉ RAMALHO MARTINS",
+      "party": "MDB",
+      "sq_candidate": "20001653893",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "CLARINHA DO MTST",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA CLARA CORREIA VASCONCELOS",
+      "party": "PSOL",
+      "sq_candidate": "20001653833",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "CONCEIÇÃO TAVARES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA DA CONCEIÇÃO TEIXEIRA TAVARES",
+      "party": "PP",
+      "sq_candidate": "20001614179",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "FÁTIMA RAMOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA DE FÁTIMA RIBEIRO DE OLIVEIRA",
+      "party": "PTB",
+      "sq_candidate": "20001697458",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "FÁTIMA SANTIAGO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA FATIMA GALINA FORTES FERREIRA SANTIAGO",
+      "party": "PV",
+      "sq_candidate": "20001610333",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "GABY RONALSA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA GABRIELLA MARTINS COELHO DA PAZ",
+      "party": "PV",
+      "sq_candidate": "20001610334",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "SORAYA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA JOSÉ DO NASCIMENTO SILVA",
+      "party": "PMN",
+      "sq_candidate": "20001698714",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "LUCIA  CAVALCANTE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA LUCIA SILVERIO CAVALCANTE",
+      "party": "UNIÃO",
+      "sq_candidate": "20001725818",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "MARIA TAVARES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA TAVARES FERRO",
+      "party": "PSDB",
+      "sq_candidate": "20001716828",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "MARINA TENÓRIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARINA NOBRE TENÓRIO CRISÓSTOMO",
+      "party": "PCO",
+      "sq_candidate": "20001700145",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "MARLY RIBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARLY RIBEIRO DE SOUZA APRIGIO",
+      "party": "PP",
+      "sq_candidate": "20001614184",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "MARX BELTRÃO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "MARX BELTRÃO LIMA SIQUEIRA",
+      "party": "PP",
+      "sq_candidate": "20001614180",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "MAURÍCIO QUINTELLA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MAURÍCIO QUINTELLA MALTA LESSA",
+      "party": "MDB",
+      "sq_candidate": "20001653891",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "MIRIAN MONTE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MIRIAN DA SILVEIRA  MONTE",
+      "party": "UNIÃO",
+      "sq_candidate": "20001611722",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "MONICA CARVALHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MONICA CARVALHO DE ALMEIDA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "20001605781",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "MONICA PEIXOTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MONICA LEITE PEIXOTO ALMEIDA",
+      "party": "PSDB",
+      "sq_candidate": "20001716822",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ENFERMEIRA MOSABELLE RIBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MOSABELLE RODRIGUES BRASILEIRO MONTEIRO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "20001652457",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "NADJA SARAIVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NADJA SARAIVA LEITE",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "20001605778",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "VICTOR DO VALLE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NAILTON VITOR DA SILVA",
+      "party": "AGIR",
+      "sq_candidate": "20001697697",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "NIVALDO ALBUQUERQUE",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "NIVALDO FERREIRA DE ALBUQUERQUE NETO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "20001652450",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "PAULÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PAULO FERNANDO DOS SANTOS",
+      "party": "PT",
+      "sq_candidate": "20001610332",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "PAULO FALCÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PAULO SÉRGIO DA SILVA FALCÃO",
+      "party": "PSTU",
+      "sq_candidate": "20001605787",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "PEDRO CARLOS CAVALCANTI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PEDRO CARLOS TENÓRIO CAVALCANTI",
+      "party": "PTB",
+      "sq_candidate": "20001724142",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "PEDRO VILELA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PEDRO TORRES BRANDAO VILELA",
+      "party": "PSDB",
+      "sq_candidate": "20001716825",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "QUELPES OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "QUELPES OLIVEIRA DANTAS",
+      "party": "PROS",
+      "sq_candidate": "20001724822",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "RAFAEL BRITO (TIO RAFA)",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "RAFAEL DE GOES BRITO",
+      "party": "MDB",
+      "sq_candidate": "20001653888",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "REGINA OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "REGINA CELIA DE OLIVEIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "20001738286",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "RENATA GUEDES",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RENATA VIEIRA GUEDES DA SILVA",
+      "party": "UNIÃO",
+      "sq_candidate": "20001724833",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ENFERMEIRO RENNÉ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RENNÉ COSMO DA COSTA",
+      "party": "PSDB",
+      "sq_candidate": "20001716820",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "RICARDO NONRE",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "RICARDO NOBRE AGRA",
+      "party": "PRTB",
+      "sq_candidate": "20001723478",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ROBERVAL DO VALLE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROBERVAL CAVALCANTE DA GRAÇA",
+      "party": "PROS",
+      "sq_candidate": "20001724820",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "RODRIGO LUZ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RODRIGO DE MELO LUZ",
+      "party": "PSB",
+      "sq_candidate": "20001652753",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "RONY CAMELINHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RONIVALDO LOURENÇO DA SILVA",
+      "party": "PSB",
+      "sq_candidate": "20001652754",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "ROSINHA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSA MARIA CUNHA SEIXAS NETA",
+      "party": "UNIÃO",
+      "sq_candidate": "20001611723",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "RUANA BRENDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RUANA BRENDA SALES DA SILVA",
+      "party": "PROS",
+      "sq_candidate": "20001725822",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "SANDRA MENEZES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SANDRA DO CARMO DE MENEZES",
+      "party": "PV",
+      "sq_candidate": "20001610339",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "SOS SANDRO OLIVEIRA DA SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SANDRO OLIVEIRA DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "20001719172",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "SERGIO CABRAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SERGIO CABRAL BARBOSA",
+      "party": "PSD",
+      "sq_candidate": "20001652306",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "SERGIO SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SERGIO FELISMINO DOS SANTOS",
+      "party": "PDT",
+      "sq_candidate": "20001698518",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "SEVERINO PESSOA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SEVERINO DE LIRA PESSOA",
+      "party": "MDB",
+      "sq_candidate": "20001653894",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "SILVANIA BARBOSA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SILVANIA BATINGA DE OLIVEIRA BARBOSA",
+      "party": "MDB",
+      "sq_candidate": "20001653895",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "SIMONE ANDRADE",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SIMONE CACILDA COSTA DE ANDRADE",
+      "party": "UNIÃO",
+      "sq_candidate": "20001724834",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "SUZANA ALCANTARA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SUZANA RAQUEL FERREIRA DE ALCANTARA",
+      "party": "PRTB",
+      "sq_candidate": "20001723476",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "DELEGADO TALES",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "TALES AZEVEDO FERREIRA",
+      "party": "AVANTE",
+      "sq_candidate": "20001621220",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "TEREZA NELMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "TEREZA NELMA DA SILVA PORTO VIANA SOARES",
+      "party": "PSD",
+      "sq_candidate": "20001652307",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "THALYS SIMAS",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "THALYS WAGNER DE ARAÚJO SIMAS",
+      "party": "AGIR",
+      "sq_candidate": "20001697693",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "THYCIA RATTES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "THYCIA FIRMINO RATTES",
+      "party": "AGIR",
+      "sq_candidate": "20001697698",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "SARGENTO TÚLIO DINIZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "TÚLIO OSTILIO PEIXOTO CAVALCANTE",
+      "party": "UNIÃO",
+      "sq_candidate": "20001611724",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "VAL DA CLINICA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VALDEMIR FERREIRA DOS SANTOS",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "20001605784",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "VALDEMIR OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VALDEMIR SOARES DE OLIVEIRA",
+      "party": "PDT",
+      "sq_candidate": "20001698520",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "VALGETAN FERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VALGETAN FERREIRA DE OLIVEIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "20001719169",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "VALQUIRIA VALENTIM",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VALQUIRIA RAQUEL FERREIRA DA COSTA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "20001652456",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "WAGNER MOURA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WAGNER ELIEZER CARDOSO DE MOURA",
+      "party": "AGIR",
+      "sq_candidate": "20001697699",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "SARGENTO WALDERLAN",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "WALDERLAN MOURA COSTA",
+      "party": "PRTB",
+      "sq_candidate": "20001723477",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "DAVID EMPREGOS AL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WARLLEN DAVID BEZERRA NASCIMENTO MESQUITA",
+      "party": "UNIÃO",
+      "sq_candidate": "20001728590",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "CORONEL FRAGOSO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WELLINGTON RODRIGUES FRAGOSO",
+      "party": "PTB",
+      "sq_candidate": "20001697455",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "YAMAR PRODUÇÕES",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "YAMAR SANTOS FREITAS",
+      "party": "PROS",
+      "sq_candidate": "20001698994",
+      "state": "AL"
+    }
+  ],
+  "count": 184,
+  "position": "deputado-federal",
+  "uf": "AL"
+}

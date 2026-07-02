@@ -1,0 +1,76 @@
+{
+  "count": 7,
+  "deputy_id": 141458,
+  "propositions": [
+    {
+      "ano": 2025,
+      "ementa": "Altera o Art. 7° da Constituição Federal para prever a possibilidade de opção pelos empregados quanto à jornada de trabalho, podendo escolher entre o regime comum previsto pela Consolidação das Leis do Trabalho (CLT), ou um regime flexível baseado em horas trabalhadas.",
+      "id": 2578996,
+      "numero": 40,
+      "outcome": "pending",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2578996"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 14.790 de 29 de dezembro de 2023, que dispõe sobre a modalidade lotérica denominada apostas de quota fixa; altera as Leis nºs 5.768, de 20 de dezembro de 1971, e 13.756, de 12 de dezembro de 2018, e a Medida Provisória nº 2.158-35, de 24 de agosto de 2001; revoga dispositivos do Decreto-Lei nº 204, de 27 de fevereiro de 1967; e dá outras providências, para dispor sobre a disponibilização de aplicativos de apostas de quota fixa.",
+      "id": 2520873,
+      "numero": 2738,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520873"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a prorrogação do prazo de incentivos da Política Industrial Para o Setor de Tecnologias da Informação e Comunicação e para o Setor de Semicondutores, estabelecida pelas Leis nº 11.484, de 31 de maio de 2007 e Lei nº 8.248, de 23 de outubro de 1991, com as alterações da Lei nº 13.969, de 26 de dezembro de 2019.",
+      "id": 2420536,
+      "numero": 719,
+      "outcome": "archived",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2420536"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta o Decreto nº 11.835, de 20 de dezembro de 2023, que altera o Decreto nº 5.177, de 12 de agosto de 2004, o Decreto nº 6.353, de 16 de janeiro de 2008, e o Decreto nº 10.707, de 28 de maio de 2021, para dispor sobre a Câmara de Comercialização de Energia Elétrica - CCEE.",
+      "id": 2416196,
+      "numero": 560,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2416196"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei no 9.074, de 7 de julho de 1995 e a Lei no 10.848, de 15 de março de 2004, e dá outras providências.",
+      "id": 2393677,
+      "numero": 4831,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2393677"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a redação da Lei Complementar nº 78, de 30 de dezembro de 1993.",
+      "id": 2388127,
+      "numero": 194,
+      "outcome": "pending",
+      "theme": "Política, Partidos e Eleições",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2388127"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Estabelece que, em caso de declaração de nulidade total ou parcial de processo ou procedimento no qual tenha sido firmado acordo de colaboração premiada ou acordo de leniência, os seus termos deverão ser ratificados, sob pena de nulidade.",
+      "id": 2350456,
+      "numero": 974,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350456"
+    }
+  ]
+}

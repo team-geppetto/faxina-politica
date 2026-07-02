@@ -1,0 +1,36 @@
+{
+  "count": 3,
+  "deputy_id": 178962,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei no 11.952, de 25 de junho de 2009, com o objetivo de desburocratizar o procedimento para a regularização fundiária e torná-lo aplicável em todo o País.",
+      "id": 2626170,
+      "numero": 2498,
+      "outcome": "pending",
+      "theme": "Estrutura Fundiária",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2626170"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera  disposições  sobre  servidores policiais, para dispor sobre seu Regime Jurídico Policial.",
+      "id": 2406638,
+      "numero": 64,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2406638"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Concede anistia aos participantes das manifestações reivindicatórias de motivação política ocorridas entre o dia 30 de outubro de 2022 e o dia de entrada em vigor desta Lei, e dá outras providências.",
+      "id": 2358548,
+      "numero": 2162,
+      "outcome": "became_law",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358548"
+    }
+  ]
+}

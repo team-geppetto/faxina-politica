@@ -1,0 +1,124 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ANDREA SCHMIDT",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANDREA BRANCO SCHMIDT",
+      "party": "PMB",
+      "sq_candidate": "270001713291",
+      "state": "TO"
+    },
+    {
+      "ballot_name": "ATAÍDES DE OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ATAIDES DE OLIVEIRA",
+      "party": "PROS",
+      "sq_candidate": "270001609016",
+      "state": "TO"
+    },
+    {
+      "ballot_name": "CARLOS AMASTHA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS ENRIQUE FRANCO AMASTHA",
+      "party": "PSB",
+      "sq_candidate": "270001644061",
+      "state": "TO"
+    },
+    {
+      "ballot_name": "PASTOR CLAUDEMIR LOPES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLAUDEMIR LOPES",
+      "party": "PATRIOTA",
+      "sq_candidate": "270001609013",
+      "state": "TO"
+    },
+    {
+      "ballot_name": "BISPO GUARACY",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "GUARACY BATISTA DA SILVEIRA",
+      "party": "AVANTE",
+      "sq_candidate": "270001697130",
+      "state": "TO"
+    },
+    {
+      "ballot_name": "VILELA DO PT",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO HELDER VILELA",
+      "party": "PT",
+      "sq_candidate": "270001697080",
+      "state": "TO"
+    },
+    {
+      "ballot_name": "KATIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "KATIA REGINA DE ABREU GOMES",
+      "party": "PP",
+      "sq_candidate": "270001713170",
+      "state": "TO"
+    },
+    {
+      "ballot_name": "LAZARA MERLEY",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LAZARA MERLEY DE CASTRO TEIXEIRA",
+      "party": "DC",
+      "sq_candidate": "270001697275",
+      "state": "TO"
+    },
+    {
+      "ballot_name": "MARCELO CLAUDIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCELO CLAUDIO GOMES",
+      "party": "PRTB",
+      "sq_candidate": "270001739229",
+      "state": "TO"
+    },
+    {
+      "ballot_name": "PROFESSORA DORINHA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "MARIA AUXILIADORA SEABRA REZENDE",
+      "party": "UNIÃO",
+      "sq_candidate": "270001649254",
+      "state": "TO"
+    },
+    {
+      "ballot_name": "LÚCIA VIANA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA LUCIA SOARES VIANA",
+      "party": "PSOL",
+      "sq_candidate": "270001621504",
+      "state": "TO"
+    },
+    {
+      "ballot_name": "MAURO CARLESSE",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MAURO CARLESSE",
+      "party": "AGIR",
+      "sq_candidate": "270001643425",
+      "state": "TO"
+    },
+    {
+      "ballot_name": "VANDERLAN GOMES",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "VANDERLAN GOMES ARAUJO",
+      "party": "PRTB",
+      "sq_candidate": "270001700095",
+      "state": "TO"
+    }
+  ],
+  "count": 13,
+  "position": "senador",
+  "uf": "TO"
+}

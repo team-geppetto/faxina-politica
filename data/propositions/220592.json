@@ -1,0 +1,56 @@
+{
+  "count": 5,
+  "deputy_id": 220592,
+  "propositions": [
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a regulamentação da profissão de Microscopista e dá outras providências",
+      "id": 2545774,
+      "numero": 3997,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2545774"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dá nova redação ao inciso XIII, do artigo 7° da Constituição Federal para dispor sobre a redução da jornada de trabalho para quatro dias por semana no Brasil.",
+      "id": 2485341,
+      "numero": 8,
+      "outcome": "archived",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485341"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera os §§ 4º, 4°-B e 7º do art. 40 da Constituição Federal e os artigos 5º, 10, 23, 24 e 26 da Emenda Constitucional nº 103, de 2019, acrescenta o art. 144-A a Constituição e dá outras providências.",
+      "id": 2442880,
+      "numero": 24,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2442880"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Autoriza a criação de linha emergencial de crédito rural e a prorrogação de operações de crédito rural de custeio e investimento para mandiocultores com produções afetadas pela pragaErinnyis ello (mandarová).",
+      "id": 2398405,
+      "numero": 5118,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2398405"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 12.512, de 14 de outubro de 2011, para ampliar o Programa de Apoio à Conservação Ambiental.",
+      "id": 2353774,
+      "numero": 1457,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2353774"
+    }
+  ]
+}

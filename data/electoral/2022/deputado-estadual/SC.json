@@ -1,0 +1,5560 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ABRAHÃO MUSSI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ABRAHAO MUSSI",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616193",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ACÉLIO CASAGRANDE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ACÉLIO CASAGRANDE",
+      "party": "PSDB",
+      "sq_candidate": "240001612505",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ADALBERTO CASSIANO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADALBERTO CASSIANO VAZ PEREIRA",
+      "party": "DC",
+      "sq_candidate": "240001643353",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ADELIANA DAL PONT",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADELIANA DAL PONT",
+      "party": "PSD",
+      "sq_candidate": "240001614378",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ADILSÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADILSON ESTANISLOWSKI",
+      "party": "PDT",
+      "sq_candidate": "240001644389",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ADILSON GIRARDI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADILSON LUIZ GIRARDI",
+      "party": "MDB",
+      "sq_candidate": "240001645019",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ADRIANA MIGUEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADRIANA DE CÁSSIA FERREIRA MIGUEL",
+      "party": "PTB",
+      "sq_candidate": "240001614295",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ADRI JOIAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADRIANA FERNANDA SAVI FERNANDES",
+      "party": "PP",
+      "sq_candidate": "240001644768",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ADRIANA HASKEL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADRIANA HASKEL DE SOUZA",
+      "party": "AVANTE",
+      "sq_candidate": "240001614571",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ADRI KRUGER",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADRIANA KRUGER",
+      "party": "PRTB",
+      "sq_candidate": "240001645363",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ADRIANA ROSSI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADRIANA THAINÁ ROSSI",
+      "party": "PT",
+      "sq_candidate": "240001679636",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ADRIANO PEREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADRIANO PEREIRA",
+      "party": "PT",
+      "sq_candidate": "240001679637",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "AIRTONCORPOEALMA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AIRTON LUÍS EICHELBERGER",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001647349",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ALBERTO SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALBERTO CONCEIÇÃO DA SILVA",
+      "party": "DC",
+      "sq_candidate": "240001643356",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CIRO GIRARDI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALCIR JOSÉ GIRARDI",
+      "party": "PSD",
+      "sq_candidate": "240001614370",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ALESSANDRA PIRES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALESSANDRA APARECIDA PIRES DE LIMA",
+      "party": "PODE",
+      "sq_candidate": "240001610833",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ENGENHEIRA ALESSANDRA KINGESKI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALESSANDRA KINGESKI PACHECO",
+      "party": "PL",
+      "sq_candidate": "240001614327",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ALESSANDRA CAMPOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALESSANDRA MARIA CAMPOS",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001739345",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROFESSOR ALESSANDRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALESSANDRO ANTONIOLI",
+      "party": "PT",
+      "sq_candidate": "240001679626",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ALEX WEHRLE PROFESSOR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALEX FABIANO WEHRLE",
+      "party": "PL",
+      "sq_candidate": "240001614324",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ALEX STEIN",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALEX SANDRO GONZAGA STEIN",
+      "party": "PSOL",
+      "sq_candidate": "240001610046",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "A ALEX BRASIL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALEXANDER BRASIL ALVES PEREIRA",
+      "party": "PL",
+      "sq_candidate": "240001614349",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "XANDI DA TOCA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALEXANDRE LOPES",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616187",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "BADOTTI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALEXANDRE RODRIGUES BADOTTI",
+      "party": "DC",
+      "sq_candidate": "240001643359",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ALMIR VIEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALMIR VIEIRA",
+      "party": "PP",
+      "sq_candidate": "240001644761",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ALTAIR SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ALTAIR DA SILVA",
+      "party": "PP",
+      "sq_candidate": "240001644767",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DENTINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALTAIR ROSSATTO",
+      "party": "PODE",
+      "sq_candidate": "240001610839",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ALTAMIR MONTIBELLER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALTAMIR MONTIBELLER",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610212",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "NOGUEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALTEMAR JOSÉ NOGUEIRA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001647350",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "AMARILDO NARCISO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "AMARILDO NARCISO",
+      "party": "PSOL",
+      "sq_candidate": "240001610047",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SARGENTO AMAURI SOARES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "AMAURI SOARES",
+      "party": "PSOL",
+      "sq_candidate": "240001610048",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SAGUI JORNALEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "AMILTON RIBEIRO DE SOUZA",
+      "party": "REDE",
+      "sq_candidate": "240001610049",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ANA CAMPAGNOLO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ANA CAROLINE CAMPAGNOLO GALVAO",
+      "party": "PL",
+      "sq_candidate": "240001614348",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PAULINHA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ANA PAULA DA SILVA",
+      "party": "PODE",
+      "sq_candidate": "240001610824",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ANDRE SCHUEDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANDRE FELIPE SCHUEDA",
+      "party": "PSC",
+      "sq_candidate": "240001645244",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ANDREA VIEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANDREA APARECIDA DA SILVA VIEIRA",
+      "party": "DC",
+      "sq_candidate": "240001643350",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ANDREA TURCATO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANDREA CAROLINA TURCATO",
+      "party": "PSC",
+      "sq_candidate": "240001645227",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ANDRÉIA DO PEDRO PAULO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ANDREIA DE SOUZA MACHADO",
+      "party": "MDB",
+      "sq_candidate": "240001645024",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ANDREIA MACHADO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANDREIA FABIANA DOS SANTOS",
+      "party": "PRTB",
+      "sq_candidate": "240001645364",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ANDRESA RIBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANDRESA VITORINO GARCIA RIBEIRO",
+      "party": "PL",
+      "sq_candidate": "240001614330",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ANDRÉ XAVIER",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANDRÉ CARLOS XAVIER",
+      "party": "PSC",
+      "sq_candidate": "240001645225",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ANDRÉ CASAGRANDE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANDRÉ CASAGRANDE TEIXEIRA",
+      "party": "NOVO",
+      "sq_candidate": "240001597543",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ANDRÉ DE OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANDRÉ DE OLIVEIRA",
+      "party": "NOVO",
+      "sq_candidate": "240001597531",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ANDRE FERNANDO SCHNEIDER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANDRÉ FERNANDO SCHNEIDER",
+      "party": "PSOL",
+      "sq_candidate": "240001610050",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ANDRÉ GUESSER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANDRÉ GUESSER",
+      "party": "PDT",
+      "sq_candidate": "240001644422",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DR. ANDRÉ MOTTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANDRÉ MOTTA RIBEIRO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610225",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ANELISIO DA ASSESSORITEC",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANELISIO MACHADO",
+      "party": "PP",
+      "sq_candidate": "240001644783",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "XUXA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANGELA GERTRUDES URBANEK",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616182",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ANGELA VIEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANGELA VIEIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647205",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CATTONI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANGELO SOLANO CATTONI",
+      "party": "PP",
+      "sq_candidate": "240001644776",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ANITA KERCHBAUMER",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ANITA KERCHBAUMER",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001647341",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ANNA CAROLINA MARTINS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANNA CAROLINA CRISTOFOLINI MARTINS",
+      "party": "PSDB",
+      "sq_candidate": "240001612496",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ANTÍDIO LUNELLI",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ANTIDIO ALEIXO LUNELLI",
+      "party": "MDB",
+      "sq_candidate": "240001605916",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ANTONINHO CAMINHONEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTONINHO TREVISAN",
+      "party": "PTB",
+      "sq_candidate": "240001614279",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "TONI DUARTE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTONIO ARCANJO DUARTE",
+      "party": "PDT",
+      "sq_candidate": "240001644397",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ANTONIO CARLOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO CARLOS COELHO DE SOUZA",
+      "party": "PSB",
+      "sq_candidate": "240001647254",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROFESSOR TOLDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTONIO TOLDO",
+      "party": "MDB",
+      "sq_candidate": "240001605924",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "TONY VARGAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO VARGAS",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001647337",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PASTOR ANTONIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTONIO VOLMIR FAGUNDES",
+      "party": "CIDADANIA",
+      "sq_candidate": "240001612514",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "VOLTOLINI TAXISTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "APARECIDO VOLTOLINI",
+      "party": "PSD",
+      "sq_candidate": "240001614379",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SGT ARI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ARI ANTÔNIO BERNDT",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610210",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ARI GALESKI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ARI JOSE GALESKI",
+      "party": "MDB",
+      "sq_candidate": "240001605926",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ARI ESPÍNDULA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ARIOSVALDO ESPÍNDULA",
+      "party": "PRTB",
+      "sq_candidate": "240001645367",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ARLENE RAMON",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ARLENE FERREIRA RAMON",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616211",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ARLINDO CRUZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ARLINDO DA CRUZ",
+      "party": "PSD",
+      "sq_candidate": "240001614371",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DECÂNDIDO MAGRÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ARLINDO DECÂNDIDO",
+      "party": "PSB",
+      "sq_candidate": "240001647262",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROFESSOR ARLINDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ARLINDO RINCOS",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616194",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ARNALDO LOVATEL",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ARNALDO THOMAZ ALMEIDA LOVATEL",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001679966",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "AROLDO FRIGO JUNIOR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "AROLDO FRIGO JUNIOR",
+      "party": "PSDB",
+      "sq_candidate": "240001612506",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ARTHUR CESCONETTO SOUZA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ARTHUR CESCONETTO SOUZA",
+      "party": "PCO",
+      "sq_candidate": "240001679863",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ARTHUR DOS SONHOS",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ARTHUR CIURILLI",
+      "party": "PROS",
+      "sq_candidate": "240001700788",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "BARBARA COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "BARBARA KAROLINE COSTA",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647201",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "BIA BORGES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "BIANCA FERREIRA BORGES",
+      "party": "NOVO",
+      "sq_candidate": "240001597533",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "BIA MACHADO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "BIANCA MACHADO",
+      "party": "UNIÃO",
+      "sq_candidate": "240001740342",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "BRUNA WERNER",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "BRUNA REGINA DE ANDRADE WERNER",
+      "party": "PSC",
+      "sq_candidate": "240001679809",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "BRUNO SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "BRUNO HENRIQUE DOS SANTOS",
+      "party": "PTB",
+      "sq_candidate": "240001614280",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "BRUNO WIN",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "BRUNO RICARDO WINZEWSKI",
+      "party": "NOVO",
+      "sq_candidate": "240001597532",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CAIO VIEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CAIO VIEIRA FURTADO",
+      "party": "PROS",
+      "sq_candidate": "240001700780",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CAMILA NASCIMENTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CAMILA DO NASCIMENTO",
+      "party": "PODE",
+      "sq_candidate": "240001610825",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CAMILO MARTINS",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "CAMILO NAZARENO PAGANI MARTINS",
+      "party": "PODE",
+      "sq_candidate": "240001610835",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROFESSORA CAREN MACHADO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CAREN SILVA MACHADO MEDEIROS",
+      "party": "PSB",
+      "sq_candidate": "240001647265",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROFESSORA CARLA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLA EMANUELE BECKER VENTURI",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001647346",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CARLA HOFMANN",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CARLA ODETE HOFMANN",
+      "party": "PSD",
+      "sq_candidate": "240001614372",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CARLA BAUMER",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLA REGINA BAUMER",
+      "party": "PSC",
+      "sq_candidate": "240001645240",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CARLA ROBERTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLA ROBERTA RICARDO AFONSO",
+      "party": "AVANTE",
+      "sq_candidate": "240001614578",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CARLITO O AMIGO DO POVO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CARLITO PEDROSO GONÇALVES",
+      "party": "PTB",
+      "sq_candidate": "240001614298",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CARLOS COLETIVO EDUCAÇÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS BROERING BRUNO",
+      "party": "PSTU",
+      "sq_candidate": "240001610798",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DR. CARLOS DE ANTONI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CARLOS CESAR DE ANTONI",
+      "party": "CIDADANIA",
+      "sq_candidate": "240001612512",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SARGENTO LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "CARLOS HENRIQUE DE LIMA",
+      "party": "PL",
+      "sq_candidate": "240001614329",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CAIQUE GELLER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CARLOS HENRIQUE GELLER",
+      "party": "CIDADANIA",
+      "sq_candidate": "240001612503",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CARLOS HUMBERTO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "CARLOS HUMBERTO METZNER SILVA",
+      "party": "PL",
+      "sq_candidate": "240001614337",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CARLÃO METZGER",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS ROBERTO METZGER",
+      "party": "PSC",
+      "sq_candidate": "240001645226",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CAROLLINE SARDÁ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CAROLLINE SARDÁ LOZ",
+      "party": "PSOL",
+      "sq_candidate": "240001610051",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CASSY BUENO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CASSIANA BUENO DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647208",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CATERINE NOGUEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CATERINE NOGUEIRA MENDES",
+      "party": "CIDADANIA",
+      "sq_candidate": "240001612501",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DRA CELINA DITTRICH",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CELINA DITTRICH VIEIRA",
+      "party": "PODE",
+      "sq_candidate": "240001610827",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CELSO STROBEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CELSO JOSÉ STROBEL",
+      "party": "NOVO",
+      "sq_candidate": "240001597534",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "VALDUGA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CESAR ANTONIO VALDUGA",
+      "party": "PC DO B",
+      "sq_candidate": "240001679638",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CORONEL VIEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CHARLES ALEXANDRE VIEIRA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610211",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CABO BENASSI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CHARLES DOUGLAS BENASSI",
+      "party": "DC",
+      "sq_candidate": "240001643345",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DR. CHRISTIAN ALVES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CHRISTIAN ALVES LEOPARDI",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647228",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CLAIR LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLAIR LIMA DOS ANJOS",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647235",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CLAUDIA BRATTI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLAUDIA LUCIA BRATTI",
+      "party": "PT",
+      "sq_candidate": "240001679660",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ADVOGADO CLAUDIO MELCHIORETTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLAUDIO MELCHIORETTO",
+      "party": "PSC",
+      "sq_candidate": "240001645242",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ALEMÃOZINHO - CLAUDIR HENZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLAUDIR HENZ",
+      "party": "PL",
+      "sq_candidate": "240001614325",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CLAYTON BERTOTTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLAYTON ALVES BERTOTTO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001723746",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROF CLAYTON BENITES MOITA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLAYTON DE SOUZA BENITES",
+      "party": "PTB",
+      "sq_candidate": "240001614296",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CLEBER TORRA TORRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLEBER SEBASTIÃO MOREIRA",
+      "party": "PDT",
+      "sq_candidate": "240001644408",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DR CLEBERSON GARCIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLEBERSON JOSÉ GARCIA",
+      "party": "PDT",
+      "sq_candidate": "240001644417",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CLEITON FOSSA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLEITON MARCIO FOSSA",
+      "party": "MDB",
+      "sq_candidate": "240001605918",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CLÉO COMUNELLO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLEONICE FÁTIMA FIORENTIN COMUNELLO",
+      "party": "PT",
+      "sq_candidate": "240001679640",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CLEUSE SOARES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLEUSE PEREIRA SOARES",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616184",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CLOVIS KRUGER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLOVIS MACIEL KRUGER",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610231",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CLÁUDIA LINDNER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLÁUDIA ALVES DE SOUSA LINDNER",
+      "party": "PTB",
+      "sq_candidate": "240001614281",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CLÁUDIO MÁRCIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLÁUDIO MÁRCIO ARAÚJO DA GAMA",
+      "party": "PT",
+      "sq_candidate": "240001679639",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CONSTANCIO MACIEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CONSTANCIO ALBERTO SALLES MACIEL",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616180",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CLÉLIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CRÉLIA APARECIDA RIBEIRO",
+      "party": "DC",
+      "sq_candidate": "240001643346",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CÉLIO ELIAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CÉLIO ALVES ELIAS",
+      "party": "PT",
+      "sq_candidate": "240001679659",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CÍNTIA MANDATA BEM VIVER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CÍNTIA MOURA MENDONÇA",
+      "party": "PSOL",
+      "sq_candidate": "240001610052",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CIÇA MÜLLER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DAGMAR CLARISSA BASSEGGIO MÜLLER",
+      "party": "PDT",
+      "sq_candidate": "240001644392",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DAI FREITAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DAIANE DE FREITAS RICARDO",
+      "party": "AVANTE",
+      "sq_candidate": "240001614580",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DALVA ASSINI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DALVA DA SILVA ASSINI",
+      "party": "PSB",
+      "sq_candidate": "240001647269",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DALVA PAZIN VENCATO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DALVA PAZIN VENCATO",
+      "party": "NOVO",
+      "sq_candidate": "240001597535",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DANIEL FERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DANIEL FERREIRA",
+      "party": "PTB",
+      "sq_candidate": "240001614299",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DANIEL CANDIDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DANIEL NETTO CANDIDO",
+      "party": "PODE",
+      "sq_candidate": "240001610837",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROF DANIEL WESTRUPP",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DANIEL WESTRUPP",
+      "party": "PDT",
+      "sq_candidate": "240001644410",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DANI CARNEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DANIELA CARNEIRO MAXIMO DE OLIVEIRA",
+      "party": "PSB",
+      "sq_candidate": "240001647263",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DANIELA SEBBEN",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DANIELA SEBBEN",
+      "party": "PSDB",
+      "sq_candidate": "240001724196",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DANI COLETIVO JUVENTUDE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DANIELY RAMOS LUZ",
+      "party": "PT",
+      "sq_candidate": "240001679655",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DADÁ WESTPHAL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DAVISSON GARCIA WESTPHAL",
+      "party": "NOVO",
+      "sq_candidate": "240001597544",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DAY BORGES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DAYANNE DA SILVA BORGES",
+      "party": "NOVO",
+      "sq_candidate": "240001597545",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DEVIDES JEAN ROSSI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DEIVIDES JEAN ROSSI",
+      "party": "PSB",
+      "sq_candidate": "240001647261",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DEJAIR TEIXEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DEJAIR TEIXEIRA",
+      "party": "PSDB",
+      "sq_candidate": "240001612500",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DENISE ROSA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "DENISE DOS ANJOS",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616199",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DEYVID BREIS BOCA ABERTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DEYVID LASALA DE OLIVEIRA",
+      "party": "PSD",
+      "sq_candidate": "240001614380",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DIEGO PANDINI DIABO LOIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DIEGO PANDINI",
+      "party": "PP",
+      "sq_candidate": "240001644781",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DICO PEREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DILSON PEREIRA",
+      "party": "PSC",
+      "sq_candidate": "240001645228",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DINARA CAROLINE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DINARA CAROLINE DE OLIVEIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647234",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DIO ADELINO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DIOCELIO ADELINO DOS SANTOS",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001647338",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DR DIOGENES",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "DIOGENES MIGUEL TELLES FONSECA",
+      "party": "PDT",
+      "sq_candidate": "240001644415",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DIRCE HEIDERSCHEIDT",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DIRCE APARECIDA HEIDERSCHEIDT",
+      "party": "MDB",
+      "sq_candidate": "240001605925",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DIRCEU DRESCH",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DIRCEU LUIZ DRESCH",
+      "party": "PT",
+      "sq_candidate": "240001679641",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SARGENTO LUIZINHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DIRCEU LUIZ SCHNEIDER",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647227",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PRETTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DJEVERSON DENILSON ALESSANDRO DE SOUZA",
+      "party": "CIDADANIA",
+      "sq_candidate": "240001612515",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DORLEI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DORLEI JOÃO ANTUNES",
+      "party": "PDT",
+      "sq_candidate": "240001644416",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DOUGLAS SILVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DOUGLAS CARDOSO SILVEIRA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001647339",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DOUGLAS STEFFEN CONTADOR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DOUGLAS KORBES STEFFEN",
+      "party": "PP",
+      "sq_candidate": "240001644771",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DÉBORA PIERINI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DÉBORA GOBBO PIERINI",
+      "party": "NOVO",
+      "sq_candidate": "240001597546",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ALAZÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDEGAR DA SILVA",
+      "party": "AVANTE",
+      "sq_candidate": "240001614565",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "NERA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDEMAR VIEIRA JUNIOR",
+      "party": "PDT",
+      "sq_candidate": "240001644411",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "EDILBERTO SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDILBERTO DOS SANTOS",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616195",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "EDILENE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDILENE STEINWANDTER",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610209",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MASSOCCO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "EDILSON MASSOCCO",
+      "party": "PL",
+      "sq_candidate": "240001614342",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "EDINA ESMERALDINO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDINA MARA DE PAULA ESMERALDINO",
+      "party": "AVANTE",
+      "sq_candidate": "240001614572",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "EDIR CANDIDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDIR CANDIDO",
+      "party": "PSC",
+      "sq_candidate": "240001645233",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "EDNA BAGA MERENDEIRA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "EDNA MARIA SOUSA ELIAS",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647209",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "EDSON MATEUS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDSON ANTONIO MATEUS",
+      "party": "AVANTE",
+      "sq_candidate": "240001614577",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "EDSON BONA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDSON JOSÉ BONA",
+      "party": "PSC",
+      "sq_candidate": "240001645220",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "EDSON LUIZ PINHEIRO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDSON LUIZ PINHEIRO",
+      "party": "PSC",
+      "sq_candidate": "240001645235",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "EDSON PIRIQUITO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDSON RENATO DIAS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610221",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "EDUARDO BASTOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDUARDO BASTOS MOREIRA LIMA",
+      "party": "PTB",
+      "sq_candidate": "240001614266",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "EDUARDO FURLANETTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDUARDO HENRIQUE GRUEN FURLANETTO",
+      "party": "PDT",
+      "sq_candidate": "240001644412",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "EDUARDO SÁVIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDUARDO SÁVIO DA SILVA",
+      "party": "NOVO",
+      "sq_candidate": "240001597536",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "EGÍDIO BECKHAUSER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EGIDIO DA ROSA BECKHAUSER",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610208",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DELEGADO EGIDIO FERRARI",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "EGIDIO MACIEL FERRARI",
+      "party": "PTB",
+      "sq_candidate": "240001614282",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ELIANA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELIANA AUERHAHN",
+      "party": "PDT",
+      "sq_candidate": "240001644413",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ELIANA PATRIOTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELIANA COMIRAN CAMBOIM",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616198",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ELIANE GREGGIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELIANE APARECIDA GREGGIO",
+      "party": "REDE",
+      "sq_candidate": "240001610053",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ELIANE RAMOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELIANE APARECIDA RAMOS",
+      "party": "PSB",
+      "sq_candidate": "240001647258",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROFESSORA ELIANE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELIANE TEREZINHA ALVES",
+      "party": "NOVO",
+      "sq_candidate": "240001597547",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ELIANO LORENA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELIANO CIRINO DE MELO",
+      "party": "DC",
+      "sq_candidate": "240001643344",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "BETE ASSISTENTE SOCIAL",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ELISABETE DA SILVA HESPANHOL",
+      "party": "PSD",
+      "sq_candidate": "240001614391",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "BETE WERNER QUANDT",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELISABETE VALQUIRIA WERNER QUANDT",
+      "party": "PSD",
+      "sq_candidate": "240001614369",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "BETINHA THOMASELLI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELIZABETH LEBARBENCHON MOURA THOMASELLI",
+      "party": "PL",
+      "sq_candidate": "240001614351",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ELOIR DEDONATTI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELOIR DEDONATTI",
+      "party": "PL",
+      "sq_candidate": "240001614332",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ELSON SILVA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ELSON JOÃO DA SILVA",
+      "party": "PROS",
+      "sq_candidate": "240001700787",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ELVIRA MANFROI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELVIRA TERESINHA MANFROI",
+      "party": "PT",
+      "sq_candidate": "240001679663",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ELZA FORTES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELZA APARECIDA CRISTOVA DOS SANTOS",
+      "party": "PDT",
+      "sq_candidate": "240001644418",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "EMERSON ROCHA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EMERSON FLAVIO DA ROCHA",
+      "party": "DC",
+      "sq_candidate": "240001643363",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "EMERSON STEIN",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EMERSON LUCIANO STEIN",
+      "party": "MDB",
+      "sq_candidate": "240001605929",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "EMILENE JACOMELLI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EMILENE JACOMELLI",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610224",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ENEIDA PEREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ENEIDA TEREZINHA DA SILVA PEREIRA",
+      "party": "PP",
+      "sq_candidate": "240001644780",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ERICK CARDOSO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ERICK CARDOSO DA ROSA",
+      "party": "PSOL",
+      "sq_candidate": "240001610054",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SORATTO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "ESTENER SORATTO DA SILVA JUNIOR",
+      "party": "PL",
+      "sq_candidate": "240001614334",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "EVALDINO LEITE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EVALDINO LEITE",
+      "party": "PTB",
+      "sq_candidate": "240001614283",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "EVANDRO AGOSTINI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EVANDRO AGOSTINI",
+      "party": "PSB",
+      "sq_candidate": "240001647274",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ANSELMINI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EVANDRO ANSELMINI",
+      "party": "PTB",
+      "sq_candidate": "240001614284",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SOLDADO MEIRINHO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EVERTON MEIRINHO DE OLIVEIRA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001647347",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DR. EZEQUIAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EZEQUIAS MAYER DUARTE",
+      "party": "PSC",
+      "sq_candidate": "240001645237",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SUB-TENENTE QUEIROZ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EZEQUIEL QUEIROZ",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647210",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "EZEQUIEL DE SOUZA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EZEQUIEL RAMALHO BEZERRA DE SOUZA",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616202",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FABIANO DA LUZ",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "FABIANO DA LUZ",
+      "party": "PT",
+      "sq_candidate": "240001679627",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "BIANO SOUZA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FABIANO STRAUBE DE SOUZA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001647351",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "BREZOLA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FABIO ANDRE BREZOLA",
+      "party": "PSB",
+      "sq_candidate": "240001647276",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FABRICIO BIANCHINI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FABRICIO BIANCHINI",
+      "party": "DC",
+      "sq_candidate": "240001643358",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FABRICIO FAVORETTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FABRICIO FAVORETTO SOARES",
+      "party": "NOVO",
+      "sq_candidate": "240001597537",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FABRICIO MARINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FABRÍCIO MARINHO",
+      "party": "CIDADANIA",
+      "sq_candidate": "240001612517",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FANUEL REFOSCO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FANUEL REFOSCO DA SILVA",
+      "party": "PSC",
+      "sq_candidate": "240001645230",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FELIPE ESTEVÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FELIPE ESTEVÃO",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616206",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FELIPE YAGO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FELIPE YAGO DE BORBA",
+      "party": "PROS",
+      "sq_candidate": "240001700783",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FELIPPE TESSMANN",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FELIPPE DE SOUZA TESSMANN",
+      "party": "PSC",
+      "sq_candidate": "240001645219",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PEPÊ COLLAÇO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "FELIPPE LUIZ COLLAÇO",
+      "party": "PP",
+      "sq_candidate": "240001644772",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FERNANDO AMORIM",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FERNANDO AMORIM COELHO",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616179",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FERNANDO CRUZETTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FERNANDO CRUZETTA",
+      "party": "PP",
+      "sq_candidate": "240001644760",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FERNANDO KRELLING",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "FERNANDO KRELLING",
+      "party": "MDB",
+      "sq_candidate": "240001605919",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FERNANDO TORQUATO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FERNANDO SANTANA TORQUATO",
+      "party": "NOVO",
+      "sq_candidate": "240001597548",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FLÁVIA VICENTE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FLAVIA VICENTE",
+      "party": "MDB",
+      "sq_candidate": "240001605923",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FRANCIEL BRITOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCIEL EMERSON BRITOS",
+      "party": "MDB",
+      "sq_candidate": "240001605927",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FRANCINE CANTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCINE CANTO MACHADO",
+      "party": "PSB",
+      "sq_candidate": "240001647253",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FRAN KRUCK",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCA KRUCK RODRIGUES DA SILVA",
+      "party": "DC",
+      "sq_candidate": "240001643347",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROFESSOR CHICO DO SINTE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO ASSIS ROCHA",
+      "party": "PT",
+      "sq_candidate": "240001679642",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CHICO BENTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO CARLOS KLEIM",
+      "party": "MDB",
+      "sq_candidate": "240001645028",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FRANCISCO NUNES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO DE ASSIS NUNES",
+      "party": "PODE",
+      "sq_candidate": "240001610822",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CHICO TWARDOVSKI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO TWARDOVSKI",
+      "party": "PDT",
+      "sq_candidate": "240001644424",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FRED",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FREDERICO TREVISAN SANTOS",
+      "party": "PSB",
+      "sq_candidate": "240001647275",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FABIO CAMPOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FÁBIO CAMPOS DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647202",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FÁBIO MARTINS",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FÁBIO MARTINS",
+      "party": "PTB",
+      "sq_candidate": "240001614285",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GABRIELZINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GABRIEL MEURER",
+      "party": "PODE",
+      "sq_candidate": "240001610823",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GABRIEL MISSEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GABRIEL MISSEL HOFFMANN",
+      "party": "PSOL",
+      "sq_candidate": "240001610055",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DRA. GABRYELLA BAPTISTA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GABRYELLA BAPTISTA CEOLIN",
+      "party": "PSDB",
+      "sq_candidate": "240001612504",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DR. GEANCARLO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GEANCARLO FRITZ BARBOSA DOS SANTOS",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001647354",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ENFERMEIRO GELSON ALBUQUERQUE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GELSON LUIZ DE ALBUQUERQUE",
+      "party": "PSB",
+      "sq_candidate": "240001647267",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "BIRIBA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GERALDO SANTOS PASSOS",
+      "party": "MDB",
+      "sq_candidate": "240001645020",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GERRI DA CONSOLI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GERRI ADRIANI CONSOLI",
+      "party": "PSD",
+      "sq_candidate": "240001614381",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GERSON DA FARMACIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GERSON LUIZ BRANDT",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647212",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GERSON",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GERSON OMAR DOS SANTOS",
+      "party": "PSD",
+      "sq_candidate": "240001614387",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GEVA FERRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GEVANEIDE FERNANDES RODRIGUES",
+      "party": "REDE",
+      "sq_candidate": "240001610069",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DRA GIANE GALVÃO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "GIANE GALVAO DO NASCIMENTO",
+      "party": "PL",
+      "sq_candidate": "240001614321",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GAÚCHO AMARELO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GILBERTO BRITO JUNIOR",
+      "party": "PP",
+      "sq_candidate": "240001644782",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROFESSOR GILSON",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GILSON DE SOUZA",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647216",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GILSON CARTEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GILSON VIEIRA",
+      "party": "PSOL",
+      "sq_candidate": "240001610070",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GIOVANA MENEGOTTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GIOVANA CAPORAL MENEGOTTO",
+      "party": "PP",
+      "sq_candidate": "240001644770",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GIOVANA GALATO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GIOVANA GALATO SANTA ROSA",
+      "party": "PSDB",
+      "sq_candidate": "240001612497",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GIOVANE FERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GIOVANE FERREIRA PEREIRA",
+      "party": "NOVO",
+      "sq_candidate": "240001597538",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GIRSON CAMINHONEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GIRSON RODRIGUES DE OLIVEIRA",
+      "party": "PTB",
+      "sq_candidate": "240001614286",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "TIA GISELE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GISELE DE SOUZA",
+      "party": "PTB",
+      "sq_candidate": "240001614287",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DR. GISELE LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GISELE DO AMARAL LIMA",
+      "party": "AVANTE",
+      "sq_candidate": "240001614567",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GISLAINE DURSKI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GISLAINE CARDOSO DURSKI",
+      "party": "PT",
+      "sq_candidate": "240001679661",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GISLAINE LOBATO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "GISLAINE LOBATO PEREIRA",
+      "party": "PODE",
+      "sq_candidate": "240001610829",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GIZELI NICOSKI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GIZELI NICOSKI",
+      "party": "PSC",
+      "sq_candidate": "240001732330",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GLAUDISTONI FELIX",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GLAUDISTONI DA SILVA FELIX",
+      "party": "PRTB",
+      "sq_candidate": "240001645365",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GLAUTER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GLAUTER SILVEIRA BOUCINHA SOARES",
+      "party": "PT",
+      "sq_candidate": "240001679662",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GRAZI SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GRAZIANE SILVA",
+      "party": "REDE",
+      "sq_candidate": "240001610056",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GUELLA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GUILHERME BODANESE DEMARCH",
+      "party": "MDB",
+      "sq_candidate": "240001605928",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GUILHERME ANGELO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "GUILHERME ÂNGELO DE SOUZA",
+      "party": "PODE",
+      "sq_candidate": "240001610818",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GUSTAVO MACHADO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GUSTAVO HENRIQUE MACHADO",
+      "party": "PRTB",
+      "sq_candidate": "240001645368",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ÍNDIO FOTÓGRAFO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "HAMILTON MENDES DE OLIVEIRA",
+      "party": "AVANTE",
+      "sq_candidate": "240001614579",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "HELENICE PEREIRA DUARTE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HELENICE BEATRIZ LUERSEN PEREIRA DUARTE",
+      "party": "PSD",
+      "sq_candidate": "240001614389",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "HENRIQUE ÁVILA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HENRIQUE ÁVILA DE SOUZA",
+      "party": "PSD",
+      "sq_candidate": "240001614367",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SARGENTO APPEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HILARIO APPEL",
+      "party": "PTB",
+      "sq_candidate": "240001614288",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "IGOR ARAUJO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "IGOR CAVALCANTI TENORIO BATISTA",
+      "party": "PODE",
+      "sq_candidate": "240001610820",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "INAJARA RODRIGUES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "INAJARA RODRIGUES DOS SANTOS",
+      "party": "PSD",
+      "sq_candidate": "240001614373",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "INDI HERBERT",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "INDIANARA MARIA HERBERT",
+      "party": "NOVO",
+      "sq_candidate": "240001597542",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ALANA PINTO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "IRISLANA PINTO DE SOUZA",
+      "party": "PSD",
+      "sq_candidate": "240001614365",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ISADORA PIANA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ISADORA ROMANATTO PIANA",
+      "party": "NOVO",
+      "sq_candidate": "240001597539",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ISOLDE KNIESS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ISOLDE KNIESS DE OLIVEIRA",
+      "party": "PSC",
+      "sq_candidate": "240001645224",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "IVAN NAATZ",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "IVAN NAATZ",
+      "party": "PL",
+      "sq_candidate": "240001614356",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "IVAN DA LUZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "IVAN PINTO DA LUZ",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616207",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "IVO DA SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "IVO DA SILVA",
+      "party": "AVANTE",
+      "sq_candidate": "240001614576",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ISA SIMAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "IZABEL CRISTINA SIMAS MARTINS",
+      "party": "PSD",
+      "sq_candidate": "240001614388",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "IZABEL CAMPOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "IZABEL NAZARÉ CAMPOS",
+      "party": "PSOL",
+      "sq_candidate": "240001610057",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "IZAIAS MACHADO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "IZAIAS MACHADO DOS SANTOS",
+      "party": "PSDB",
+      "sq_candidate": "240001723581",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SUB-TENENTE OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JACKSON DE OLIVEIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647230",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JACKSON LUCIAN",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JACKSON LUCIAN SILVA",
+      "party": "PSDB",
+      "sq_candidate": "240001612495",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JACÓ DE FREITAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JACÓ DE FREITAS",
+      "party": "AVANTE",
+      "sq_candidate": "240001614575",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JAIME PASQUALINI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JAIME JOÃO PASQUALINI",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616185",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JAIR MIOTTO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JAIR ANTONIO MIOTTO",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616203",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JAIR BARBOSA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JAIR BARBOSA",
+      "party": "REDE",
+      "sq_candidate": "240001610058",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JAIRO SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JAIRO PEREIRA DOS SANTOS",
+      "party": "MDB",
+      "sq_candidate": "240001645026",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JANA GUEDES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JANAINA GUEDES DE FREITAS",
+      "party": "PDT",
+      "sq_candidate": "240001644395",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JANICE KRASNIAK",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JANICE APARECIDA STEIDEL KRASNIAK",
+      "party": "PODE",
+      "sq_candidate": "240001610821",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DR. JANINE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JANINE ALLASSIA DREBES",
+      "party": "CIDADANIA",
+      "sq_candidate": "240001612518",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JAQUELINE PORTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JAQUELINE DA SILVA PORTO VANZELER",
+      "party": "PSOL",
+      "sq_candidate": "240001610059",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JAQUE DIETER HENRIQUES",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JAQUELINE DIETER HENRIQUES",
+      "party": "PROS",
+      "sq_candidate": "240001700779",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JAQUES RODRIGUES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JAQUES RODRIGO FERREIRA RODRIGUES",
+      "party": "PP",
+      "sq_candidate": "240001644779",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JEAN VOLPATO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JEAN VOLPATO",
+      "party": "PT",
+      "sq_candidate": "240001679664",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JEAN MARENZANI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JEANESON MARENZANI",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647219",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JEFERSON CARDOZO CANAL ATALAIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JEFERSON CARDOZO",
+      "party": "PL",
+      "sq_candidate": "240001614333",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JEFERSON DIAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JEFERSON IVO RIBAS DIAS",
+      "party": "PSC",
+      "sq_candidate": "240001645243",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JEFERSON PETRY",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JEFERSON PETRI",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610204",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JEFFERSON MONTEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JEFFERSON DAMIN MONTEIRO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610217",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CORONEL JEFERSON SCHMIDT",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JEFFERSON SCHMIDT",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647217",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JHENNIFFER BREENSTUP",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JENNIFER DE SOUSA FERREIRA PIACENTINI",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610220",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JENS MANTAU",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JENS JUERGEN MANTAU",
+      "party": "PSDB",
+      "sq_candidate": "240001612499",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JERRY COMPER",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JERRY EDSON COMPER",
+      "party": "MDB",
+      "sq_candidate": "240001605920",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JESSICA VICENTIN",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JESSICA TAISA VICENTIN",
+      "party": "DC",
+      "sq_candidate": "240001643362",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GEL FADEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JESSICA VANDERLEIA DOS SANTOS",
+      "party": "PTB",
+      "sq_candidate": "240001614267",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JESSÉ LOPES",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JESSÉ DE FARIA LOPES",
+      "party": "PL",
+      "sq_candidate": "240001614350",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JOANI MOÇAMBIQUE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOANI JUSTINO FELIX",
+      "party": "REDE",
+      "sq_candidate": "240001610061",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JOÃO PORSCH - KIKO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOAO ANTONIO PORSCH",
+      "party": "PSOL",
+      "sq_candidate": "240001610062",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JOÃO LUIZ DA BEGA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOAO LUIZ DA SILVEIRA",
+      "party": "PSC",
+      "sq_candidate": "240001645238",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JOAQUIM CHINISKI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOAQUIM CHINISKI FILHO",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647231",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JOCIMAR SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOCIMAR DOS SANTOS DE LIMA",
+      "party": "DC",
+      "sq_candidate": "240001643349",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JOCYARA LETTY",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOCYARA LETTY",
+      "party": "PRTB",
+      "sq_candidate": "240001645370",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FRANK LÔBO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JODY FRANK ROMEIRO ALVES QUEIROZ",
+      "party": "PV",
+      "sq_candidate": "240001679628",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JONAS SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JONAS DOS SANTOS ROSA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001647343",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DR. JONAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JONAS OSCAR PAEGLE",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647204",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JONATA MENDES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JONATA MATHIAS MENDES",
+      "party": "PTB",
+      "sq_candidate": "240001614290",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DR. JORGE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JORGE ANTONIO LOPES OLIVEIRA",
+      "party": "PL",
+      "sq_candidate": "240001614340",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JORGE VIEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JORGE HENRIQUE VIEIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647232",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JOSÉ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ ALTAIR DE LIMA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001647340",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SARGENTO STOKLOSA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ ANTONIO STOKLOSA",
+      "party": "PSD",
+      "sq_candidate": "240001614374",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JOSÉ AUGUSTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ AUGUSTO BRITES DA LUZ",
+      "party": "DC",
+      "sq_candidate": "240001643348",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ZÉ CARAMORI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ CLAUDIO CARAMORI",
+      "party": "PSD",
+      "sq_candidate": "240001614366",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CLÁUDIO MOTOBOY DO COLETIVO SC",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ CLAUDIO MAFRA",
+      "party": "PSD",
+      "sq_candidate": "240001614382",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CABO CAMARGO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ CLAUDIR CAMARGO",
+      "party": "PP",
+      "sq_candidate": "240001724699",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JOSÉ BARREIROS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ FRANCISCO LUIZ BARREIROS",
+      "party": "DC",
+      "sq_candidate": "240001643352",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ZÉ HENRIQUE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ HENRIQUE FRANCISCO DOS SANTOS",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647207",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ZÉ DRESCH",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ MARIO DRESCH",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610205",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ZÉ MILTON",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JOSÉ MILTON SCHEFFER",
+      "party": "PP",
+      "sq_candidate": "240001644756",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JOÃO AMIN",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOÃO ANTÔNIO HEINZEN AMIN HELOU",
+      "party": "PP",
+      "sq_candidate": "240001644765",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JOÃO FATINI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO CARLOS FATINI JUNIOR",
+      "party": "PRTB",
+      "sq_candidate": "240001645371",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JOÃO MIRA TAXISTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOÃO CARLOS MIRA",
+      "party": "PP",
+      "sq_candidate": "240001728691",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SUBTENENTE PAWLICK",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO CARLOS PAWLICK",
+      "party": "PP",
+      "sq_candidate": "240001644773",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JOTTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO DEJALMO DA ROSA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001647352",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DR JOÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOÃO MARIA MARQUES ROSA",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616181",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "NATEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOÃO NATEL POLLONIO MACHADO",
+      "party": "PDT",
+      "sq_candidate": "240001644405",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JOÃO RINALDI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO RINALDI",
+      "party": "PSB",
+      "sq_candidate": "240001647259",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JOAO SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO SILVA FILHO",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647203",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JOÃO CECHINEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOÃO VITOR DOS SANTOS CECHINEL",
+      "party": "PTB",
+      "sq_candidate": "240001614289",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROFESSOR JUAN",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JUAN DA SILVA",
+      "party": "AVANTE",
+      "sq_candidate": "240001614566",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JUAREZ MATOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JUAREZ MATOS",
+      "party": "MDB",
+      "sq_candidate": "240001605917",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JULÇA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JULCEMAR MARTINHO FERREIRA",
+      "party": "PSB",
+      "sq_candidate": "240001647272",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JULIANA CARDOSO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JULIANA CARDOSO VENANCIO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610218",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JULIANO BUENO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JULIANO CARVALHO BUENO",
+      "party": "REDE",
+      "sq_candidate": "240001610063",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JULIANO MARTINS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JULIANO DA SILVA MARTINS",
+      "party": "PTB",
+      "sq_candidate": "240001614291",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JULIANO CAMPOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JULIANO DUARTE CAMPOS",
+      "party": "PSB",
+      "sq_candidate": "240001647255",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JULIO BENTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JULIO CESAR BENTO FILHO",
+      "party": "PSC",
+      "sq_candidate": "240001645231",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JULIO KAMINSKI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JULIO CESAR KAMINSKI",
+      "party": "PP",
+      "sq_candidate": "240001644763",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JULIO RONCONI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JULIO CESAR RONCONI",
+      "party": "PSB",
+      "sq_candidate": "240001698424",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JULIO GARCIA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JULIO CÉSAR GARCIA",
+      "party": "PSD",
+      "sq_candidate": "240001614390",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JUSSARA INACIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JUSSARA INÁCIO",
+      "party": "PDT",
+      "sq_candidate": "240001644400",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JUSSARA ISABEL TUMELERO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JUSSARA ISABEL TUMELERO",
+      "party": "NOVO",
+      "sq_candidate": "240001597549",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JUSSARA GUIMARAES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JUSSARA MARIA GUIMARAES DA SILVA",
+      "party": "DC",
+      "sq_candidate": "240001643370",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JÉSSICA MICHELS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JÉSSICA MICHELS",
+      "party": "PSOL",
+      "sq_candidate": "240001610060",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JÚLIO BITTENCOURT",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JÚLIO CESAR SILVANO BITTENCOURT",
+      "party": "PT",
+      "sq_candidate": "240001679665",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "KARINNY SIMAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "KARINNY SIMAS PEIXOTO",
+      "party": "PDT",
+      "sq_candidate": "240001644390",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "KATIELLY LANZINI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "KATIELLY LANZINI",
+      "party": "PSD",
+      "sq_candidate": "240001739344",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "KATSUMI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "KATSUMI YAMAGUCHI",
+      "party": "PP",
+      "sq_candidate": "240001644774",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "KELI CORDEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "KELI CORDEIRO OLIVEIRA",
+      "party": "MDB",
+      "sq_candidate": "240001726618",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LAÉRCIO SCHUSTER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LAERCIO DEMERVAL SCHUSTER JUNIOR",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616189",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LAILA GRAF",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LAILA GRAF",
+      "party": "PSC",
+      "sq_candidate": "240001645221",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LARISSA STEPHANIE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LARISSA STEPHANIE PEREIRA",
+      "party": "PC DO B",
+      "sq_candidate": "240001679629",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PASTOR LAUDELINO DAS VANS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LAUDELINO DE SOUZA CARDOSO",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001723748",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LAUREN BORGES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LAUREN BORGES MATHEUS",
+      "party": "PTB",
+      "sq_candidate": "240001614293",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LEANDRO LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LEANDRO ANTONIO SOARES LIMA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610213",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SABINO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LEANDRO BONK SABINO",
+      "party": "NOVO",
+      "sq_candidate": "240001597555",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LEANDRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LEANDRO MARCOS RODRIGUES",
+      "party": "DC",
+      "sq_candidate": "240001643368",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LEANDRO SCHMÖCKEL GONÇALVES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LEANDRO SCHMÖCKEL GONÇALVES",
+      "party": "NOVO",
+      "sq_candidate": "240001597557",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LEILA CONCI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LEILA DIONE SCHAEFFER CONCI",
+      "party": "MDB",
+      "sq_candidate": "240001605912",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LEONARDO TATIM",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LEONARDO SCHMALZ TATIM",
+      "party": "PL",
+      "sq_candidate": "240001614358",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LEO GOIS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LEONILCE DE FÁTIMA GÓIS NICOLINI",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647200",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LETICIA MATTOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LETICIA MADUELL DE MATTOS",
+      "party": "PL",
+      "sq_candidate": "240001614352",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LEVI DA PESCA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LEVI ELIAS VICENTE",
+      "party": "PTB",
+      "sq_candidate": "240001614268",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LINDOMAR FRÓES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LINDOMAR ORLANDO FRÓES",
+      "party": "NOVO",
+      "sq_candidate": "240001597552",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROFESSOR LINO PERES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LINO FERNANDO BRAGANÇA PERES",
+      "party": "PT",
+      "sq_candidate": "240001679656",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LIOILSON",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LIOILSON MARIO CORREA",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616183",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LÍVIA OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LIVIA BARBOSA DA CUNHA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610214",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LIVIA - COLETIVA RAÍZES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LIVIA GUILARDI",
+      "party": "PSOL",
+      "sq_candidate": "240001610064",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LIZETE CONTIN",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LIZETE CONTIN",
+      "party": "PSB",
+      "sq_candidate": "240001647257",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LORELENE L. DA SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LORELENE LORENZIAN DA SILVA",
+      "party": "PSB",
+      "sq_candidate": "240001647264",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LUCAS MACHADO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUCAS ANDRÉ MACHADO",
+      "party": "PSOL",
+      "sq_candidate": "240001610065",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LUCAS NEVES",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "LUCAS FELIPE MELO NEVES",
+      "party": "PODE",
+      "sq_candidate": "240001610819",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LUCAS GOTARDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUCAS WILSON GOTARDO",
+      "party": "NOVO",
+      "sq_candidate": "240001597540",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LUCELMA BALDI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUCELMA AMANCIO DAMASIO BALDI",
+      "party": "PODE",
+      "sq_candidate": "240001610830",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LUCI CHOINACKI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUCI TERESINHA KOSWOSKI CHOINACKI",
+      "party": "PT",
+      "sq_candidate": "240001679666",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LUCIANE STOBE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUCIANE APARECIDA FILIPINI STOBE",
+      "party": "PTB",
+      "sq_candidate": "240001614270",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LUCIANE MATTEUSSI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUCIANE ELESBÃO CARPES MATTEUSSI",
+      "party": "CIDADANIA",
+      "sq_candidate": "240001612511",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LUCIANE CARMINATTI",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "LUCIANE MARIA CARMINATTI",
+      "party": "PT",
+      "sq_candidate": "240001679643",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LUCIANO CAMARGO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUCIANO CAMARGO",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616213",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LUCIANO BULIGON",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUCIANO JOSE BULIGON",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610222",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LUCIANO NIUÁ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUCIANO NIUÁ DA SILVA",
+      "party": "PP",
+      "sq_candidate": "240001724701",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LUIZINHO DO SACOLÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIS CARLOS MOREIRA",
+      "party": "AVANTE",
+      "sq_candidate": "240001614563",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FERNANDO DE CARVALHO ECOTV",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUIS FERNANDO CORRÊA DE CARVALHO",
+      "party": "PDT",
+      "sq_candidate": "240001644423",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LUIZINHO DA REGIONAL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUIZ CARLOS GOEDERT",
+      "party": "PP",
+      "sq_candidate": "240001644755",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SALES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUIZ CARLOS SALES",
+      "party": "PTB",
+      "sq_candidate": "240001614269",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "L. CLAÚDIO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIZ CLAÚDIO RUFINO",
+      "party": "PROS",
+      "sq_candidate": "240001700785",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "NANDINHO CYSNE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUIZ FERNANDO ALONSO DE CYSNE",
+      "party": "PDT",
+      "sq_candidate": "240001644406",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LUIS OLAVO NANDI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUIZ OLAVO MENDES NANDI",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616192",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LUZIA FROHLICH",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUZIA FROHLICH",
+      "party": "NOVO",
+      "sq_candidate": "240001597553",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MENEGAZZO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUÍS CARLOS MENEGAZZO",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647226",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CABO CABRAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LÉO CABRAL MATTOS",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647199",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MABEL ZIEGLER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MABEL CRISTINA MARQUES ZIEGLER",
+      "party": "PP",
+      "sq_candidate": "240001644762",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MAGNO BOLLMANN",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MAGNO BOLLMANN",
+      "party": "PP",
+      "sq_candidate": "240001644758",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MAICON ZABOT",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MAICON ANDRÉ ZABOT",
+      "party": "PTB",
+      "sq_candidate": "240001614271",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MAIRI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MAIRI CAVALHERI",
+      "party": "MDB",
+      "sq_candidate": "240001645029",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARA DA SAÚDE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARA LUCIA XAVIER DA COSTA DOS SANTOS",
+      "party": "PP",
+      "sq_candidate": "240001644759",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARCELINDO GRUNER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCELINDO CARLOS GRUNER",
+      "party": "PTB",
+      "sq_candidate": "240001614272",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARCELO AMARAL FONTOURA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCELO AMARAL FONTOURA",
+      "party": "PRTB",
+      "sq_candidate": "240001645366",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARCELO BRICK",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCELO DE SOUZA BRICK",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647213",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SARGENTO NOBRE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCELO FERNANDES NOBRE",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647211",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARCELO FETT",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCELO FETT ALVES",
+      "party": "MDB",
+      "sq_candidate": "240001645023",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARCELO DE OGUM",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCELO RODRIGO GOMES",
+      "party": "PDT",
+      "sq_candidate": "240001644391",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARCIA COLLARES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCIA DERETTI COLLARES",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647215",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARCIANO DA LIGA DE LUTAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCIANO DIOGO DOS SANTOS FILHO",
+      "party": "PDT",
+      "sq_candidate": "240001644419",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "YOUTUBER GABRIELA ZAMBONI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCILEI MARIA GABRIELA ZAMBONI",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616178",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARCIO TINTE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCIO ANTONIO DE ARAUJO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610229",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MÁRCIO PEREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCIO ANTONIO PEREIRA",
+      "party": "PSDB",
+      "sq_candidate": "240001612508",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MÁRCIO BURIGO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCIO BURIGO",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616208",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARCIO CARDOSO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCIO CARDOSO",
+      "party": "PL",
+      "sq_candidate": "240001614359",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARCIO SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCIO LUCIO DOS SANTOS",
+      "party": "AVANTE",
+      "sq_candidate": "240001614564",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARCIUS MACHADO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "MARCIUS DA SILVA MACHADO",
+      "party": "PL",
+      "sq_candidate": "240001614339",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MOTINHA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCO ANTONIO MOTA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610219",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARCOS PAULISTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCOS ANGELO STANCATTI",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647214",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARCOS ANGIOLETTI COCA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCOS ANGIOLETTI",
+      "party": "PTB",
+      "sq_candidate": "240001614273",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARCOS HABITZREUTER",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCOS AURÉLIO HABITZREUTER",
+      "party": "DC",
+      "sq_candidate": "240001643357",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARCOS DA ROSA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "MARCOS DA ROSA",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616186",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARQUITO MARCOS JOSÉ ABREU",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "MARCOS JOSÉ DE ABREU",
+      "party": "PSOL",
+      "sq_candidate": "240001610066",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARCOS VIEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "MARCOS LUIZ VIEIRA",
+      "party": "PSDB",
+      "sq_candidate": "240001612502",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARCOS ZANELLA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCOS SAVIO ZANELLA",
+      "party": "NOVO",
+      "sq_candidate": "240001597554",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SODRÉ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCOS VINICIUS SODRÉ E SILVA SILVESTRE",
+      "party": "PDT",
+      "sq_candidate": "240001644396",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARGARETH HERNANDES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARGARETH DA SILVA HERNANDES",
+      "party": "PSB",
+      "sq_candidate": "240001647260",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "AA ST VETERANA MARGARETH PRATS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARGARETH HACH PRATTS",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616201",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROFESSORA ANGELICA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA ANGELICA COSTA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001647355",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CRIS DA SAÚDE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA CRISTINA CORREA CLEMENTE",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616209",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARIA FERNANDA GATTI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA FERNANDA CHOCIAY GATTI",
+      "party": "NOVO",
+      "sq_candidate": "240001597558",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARIA LEAL DEOTTI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA IOLEI LEAL DEOTTI",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001679964",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARIANA MARQUES",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIANA MARQUES RAMSER",
+      "party": "PDT",
+      "sq_candidate": "240001644425",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARI SCHORR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIANE SCHORR CAESAR",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616204",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARI RIEKE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARILDA MELO TEIXEIRA RIEKE",
+      "party": "PP",
+      "sq_candidate": "240001644777",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARINA COLETIVO MÃES",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARINA BORBA DE CAMARGO",
+      "party": "PT",
+      "sq_candidate": "240001679645",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARINA SORRENTINO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARINA CASTILHO SUGOR SORRENTINO",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001723747",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARIO MARCONDES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIO MARCONDES NASCIMENTO",
+      "party": "PSD",
+      "sq_candidate": "240001614383",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARIO MOTTA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "MARIO PINTO DA MOTTA JUNIOR",
+      "party": "PSD",
+      "sq_candidate": "240001614375",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROFE MARIO SERGIO STRAMOSK",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIO SERGIO STRAMOSK",
+      "party": "PDT",
+      "sq_candidate": "240001644420",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARISA ZANONI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARISA ZANONI FERNANDES",
+      "party": "PT",
+      "sq_candidate": "240001679630",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PAULA MARIZANE",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MARIZANE FERNANDES RIBERO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001647342",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MANO CADORE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARNIO ALBERTO CADORE",
+      "party": "MDB",
+      "sq_candidate": "240001645022",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARTA EFRAYIM",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARTA DE SOUZA",
+      "party": "PL",
+      "sq_candidate": "240001737186",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARY MARQUES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARY MARQUES DE OLIVEIRA",
+      "party": "PTB",
+      "sq_candidate": "240001614274",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARYANNE MATTOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARYANNE TEREZINHA MATTOS",
+      "party": "PL",
+      "sq_candidate": "240001645389",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MATHEUS CADORIN",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "MATHEUS ANDREIS CADORIN",
+      "party": "NOVO",
+      "sq_candidate": "240001597559",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MATHEUS RODRIGUES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MATHEUS RODRIGUES",
+      "party": "PSOL",
+      "sq_candidate": "240001610071",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MATHEUS MADEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MATHEUS ROETGER MADEIRA",
+      "party": "PT",
+      "sq_candidate": "240001679631",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MAURÍCIO PEIXER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MAURICIO FERNANDO PEIXER",
+      "party": "PL",
+      "sq_candidate": "240001614353",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MAURICIO ESKUDLARK",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "MAURICIO JOSE ESKUDLARK",
+      "party": "PL",
+      "sq_candidate": "240001614331",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MAURICIO SOARES",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MAURICIO SOARES",
+      "party": "PROS",
+      "sq_candidate": "240001700781",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MAURILIO MORAES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MAURILIO MORAES",
+      "party": "PP",
+      "sq_candidate": "240001644769",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MAURO DE NADAL",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "MAURO DE NADAL",
+      "party": "MDB",
+      "sq_candidate": "240001605913",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MAURO DRESCH",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MAURO DRESCH",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616215",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MAURO FISCAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MAURO HENRIQUE DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647218",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MAURO GOEDERT",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MAURO RAINERIO GOEDERT",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616216",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MICHELINE",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MICHELINE ARANHA DE ARAUJO LUIZ",
+      "party": "MDB",
+      "sq_candidate": "240001605915",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "POLICIAL MIRIAM LAGO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MIRIAM DE SOUZA LAGO",
+      "party": "PTB",
+      "sq_candidate": "240001614265",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "APÓSTOLA MIRIAM FEIJÓ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MIRIAM GOULART FEIJÓ",
+      "party": "PDT",
+      "sq_candidate": "240001644399",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MIRIAN AVILA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MIRIAN LUCIANE DE AVILA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610227",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MIRIÃ DE SCHROEDER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MIRIÃ DE FREITAS SOUZA GONÇALVES",
+      "party": "PTB",
+      "sq_candidate": "240001614264",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MIRNA BUBLITZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MIRNA LEILA EMILIO BUBLITZ",
+      "party": "PTB",
+      "sq_candidate": "240001614275",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MOACIR BERTOLDI",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MOACIR ANTONIO BERTOLDI",
+      "party": "PL",
+      "sq_candidate": "240001614355",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MONIQUE WALKER",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MONIQUE WALKER",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001735605",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MURILO SCHMITZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MURILO CESAR SCHMITZ",
+      "party": "NOVO",
+      "sq_candidate": "240001597550",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARCIA BADALOTTI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MÁRCIA DE FÁTIMA BORGES BADALOTTI",
+      "party": "PSD",
+      "sq_candidate": "240001614368",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MÁRCIA HASSE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MÁRCIA HASSE",
+      "party": "PV",
+      "sq_candidate": "240001679644",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MÁRCIA GUENO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MÁRCIA TEREZINHA FERREIRA",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616197",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MARIO PEREIRA ACEPRED",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MÁRIO PEREIRA",
+      "party": "DC",
+      "sq_candidate": "240001643355",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "NADIR BAU",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "NADIR BAU DA SILVA",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616214",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "NAPOLEÃO BERNARDES",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "NAPOLEÃO BERNARDES NETO",
+      "party": "PSD",
+      "sq_candidate": "240001614384",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "NARA SIMÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "NARA FRANCIELY CORREA SIMAO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610216",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "NELI CUSTÓDIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NELI NUNES DA SILVA",
+      "party": "PSC",
+      "sq_candidate": "240001645222",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "NEODI SARETTA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "NEODI SARETTA",
+      "party": "PT",
+      "sq_candidate": "240001679646",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "NEURI MANTELLI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "NEURI LUIZ MANTELLI",
+      "party": "PL",
+      "sq_candidate": "240001614354",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "NICOLE ALMEIDA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "NICOLE ALMEIDA FRAGNANI DE MORAES",
+      "party": "PROS",
+      "sq_candidate": "240001700786",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "BERLANDA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "NILSO JOSE BERLANDA",
+      "party": "PL",
+      "sq_candidate": "240001614335",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "NOÉ HOEPERS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NOÉ HOEPERS DA SILVA",
+      "party": "PSC",
+      "sq_candidate": "240001645232",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ODETE ENFERMEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ODETE CORRÊA DE OLIVEIRA PALIANO",
+      "party": "PL",
+      "sq_candidate": "240001614357",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RECALCATI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "OLIDES RECALCATI JÚNIOR",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647233",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "TOMIO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "OLÍMPIO JOSÉ TOMIO",
+      "party": "PT",
+      "sq_candidate": "240001679647",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ORIDES NETO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ORIDES DOS SANTOS NETO",
+      "party": "NOVO",
+      "sq_candidate": "240001597556",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "OSCAR GUTZ",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "OSCAR GUTZ",
+      "party": "PL",
+      "sq_candidate": "240001614346",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "OSMAR TEIXEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "OSMAR ANÍBAL TEIXEIRA JÚNIOR",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001647345",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROFESSOR OSNI WAGNER",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "OSNI VALFREDO WAGNER",
+      "party": "PSB",
+      "sq_candidate": "240001647270",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "OSVALDO BORGES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "OSVALDO BORGES",
+      "party": "PSC",
+      "sq_candidate": "240001645239",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "OTTO QUINTINO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "OTTO LUIZ QUINTINO JUNIOR",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610215",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "POLACO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "OZAIR COELHO DE SOUZA",
+      "party": "PSD",
+      "sq_candidate": "240001614385",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FUZILEIRO OZIEL SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "OZIEL LARA DOS SANTOS",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647222",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ENFERMEIRO PABLO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PABLO RICARDO RIBEIRO",
+      "party": "PODE",
+      "sq_candidate": "240001610828",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PAMELLA CARVALHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PAMELLA APARECIDA OLIVEIRA DE CARVALHO",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647220",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PATRÍCIA ROSICLER",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PATRÍCIA ROSICLER TEIXEIRA",
+      "party": "PROS",
+      "sq_candidate": "240001700784",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PAULINHA DO BIG LOJÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PAULA GIOVANNA DOS SANTOS",
+      "party": "PP",
+      "sq_candidate": "240001644775",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PAULINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PAULO CÉSAR DE SOUZA",
+      "party": "PDT",
+      "sq_candidate": "240001644407",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PASTOR PAULO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PAULO EDSON CAVALCANTE DE OLIVEIRA",
+      "party": "PTB",
+      "sq_candidate": "240001614276",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DELEGADOPJ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PAULO JOSÉ REIS VENERA",
+      "party": "CIDADANIA",
+      "sq_candidate": "240001612516",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PAULO ECCEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PAULO ROBERTO ECCEL",
+      "party": "PT",
+      "sq_candidate": "240001679657",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PAULO BASILIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PAULO ROBERTO GHISLANDI BASILIO",
+      "party": "MDB",
+      "sq_candidate": "240001605922",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "OBERZINER",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PAULO ROBERTO OBERZINER",
+      "party": "AVANTE",
+      "sq_candidate": "240001614573",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PAULINHO WEISS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PAULO ROBERTO WEISS",
+      "party": "PSB",
+      "sq_candidate": "240001647268",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PAULO ZWIEFKA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PAULO ZWIEFKA",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616205",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PADRE PEDRO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "PEDRO BALDISSERA",
+      "party": "PT",
+      "sq_candidate": "240001679648",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROFESSOR PEDRO CABRAL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PEDRO CABRAL FILHO",
+      "party": "PSOL",
+      "sq_candidate": "240001610068",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CELSO ZUCHI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PEDRO CELSO ZUCCHI",
+      "party": "PT",
+      "sq_candidate": "240001679632",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PEDRÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PEDRO DE ASSIS SILVESTRE",
+      "party": "PP",
+      "sq_candidate": "240001644778",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROF PERCIO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "PERCIO TARSO DA LUZ",
+      "party": "PTB",
+      "sq_candidate": "240001614292",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "POLIANA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "POLIANA PEREIRA DUARTE",
+      "party": "DC",
+      "sq_candidate": "240001643360",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RAFAEL COLETIVO FELIZ DE NOVO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAFAEL CONSUL DE ALMEIDA",
+      "party": "PT",
+      "sq_candidate": "240001679649",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RAFAEL LARANGEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAFAEL DA SILVA LARANGEIRA",
+      "party": "PDT",
+      "sq_candidate": "240001644401",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RAFAEL LASKE - MAMÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAFAEL LASKE",
+      "party": "PL",
+      "sq_candidate": "240001614323",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RAFAEL ARY",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAFAEL LUIZ MARQUES ARY",
+      "party": "NOVO",
+      "sq_candidate": "240001597529",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RAFAEL MELLO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAFAEL MELLO DA SILVA",
+      "party": "PODE",
+      "sq_candidate": "240001610838",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RAFAEL RAMTHUN",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RAFAEL RAMTHUN",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647206",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RAFAEL RICARDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAFAEL RICARDO ROCKER DE SOUZA",
+      "party": "NOVO",
+      "sq_candidate": "240001597541",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROFESSOR RAUL RIBAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAUL RIBAS NETO",
+      "party": "PT",
+      "sq_candidate": "240001679633",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "REGINALDO SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "REGINALDO JESUS DOS SANTOS",
+      "party": "PSC",
+      "sq_candidate": "240001679810",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RENATO LADIADA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RENATO CARLOS DE FIGUEIREDO",
+      "party": "PSB",
+      "sq_candidate": "240001647266",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RENATO PAI DO AME JONATAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RENATO HENRIQUE OPENKOSKI",
+      "party": "PDT",
+      "sq_candidate": "240001644402",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RENÊ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RENÊ ERNESTO MENESES NUNES",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610207",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RICARDO LAMIM",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "RICARDO JOSE LAMIM CORDEIRO",
+      "party": "AVANTE",
+      "sq_candidate": "240001614570",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DELEGADO THOMÉ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RICARDO LEMOS THOMÉ",
+      "party": "PSB",
+      "sq_candidate": "240001647252",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ROBERTA MARQUES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROBERTA RODRIGUES LOLLI MARQUES",
+      "party": "PRTB",
+      "sq_candidate": "240001645360",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ROBERTO BRADONSKI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROBERTO BRADONSKI",
+      "party": "PDT",
+      "sq_candidate": "240001644394",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROF BEBETO BAGUALITO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROBERTO DE MARAFIGO PADILHA",
+      "party": "PDT",
+      "sq_candidate": "240001644403",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ROBERTO SALUM",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROBERTO LUIZ SALUM",
+      "party": "PL",
+      "sq_candidate": "240001614347",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RODOLFO DE RAMOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RODOLFO DE RAMOS",
+      "party": "PT",
+      "sq_candidate": "240001679650",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RODRIGO DUARTE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RODRIGO BRUM DUARTE",
+      "party": "PSB",
+      "sq_candidate": "240001647273",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROFESSOR HAHNE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RODRIGO HAHNE",
+      "party": "PL",
+      "sq_candidate": "240001614344",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RODRIGO FACHINI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RODRIGO JOÃO FACHINI",
+      "party": "PODE",
+      "sq_candidate": "240001610832",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RODRIGO KONRATH",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RODRIGO KONRATH",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647229",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RODRIGO MINOTTO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "RODRIGO MINOTTO",
+      "party": "PDT",
+      "sq_candidate": "240001644398",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RODRIGO PREIS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RODRIGO PREIS",
+      "party": "PT",
+      "sq_candidate": "240001679658",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RODRIGO DE OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RODRIGO PRUX DE OLIVEIRA",
+      "party": "PT",
+      "sq_candidate": "240001679651",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ENFERMEIRO DIGO VARGAS",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RODRIGO VARGAS DE SOUZA",
+      "party": "PTB",
+      "sq_candidate": "240001614294",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ROGÉRIO PILOTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROGÉRIO PEREIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647224",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CORONEL VONK",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROGÉRIO VONK",
+      "party": "PSD",
+      "sq_candidate": "240001614376",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RONALDO RAULINO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RONALDO TRAJANO RAULINO",
+      "party": "PDT",
+      "sq_candidate": "240001644404",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RONDNELLI PANELA VELHA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RONDNELLI COSTA RIBEIRO",
+      "party": "PRTB",
+      "sq_candidate": "240001645369",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PSICÓLOGA RONIZE FERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RONIZE PATRICIA SILVA FERREIRA",
+      "party": "MDB",
+      "sq_candidate": "240001645018",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROFESSORA ROSA MARIA TESSER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSA MARIA TESSER",
+      "party": "PP",
+      "sq_candidate": "240001644764",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "NINA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSALINA APARECIDA DOS SANTOS",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616210",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ROSANA DA SILVA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROSANA DA SILVA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610232",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ADVOGADA ROSANE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSANE MAGALY MARTINS",
+      "party": "PSOL",
+      "sq_candidate": "240001610072",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RÔ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSELÉIA LUCAS DOS SANTOS",
+      "party": "PDT",
+      "sq_candidate": "240001644409",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ROSEMERI CAETANO DE OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROSEMERI CAETANO DE OLIVEIRA",
+      "party": "PSC",
+      "sq_candidate": "240001645223",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ROSI MALDANER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSIMAR MALDANER",
+      "party": "MDB",
+      "sq_candidate": "240001605910",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ROSI PRUDÊNCIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROSINETE SOARES PRUDÊNCIO",
+      "party": "AVANTE",
+      "sq_candidate": "240001614568",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RUDI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RUDINEI ALVES DE ALBUQUERQUE",
+      "party": "PSB",
+      "sq_candidate": "240001647271",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SARGENTO FLORIANO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RUDINEI LUIS FLORIANO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610230",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SABRYNA MEDEIROS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SABRYNA SILVA MEDEIROS",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647236",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "A GUERREIRA SALETE CARDOSO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SALETE ORLANDINA CARDOSO",
+      "party": "PL",
+      "sq_candidate": "240001614341",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SAMIRA PORTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SAMIRA VARGAS PORTO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610228",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SAMUCA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SAMOEL LUCIANO ELIAS",
+      "party": "PRTB",
+      "sq_candidate": "240001645361",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SAMUEL RAMOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SAMUEL RAMOS",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616212",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SANDRA GUERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SANDRA ANTONIA DE SOUZA FERREIRA",
+      "party": "PDT",
+      "sq_candidate": "240001644421",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SANDRO FORTES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SANDRO LUIZ FORTES DOS SANTOS",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616188",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SAULO SPEROTTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SAULO SPEROTTO",
+      "party": "PSDB",
+      "sq_candidate": "240001612494",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "BASTIÃO VIEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SEBASTIÃO VIEIRA DA SILVA",
+      "party": "PSDB",
+      "sq_candidate": "240001612509",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "REPÓRTER SÉRGIO GUIMARÃES",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "SERGIO DA ROSA GUIMARAES",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616196",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SERGIO GODINHO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SERGIO JOSE GODINHO",
+      "party": "DC",
+      "sq_candidate": "240001643366",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MANJUVA CAMINHONEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SERGIO JOÃO WILDNER",
+      "party": "PP",
+      "sq_candidate": "240001644757",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SERGIO MOTTA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "SERGIO MOTTA RIBEIRO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610226",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SHIRLENE CECATTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SHIRLENE CECATTO VEBER",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001679965",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SIDIANE APARECIDA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SIDIANE APARECIDA CARDOSO DA SILVA",
+      "party": "PDT",
+      "sq_candidate": "240001644414",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SIDNEY SABEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SIDNEY SABEL",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616190",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SILVANA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SILVANA WALGER",
+      "party": "PL",
+      "sq_candidate": "240001614322",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SILVINO MICHELS QUININHO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SILVINO MICHELS",
+      "party": "PT",
+      "sq_candidate": "240001679634",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SILVIO ALEXANDRE ZANCANARO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SILVIO ALEXANDRE ZANCANARO",
+      "party": "PSD",
+      "sq_candidate": "240001614377",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JUNIOR CARDOSO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SILVIO CARDOSO JUNIOR",
+      "party": "PTB",
+      "sq_candidate": "240001614277",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SILVINHO DA FARMÁCIA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SILVIO DA CONCEIÇÃO DA SILVA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610223",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SIMONE ANDRADE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SIMONE CRISTINA ANDRADE",
+      "party": "PP",
+      "sq_candidate": "240001644766",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DOUTORA SIMONE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SIMONE JACINTO",
+      "party": "PSC",
+      "sq_candidate": "240001645236",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SIMONE LERNER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SIMONE LERNER",
+      "party": "PL",
+      "sq_candidate": "240001614328",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SOELI ROSA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SOELI DE FATIMA ROSA",
+      "party": "DC",
+      "sq_candidate": "240001643361",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SORAYA MICHELS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SORAYA MICHELS RICHTER",
+      "party": "PSDB",
+      "sq_candidate": "240001612507",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "STEVAN ARCARI (TANGARÁ)",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "STEVAN GRÜTZMANN ARCARI",
+      "party": "NOVO",
+      "sq_candidate": "240001597530",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SUELEN GEREMIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SUELEN GEREMIA",
+      "party": "MDB",
+      "sq_candidate": "240001605914",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SUELI ZINCOSKI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SUELI IRENE ZINCOSKI",
+      "party": "PL",
+      "sq_candidate": "240001614343",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROFESSORA SUZANA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SUZANA BEATRIZ KOTOVICZ TELES",
+      "party": "PSDB",
+      "sq_candidate": "240001612498",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SÉRGIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SÉRGIO MURILO COSTA",
+      "party": "PT",
+      "sq_candidate": "240001679652",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SILVIA MENDONÇA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SÍLVIA REGINA IGNÁCIO DE MENDONÇA",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647223",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SONIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SÔNIA DA SILVA DUTRA CIMARDI",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001647344",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "TATIANA MELO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "TATIANA APARECIDA DE MELO SCHMITT",
+      "party": "PTB",
+      "sq_candidate": "240001614297",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "TELMO DEMARCH",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "TELMO DEMARCH",
+      "party": "PSC",
+      "sq_candidate": "240001645234",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "THAIS FETTBACK",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "THAIS CRISTINA LARA FETTBACK",
+      "party": "PSB",
+      "sq_candidate": "240001647256",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "THALINY",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "THALINY MORAES",
+      "party": "PDT",
+      "sq_candidate": "240001644388",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "THALYSON DE BAIRROS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "THALYSON EMANUEL DE BAIRROS",
+      "party": "AVANTE",
+      "sq_candidate": "240001614569",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "THATI TEIXEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "THATIANNE FERRO TEIXEIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647225",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "THAÍS TOLENTINO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "THAÍS APARECIDA DOMENES TOLENTINO",
+      "party": "PSOL",
+      "sq_candidate": "240001610074",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "THIAGO MORASTONI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "THIAGO DA SILVA MORASTONI",
+      "party": "PODE",
+      "sq_candidate": "240001610826",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "THIAGO ZABOTI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "THIAGO FIGUEIREDO ZABOTI",
+      "party": "DC",
+      "sq_candidate": "240001643354",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "FRIGO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "TIAGO BOLAN FRIGO",
+      "party": "PL",
+      "sq_candidate": "240001614326",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "TIAGO RONCHI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "TIAGO FELIPE RONCHI",
+      "party": "DC",
+      "sq_candidate": "240001643367",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "TIAGO MAESTRI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "TIAGO MAESTRI",
+      "party": "PODE",
+      "sq_candidate": "240001610836",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "TIAGO SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "TIAGO SILVA MUSSI",
+      "party": "CIDADANIA",
+      "sq_candidate": "240001612513",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "TIAGO ZILLI",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "TIAGO ZILLI",
+      "party": "MDB",
+      "sq_candidate": "240001605911",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "TURIBIO TORRES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "TURIBIO TORRES",
+      "party": "PL",
+      "sq_candidate": "240001614336",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "TÂNIA RAMOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "TÂNIA MARIA RAMOS",
+      "party": "PSOL",
+      "sq_candidate": "240001610073",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "TÂNIA LARSON",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "TÂNIA REGINA LARSON",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616191",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "VAGNER VISOLI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VAGNER VISOLI",
+      "party": "PROS",
+      "sq_candidate": "240001700782",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RABUJA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VALDEMAR IGNACZUK",
+      "party": "PL",
+      "sq_candidate": "240001614338",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "NEY",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VALDENIR DA SILVA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610206",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "VALMOR DE PAULA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VALMOR DE PAULA",
+      "party": "PT",
+      "sq_candidate": "240001679653",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "VANDA PINEDO NOSSA FORÇA E VOZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VANDA DE OLIVEIRA GOMES PINEDO",
+      "party": "PT",
+      "sq_candidate": "240001679635",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DENISE LUZ",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VANDA DENISE LUZ",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001647353",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DR CABRAL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VANDERLAN CABRAL GOMES",
+      "party": "PODE",
+      "sq_candidate": "240001610831",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "VIVINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VANDERLEI DA SILVA COSTA",
+      "party": "PDT",
+      "sq_candidate": "240001644393",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "VANDERLEI RODRIGO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VANDERLEI JOAO SCHMITZ",
+      "party": "PSC",
+      "sq_candidate": "240001645229",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "VANDERLEIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VANDERLEIA DE SOUZA CORDEIRO",
+      "party": "DC",
+      "sq_candidate": "240001643365",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PROFESSORA VANESSA DA ROSA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VANESSA DA ROSA",
+      "party": "PT",
+      "sq_candidate": "240001679654",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "VANIO VIEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VANIO DA SILVA VIEIRA",
+      "party": "AVANTE",
+      "sq_candidate": "240001729551",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "PASTOR VANIO DE OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VANIO DE OLIVEIRA",
+      "party": "DC",
+      "sq_candidate": "240001643351",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DR. VICENTE",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "VICENTE AUGUSTO CAROPRESO",
+      "party": "PSDB",
+      "sq_candidate": "240001612510",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ENFERMEIRO VICTOR NASCIMENTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VICTOR RIBEIRO DO NASCIMENTO",
+      "party": "PL",
+      "sq_candidate": "240001614345",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "VILMA LEA REBELLO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VILMA LÉA REBELLO",
+      "party": "DC",
+      "sq_candidate": "240001643369",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "VILMAR FERREIRA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "VILMAR LUIZ FERREIRA",
+      "party": "PRTB",
+      "sq_candidate": "240001645362",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "VITOR LEOPOLDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VITOR DA SILVA LEOPOLDO",
+      "party": "AVANTE",
+      "sq_candidate": "240001614574",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "VOLNEI WEBER",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "VOLNEI WEBER",
+      "party": "MDB",
+      "sq_candidate": "240001605921",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "SUB TENENTE WANCARLOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WANCARLOS WOLINGER CORSANI",
+      "party": "UNIÃO",
+      "sq_candidate": "240001616200",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "WELLINGTON BAHE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WELLINGTON AUGUSTO DE MOURA BAHE",
+      "party": "DC",
+      "sq_candidate": "240001643364",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "WELLINGTON",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WELLINGTON ROBERTO BIELECKI",
+      "party": "PSD",
+      "sq_candidate": "240001614386",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "BAIANO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WELTON JERRY MACIEJEWSKY GIL",
+      "party": "PODE",
+      "sq_candidate": "240001610834",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "WILLIAM",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WILLIAM ANDRADE WRUBLESCHI",
+      "party": "MDB",
+      "sq_candidate": "240001645021",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "WILL MARTELLO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WILLIAN MARTELLO",
+      "party": "PTB",
+      "sq_candidate": "240001614278",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "CARELLI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WILMAR CARELLI",
+      "party": "MDB",
+      "sq_candidate": "240001645027",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "WILSIMAR ROCHA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WILSIMAR ROCHA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "240001647348",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "WILSON CIDRAO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WILSON JUNIOR CIDRÃO",
+      "party": "PATRIOTA",
+      "sq_candidate": "240001647221",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "WILSON DOIN",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WILSON LAMBERTO DOIN",
+      "party": "PSC",
+      "sq_candidate": "240001645241",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "YORDAN GUMS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "YORDAN GUMS",
+      "party": "NOVO",
+      "sq_candidate": "240001597551",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ZELIZE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ZELIZE FERNANDA SCHENEKEMBERG",
+      "party": "PSOL",
+      "sq_candidate": "240001610067",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ZÉLIA GRAH",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ZÉLIA MARIA GRAH",
+      "party": "MDB",
+      "sq_candidate": "240001645025",
+      "state": "SC"
+    }
+  ],
+  "count": 617,
+  "position": "deputado-estadual",
+  "uf": "SC"
+}

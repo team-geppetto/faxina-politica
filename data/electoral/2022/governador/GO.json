@@ -1,0 +1,88 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "CINTIA DIAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CINTIA APARECIDA DIAS",
+      "party": "PSOL",
+      "sq_candidate": "90001674691",
+      "state": "GO"
+    },
+    {
+      "ballot_name": "EDIGAR DINIZ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDIGAR ANTÔNIO DINIZ JÚNIOR",
+      "party": "NOVO",
+      "sq_candidate": "90001618706",
+      "state": "GO"
+    },
+    {
+      "ballot_name": "GUSTAVO MENDANHA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GUSTAVO MENDANHA MELO",
+      "party": "PATRIOTA",
+      "sq_candidate": "90001615815",
+      "state": "GO"
+    },
+    {
+      "ballot_name": "PROFESSORA HELGA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "HELGA MARIA MARTINS DE PAULA",
+      "party": "PCB",
+      "sq_candidate": "90001675056",
+      "state": "GO"
+    },
+    {
+      "ballot_name": "PROFESSOR PANTALEÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "REINALDO ASSIS PANTALEÃO",
+      "party": "UP",
+      "sq_candidate": "90001712074",
+      "state": "GO"
+    },
+    {
+      "ballot_name": "RONALDO CAIADO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "RONALDO RAMOS CAIADO",
+      "party": "UNIÃO",
+      "sq_candidate": "90001646326",
+      "state": "GO"
+    },
+    {
+      "ballot_name": "VINÍCIUS PAIXÃO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VINÍCIUS GOMES DA PAIXÃO",
+      "party": "PCO",
+      "sq_candidate": "90001695572",
+      "state": "GO"
+    },
+    {
+      "ballot_name": "MAJOR VITOR HUGO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VITOR HUGO DE ARAUJO ALMEIDA",
+      "party": "PL",
+      "sq_candidate": "90001651833",
+      "state": "GO"
+    },
+    {
+      "ballot_name": "WOLMIR AMADO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WOLMIR THEREZIO AMADO",
+      "party": "PT",
+      "sq_candidate": "90001648642",
+      "state": "GO"
+    }
+  ],
+  "count": 9,
+  "position": "governador",
+  "uf": "GO"
+}

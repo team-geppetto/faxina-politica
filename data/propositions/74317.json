@@ -1,0 +1,216 @@
+{
+  "count": 21,
+  "deputy_id": 74317,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar nº 224, de 2025, para excepcionar da redução de benefícios fiscais os incentivos de IRPJ relativos a projetos aprovados no âmbito das políticas de desenvolvimento regional.",
+      "id": 2634042,
+      "numero": 179,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2634042"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre mecanismos de regularização fiscal, ampliando os instrumentos de regularização de dívidas tributárias e não tributárias com a União, suas autarquias e fundações públicas, altera a Lei nº 13.988, de 14 de abril de 2020, e dá outras providências.",
+      "id": 2633473,
+      "numero": 3186,
+      "outcome": "unknown",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2633473"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 14.300, de 6 de janeiro de 2022, que institui o marco legal da microgeração e minigeração distribuída, o Sistema de Compensação de Energia Elétrica (SCEE) e o Programa de Energia Renovável Social (PERS), para garantir a isenção do pagamento de componentes tarifárias pelo uso da rede elétrica por consumidores-geradores de energia solar e outras fontes renováveis.",
+      "id": 2612368,
+      "numero": 1438,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612368"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui a Semana Nacional do Pequeno Investidor.",
+      "id": 2572776,
+      "numero": 5237,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2572776"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 6.385, de 7 de dezembro de 1976, para estabelecer que o Presidente da Comissão de Valores Mobiliários deverá apresentar semestralmente no Senado Federal, em arguição pública, relatório indicando os pontos fundamentais da evolução do mercado de valores mobiliários e os fatos mais relevantes da atuação da autarquia no cumprimento de seu mandato.",
+      "id": 2572775,
+      "numero": 5236,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2572775"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), para estabelecer como regra a não sujeição do mandato a prazos de validade.",
+      "id": 2572105,
+      "numero": 5177,
+      "outcome": "pending",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2572105"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o art. 7º e o Ato das Disposições Constitucionais Transitórias da Constituição Federal de 1988, para dispor sobre as condições especiais de trabalho do motorista profissional empregado no transporte rodoviário de cargas e de passageiros.",
+      "id": 2479738,
+      "numero": 51,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2479738"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o inciso VI ao art. 51 da Constituição Federal, para estabelecer competência privativa à Câmara dos Deputados relativa à fiscalização das atividades das agências reguladoras.",
+      "id": 2467670,
+      "numero": 42,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467670"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera os §§ 4º, 4°-B e 7º do art. 40 da Constituição Federal e os artigos 5º, 10, 23, 24 e 26 da Emenda Constitucional nº 103, de 2019, acrescenta o art. 144-A a Constituição e dá outras providências.",
+      "id": 2442880,
+      "numero": 24,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2442880"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Programa Suplementar de Apoio Financeiro às Instituições Filantrópicas Hospitalares - PSAIFH, sem fins lucrativos, que participam de forma complementar do Sistema Único de Saúde (SUS), nos termos do § 1º do art. 199 da Constituição Federal.",
+      "id": 2389113,
+      "numero": 4570,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2389113"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Programa Nacional de Sucessão Rural para Jovens Agricultores e dá outras providências.",
+      "id": 2386915,
+      "numero": 4407,
+      "outcome": "archived",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2386915"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o \"Programa Semeando Luz: Energia Fotovoltaica na Agricultura Familiar\" e dispõe sobre a promoção e implantação de energia fotovoltaica em zonas rurais para a agricultura familiar e desenvolvimento da atividade agrícola moderna.",
+      "id": 2382088,
+      "numero": 4076,
+      "outcome": "unknown",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2382088"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Estabelecer diretrizes para o tratamento do paciente com Retinopatia Diabética no sistema de saúde público e privado e estabelece prazos para o atendimento.",
+      "id": 2382086,
+      "numero": 4075,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2382086"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a isenção do Imposto sobre Produtos Industrializados (IPI) na aquisição de pneus exclusivamente destinados ao uso em um único veículo de carga, de propriedade de motoristas autônomos de carga, incluindo aqueles que possuem registro como Microempreendedor Individual (MEI) caminhoneiro, nos termos do Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte, Lei Complementar nº 123, de 14 de dezembro de 2006.",
+      "id": 2368494,
+      "numero": 3010,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2368494"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Acrescenta o § 4º ao art. 25 da Lei nº 10.438, de 26 de abril de 2002, para conceder ininterruptamente aos sábados, domingos e feriados, os horários em que pode ser estabelecido o período de 8h30m em que deve ser concedido desconto nas tarifas de energia elétrica ao irrigante e ao aquicultor.",
+      "id": 2358194,
+      "numero": 2132,
+      "outcome": "pending",
+      "theme": "Energia, Recursos Hídricos e Minerais",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358194"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre medidas de segurança nas escolas públicas e privadas.",
+      "id": 2356560,
+      "numero": 1926,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2356560"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Cria Programa Nacional de Bolsa de Formação Musical.",
+      "id": 2354598,
+      "numero": 1563,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2354598"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Cria o Programa Água Pura (PAP) que promove a dessalinização da água do mar e da água salobra.",
+      "id": 2354489,
+      "numero": 1555,
+      "outcome": "archived",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2354489"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Cria a Política de Incentivo ao saneamento básico de áreas rurais mediante a instalação de Fossas Sépticas Biodigestoras e Jardins Filtrantes.",
+      "id": 2354486,
+      "numero": 1554,
+      "outcome": "pending",
+      "theme": "Meio Ambiente e Desenvolvimento Sustentável",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2354486"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 4.737, de 15 de julho de 1965, que “institui o Código Eleitoral”, a fim de garantir o funcionamento regular e gratuito do transporte público coletivo nos dias de eleição.",
+      "id": 2354484,
+      "numero": 1552,
+      "outcome": "pending",
+      "theme": "Política, Partidos e Eleições",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2354484"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre o enquadramento dos serviços de entregador e motorista de aplicativo como Contrato de Trabalho Intermitente; altera o Decreto-Lei nº 5.452, de 1º de maio de 1943.",
+      "id": 2349752,
+      "numero": 773,
+      "outcome": "pending",
+      "theme": "Trabalho e Emprego",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349752"
+    }
+  ]
+}

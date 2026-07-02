@@ -1,0 +1,88 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "DELEGADO ALESSANDRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALESSANDRO VIEIRA",
+      "party": "PSDB",
+      "sq_candidate": "260001600202",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "DR CLÁUDIO MÉDICO GERIATRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO CLAUDIO SANTOS DAS NEVES",
+      "party": "DC",
+      "sq_candidate": "260001634213",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "PROF AROLDO FELIX",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AROLDO FELIX DE AZEVEDO JUNIOR",
+      "party": "UP",
+      "sq_candidate": "260001617899",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ELINOS SABINO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELINOS SABINO DOS SANTOS",
+      "party": "PSTU",
+      "sq_candidate": "260001690862",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "FÁBIO",
+      "candidacy_status": "APTO",
+      "election_result": "2º TURNO",
+      "name": "FÁBIO CRUZ MITIDIERI",
+      "party": "PSD",
+      "sq_candidate": "260001612779",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "JORGE ALBERTO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JORGE ALBERTO TELES PRADO",
+      "party": "PROS",
+      "sq_candidate": "260001692378",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "NIULLY CAMPOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NIULLY NAYARA SANTANA CAMPOS",
+      "party": "PSOL",
+      "sq_candidate": "260001635961",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "ROGÉRIO CARVALHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROGERIO CARVALHO SANTOS",
+      "party": "PT",
+      "sq_candidate": "260001666399",
+      "state": "SE"
+    },
+    {
+      "ballot_name": "VALMIR DE FRANCISQUINHO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VALMIR DOS SANTOS COSTA",
+      "party": "PL",
+      "sq_candidate": "260001690206",
+      "state": "SE"
+    }
+  ],
+  "count": 9,
+  "position": "governador",
+  "uf": "SE"
+}

@@ -1,0 +1,46 @@
+{
+  "count": 4,
+  "deputy_id": 229112,
+  "propositions": [
+    {
+      "ano": 2024,
+      "ementa": "Institui o Dia Nacional da Cerveja.",
+      "id": 2457683,
+      "numero": 3520,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2457683"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 9.503, de 1997, que institui o Código de Trânsito Brasileiro, para dispor sobre a responsabilidade por penalidades atribuídas a veículo objeto de transferência de propriedade.",
+      "id": 2457468,
+      "numero": 3509,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2457468"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre o apoio a startups e empresas de tecnologia através de incentivos fiscais e financiamentos.",
+      "id": 2450210,
+      "numero": 2967,
+      "outcome": "pending",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2450210"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o art. 97-A e §§4º e 5º da Constituição Federal de 1988, para estabelecer o julgamento de referendo de liminares pelo colegiado de Tribunal, bem como criar hipótese de sustação de decisão do Supremo Tribunal Federal.",
+      "id": 2448732,
+      "numero": 28,
+      "outcome": "pending",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2448732"
+    }
+  ]
+}

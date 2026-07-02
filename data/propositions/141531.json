@@ -1,0 +1,46 @@
+{
+  "count": 4,
+  "deputy_id": 141531,
+  "propositions": [
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990, para dispor sobre a terapia assistida por animais no Sistema Único de Saúde (SUS).",
+      "id": 2595358,
+      "numero": 6319,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2595358"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui diretrizes para a criação e implementação do Cadastro Nacional de Talentos de Pessoas com Deficiência, Superdotação e Altas Habilidades e dá outras providências.",
+      "id": 2595343,
+      "numero": 6318,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2595343"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o §9º do artigo 166 da Constituição Federal para destinar parte dos recursos oriundos das emendas individuais a programas e ações relacionados ao Esporte.",
+      "id": 2471383,
+      "numero": 44,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2471383"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Constituição Federal para acrescentar o Capítulo IX - Da Promoção Da Igualdade Racial, que institui o Fundo Nacional de Reparação Econômica e de Promoção da Igualdade Racial (FNREPIR) com o objetivo de promover a igualdade de oportunidades e a inclusão social dos brasileiros pretos e pardos, e dá outras providências",
+      "id": 2447265,
+      "numero": 27,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447265"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "count": 4,
+  "deputy_id": 227800,
+  "propositions": [
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre o transporte rodoviário de cargas que contenham donativos destinados a regiões em estado de calamidade pública reconhecido pelo Governo Federal",
+      "id": 2439351,
+      "numero": 2272,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2439351"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Destina percentual de 5% (cinco por cento) da Compensação Financeira pela Exploração de Recursos Minerais (CFEM) a órgãos municipais de meio ambiente e projetos ambientais.",
+      "id": 2427043,
+      "numero": 1277,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2427043"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o Selo “Produzido com Ingredientes Exclusivamente Nacionais”, concedido aos fabricantes de leite em pó que utilizem ingredientes exclusivamente nacionais na fabricação do produto.",
+      "id": 2425738,
+      "numero": 1185,
+      "outcome": "pending",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2425738"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 8.112/1990 para dispor sobre ausência ao serviço público para realização de exames preventivos de câncer de mama e de próstata.",
+      "id": 2425720,
+      "numero": 1182,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2425720"
+    }
+  ]
+}

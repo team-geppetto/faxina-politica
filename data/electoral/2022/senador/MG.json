@@ -1,0 +1,88 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ALEXANDRE SILVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALEXANDRE SILVEIRA DE OLIVEIRA",
+      "party": "PSD",
+      "sq_candidate": "130001713762",
+      "state": "MG"
+    },
+    {
+      "ballot_name": "PASTOR ALTAMIRO ALVES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALTAMIRO ALVES DA SILVA",
+      "party": "PTB",
+      "sq_candidate": "130001610978",
+      "state": "MG"
+    },
+    {
+      "ballot_name": "BRUNO MIRANDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "BRUNO MARTUCHELE DE SALES",
+      "party": "PDT",
+      "sq_candidate": "130001644706",
+      "state": "MG"
+    },
+    {
+      "ballot_name": "CLEITINHO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "CLEITON GONTIJO DE AZEVEDO",
+      "party": "PSC",
+      "sq_candidate": "130001671677",
+      "state": "MG"
+    },
+    {
+      "ballot_name": "IRANI GOMES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "IRANI DA SILVA GOMES",
+      "party": "PRTB",
+      "sq_candidate": "130001653898",
+      "state": "MG"
+    },
+    {
+      "ballot_name": "MARCELO ARO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCELO GUILHERME DE ARO FERREIRA",
+      "party": "PP",
+      "sq_candidate": "130001644285",
+      "state": "MG"
+    },
+    {
+      "ballot_name": "DIRLENE MARQUES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA DIRLENE TRINDADE MARQUES",
+      "party": "PSTU",
+      "sq_candidate": "130001644655",
+      "state": "MG"
+    },
+    {
+      "ballot_name": "NAOMI DE ALMEIDA ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NAOMI DE ALMEIDA GOMES COURA",
+      "party": "PCO",
+      "sq_candidate": "130001713410",
+      "state": "MG"
+    },
+    {
+      "ballot_name": "SARA AZEVEDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SARA RAYANNE SILVA AZEVEDO",
+      "party": "PSOL",
+      "sq_candidate": "130001615093",
+      "state": "MG"
+    }
+  ],
+  "count": 9,
+  "position": "senador",
+  "uf": "MG"
+}

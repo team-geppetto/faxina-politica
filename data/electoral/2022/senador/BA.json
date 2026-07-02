@@ -1,0 +1,61 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "CACÁ LEÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS FELIPE VAZQUEZ DE SOUZA LEÃO",
+      "party": "PP",
+      "sq_candidate": "50001615121",
+      "state": "BA"
+    },
+    {
+      "ballot_name": "CICERO  ARAUJO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CÍCERO RIBEIRO DE ARAÚJO",
+      "party": "PCO",
+      "sq_candidate": "50001695916",
+      "state": "BA"
+    },
+    {
+      "ballot_name": "MARCELO BARRETO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCELO SIQUEIRA BARRETO",
+      "party": "PMN",
+      "sq_candidate": "50001597051",
+      "state": "BA"
+    },
+    {
+      "ballot_name": "OTTO ALENCAR",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "OTTO ROBERTO MENDONCA DE ALENCAR",
+      "party": "PSD",
+      "sq_candidate": "50001605790",
+      "state": "BA"
+    },
+    {
+      "ballot_name": "DOUTORA RAISSA SOARES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RAISSA OLIVEIRA AZEVEDO DE MELO SOARES",
+      "party": "PL",
+      "sq_candidate": "50001605325",
+      "state": "BA"
+    },
+    {
+      "ballot_name": "TÂMARA AZEVEDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "TAMARA AZEVEDO CARDOSO",
+      "party": "PSOL",
+      "sq_candidate": "50001600536",
+      "state": "BA"
+    }
+  ],
+  "count": 6,
+  "position": "senador",
+  "uf": "BA"
+}

@@ -1,0 +1,46 @@
+{
+  "count": 4,
+  "deputy_id": 230088,
+  "propositions": [
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei 8.906 de 4, de julho de 1994, para garantir o direito de comunicação entre o advogado e o seu cliente preso, por meio virtual, independentemente da seccional em que esteja inscrito.",
+      "id": 2470716,
+      "numero": 4463,
+      "outcome": "pending",
+      "theme": "Direito e Justiça",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2470716"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o inciso VI ao art. 51 da Constituição Federal, para estabelecer competência privativa à Câmara dos Deputados relativa à fiscalização das atividades das agências reguladoras.",
+      "id": 2467670,
+      "numero": 42,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467670"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Revoga a Lei Complementar n.º 207, de 17 de maio de 2024.",
+      "id": 2466470,
+      "numero": 177,
+      "outcome": "pending",
+      "theme": "Viação, Transporte e Mobilidade",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466470"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a inclusão do homicídio e das lesões corporais gravíssimas contra profissionais da saúde, no exercício da profissão ou em decorrência dela, no rol dos crimes hediondos.",
+      "id": 2463150,
+      "numero": 4002,
+      "outcome": "archived",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2463150"
+    }
+  ]
+}

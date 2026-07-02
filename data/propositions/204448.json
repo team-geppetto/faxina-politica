@@ -1,0 +1,26 @@
+{
+  "count": 2,
+  "deputy_id": 204448,
+  "propositions": [
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de  1997, para dispor sobre  iluminação em    locais destinados à travessia de pedestres.",
+      "id": 2372624,
+      "numero": 3389,
+      "outcome": "unknown",
+      "theme": "Viação, Transporte e Mobilidade",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372624"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 6.360, de 23 de setembro de 1976, para dispor sobre a inserção da data de validade, de modo visível, nos rótulos dos medicamentos.",
+      "id": 2352221,
+      "numero": 1285,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2352221"
+    }
+  ]
+}

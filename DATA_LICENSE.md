@@ -12,7 +12,7 @@ tem licença própria — ver [`LICENSE`](LICENSE) (MIT).
 Você pode copiar, redistribuir, adaptar, cruzar e usar comercialmente estes dados,
 **desde que credite**:
 
-1. **Este projeto** — "Score dos Políticos (Team-Geppetto)", com link para o repositório;
+1. **Este projeto** — "Faxina Política (Team-Geppetto)", com link para o repositório;
 2. **As fontes públicas originais** que o projeto consolida:
    - Câmara dos Deputados — [Dados Abertos](https://dadosabertos.camara.leg.br/)
    - Senado Federal — [Dados Abertos](https://legis.senado.leg.br/dadosabertos/)

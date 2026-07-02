@@ -1,0 +1,406 @@
+{
+  "count": 40,
+  "deputy_id": 220702,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre o Dia Nacional da Saúde Ocular Infantil",
+      "id": 2634108,
+      "numero": 3215,
+      "outcome": "unknown",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2634108"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera os art. 150 Constituição Federal para incluir as entidades esportivas sem fins lucrativos.",
+      "id": 2633488,
+      "numero": 15,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2633488"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui o direito ao abono de ausências escolares decorrentes do período menstrual para estudantes com deficiência e dá outras providências",
+      "id": 2632453,
+      "numero": 3115,
+      "outcome": "unknown",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632453"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre a Política Nacional de Proteção ao Ambiente Escolar e sobre estabelecer critérios complementares de co-responsabilidade familiar para manutenção de benefícios sociais federais",
+      "id": 2632336,
+      "numero": 3104,
+      "outcome": "unknown",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632336"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 228 da Constituição Federal, para reduzir a idade mínima de imputabilidade penal, nas condições que estabelece.",
+      "id": 2623604,
+      "numero": 9,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623604"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 228 da Constituição Federal para admitir, em caráter excepcional, a redução da maioridade penal em casos de crimes hediondos e de crueldade extrema contra pessoas e animais.",
+      "id": 2623400,
+      "numero": 8,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623400"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui a Política Nacional de Garantia da Continuidade Operacional das Infraestruturas Portuárias Estratégicas e altera a Lei nº 12.815/2013.",
+      "id": 2605607,
+      "numero": 843,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605607"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 155 da Constituição Federal para estabelecer alíquota máxima e base de cálculo exclusiva do Imposto sobre a Propriedade de Veículos Automotores – IPVA, e acrescenta dispositivos ao Ato das Disposições Constitucionais Transitórias para limitar despesas com publicidade institucional e com o Poder Legislativo.",
+      "id": 2604173,
+      "numero": 3,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604173"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o Código Penal (Decreto-Lei nº 2.848/40) e a Lei de Execução Penal (Lei nº 7.210/84) para tornar obrigatória a indenização integral da vítima e o confisco de bens do condenado por crime de Estupro de Vulnerável (Art. 217- A), e para priorizar o ressarcimento com o trabalho do",
+      "id": 2586343,
+      "numero": 5888,
+      "outcome": "pending",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2586343"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a Cassação da Carteira  Nacional de Habilitação (CNH) para  quem for flagrado abandonando animais  utilizando veículo automotor.",
+      "id": 2575644,
+      "numero": 5384,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2575644"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta os efeitos da Consulta Pública Processo: 50000.034372/2025-74 de 02/10/2025, emitida pela Secretaria de Nacional de Trânsito – SENATRAN, que trata de Minuta de Resolução que “normatiza os procedimentos sobre a aprendizagem, habilitação e expedição de documentos de condutores e o processo de formação do candidato à obtenção da Carteira Nacional de Habilitação ou da Autorização para Conduzir Ciclomotor”.",
+      "id": 2567768,
+      "numero": 800,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2567768"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta os efeitos do Decreto nº 12.499, de 11 de junho de 2025, que altera o Decreto nº 6.306, de 14 de dezembro de 2007, regulamentando o Imposto sobre Operações de Crédito, Câmbio e Seguro, ou relativas a Títulos ou Valores Mobiliários – IOF.",
+      "id": 2525262,
+      "numero": 322,
+      "outcome": "archived",
+      "theme": "Economia",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525262"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a distribuição gratuita de glicosímetros e insumos correlatos às crianças e adolescentes com diabetes mellitus, por meio do Sistema Único de Saúde (SUS), e dá outras providências.",
+      "id": 2520932,
+      "numero": 2740,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520932"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre o reconhecimento das Associações de Pais e Amigos dos Excepcionais – APAEs como entidades de relevante interesse público, autoriza a celebração de parcerias com o poder público e estabelece diretrizes para o apoio financeiro e institucional a essas entidades.",
+      "id": 2515693,
+      "numero": 2502,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2515693"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Proíbe o uso de corantes artificiais derivados de petróleo em alimentos industrializados destinados ao público infantil e dá outras providências",
+      "id": 2503912,
+      "numero": 2090,
+      "outcome": "pending",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2503912"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o artigo 299 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para incluir causa especial de aumento de pena no crime de falsidade ideológica, quando praticado com o objetivo de ocultar-se da Justiça ou com resultado danoso a terceiro inocente.",
+      "id": 2498087,
+      "numero": 1723,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2498087"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Obriga a inclusão de selo informativo em produtos alimentícios que contenham ingredientes extras, tornando-os produtos similares ou fakes, e dá outras providências.",
+      "id": 2498084,
+      "numero": 1722,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2498084"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a obrigatoriedade de fornecimento de encaminhamento para exame oftalmológico preventivo aos seis meses de idade, no momento da alta hospitalar dos recém-nascidos.",
+      "id": 2485859,
+      "numero": 739,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485859"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o Regimento Interno da Câmara dos Deputados para dispor sobre o prazo para tramitação de requerimento de urgência e de proposições em regime de urgência.",
+      "id": 2483076,
+      "numero": 7,
+      "outcome": "pending",
+      "theme": "Processo Legislativo e Atuação Parlamentar",
+      "type": "PRC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483076"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Proíbe a utilização de contêineres como salas de aulas, bibliotecas ou quaisquer outros ambientes escolares e dá outras providências.",
+      "id": 2449997,
+      "numero": 2956,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2449997"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Constituição Federal para acrescentar o Capítulo IX - Da Promoção Da Igualdade Racial, que institui o Fundo Nacional de Reparação Econômica e de Promoção da Igualdade Racial (FNREPIR) com o objetivo de promover a igualdade de oportunidades e a inclusão social dos brasileiros pretos e pardos, e dá outras providências",
+      "id": 2447265,
+      "numero": 27,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447265"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei n° 12.764, de 27 de dezembro de 2012, que Institui a Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista (TEA) para assegurar a isenção de encargos financeiros para o pai, a mãe ou o responsável pela pessoa com Transtorno do Espectro Autista na emissão e renovação da Carteira Nacional de Habilitação (CNH).",
+      "id": 2434325,
+      "numero": 1878,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2434325"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Esta lei estabelece norma voltada a disciplinar, na hipótese que menciona, a admissão de pessoal por meio de concurso público, de processo seletivo simplificado, de contratação temporária para atender necessidade temporária de assistência social de excepcional interesse público, no âmbito dos órgãos e entidades da administração pública federal, estadual e municipal direta, indireta, autárquica e fundacional.",
+      "id": 2419241,
+      "numero": 560,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419241"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para incluir expressamente a opção por doação de órgãos, tecidos e partes do corpo humano no caso de morte entre as informações constantes da Carteira Nacional de Habilitação (CNH).",
+      "id": 2418085,
+      "numero": 317,
+      "outcome": "pending",
+      "theme": "Viação, Transporte e Mobilidade",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418085"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº  14.750, de 12 de Dezembro de 2023, tendo em vista assegurar a criação de Estações Meteorológicas de Monitoramento com Inclinômetros nas serras e encostas, para prevenção de enchentes, deslizamentos de terra, desmoronamentos e eventos similares.",
+      "id": 2418079,
+      "numero": 316,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418079"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre Incentivos Fiscais para Empresas Automobilísticas nas Regiões Sul e Sudeste.",
+      "id": 2416532,
+      "numero": 270,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2416532"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre o direito a participação na Comercialização de Créditos de Carbono em áreas ocupadas por agricultura familiar e pequenos proprietários rurais.",
+      "id": 2400446,
+      "numero": 5287,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2400446"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui a Politica de Criação e Operação de Reservatórios de Regularização e Acumulação de Água para contribuir com as políticas públicas de usos múltiplos, garantir a segurança do Sistema Elétrico Nacional e o controle de cheias.",
+      "id": 2399151,
+      "numero": 5158,
+      "outcome": "pending",
+      "theme": "Energia, Recursos Hídricos e Minerais",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2399151"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre o direito a participação na Comercialização de Créditos de Carbono em áreas ocupadas por agricultura familiar e pequenos proprietários rurais.",
+      "id": 2399150,
+      "numero": 5157,
+      "outcome": "archived",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2399150"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dá nova redação a Lei n.º 9.074, de 7 de Julho de 1995, referente a UHEs (Usina Hidrelétrica) acima de 50.000 kw (de concessões).",
+      "id": 2399145,
+      "numero": 5156,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2399145"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a definição legal, setorial e de licenciamento ambiental de hidrogênio verde.",
+      "id": 2394676,
+      "numero": 4907,
+      "outcome": "archived",
+      "theme": "Energia, Recursos Hídricos e Minerais",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2394676"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Dia Nacional da Comunidade Polonesa no Brasil.",
+      "id": 2394665,
+      "numero": 4902,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2394665"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Esta Lei declara a cidade de São José dos Pinhais, no Estado do Paraná, Capital Nacional do Wheeling.",
+      "id": 2394664,
+      "numero": 4901,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2394664"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Transito Brasileiro, para regulamentar o tráfego de maquinas pesadas, em curtas distancias sem a necessidade de transporte em caminhões prancha.",
+      "id": 2394661,
+      "numero": 4900,
+      "outcome": "unknown",
+      "theme": "Viação, Transporte e Mobilidade",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2394661"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Esta Lei declara a cidade de Arapoti, no Estado do Paraná, Capital Nacional do Mel.",
+      "id": 2394659,
+      "numero": 4899,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2394659"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta o Decreto nº 11.629, de 2023, nos termos do art. 49, V da Constituição Federal.",
+      "id": 2376477,
+      "numero": 214,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2376477"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 12.711, de 2012, para garantir o acesso do estudante que concluir o ensino médio por meio de exame supletivo público na reserva de vagas para ingresso nos cursos de graduação ofertados pelas instituições federais de educação superior vinculadas ao Ministério da Educação e cursos das instituições federais de ensino técnico de nível médio.",
+      "id": 2372012,
+      "numero": 3313,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372012"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Acrescenta o Capítulo IX ao Título VIII para oferecer diretrizes sobre o direito social ao transporte previsto no art. 6º e sobre o Sistema único de Mobilidade e autoriza a União, Distrito Federal e Municípios a instituírem\ncontribuição pelo uso do sistema viário, destinada ao custeio do transporte público coletivo urbano.",
+      "id": 2362526,
+      "numero": 25,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2362526"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a obrigatoriedade de instalação de eclusas e detector de metais em escolas com mais de 50 alunos.",
+      "id": 2355030,
+      "numero": 1627,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2355030"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a autorização prévia pelo Congresso Nacional para operações de crédito de instituições financeiras oficiais federais  ou da República Federativa do Brasil que tenham por objeto a concessão de crédito a outros países ou suas sociedades estatais.",
+      "id": 2351620,
+      "numero": 6,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351620"
+    }
+  ]
+}

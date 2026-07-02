@@ -1,0 +1,2266 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ADAILTO BARROS",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ADAILTO BARROS DE SOUZA",
+      "party": "PMB",
+      "sq_candidate": "150001718301",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ADAILTO BARROS",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADAILTO BARROS DE SOUZA",
+      "party": "PMB",
+      "sq_candidate": "150001737751",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ADONAI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADONAI GOLOMBKO",
+      "party": "PRTB",
+      "sq_candidate": "150001619611",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ADONES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADONES GOMES DE ARAUJO PEREIRA JUNIOR",
+      "party": "PSB",
+      "sq_candidate": "150001621678",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ADRIANO FONSECA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADRIANO CESAR FONSECA SILVA",
+      "party": "PROS",
+      "sq_candidate": "150001615548",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "AECIO CAVALCANTE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AECIO CAVALCANTE DE MEDEIROS",
+      "party": "MDB",
+      "sq_candidate": "150001643331",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "AGUINALDO RIBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "AGUINALDO VELLOSO BORGES RIBEIRO",
+      "party": "PP",
+      "sq_candidate": "150001612065",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ALEXANDRE ALMEIDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALEXANDRE COSTA DE ALMEIDA",
+      "party": "MDB",
+      "sq_candidate": "150001643336",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ALEXANDRE DO SINDICATO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALEXANDRE PEREIRA DA SILVA",
+      "party": "UNIÃO",
+      "sq_candidate": "150001603198",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ALINE ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALINE NEGROMONTE BRANDAO",
+      "party": "PP",
+      "sq_candidate": "150001612066",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ALINE SILVEIRA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALINE SILVEIRA",
+      "party": "PROS",
+      "sq_candidate": "150001615547",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ALYSSON GOMES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALYSSON DOS SANTOS GOMES",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "150001619556",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "AMANDA CSI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AMANDA DE MELO BEZERRA",
+      "party": "MDB",
+      "sq_candidate": "150001643342",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ANA NORONHA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANA PAULA DE OLIVEIRA NORONHA",
+      "party": "UNIÃO",
+      "sq_candidate": "150001603196",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ANDERSON ALMEIDA - PILA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANDERSON MARINHO DE ALMEIDA",
+      "party": "MDB",
+      "sq_candidate": "150001643332",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PROFESSORA ANDRÉIA DO RÊGO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANDREIA ALVES DO RÊGO",
+      "party": "AGIR",
+      "sq_candidate": "150001718400",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ANDRÉ BORBA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANDRÉ HERBERT CABRAL BORBA",
+      "party": "PSDB",
+      "sq_candidate": "150001621397",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "DR ANTONIO CARLOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO CARLOS DE ARAUJO CRUZ",
+      "party": "PATRIOTA",
+      "sq_candidate": "150001718478",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "QUEIROGUINHA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ANTONIO CRISTOVÃO DE ARAÚJO SILVA NETO",
+      "party": "PL",
+      "sq_candidate": "150001718234",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "SILVA NETO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO GALDINO DA SILVA NETO",
+      "party": "PMB",
+      "sq_candidate": "150001723467",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "DR. NOSMAN",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO NOSMAN BARREIRO PAULO",
+      "party": "PP",
+      "sq_candidate": "150001612073",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MAJOR NETO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTONIO NUNES NETO",
+      "party": "UNIÃO",
+      "sq_candidate": "150001603199",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PAULO FERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO PAULO DE OLIVEIRA FERREIRA",
+      "party": "PRTB",
+      "sq_candidate": "150001619614",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "FREI ANASTÁCIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTONIO RIBEIRO",
+      "party": "PT",
+      "sq_candidate": "150001619539",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "SILVA NETO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ANTÔNIO GALDINO DA SILVA NETO",
+      "party": "PMB",
+      "sq_candidate": "150001718308",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ARTUR CUNHA LIMA FILHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ARTUR PAREDES CUNHA LIMA FILHO",
+      "party": "PL",
+      "sq_candidate": "150001718229",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ATALIBA O  ARRUDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ATALIBA DE OLIVEIRA ARRUDA",
+      "party": "PRTB",
+      "sq_candidate": "150001619616",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "BENJAMIN MARANHÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "BENJAMIN GOMES MARANHAO NETO",
+      "party": "MDB",
+      "sq_candidate": "150001643333",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "BRUNA SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "BRUNA MARIA DOS SANTOS NEPOMUCENO",
+      "party": "PSOL",
+      "sq_candidate": "150001621542",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "BRUNO ARRUDA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "BRUNO CAVALCANTI DE ARRUDA",
+      "party": "PRTB",
+      "sq_candidate": "150001619608",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "CAIO MARCELO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "CAIO MARCELO DE OLIVEIRA",
+      "party": "PMN",
+      "sq_candidate": "150001639523",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "POLICIAL CAIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CAIO MARCIO ANGELO DE SOUSA",
+      "party": "PL",
+      "sq_candidate": "150001718235",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "CAMILA DELFINO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CAMILLA MARIA DA SILVA DELFINO",
+      "party": "AVANTE",
+      "sq_candidate": "150001643402",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "GUGA OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CARLOS GUSTAVO GOMES DE OLIVEIRA",
+      "party": "PP",
+      "sq_candidate": "150001612069",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MATEUS DO PASSINHO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS MATEUS ALVES DE OLIVEIRA",
+      "party": "PDT",
+      "sq_candidate": "150001718120",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "CAROL GOMES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CAROLINA FARIAS ALMEIDA GOMES",
+      "party": "UNIÃO",
+      "sq_candidate": "150001603193",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PROFESSOR CATIER",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CATIER FERREIRA DE LIMA",
+      "party": "REDE",
+      "sq_candidate": "150001621547",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "CIBELLE MANGUEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CIBELLE PRISCILLA MANGUEIRA CAVALCANTI",
+      "party": "PSDB",
+      "sq_candidate": "150001621394",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "CLENIER ALBUQUERQUE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLENIHER ALBUQUERQUE SOUZA",
+      "party": "PTB",
+      "sq_candidate": "150001619823",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "CRECIA GALEGA DO RG",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CRECIA TAVARES DE BRITO",
+      "party": "PTB",
+      "sq_candidate": "150001619828",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MURILO GALDINO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "CÁSSIO MURILO GALDINO DE ARAÚJO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "150001619544",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "CÉLIA DAS MULHERES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CÉLIA VIRGINIO DOS SANTOS BONFIM",
+      "party": "REDE",
+      "sq_candidate": "150001621543",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "DALMO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DALMO OLIVEIRA DA SILVA",
+      "party": "REDE",
+      "sq_candidate": "150001621537",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "DR. DAMIÃO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "DAMIÃO FELICIANO DA SILVA",
+      "party": "UNIÃO",
+      "sq_candidate": "150001603195",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "DANIELA CATURITÉ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DANIELA CABRAL DE MELO",
+      "party": "PSC",
+      "sq_candidate": "150001612082",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ENFERMEIRA DANI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DANIELLE DE FÁTIMA AURELIANO SOUSA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "150001620420",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "DANIELLE MAGLIANO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DANIELLE MAGLIANO DE SANTANA",
+      "party": "PTB",
+      "sq_candidate": "150001619829",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "DANILO ILTON",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DANILO ILTON DE SOUSA",
+      "party": "DC",
+      "sq_candidate": "150001621614",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "DIANA XAVIER",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DIANA MARIA XAVIER DE SOUSA FRANCA",
+      "party": "PROS",
+      "sq_candidate": "150001615545",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "DOUGLAS LUCENA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DOUGLAS LUCENA MOURA DE MEDEIROS",
+      "party": "UNIÃO",
+      "sq_candidate": "150001603200",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "POETA AZIEL LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ECICLEIDE GOMES DE LIMA",
+      "party": "REDE",
+      "sq_candidate": "150001621536",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ELANDIA ABRANTES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELANDIA ABRANTES DE SOUSA",
+      "party": "MDB",
+      "sq_candidate": "150001732873",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ELANE AGRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELANE AGRA AIRES DOS ANJOS",
+      "party": "AGIR",
+      "sq_candidate": "150001718397",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ELENILDO GOMES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELENILDO GOMES DA SILVA",
+      "party": "PSDB",
+      "sq_candidate": "150001621393",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ELIZA ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELIZA VIRGINIA DE SOUZA FERNANDES",
+      "party": "PP",
+      "sq_candidate": "150001612070",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MISSINHO DO BODE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EMERSON PEREIRA DE LIMA",
+      "party": "PODE",
+      "sq_candidate": "150001636669",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "EMILLY COELHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EMILLY RAYANNE COELHO SILVA",
+      "party": "PRTB",
+      "sq_candidate": "150001619609",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MIMINHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EMMANUEL BEZERRA DE SANTANA",
+      "party": "PDT",
+      "sq_candidate": "150001718128",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "DOUTOR EMÍDIO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EMÍDIO ANTONIO DE ARAÚJO NETO",
+      "party": "PT",
+      "sq_candidate": "150001619532",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ERICK TARGINO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ERICK RICARDO SILVEIRA TARGINO",
+      "party": "AVANTE",
+      "sq_candidate": "150001643400",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ERINALDA MONTEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ERINALDA DE SOUZA MONTEIRO",
+      "party": "PP",
+      "sq_candidate": "150001612075",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "VANIA ALENCAR",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ERIVANIA DOS SANTOS OLIVEIRA ALENCAR",
+      "party": "PROS",
+      "sq_candidate": "150001728549",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ESTELA BEZERRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ESTELIZABEL BEZERRA DE SOUZA",
+      "party": "PT",
+      "sq_candidate": "150001619530",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PROFESSOR EUDO JANSEN",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EUDO JANSEN NETO",
+      "party": "REDE",
+      "sq_candidate": "150001621538",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "NILDO LACERDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EVANILDO MENDES DE LACERDA FILHO",
+      "party": "PDT",
+      "sq_candidate": "150001718124",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "VIVI LINS ENFERMEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EVILLIANE LINS TENÓRIO",
+      "party": "PDT",
+      "sq_candidate": "150001737743",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "FABIOLA REZENDE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FABIOLA LEVI MEIRA",
+      "party": "PSB",
+      "sq_candidate": "150001621683",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "BOCA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FELIPE ANDERSON FERNANDES",
+      "party": "REDE",
+      "sq_candidate": "150001621546",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "FERNANDINHA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FERNANDA MARIA DE ALMEIDA ALBUQUERQUE",
+      "party": "UNIÃO",
+      "sq_candidate": "150001603203",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "BARATA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FERNANDO ALVES DE FARIAS",
+      "party": "PP",
+      "sq_candidate": "150001612068",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "FERNANDO PASSOS",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FERNANDO ANTONIO DE OLIVEIRA DOS PASSOS",
+      "party": "PRTB",
+      "sq_candidate": "150001619613",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "FERNANDO MEDEIROS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FERNANDO ANTONIO SOUZA MEDEIROS GUEDES",
+      "party": "PDT",
+      "sq_candidate": "150001718125",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "JUÍZA FLÁVIA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "FLAVIA ROBERTA FARIAS DA COSTA ASSUNCAO",
+      "party": "MDB",
+      "sq_candidate": "150001643343",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "DRA FRANCIMAR RAMOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCIMAR MARIA JOSÉ RAMOS VICTOR",
+      "party": "PSC",
+      "sq_candidate": "150001718130",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "CHICO DE ALCIDES",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "FRANCISCO DE ASSIS GUEDES DE ANDRADE",
+      "party": "PROS",
+      "sq_candidate": "150001615550",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MERSINHO LUCENA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "FRANCISCO EMERSON ASSIS DE LUCENA",
+      "party": "PP",
+      "sq_candidate": "150001612074",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PROF ASSIS PINHEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO FERNANDES PINHEIRO",
+      "party": "PSC",
+      "sq_candidate": "150001725481",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "HELDER KUMAMOTO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCO HELDER DUARTE KUMAMOTO",
+      "party": "PATRIOTA",
+      "sq_candidate": "150001718480",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "RINALDO MARANHÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCO RINALDO MARANHÃO DE FIGUEIREDO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "150001620422",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "DR EUFLAZINO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCO RONALDO EUFLAUZINO DOS SANTOS",
+      "party": "PMB",
+      "sq_candidate": "150001718314",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "DR EUFLAUZINO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "FRANCISCO RONALDO EUFLAUZINO DOS SANTOS",
+      "party": "PMB",
+      "sq_candidate": "150001723468",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "GENILSON LUCENYAH",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GENILSON LUCENA DE MORAIS",
+      "party": "UNIÃO",
+      "sq_candidate": "150001603191",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "DR GERALDO MEDEIROS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GERALDO ANTONIO DE MEDEIROS",
+      "party": "PSB",
+      "sq_candidate": "150001621686",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "GERVASIO MAIA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "GERVASIO AGRIPINO MAIA",
+      "party": "PSB",
+      "sq_candidate": "150001621679",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "GEISI PATRIOTA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GESIANI DE LIMA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "150001718481",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "CABO GILBERTO SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "GILBERTO GOMES DA SILVA",
+      "party": "PL",
+      "sq_candidate": "150001718239",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "GILVANDRO SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GILVANDRO SOARES DA SILVA",
+      "party": "PDT",
+      "sq_candidate": "150001718126",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "GALEGA DO POVO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GISELIANE AZEVEDO FERNANDES",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "150001620425",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "JULIAN LEMOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GULLIEM CHARLES BEZERRA LEMOS",
+      "party": "UNIÃO",
+      "sq_candidate": "150001603201",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "GUSTAVO RAMOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GUSTAVO RAMOS DE OLIVEIRA",
+      "party": "PP",
+      "sq_candidate": "150001612067",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "HELENA HOLANDA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HELENA MARIA DUARTE DE HOLANDA",
+      "party": "PP",
+      "sq_candidate": "150001612071",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "HELIO SERRANO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "HELIO FERREIRA SERRANO",
+      "party": "PATRIOTA",
+      "sq_candidate": "150001718471",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "HELOÍSA DA COLETIVA NOSSA VOZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HELOISA HELENA DE SOUSA FRANCO OLIVEIRA",
+      "party": "PT",
+      "sq_candidate": "150001619537",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "NEGATIVO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "HERALDO ESTEVAO DOS SANTOS",
+      "party": "PROS",
+      "sq_candidate": "150001615549",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "HERMANCITA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HERMANCITA ALVES GOMES TRIGUEIRO",
+      "party": "PSB",
+      "sq_candidate": "150001621680",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "HERON CID ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HERON CID CESAR SOARES DE MADRID",
+      "party": "PSB",
+      "sq_candidate": "150001621681",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "DR° HILTON SOUTO MAIOR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HILTON SOUTO MAIOR NETO",
+      "party": "PP",
+      "sq_candidate": "150001612072",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "HOMERO SÁTIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "HOMERO DA SILVA SATIRO",
+      "party": "AVANTE",
+      "sq_candidate": "150001643403",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "HUGO MOTTA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "HUGO MOTTA WANDERLEY DA NOBREGA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "150001619545",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "IARA CAETANO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "IARA CAETANO DE LIMA RAMALHO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "150001619546",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "IGOR CASABLANCAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "IGOR JUAREZ DE PONTES",
+      "party": "PDT",
+      "sq_candidate": "150001718129",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ILMARA MORAIS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ILMARA NASCIMENTO DE MORAIS",
+      "party": "PL",
+      "sq_candidate": "150001718238",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "IOLANDA ALVES FEITOZA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "IOLANDA ALVES FEITOZA",
+      "party": "PCO",
+      "sq_candidate": "150001718250",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "IOLANDA AMERICO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "IOLANDA AMERICO DA SILVA",
+      "party": "PDT",
+      "sq_candidate": "150001725482",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "RAFAELA CAMARAENSE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ISIS RAFAELA RODRIGUES DA SILVA",
+      "party": "PSB",
+      "sq_candidate": "150001621682",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MIKIKA LEITÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "IVES ROCHA LEITAO",
+      "party": "MDB",
+      "sq_candidate": "150001643337",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "JACÓ MACIEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JACÓ MOREIRA MACIEL",
+      "party": "UNIÃO",
+      "sq_candidate": "150001603194",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PASTOR JADER MEDEIROS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JADER MEDEIROS CLEMENTINO JUNIOR",
+      "party": "PRTB",
+      "sq_candidate": "150001619605",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "JAMERSON FERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JAMERSON FERREIRA DE ALMEIDA MONTEIRO",
+      "party": "PSC",
+      "sq_candidate": "150001612079",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "JENIFFER FELINTRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JENIFFER CIPRIANO FELINTRO",
+      "party": "DC",
+      "sq_candidate": "150001621615",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "JESSYCA LUANA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JESSYCA LUANA PAULINO GONÇALVES",
+      "party": "PATRIOTA",
+      "sq_candidate": "150001718472",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PROFESSOR JOÃO ALBERTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOAO ALBERTO DA CUNHA FILHO",
+      "party": "PRTB",
+      "sq_candidate": "150001619615",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "TITA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOAO BATISTA QUEIROZ DOS SANTOS",
+      "party": "PSB",
+      "sq_candidate": "150001728054",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "DRA JOELMA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOELMA PEDRO DA SILVA",
+      "party": "PSC",
+      "sq_candidate": "150001612083",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "JOELNA FIGUEIREDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOELNA FIGUEIREDO",
+      "party": "PRTB",
+      "sq_candidate": "150001619610",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "JONILDO CAVALCANTI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JONILDO CAVALCANTI DA SILVA FILHO",
+      "party": "PC DO B",
+      "sq_candidate": "150001619536",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "CARLOS GALEGO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE CARLOS FIRMINO DA SILVA",
+      "party": "PODE",
+      "sq_candidate": "150001636670",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "DEDA CLAUDINO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE CLAUDINO ALVES",
+      "party": "MDB",
+      "sq_candidate": "150001643334",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "JOSEPH MEDEIROS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE MEDEIROS DE MORAIS",
+      "party": "AGIR",
+      "sq_candidate": "150001718402",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PINTADO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSELITO OLIVEIRA ROLIM",
+      "party": "PSC",
+      "sq_candidate": "150001612084",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "JOSINALDO SOUSA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSINALDO SOUSA DA SILVA",
+      "party": "PTB",
+      "sq_candidate": "150001619824",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PASTOR JOSINO NETO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSINO JOSÉ DA SILVA NETO",
+      "party": "PTB",
+      "sq_candidate": "150001638938",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "JOSUÉ SOUZA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSUÉ JANUÁRIO SOUZA DA SILVA",
+      "party": "AVANTE",
+      "sq_candidate": "150001643401",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "CARLOS DORNELAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ CARLOS DORNELAS TAVARES CABRAL",
+      "party": "PTB",
+      "sq_candidate": "150001619826",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "JUNIOR DRZINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ DE ARIMATÉIA ALVES GUEDES JÚNIOR",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "150001619547",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "EDSON ALVES",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOSÉ EDSON AZEVEDO ALVES",
+      "party": "PMB",
+      "sq_candidate": "150001718304",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "EDSON ALVES",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ EDSON AZEVEDO ALVES",
+      "party": "PMB",
+      "sq_candidate": "150001737748",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "JOTA FERREIRA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOSÉ FERREIRA",
+      "party": "PMB",
+      "sq_candidate": "150001718310",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "JOTA FERREIRA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ FERREIRA",
+      "party": "PMB",
+      "sq_candidate": "150001737746",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "JOSÉ MARCOS ",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ MARCOS DA SILVA JÚNIOR",
+      "party": "PCO",
+      "sq_candidate": "150001718248",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MARTINS O GARI POETA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ MARTINS DE PAIVA",
+      "party": "PTB",
+      "sq_candidate": "150001619830",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "RICARDINHO GURINHÉM",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOSÉ RICARDO DE SOUZA SILVA",
+      "party": "PMB",
+      "sq_candidate": "150001718309",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "RICARDINHO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOSÉ RICARDO DE SOUZA SILVA",
+      "party": "PMB",
+      "sq_candidate": "150001723469",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "DEDÉ SALES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ RONALDO VIEIRA SALES JUNIOR",
+      "party": "PTB",
+      "sq_candidate": "150001619833",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "WELLINGTON ROBERTO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "JOSÉ WELLINGTON ROBERTO",
+      "party": "PL",
+      "sq_candidate": "150001718233",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "WILSON SANTIAGO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "JOSÉ WILSON SANTIAGO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "150001619548",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "JOYCE CALIXTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOYCE RAFAELA SOARES CALIXTO",
+      "party": "PV",
+      "sq_candidate": "150001619535",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "JOZIVAN ANTERO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOZIVAN ANTERO DE ALMEIDA",
+      "party": "UP",
+      "sq_candidate": "150001609926",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "VIEGAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO BATISTA FREIRE VIEGAS",
+      "party": "PSDB",
+      "sq_candidate": "150001621396",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "JOÃO PAULO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO PAULO FERREIRA",
+      "party": "PROS",
+      "sq_candidate": "150001728548",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "JULIANNY",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JULIANNY LUÍSA DE ANDRADE OLIVEIRA",
+      "party": "PODE",
+      "sq_candidate": "150001636668",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PROFESSOR MONTENEGRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JULIERME MONTENEGRO DA SILVA",
+      "party": "AGIR",
+      "sq_candidate": "150001718399",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "KATHELLEM DE JESUS",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "KATHELLEM LAYS DE JESUS OLIVEIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "150001718479",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "KEILLA FERNANDES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "KEILLA JOSELY FERNANDES PEREIRA DA SILVA",
+      "party": "AVANTE",
+      "sq_candidate": "150001726525",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "LAERCIO BRAGA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LAERCIO GONÇALVES BRAGA",
+      "party": "PTB",
+      "sq_candidate": "150001619825",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "LENILDO MORAIS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LENILDO DIAS DE MORAIS",
+      "party": "PT",
+      "sq_candidate": "150001619540",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "LÉO GADELHA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LEONARDO DE MELO GADELHA",
+      "party": "PSC",
+      "sq_candidate": "150001612080",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "LUANNA MOURA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUANNA DE MOURA LIMA",
+      "party": "PSDB",
+      "sq_candidate": "150001621395",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "LUCÉLIO CARTAXO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUCÉLIO CARTAXO PIRES DE SÁ",
+      "party": "PT",
+      "sq_candidate": "150001619533",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "LUIDJI",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "LUIDJI APOLINARIO DE ALBUQUERQUE",
+      "party": "PMN",
+      "sq_candidate": "150001639524",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ARAÚJO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIZ ALBERTO DE SOUZA ARAÚJO",
+      "party": "REDE",
+      "sq_candidate": "150001621545",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "LUIZ MIGUEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUIZ ALBERTO GOMES MIGUEL",
+      "party": "PV",
+      "sq_candidate": "150001619534",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "LUIZ COUTO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "LUIZ ALBUQUERQUE COUTO",
+      "party": "PT",
+      "sq_candidate": "150001619538",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "GOBIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIZ ANTONIO LUCIO RANGEL",
+      "party": "MDB",
+      "sq_candidate": "150001643338",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MALBA DO POVO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MALBATAHAN PINTO FILGUEIRAS NETO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "150001620415",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MANOEL ISIDRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MANOEL ISIDRO DOS SANTOS NETO",
+      "party": "PSB",
+      "sq_candidate": "150001621676",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MANUELA SANTANA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MANUELA MOISES DE SANTANA",
+      "party": "PMB",
+      "sq_candidate": "150001718311",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MANUELA SANTANA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MANUELA MOISES DE SANTANA",
+      "party": "PMB",
+      "sq_candidate": "150001723470",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MARCELA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCELA KELLY DE VASCONCELOS",
+      "party": "REDE",
+      "sq_candidate": "150001621539",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "GAROTINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCELO ARAÚJO DE LIMA FILHO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "150001619549",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MARCIA HENRIQUES",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MARCIA HENRIQUES DOS SANTOS",
+      "party": "PDT",
+      "sq_candidate": "150001718123",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "DRA MÁRCIA RIBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCIA RIBEIRO BARBOSA",
+      "party": "MDB",
+      "sq_candidate": "150001643339",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MARCOS DINIZ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCOS ANTÔNIO NASCIMENTO DINIZ",
+      "party": "REDE",
+      "sq_candidate": "150001621544",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MARCOS PESAUTO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MARCOS OLIVEIRA",
+      "party": "PDT",
+      "sq_candidate": "150001718127",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MARCOS CAVALCANTI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCOS VICENTE CAVALCANTI",
+      "party": "PSB",
+      "sq_candidate": "150001621677",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "CICERA SANTOS",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MARIA CICERA DOS SANTOS",
+      "party": "PMN",
+      "sq_candidate": "150001639525",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "LIA LOURENÇO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA DAS GRAÇAS DA SILVA LOURENÇO",
+      "party": "PTB",
+      "sq_candidate": "150001619827",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MARIA DE FATIMA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA DE FATIMA CEZAR DE SOUSA",
+      "party": "PROS",
+      "sq_candidate": "150001728550",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PRETA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA DE FÁTIMA ARAÚJO SOARES",
+      "party": "REDE",
+      "sq_candidate": "150001621540",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "LANA DANTAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA EVANGERLÂNIA DANTAS",
+      "party": "REDE",
+      "sq_candidate": "150001621548",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "LETICIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA JOSE BELO DA SILVA",
+      "party": "AVANTE",
+      "sq_candidate": "150001643397",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MAZÉ EXCURSÕES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA JOSÉ SILVA DOS SANTOS",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "150001620424",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "CABO LÚCIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA LÚCIA SALDANHA DE SOUSA",
+      "party": "PRTB",
+      "sq_candidate": "150001619604",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "NÍCIA CATÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA NÍCIA CATÃO AGUIAR",
+      "party": "AGIR",
+      "sq_candidate": "150001718396",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "SANDRA MARROCOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA SANDRA PEREIRA DE MARROCOS",
+      "party": "PSB",
+      "sq_candidate": "150001621687",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "SILVIA DA PESCA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA SILVA DA CUNHA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "150001619550",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MARILIA GOMES",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MARILIA DOS SANTOS GOMES",
+      "party": "PMB",
+      "sq_candidate": "150001718307",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MARILIA GOMES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARILIA DOS SANTOS GOMES",
+      "party": "PMB",
+      "sq_candidate": "150001723465",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MARINA VENÂNCIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARINA FARIAS PALMEIRA VENÂNCIO",
+      "party": "PSC",
+      "sq_candidate": "150001612085",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "SANDRO GALVÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIO ALESSANDRO DA SILVA GALVÃO",
+      "party": "PTB",
+      "sq_candidate": "150001619831",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MARMUTHE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARMUTHE DE SOUZA CAVALCANTI",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "150001619551",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MARÍLIA DANTAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARÍLIA DE ALMEIDA DANTAS",
+      "party": "UNIÃO",
+      "sq_candidate": "150001603192",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MAURÍCIO JOSÉ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MAURÍCIO JOSÉ ALVES PEREIRA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "150001620421",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MAYANNE BASTOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MAYANNE BASTOS MAIA LORENZO",
+      "party": "PDT",
+      "sq_candidate": "150001718121",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MÉRCIO FRANKLIN",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MERCIO FRANKLIN DA SILVA SOUZA",
+      "party": "PTB",
+      "sq_candidate": "150001619832",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MILTON DANTUNES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MILTON JOSÉ DE SOUZA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "150001620426",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MILTON LÚCIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MILTON LUCIO FILHO",
+      "party": "MDB",
+      "sq_candidate": "150001643340",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MOISÉS GIRRÔ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MOISES MENEZES GEHO",
+      "party": "PRTB",
+      "sq_candidate": "150001619606",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MORGANA MACENA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MORGANA MACENA DE SANTANA",
+      "party": "PRTB",
+      "sq_candidate": "150001619607",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "CANTORA MUNIQUE MARINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MUNIQUE MARINHO DE LIMA ROLIM",
+      "party": "PL",
+      "sq_candidate": "150001718228",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PROFESSOR MÁRCIO CANIELLO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MÁRCIO DE MATOS CANIELLO",
+      "party": "PT",
+      "sq_candidate": "150001619541",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "NARA MARQUES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "NARA MARQUES RIBEIRO",
+      "party": "PP",
+      "sq_candidate": "150001612076",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "NICOLA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NICOLA MAJORANA LOMONACO SEGUNDO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "150001620419",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "OSVALDO OLIVEIRA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "OSVALDO SANTOS DE OLIVEIRA",
+      "party": "AGIR",
+      "sq_candidate": "150001718403",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PATRICK DORNELES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PATRICK TEIXEIRA DORNELES PIRES",
+      "party": "PSC",
+      "sq_candidate": "150001612088",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PAULO GAYOSO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PAULO EDUARDO GOMES LOUREIRO GAYOSO",
+      "party": "PSDB",
+      "sq_candidate": "150001621392",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PEDRO JR BARATA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PEDRO HAROLDO DE SOUZA JÚNIOR",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "150001620418",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PEDRO CHAVES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PEDRO MARCOS DOS SANTOS CHAVES",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "150001620417",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PEDRO ABEHINHA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "PEDRO PONTES DE ALCANTARA",
+      "party": "PMB",
+      "sq_candidate": "150001718312",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PEDRO ABELHINHA PONTE ALCÂNTAR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PEDRO PONTES DE ALCÂNTARA",
+      "party": "PMB",
+      "sq_candidate": "150001723466",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PÂMELA BÓRIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PÂMELA MONIQUE CARDOSO BÓRIO",
+      "party": "PSC",
+      "sq_candidate": "150001612081",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "RADA CARLOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RADAMÉS CARLOS RODRIGUES DA SILVA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "150001620416",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "RADAMÉS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RADAMÉS CÂNDIDO ALVES DO VALE",
+      "party": "UP",
+      "sq_candidate": "150001609925",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PROFESSOR DR. RAFAEL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RAFAEL DE LIMA RODRIGUES",
+      "party": "AGIR",
+      "sq_candidate": "150001718404",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "RAFAFÁ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAFAEL PEREIRA SOUSA",
+      "party": "UNIÃO",
+      "sq_candidate": "150001603197",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "RAFAELLA BRONZEADO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RAFAELLA REZENDE BRONZEADO DE CARVALHO VANDERLEI",
+      "party": "MDB",
+      "sq_candidate": "150001643335",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "RAPHAEL TCHUTCHUCA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAPHAEL JOSE DO NASCIMENTO FONSECA",
+      "party": "PL",
+      "sq_candidate": "150001718231",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "RAQUEL SANTANA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAQUEL AMARAL DE SANTANA BEZERRA",
+      "party": "PL",
+      "sq_candidate": "150001718237",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "RICARDO ALEXANDRE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RICARDO ALEXANDRE ARAUJO",
+      "party": "PRTB",
+      "sq_candidate": "150001619612",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "RICARDO BARBOSA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RICARDO BARBOSA",
+      "party": "PSB",
+      "sq_candidate": "150001621684",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "RICARDO MAIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RICARDO MAIA DE OLIVEIRA",
+      "party": "PL",
+      "sq_candidate": "150001729659",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "BARÃO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RICARDO OLIVEIRA DA SILVA CRUZ",
+      "party": "PROS",
+      "sq_candidate": "150001615546",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MYRA MARINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RIWALMYRA MARINHO RIBEIRO",
+      "party": "PC DO B",
+      "sq_candidate": "150001619542",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ROBERTO LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROBERTO CARLOS DE ALMEIDA LIMA",
+      "party": "PATRIOTA",
+      "sq_candidate": "150001718475",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "BETINHO DA RS",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ROBERTO DA SILVA",
+      "party": "PDT",
+      "sq_candidate": "150001718122",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ROBERTO TUAREGS",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROBERTO LUCIO DE OLIVEIRA DIAS",
+      "party": "PMB",
+      "sq_candidate": "150001718303",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "RANIERY PAULINO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROBERTO RANIERY DE AQUINO PAULINO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "150001619552",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "RODRIGO NÓBREGA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RODRIGO DE QUEIROZ NÓBREGA",
+      "party": "AGIR",
+      "sq_candidate": "150001718398",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "RODRIGO ROLIM",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RODRIGO DOS SANTOS ROLIM",
+      "party": "AVANTE",
+      "sq_candidate": "150001643399",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ROMERO RODRIGUES",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ROMERO RODRIGUES VEIGA",
+      "party": "PSC",
+      "sq_candidate": "150001612086",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ROMEU LEMOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROMEU PRAZERES DE LEMOS",
+      "party": "PL",
+      "sq_candidate": "150001718232",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ROSE EMANUELE",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ROSE EMANUELE RAMOS SOARES",
+      "party": "PMB",
+      "sq_candidate": "150001718313",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ROSE EMANUELE",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROSE EMANUELE RAMOS SOARES",
+      "party": "PMB",
+      "sq_candidate": "150001737747",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "IRMÃO ROSIEL ALVES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROSIEL ALVES DOS SANTOS",
+      "party": "AVANTE",
+      "sq_candidate": "150001643398",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ROSILDA SOARES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSILDA DE FÁTIMA SOARES DA SILVA",
+      "party": "PT",
+      "sq_candidate": "150001619531",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "RUBENS NASCIMENTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RUBENS LOPES DO NASCIMENTO DE MELO FERREIRA",
+      "party": "PSC",
+      "sq_candidate": "150001612087",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MISSIONÁRIA JANE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RUCIJANE DE LIMA",
+      "party": "UNIÃO",
+      "sq_candidate": "150001603202",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "IRMÃ RUTE NERI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RUTE NERI DE FREITAS SANTOS",
+      "party": "PL",
+      "sq_candidate": "150001718230",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "RUY CARNEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "RUY MANUEL CARNEIRO BARBOSA DE AÇA BELCHIOR",
+      "party": "PSC",
+      "sq_candidate": "150001612089",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "SAMANDA FERREIRA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "SAMANDA FERREIRA MACHADO",
+      "party": "PMB",
+      "sq_candidate": "150001718302",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "SAULO PORTO LAMPIÃO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "SAULO PORTO DE OLIVEIRA",
+      "party": "PMB",
+      "sq_candidate": "150001718306",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "SAULO PORTO LAMPIÃO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SAULO PORTO DE OLIVEIRA",
+      "party": "PMB",
+      "sq_candidate": "150001737750",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PASTORA RAMINHA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SEVERINA DE CARVALHO ROSENDO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "150001620423",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "SEVERINO XELECO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SEVERINO FRANCISCO DA SILVA FILHO",
+      "party": "PATRIOTA",
+      "sq_candidate": "150001718474",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "SILVANA PILIPENKO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "SILVANA VICENTE PILIPENKO",
+      "party": "PMB",
+      "sq_candidate": "150001718305",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "SILVANA PILIPENKO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SILVANA VICENTE PILIPENKO",
+      "party": "PMB",
+      "sq_candidate": "150001737749",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "SILVIO SOARES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SILVIO DIAS SOARES",
+      "party": "PATRIOTA",
+      "sq_candidate": "150001718476",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "SUANA MELO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SUANA GUARANI DE MELO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "150001619553",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "TARCIO TEIXEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "TARCIO HOLANDA TEIXEIRA",
+      "party": "PSOL",
+      "sq_candidate": "150001621541",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "DRA TATIANA MEDEIROS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "TATIANA DE OLIVEIRA MEDEIROS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "150001619554",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PIERRE",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "THALES PIERRE CABRAL LIMA",
+      "party": "PP",
+      "sq_candidate": "150001612077",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "THALITA LOPES",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "THALITA SIBELLE SANTOS LOPES DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "150001718473",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "VAGNER LACERDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VAGNE LACERDA LINS",
+      "party": "PATRIOTA",
+      "sq_candidate": "150001718477",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "VALDIR TRINDADE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VALDIR TRINDADE DOS SANTOS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "150001619555",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "VALTEMBERG ALVES DE ALMEIDA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VALTEMBERG ALVES DE ALMEIDA",
+      "party": "PCO",
+      "sq_candidate": "150001718249",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "VITAL FARIAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VITAL FARIAS",
+      "party": "AVANTE",
+      "sq_candidate": "150001643404",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "VITÓRIA PODER DELAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VITÓRIA OHARA MEIRELES DIAS",
+      "party": "UP",
+      "sq_candidate": "150001609927",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ZOIAO DA PARAIBA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WALBER DA SILVA RIBEIRO",
+      "party": "PSB",
+      "sq_candidate": "150001621685",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "WALTER BRITO NETO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WALTER CORREIA DE BRITO NETO",
+      "party": "MDB",
+      "sq_candidate": "150001643341",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "WILMA SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WILMA HERCILIA SANTOS DA SILVA",
+      "party": "AGIR",
+      "sq_candidate": "150001718401",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "WILSINHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WILSON DE OLIVEIRA GOMES FILHO",
+      "party": "PL",
+      "sq_candidate": "150001718236",
+      "state": "PB"
+    }
+  ],
+  "count": 251,
+  "position": "deputado-federal",
+  "uf": "PB"
+}

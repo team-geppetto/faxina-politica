@@ -1,0 +1,61 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ACM NETO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO CARLOS PEIXOTO DE MAGALHÃES NETO",
+      "party": "UNIÃO",
+      "sq_candidate": "50001609248",
+      "state": "BA"
+    },
+    {
+      "ballot_name": "GIOVANI DAMICO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GIOVANI DAMICO",
+      "party": "PCB",
+      "sq_candidate": "50001719849",
+      "state": "BA"
+    },
+    {
+      "ballot_name": "JERÔNIMO",
+      "candidacy_status": "APTO",
+      "election_result": "2º TURNO",
+      "name": "JERÔNIMO RODRIGUES SOUZA",
+      "party": "PT",
+      "sq_candidate": "50001603638",
+      "state": "BA"
+    },
+    {
+      "ballot_name": "JOÃO ROMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO INÁCIO RIBEIRO ROMA NETO",
+      "party": "PL",
+      "sq_candidate": "50001604884",
+      "state": "BA"
+    },
+    {
+      "ballot_name": "KLEBER ROSA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "KLEBER ROSA DE SOUZA",
+      "party": "PSOL",
+      "sq_candidate": "50001600527",
+      "state": "BA"
+    },
+    {
+      "ballot_name": "MARCELO MILLET",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCELO MILLET OLIVEIRA",
+      "party": "PCO",
+      "sq_candidate": "50001695915",
+      "state": "BA"
+    }
+  ],
+  "count": 6,
+  "position": "governador",
+  "uf": "BA"
+}

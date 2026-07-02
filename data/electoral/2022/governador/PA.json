@@ -1,0 +1,88 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ADOLFO OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADOLFO DA COSTA OLIVEIRA NETO",
+      "party": "PSOL",
+      "sq_candidate": "140001650094",
+      "state": "PA"
+    },
+    {
+      "ballot_name": "DR. FELIPE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FELIPE AUGUSTO FRANCISCO BORGES",
+      "party": "PRTB",
+      "sq_candidate": "140001721579",
+      "state": "PA"
+    },
+    {
+      "ballot_name": "HELDER",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "HELDER ZAHLUTH BARBALHO",
+      "party": "MDB",
+      "sq_candidate": "140001651993",
+      "state": "PA"
+    },
+    {
+      "ballot_name": "CLEBER RABELO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ CLEBER BARROS RABELO",
+      "party": "PSTU",
+      "sq_candidate": "140001650519",
+      "state": "PA"
+    },
+    {
+      "ballot_name": "ZEQUINHA MARINHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ DA CRUZ MARINHO",
+      "party": "PL",
+      "sq_candidate": "140001596649",
+      "state": "PA"
+    },
+    {
+      "ballot_name": "MAJOR MARCONY",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LEONARDO MARCONY PEREIRA MACEDO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "140001721685",
+      "state": "PA"
+    },
+    {
+      "ballot_name": "PAULO ROSEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PAULO CEZAR FIGUEIREDO AFFONSO",
+      "party": "AGIR",
+      "sq_candidate": "140001721635",
+      "state": "PA"
+    },
+    {
+      "ballot_name": "SHIRLEY HELENA ROLIM DE SOUZA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "SHIRLEY HELENA ROLIM DE SOUZA",
+      "party": "PROS",
+      "sq_candidate": "140001723383",
+      "state": "PA"
+    },
+    {
+      "ballot_name": "SOFIA COUTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SOFIA DE ALMEIDA COUTO",
+      "party": "PMB",
+      "sq_candidate": "140001723385",
+      "state": "PA"
+    }
+  ],
+  "count": 9,
+  "position": "governador",
+  "uf": "PA"
+}

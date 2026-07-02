@@ -1,0 +1,1301 @@
+{
+  "count": 81,
+  "senators": [
+    {
+      "birth_date": "1976-10-23",
+      "civil_name": "Alan Rick Miranda",
+      "email": "sen.alanrick@senado.leg.br",
+      "id": 5672,
+      "name": "Alan Rick",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Teotônio Vilela Gabinete 05"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5672",
+      "party": "REPUBLICANOS",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5672.jpg",
+      "social_media": [],
+      "state": "AC",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1975-04-03",
+      "civil_name": "Alessandro Vieira",
+      "email": "sen.alessandrovieira@senado.leg.br",
+      "id": 5982,
+      "name": "Alessandro Vieira",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Affonso Arinos Gabinete 08"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5982",
+      "party": "MDB",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5982.jpg",
+      "social_media": [],
+      "state": "SE",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1984-05-11",
+      "civil_name": "Ana Paula Dias Lobato Nova Alves",
+      "email": "sen.anapaulalobato@senado.leg.br",
+      "id": 6358,
+      "name": "Ana Paula Lobato",
+      "office": {
+        "address": "Senado Federal Anexo 1  16º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6358",
+      "party": "PSB",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6358.jpg",
+      "social_media": [],
+      "state": "MA",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1958-05-03",
+      "civil_name": "Angelo Mario Coronel de Azevedo Martins",
+      "email": "sen.angelocoronel@senado.leg.br",
+      "id": 5967,
+      "name": "Angelo Coronel",
+      "office": {
+        "address": "Senado Federal Anexo 1  7º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5967",
+      "party": "REPUBLICANOS",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5967.jpg",
+      "social_media": [],
+      "state": "BA",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1963-03-11",
+      "civil_name": "Marcos Cesar Pontes",
+      "email": "sen.astronautamarcospontes@senado.leg.br",
+      "id": 6009,
+      "name": "Astronauta Marcos Pontes",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Nilo Coelho Pavimento Térreo Gabinete 08"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6009",
+      "party": "PL",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6009.jpg",
+      "social_media": [],
+      "state": "SP",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1969-06-20",
+      "civil_name": "José Roberto Oliveira Faro",
+      "email": "sen.betofaro@senado.leg.br",
+      "id": 4639,
+      "name": "Beto Faro",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Teotônio Vilela Gabinete 08"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/4639",
+      "party": "PT",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador4639.jpg",
+      "social_media": [],
+      "state": "PA",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1968-06-03",
+      "civil_name": "Camilo Sobreira de Santana",
+      "email": "sen.camilosantana@senado.leg.br",
+      "id": 6336,
+      "name": "Camilo Santana",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Teotônio Vilela Gabinete 14"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6336",
+      "party": "PT",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6336.jpg",
+      "social_media": [],
+      "state": "CE",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1969-10-19",
+      "civil_name": "Carlos Henrique Baqueta Fávaro",
+      "email": "sen.carlosfavaro@senado.leg.br",
+      "id": 6295,
+      "name": "Carlos Fávaro",
+      "office": {
+        "address": "Senado Federal Anexo 2 Ala Teotônio Vilela Gabinete 15"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6295",
+      "party": "PSD",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6295.jpg",
+      "social_media": [],
+      "state": "MT",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1973-07-02",
+      "civil_name": "Carlos Francisco Portinho",
+      "email": "sen.carlosportinho@senado.leg.br",
+      "id": 5936,
+      "name": "Carlos Portinho",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Teotônio Vilela Gabinete 19"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5936",
+      "party": "PL",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5936.jpg",
+      "social_media": [],
+      "state": "RJ",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1963-03-22",
+      "civil_name": "Carlos Alberto Dias Viana",
+      "email": "sen.carlosviana@senado.leg.br",
+      "id": 5990,
+      "name": "Carlos Viana",
+      "office": {
+        "address": "Senado Federal Anexo 1  10º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5990",
+      "party": "PSD",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5990.jpg",
+      "social_media": [],
+      "state": "MG",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1951-04-23",
+      "civil_name": "Francisco de Assis Rodrigues",
+      "email": "sen.chicorodrigues@senado.leg.br",
+      "id": 470,
+      "name": "Chico Rodrigues",
+      "office": {
+        "address": "Senado Federal Edifício Principal  1º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/470",
+      "party": "PSB",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador470.jpg",
+      "social_media": [],
+      "state": "RR",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1963-04-27",
+      "civil_name": "Cid Ferreira Gomes",
+      "email": "sen.cidgomes@senado.leg.br",
+      "id": 5973,
+      "name": "Cid Gomes",
+      "office": {
+        "address": "Senado Federal Edifício Principal   Ala Dinarte Mariz Gabinete 04"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5973",
+      "party": "PSB",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5973.jpg",
+      "social_media": [],
+      "state": "CE",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1968-11-21",
+      "civil_name": "Ciro Nogueira Lima Filho",
+      "email": "sen.cironogueira@senado.leg.br",
+      "id": 739,
+      "name": "Ciro Nogueira",
+      "office": {
+        "address": "Senado Federal Anexo 1  3º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/739",
+      "party": "PP",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador739.jpg",
+      "social_media": [],
+      "state": "PI",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1982-04-15",
+      "civil_name": "Cleiton Gontijo de Azevedo",
+      "email": "sen.cleitinho@senado.leg.br",
+      "id": 6337,
+      "name": "Cleitinho",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Teotônio Vilela Gabinete 17"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6337",
+      "party": "REPUBLICANOS",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6337.jpg",
+      "social_media": [],
+      "state": "MG",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1948-05-16",
+      "civil_name": "Confúcio Aires Moura",
+      "email": "sen.confuciomoura@senado.leg.br",
+      "id": 475,
+      "name": "Confúcio Moura",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Tancredo Neves Gabinete 56"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/475",
+      "party": "MDB",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador475.jpg",
+      "social_media": [],
+      "state": "RO",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1964-03-11",
+      "civil_name": "Damares Regina Alves",
+      "email": "sen.damaresalves@senado.leg.br",
+      "id": 6335,
+      "name": "Damares Alves",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Teotônio Vilela Gabinete 04"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6335",
+      "party": "REPUBLICANOS",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6335.jpg",
+      "social_media": [],
+      "state": "DF",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1972-03-26",
+      "civil_name": "Daniella Velloso Borges Ribeiro",
+      "email": "sen.daniellaribeiro@senado.leg.br",
+      "id": 5998,
+      "name": "Daniella Ribeiro",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Teotônio Vilela Gabinete 13"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5998",
+      "party": "PP",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5998.jpg",
+      "social_media": [],
+      "state": "PB",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1977-06-19",
+      "civil_name": "David Samuel Alcolumbre Tobelem",
+      "email": "sen.davialcolumbre@senado.leg.br",
+      "id": 3830,
+      "name": "Davi Alcolumbre",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Affonso Arinos Gabinete 10"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/3830",
+      "party": "UNIÃO",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador3830.jpg",
+      "social_media": [],
+      "state": "AP",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1957-06-19",
+      "civil_name": "Hiran Manuel Gonçalves da Silva",
+      "email": "sen.drhiran@senado.leg.br",
+      "id": 5793,
+      "name": "Dr. Hiran",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Affonso Arinos Gabinete 06"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5793",
+      "party": "PP",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5793.jpg",
+      "social_media": [],
+      "state": "RR",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1964-08-28",
+      "civil_name": "Eudocia Maria Holanda de Araujo Caldas",
+      "email": "sen.draeudocia@senado.leg.br",
+      "id": 5906,
+      "name": "Dra. Eudócia",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Affonso Arinos Gabinete 07"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5906",
+      "party": "PSDB",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5906.jpg",
+      "social_media": [],
+      "state": "AL",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1960-12-06",
+      "civil_name": "Carlos Eduardo de Souza Braga",
+      "email": "sen.eduardobraga@senado.leg.br",
+      "id": 4994,
+      "name": "Eduardo Braga",
+      "office": {
+        "address": "Senado Federal Anexo 1  12º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/4994",
+      "party": "MDB",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador4994.jpg",
+      "social_media": [],
+      "state": "AM",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1972-09-25",
+      "civil_name": "Luis Eduardo Grangeiro Girão",
+      "email": "sen.eduardogirao@senado.leg.br",
+      "id": 5976,
+      "name": "Eduardo Girão",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Teotônio Vilela Gabinete 21"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5976",
+      "party": "NOVO",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5976.jpg",
+      "social_media": [],
+      "state": "CE",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1966-04-28",
+      "civil_name": "Carlos Eduardo Torres Gomes",
+      "email": "sen.eduardogomes@senado.leg.br",
+      "id": 3777,
+      "name": "Eduardo Gomes",
+      "office": {
+        "address": "Senado Federal Anexo 1  5º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/3777",
+      "party": "PL",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador3777.jpg",
+      "social_media": [],
+      "state": "TO",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1979-03-18",
+      "civil_name": "Efraim de Araújo Morais Filho",
+      "email": "sen.efraimfilho@senado.leg.br",
+      "id": 4642,
+      "name": "Efraim Filho",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Teotônio Vilela Gabinete 01"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/4642",
+      "party": "PL",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador4642.jpg",
+      "social_media": [],
+      "state": "PB",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1977-02-27",
+      "civil_name": "Eliziane Pereira Gama Melo",
+      "email": "sen.elizianegama@senado.leg.br",
+      "id": 5718,
+      "name": "Eliziane Gama",
+      "office": {
+        "address": "Senado Federal Anexo 2   Pavimento Térreo "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5718",
+      "party": "PSD",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5718.jpg",
+      "social_media": [],
+      "state": "MA",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1947-12-21",
+      "civil_name": "Esperidião Amin Helou Filho",
+      "email": "sen.esperidiaoamin@senado.leg.br",
+      "id": 22,
+      "name": "Esperidião Amin",
+      "office": {
+        "address": "Senado Federal Anexo 2  Pavimento Térreo ALA NILO COELHO Gabinete 02"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/22",
+      "party": "PP",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador22.jpg",
+      "social_media": [],
+      "state": "SC",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1966-06-20",
+      "civil_name": "Fabiano Contarato",
+      "email": "sen.fabianocontarato@senado.leg.br",
+      "id": 5953,
+      "name": "Fabiano Contarato",
+      "office": {
+        "address": "Senado Federal Anexo 1  13º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5953",
+      "party": "PT",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5953.jpg",
+      "social_media": [],
+      "state": "ES",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1959-04-14",
+      "civil_name": "Fernando Antonio Caminha Dueire",
+      "email": "sen.fernandodueire@senado.leg.br",
+      "id": 5917,
+      "name": "Fernando Dueire",
+      "office": {
+        "address": "Senado Federal Anexo 1  4º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5917",
+      "party": "PSD",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5917.jpg",
+      "social_media": [],
+      "state": "PE",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1950-11-09",
+      "civil_name": "Flávio José Arns",
+      "email": "sen.flavioarns@senado.leg.br",
+      "id": 345,
+      "name": "Flávio Arns",
+      "office": {
+        "address": "Senado Federal Edifício Principal   Ala Dinarte Mariz Gabinete 02"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/345",
+      "party": "PSB",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador345.jpg",
+      "social_media": [],
+      "state": "PR",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1981-04-30",
+      "civil_name": "Flávio Nantes Bolsonaro",
+      "email": "sen.flaviobolsonaro@senado.leg.br",
+      "id": 5894,
+      "name": "Flávio Bolsonaro",
+      "office": {
+        "address": "Senado Federal Anexo 1  17º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5894",
+      "party": "PL",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5894.jpg",
+      "social_media": [],
+      "state": "RJ",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1973-06-26",
+      "civil_name": "Alexandre Luiz Giordano",
+      "email": "sen.giordano@senado.leg.br",
+      "id": 6008,
+      "name": "Giordano",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Teotônio Vilela Gabinete 07"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6008",
+      "party": "PODEMOS",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6008.jpg",
+      "social_media": [],
+      "state": "SP",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1953-08-15",
+      "civil_name": "Antonio Hamilton Martins Mourão",
+      "email": "sen.hamiltonmourao@senado.leg.br",
+      "id": 6341,
+      "name": "Hamilton Mourão",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Alexandre Costa Pavimento Térreo Gabinete 03"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6341",
+      "party": "REPUBLICANOS",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6341.jpg",
+      "social_media": [],
+      "state": "RS",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1958-04-03",
+      "civil_name": "Hermes Artur Klann",
+      "email": "sen.hermesklann@senado.leg.br",
+      "id": 6381,
+      "name": "Hermes Klann",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Teotônio Vilela Gabinete 16"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6381",
+      "party": "PL",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6381.jpg",
+      "social_media": [],
+      "state": "SC",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1957-07-07",
+      "civil_name": "Humberto Sérgio Costa Lima",
+      "email": "sen.humbertocosta@senado.leg.br",
+      "id": 5008,
+      "name": "Humberto Costa",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Ruy Carneiro Gabinete 01"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5008",
+      "party": "PT",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5008.jpg",
+      "social_media": [],
+      "state": "PE",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1983-02-03",
+      "civil_name": "Irajá Silvestre Filho",
+      "email": "sen.iraja@senado.leg.br",
+      "id": 5385,
+      "name": "Irajá",
+      "office": {
+        "address": "Senado Federal Anexo 1  21º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5385",
+      "party": "PSD",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5385.jpg",
+      "social_media": [],
+      "state": "TO",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1943-05-28",
+      "civil_name": "Ivete Marli Appel da Silveira",
+      "email": "sen.ivetedasilveira@senado.leg.br",
+      "id": 6010,
+      "name": "Ivete da Silveira",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Tancredo Neves Gabinete 50"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6010",
+      "party": "MDB",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6010.jpg",
+      "social_media": [],
+      "state": "SC",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1956-04-07",
+      "civil_name": "Izalci Lucas Ferreira",
+      "email": "sen.izalcilucas@senado.leg.br",
+      "id": 4770,
+      "name": "Izalci Lucas",
+      "office": {
+        "address": "Senado Federal Anexo 1  11º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/4770",
+      "party": "PL",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador4770.jpg",
+      "social_media": [],
+      "state": "DF",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1944-10-27",
+      "civil_name": "Jader Fontenelle Barbalho",
+      "email": "sen.jaderbarbalho@senado.leg.br",
+      "id": 35,
+      "name": "Jader Barbalho",
+      "office": {
+        "address": "Senado Federal Anexo 1  2º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/35",
+      "party": "MDB",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador35.jpg",
+      "social_media": [],
+      "state": "PA",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1961-04-26",
+      "civil_name": "Jaime Maximino Bagattoli",
+      "email": "sen.jaimebagattoli@senado.leg.br",
+      "id": 6340,
+      "name": "Jaime Bagattoli",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Teotônio Vilela Gabinete 23"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6340",
+      "party": "PL",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6340.jpg",
+      "social_media": [],
+      "state": "RO",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1951-03-16",
+      "civil_name": "Jaques Wagner",
+      "email": "sen.jaqueswagner@senado.leg.br",
+      "id": 581,
+      "name": "Jaques Wagner",
+      "office": {
+        "address": "Senado Federal Anexo 1  23º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/581",
+      "party": "PT",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador581.jpg",
+      "social_media": [],
+      "state": "BA",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1951-09-13",
+      "civil_name": "Jayme Veríssimo de Campos",
+      "email": "sen.jaymecampos@senado.leg.br",
+      "id": 4531,
+      "name": "Jayme Campos",
+      "office": {
+        "address": "Senado Federal Anexo II Bloco A Térreo Ala Affonso Arinos Gabinete 09"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/4531",
+      "party": "UNIÃO",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador4531.jpg",
+      "social_media": [],
+      "state": "MT",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1961-01-20",
+      "civil_name": "Jorge Kajuru Reis da Costa Nasser",
+      "email": "sen.jorgekajuru@senado.leg.br",
+      "id": 5895,
+      "name": "Jorge Kajuru",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Nilo Coelho 1º Pavimento Gabinete 10"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5895",
+      "party": "PSB",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5895.jpg",
+      "social_media": [],
+      "state": "GO",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1960-12-05",
+      "civil_name": "Antônia Jussara Gomes Alves Sousa Lima",
+      "email": "sen.jussaralima@senado.leg.br",
+      "id": 6369,
+      "name": "Jussara Lima",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Ruy Carneiro Gabinete 04"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6369",
+      "party": "PSD",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6369.jpg",
+      "social_media": [],
+      "state": "PI",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1959-04-15",
+      "civil_name": "Laércio José de Oliveira",
+      "email": "sen.laerciooliveira@senado.leg.br",
+      "id": 4811,
+      "name": "Laércio Oliveira",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Teotônio Vilela Gabinete 09"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/4811",
+      "party": "PP",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador4811.jpg",
+      "social_media": [],
+      "state": "SE",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1971-09-30",
+      "civil_name": "Leila Gomes de Barros Rêgo",
+      "email": "sen.leilabarros@senado.leg.br",
+      "id": 5979,
+      "name": "Leila Barros",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Teotônio Vilela Gabinete 03"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5979",
+      "party": "PDT",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5979.jpg",
+      "social_media": [],
+      "state": "DF",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1964-11-10",
+      "civil_name": "Luiz Cantuária Barreto",
+      "email": "sen.lucasbarreto@senado.leg.br",
+      "id": 5926,
+      "name": "Lucas Barreto",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Affonso Arinos Gabinete 02"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5926",
+      "party": "PSD",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5926.jpg",
+      "social_media": [],
+      "state": "AP",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1950-09-14",
+      "civil_name": "Luis Carlos Heinze",
+      "email": "sen.luiscarlosheinze@senado.leg.br",
+      "id": 1186,
+      "name": "Luis Carlos Heinze",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Affonso Arinos Gabinete 05"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/1186",
+      "party": "PP",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador1186.jpg",
+      "social_media": [],
+      "state": "RS",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1957-10-16",
+      "civil_name": "Magno Pereira Malta",
+      "email": "sen.magnomalta@senado.leg.br",
+      "id": 631,
+      "name": "Magno Malta",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Teotônio Vilela Gabinete 06"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/631",
+      "party": "PL",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador631.jpg",
+      "social_media": [],
+      "state": "ES",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1967-09-28",
+      "civil_name": "Mara Cristina Gabrilli",
+      "email": "sen.maragabrilli@senado.leg.br",
+      "id": 5376,
+      "name": "Mara Gabrilli",
+      "office": {
+        "address": "Senado Federal Edifício Principal   Ala Antônio Carlos Magalhães Gabinete 05"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5376",
+      "party": "PSD",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5376.jpg",
+      "social_media": [],
+      "state": "SP",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1950-06-09",
+      "civil_name": "Marcelo Costa e Castro",
+      "email": "sen.marcelocastro@senado.leg.br",
+      "id": 742,
+      "name": "Marcelo Castro",
+      "office": {
+        "address": "Senado Federal Anexo 1  14º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/742",
+      "party": "MDB",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador742.jpg",
+      "social_media": [],
+      "state": "PI",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1963-06-28",
+      "civil_name": "Marcio Miguel Bittar",
+      "email": "sen.marciobittar@senado.leg.br",
+      "id": 285,
+      "name": "Marcio Bittar",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Affonso Arinos Gabinete 12"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/285",
+      "party": "PL",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador285.jpg",
+      "social_media": [],
+      "state": "AC",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1978-07-07",
+      "civil_name": "Marcos Rogério da Silva Brito",
+      "email": "sen.marcosrogerio@senado.leg.br",
+      "id": 5422,
+      "name": "Marcos Rogério",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Teotônio Vilela Gabinete 02"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5422",
+      "party": "PL",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5422.jpg",
+      "social_media": [],
+      "state": "RO",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1971-06-15",
+      "civil_name": "Marcos Ribeiro do Val",
+      "email": "sen.marcosdoval@senado.leg.br",
+      "id": 5942,
+      "name": "Marcos do Val",
+      "office": {
+        "address": "Senado Federal Anexo 1  18º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5942",
+      "party": "AVANTE",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5942.jpg",
+      "social_media": [],
+      "state": "ES",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1961-09-05",
+      "civil_name": "Nelson Trad Filho",
+      "email": "sen.nelsinhotrad@senado.leg.br",
+      "id": 5985,
+      "name": "Nelsinho Trad",
+      "office": {
+        "address": "Senado Federal Anexo 1  24º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5985",
+      "party": "PSD",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5985.jpg",
+      "social_media": [],
+      "state": "MS",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1958-08-13",
+      "civil_name": "Omar José Abdel Aziz",
+      "email": "sen.omaraziz@senado.leg.br",
+      "id": 5525,
+      "name": "Omar Aziz",
+      "office": {
+        "address": "Senado Federal Anexo 2   ALA FILINTO MÜLLER Gabinetes 01/03"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5525",
+      "party": "PSD",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5525.jpg",
+      "social_media": [],
+      "state": "AM",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1945-08-12",
+      "civil_name": "Oriovisto Guimaraes",
+      "email": "sen.oriovistoguimaraes@senado.leg.br",
+      "id": 5924,
+      "name": "Oriovisto Guimarães",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Teotônio Vilela Gabinete 25"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5924",
+      "party": "PSDB",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5924.jpg",
+      "social_media": [],
+      "state": "PR",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1947-08-28",
+      "civil_name": "Otto Roberto Mendonça de Alencar",
+      "email": "sen.ottoalencar@senado.leg.br",
+      "id": 5523,
+      "name": "Otto Alencar",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Tancredo Neves Gabinete 51"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5523",
+      "party": "PSD",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5523.jpg",
+      "social_media": [],
+      "state": "BA",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1950-03-15",
+      "civil_name": "Paulo Renato Paim",
+      "email": "sen.paulopaim@senado.leg.br",
+      "id": 825,
+      "name": "Paulo Paim",
+      "office": {
+        "address": "Senado Federal Anexo 1  22º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/825",
+      "party": "PT",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador825.jpg",
+      "social_media": [],
+      "state": "RS",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1955-01-31",
+      "civil_name": "Francisco Plínio Valério Tomaz",
+      "email": "sen.pliniovalerio@senado.leg.br",
+      "id": 5502,
+      "name": "Plínio Valério",
+      "office": {
+        "address": "Senado Federal Anexo 1  25º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5502",
+      "party": "PSDB",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5502.jpg",
+      "social_media": [],
+      "state": "AM",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1964-10-01",
+      "civil_name": "Maria Auxiliadora Seabra Rezende",
+      "email": "sen.professoradorinhaseabra@senado.leg.br",
+      "id": 5386,
+      "name": "Professora Dorinha Seabra",
+      "office": {
+        "address": "Senado Federal Anexo 1  26º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5386",
+      "party": "UNIÃO",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5386.jpg",
+      "social_media": [],
+      "state": "TO",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1972-11-06",
+      "civil_name": "Randolph Frederich Rodrigues Alves",
+      "email": "sen.randolferodrigues@senado.leg.br",
+      "id": 5012,
+      "name": "Randolfe Rodrigues",
+      "office": {
+        "address": "Senado Federal Anexo 1  9º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5012",
+      "party": "PT",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5012.jpg",
+      "social_media": [],
+      "state": "AP",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1955-09-16",
+      "civil_name": "José Renan Vasconcelos Calheiros",
+      "email": "sen.renancalheiros@senado.leg.br",
+      "id": 70,
+      "name": "Renan Calheiros",
+      "office": {
+        "address": "Senado Federal Anexo 1  15º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/70",
+      "party": "MDB",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador70.jpg",
+      "social_media": [],
+      "state": "AL",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1979-10-08",
+      "civil_name": "José Renan Vasconcelos Calheiros Filho",
+      "email": "sen.renanfilho@senado.leg.br",
+      "id": 5207,
+      "name": "Renan Filho",
+      "office": {
+        "address": "Senado Federal Anexo 1  6º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5207",
+      "party": "MDB",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5207.jpg",
+      "social_media": [],
+      "state": "AL",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1978-10-19",
+      "civil_name": "Roberta Leontina Xisto Acioly",
+      "email": "sen.robertaacioly@senado.leg.br",
+      "id": 6025,
+      "name": "Roberta Acioly",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Ruy Carneiro Gabinete 02"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6025",
+      "party": "REPUBLICANOS",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6025.jpg",
+      "social_media": [],
+      "state": "RR",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1976-11-03",
+      "civil_name": "Rodrigo Otavio Soares Pacheco",
+      "email": "sen.rodrigopacheco@senado.leg.br",
+      "id": 5732,
+      "name": "Rodrigo Pacheco",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Teotônio Vilela Gabinete 24"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5732",
+      "party": "PSB",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5732.jpg",
+      "social_media": [],
+      "state": "MG",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1963-11-26",
+      "civil_name": "Rogério Simonetti Marinho",
+      "email": "sen.rogeriomarinho@senado.leg.br",
+      "id": 4694,
+      "name": "Rogerio Marinho",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Teotônio Vilela Gabinete 10"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/4694",
+      "party": "PL",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador4694.jpg",
+      "social_media": [],
+      "state": "RN",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1968-08-02",
+      "civil_name": "Rogério Carvalho Santos",
+      "email": "sen.rogeriocarvalho@senado.leg.br",
+      "id": 5352,
+      "name": "Rogério Carvalho",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Teotônio Vilela Gabinete 12"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5352",
+      "party": "PT",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5352.jpg",
+      "social_media": [],
+      "state": "SE",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1966-01-29",
+      "civil_name": "Romario de Souza Faria",
+      "email": "sen.romario@senado.leg.br",
+      "id": 5322,
+      "name": "Romário",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Nilo Coelho Pavimento Térreo Gabinete 11"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5322",
+      "party": "PL",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5322.jpg",
+      "social_media": [],
+      "state": "RJ",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1972-08-01",
+      "civil_name": "Sergio Fernando Moro",
+      "email": "sen.sergiomoro@senado.leg.br",
+      "id": 6331,
+      "name": "Sergio Moro",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Affonso Arinos Gabinete 04"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6331",
+      "party": "PL",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6331.jpg",
+      "social_media": [],
+      "state": "PR",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1973-06-01",
+      "civil_name": "Soraya Vieira Thronicke",
+      "email": "sen.sorayathronicke@senado.leg.br",
+      "id": 5988,
+      "name": "Soraya Thronicke",
+      "office": {
+        "address": "Senado Federal Edifício Principal   Ala Dinarte Mariz Gabinete 01"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5988",
+      "party": "PSB",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5988.jpg",
+      "social_media": [],
+      "state": "MS",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1977-02-07",
+      "civil_name": "Eann Styvenson Valentim Mendes",
+      "email": "sen.styvensonvalentim@senado.leg.br",
+      "id": 5959,
+      "name": "Styvenson Valentim",
+      "office": {
+        "address": "Senado Federal Anexo 2 Ala Alexandre Costa 1º Pavimento  Gabinete 01"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5959",
+      "party": "PODEMOS",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5959.jpg",
+      "social_media": [],
+      "state": "RN",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1960-04-20",
+      "civil_name": "Sérgio de Oliveira Cunha",
+      "email": "sen.sergiopetecao@senado.leg.br",
+      "id": 4560,
+      "name": "Sérgio Petecão",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Tancredo Neves Gabinete 54"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/4560",
+      "party": "PSD",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador4560.jpg",
+      "social_media": [],
+      "state": "AC",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1951-10-07",
+      "civil_name": "Maria Teresa Leitão de Melo",
+      "email": "sen.teresaleitao@senado.leg.br",
+      "id": 6338,
+      "name": "Teresa Leitão",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Ruy Carneiro Gabinete 03"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6338",
+      "party": "PT",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6338.jpg",
+      "social_media": [],
+      "state": "PE",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1954-07-06",
+      "civil_name": "Tereza Cristina Correa da Costa Dias",
+      "email": "sen.terezacristina@senado.leg.br",
+      "id": 5736,
+      "name": "Tereza Cristina",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Affonso Arinos Gabinete 01"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5736",
+      "party": "PP",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5736.jpg",
+      "social_media": [],
+      "state": "MS",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1962-11-15",
+      "civil_name": "Vanderlan Vieira Cardoso",
+      "email": "sen.vanderlancardoso@senado.leg.br",
+      "id": 5899,
+      "name": "Vanderlan Cardoso",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Affonso Arinos Gabinete 13"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5899",
+      "party": "PSD",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5899.jpg",
+      "social_media": [],
+      "state": "GO",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1970-07-17",
+      "civil_name": "Veneziano Vital do Rêgo Segundo Neto",
+      "email": "sen.venezianovitaldorego@senado.leg.br",
+      "id": 5748,
+      "name": "Veneziano Vital do Rêgo",
+      "office": {
+        "address": "Senado Federal Anexo 1  20º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5748",
+      "party": "MDB",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5748.jpg",
+      "social_media": [],
+      "state": "PB",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1957-06-01",
+      "civil_name": "Wellington Antonio Fagundes",
+      "email": "sen.wellingtonfagundes@senado.leg.br",
+      "id": 1173,
+      "name": "Wellington Fagundes",
+      "office": {
+        "address": "Senado Federal Anexo 1  19º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/1173",
+      "party": "PL",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador1173.jpg",
+      "social_media": [],
+      "state": "MT",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1979-10-08",
+      "civil_name": "Weverton Rocha Marques de Sousa",
+      "email": "sen.wevertonrocha@senado.leg.br",
+      "id": 5411,
+      "name": "Weverton",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Tancredo Neves Gabinete 57"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5411",
+      "party": "PDT",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5411.jpg",
+      "social_media": [],
+      "state": "MA",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1968-06-29",
+      "civil_name": "Wilder Pedro de Morais",
+      "email": "sen.wildermorais@senado.leg.br",
+      "id": 5070,
+      "name": "Wilder Morais",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Alexandre Costa 1º Pavimento Gabinete 21"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5070",
+      "party": "PL",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5070.jpg",
+      "social_media": [],
+      "state": "GO",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1954-11-27",
+      "civil_name": "Zenaide Maia Calado Pereira dos Santos",
+      "email": "sen.zenaidemaia@senado.leg.br",
+      "id": 5783,
+      "name": "Zenaide Maia",
+      "office": {
+        "address": "Senado Federal Anexo 1  8º Pavimento  "
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5783",
+      "party": "PSD",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5783.jpg",
+      "social_media": [],
+      "state": "RN",
+      "status": "Exercício"
+    },
+    {
+      "birth_date": "1959-09-18",
+      "civil_name": "José da Cruz Marinho",
+      "email": "sen.zequinhamarinho@senado.leg.br",
+      "id": 3806,
+      "name": "Zequinha Marinho",
+      "office": {
+        "address": "Senado Federal Anexo 2   Ala Teotônio Vilela Gabinete 18"
+      },
+      "page_url": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/3806",
+      "party": "PODEMOS",
+      "photo_url": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador3806.jpg",
+      "social_media": [],
+      "state": "PA",
+      "status": "Exercício"
+    }
+  ]
+}

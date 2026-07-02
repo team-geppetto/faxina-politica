@@ -1,0 +1,86 @@
+{
+  "count": 8,
+  "deputy_id": 225386,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera o § 5º do art. 35 da Lei.º 15.211 (Estatuto Digital da Criança e do Adolescente) para dispor sobre a competência para aplicação das penalidades previstas no caput.",
+      "id": 2601181,
+      "numero": 349,
+      "outcome": "pending",
+      "theme": "Direito e Justiça",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601181"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei Complementar 187/2021, que dispõe sobre a certificação das entidades beneficentes e regula os procedimentos referentes à imunidade de contribuições à seguridade social, para instituir a categoria CEBAS–Educação Infantil – Creches Privadas, estendendo benefícios condicionados ao cumprimento de requisitos de qualidade, contrapartidas sociais e mecanismos de controle, transparência e fiscalização de gastos.",
+      "id": 2601121,
+      "numero": 17,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601121"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 15.211, de 17 de setembro de 2025, que dispõe sobre a proteção de crianças e de adolescentes em ambientes digitais (Estatuto Digital da Criança e do Adolescente), para estabelecer idade mínima para acesso a redes sociais de acesso aberto.",
+      "id": 2601086,
+      "numero": 330,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601086"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever circunstância agravante nos crimes cometidos contra profissional da educação no exercício de suas funções ou em razão delas.",
+      "id": 2587772,
+      "numero": 5974,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2587772"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera as Leis nº 6.880, de 9 de dezembro de 1980 (Estatuto dos Militares), 3.765, de 4 de maio de 1960, e 13.954, de 16 de dezembro de 2019, para dispor sobre os proventos dos militares inativos, as pensões militares e a transferência para a reserva remunerada.",
+      "id": 2479306,
+      "numero": 4841,
+      "outcome": "withdrawn",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2479306"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o parágrafo único do art. 24 da Lei nº 11.947, de 16 de junho de 2009 que dispõe sobre o atendimento da alimentação escolar e do Programa Dinheiro Direto na Escola aos alunos da educação básica.",
+      "id": 2364474,
+      "numero": 2753,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2364474"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o art. 43 da Lei nº 14.113, de 25 de dezembro de 2020, que regulamenta o Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb) majorando a ponderação do valor anual por aluno em estabelecimentos em tempo integral para 1,50 (um inteiro e cinquenta centésimos).",
+      "id": 2364473,
+      "numero": 2752,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2364473"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Acrescenta o inciso X ao art. 70 da Lei nº 9.394, de 20 de dezembro de 1996 que estabelece as diretrizes e bases da educação nacional.",
+      "id": 2364472,
+      "numero": 2751,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2364472"
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "count": 40,
+  "deputy_id": 220651,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera os art. 150 Constituição Federal para incluir as entidades esportivas sem fins lucrativos.",
+      "id": 2633488,
+      "numero": 15,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2633488"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui medidas de segurança e acessibilidade para o embarque e desembarque de passageiros idosos e pessoas com mobilidade reduzida em aeroportos brasileiros e dá outras providências.",
+      "id": 2630106,
+      "numero": 2893,
+      "outcome": "pending",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630106"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 228 da Constituição Federal para admitir, em caráter excepcional, a redução da maioridade penal em casos de crimes hediondos e de crueldade extrema contra pessoas e animais.",
+      "id": 2623400,
+      "numero": 8,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623400"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre a divulgação gratuita, pelas emissoras de televisão, de informações relativas a pessoas desaparecidas, a título de utilidade pública",
+      "id": 2607914,
+      "numero": 1084,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2607914"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o inciso IX ao art. 225, §º1 da Constituição Federal, a alínea “e” ao inciso II do art. 9º, §3º e o §14 ao art. 9º da Emenda Constitucional 132/2023 para corrigir o tratamento injusto concedido pela Reforma Tributária aos agentes que atuam no setor de reciclagem, desvalorizando os materiais recicláveis e desincentivando a economia circular.",
+      "id": 2557024,
+      "numero": 34,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2557024"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui, no âmbito do território nacional, o Dia de São Miguel Arcanjo, a ser celebrado anualmente no dia 29 de setembro.",
+      "id": 2542169,
+      "numero": 3865,
+      "outcome": "became_law",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2542169"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Revoga dispositivos da Lei nº 14.182, de 12 de julho de 2021, oriundos do Projeto de Lei nº 576, de 2021, que inserem obrigações de contratação compulsória de fontes energéticas específicas, por serem estranhos ao objeto original da proposição, e que geram impactos negativos à modicidade tarifária, à livre iniciativa, à liberdade econômica e à sustentabilidade do setor elétrico.",
+      "id": 2529111,
+      "numero": 3112,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2529111"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui a Rota Turística Nacional da Fé, vinculada ao Programa de Regionalização do Turismo do Ministério do Turismo, e dá outras providências.",
+      "id": 2527940,
+      "numero": 3031,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2527940"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre diretrizes para o estímulo ao turismo acessível e inclusivo para pessoas com Transtorno do Espectro Autista (TEA) em todo o território nacional, e dá outras providências.",
+      "id": 2507509,
+      "numero": 2243,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2507509"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei Complementar nº 75, de 20 de maio de 1993, para incluir no rol de competência do Ministério Público da União a proteção dos direitos e interesses coletivos do nascituro.",
+      "id": 2497080,
+      "numero": 90,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2497080"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui e reconhece o município de Campina Grande, no Estado da Paraíba, como a cidade que reúne o maior número de famílias cristãs no período do Carnaval no Brasil, em razão de eventos cristãos.",
+      "id": 2485911,
+      "numero": 756,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485911"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta a Resolução nº 258, de 23 de dezembro de 2024, do Conselho Nacional dos Direitos da Criança e do Adolescente (CONANDA), que “dispõe sobre o atendimento de crianças e adolescentes vítimas de violência sexual e a garantia dos seus direitos”.",
+      "id": 2482524,
+      "numero": 48,
+      "outcome": "archived",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482524"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a criação e regulamentação de cordões identificadores para pessoas com Transtorno do Espectro Autista (TEA) e outras condições neurodivergentes, como instrumento de inclusão e acesso a direitos, e dá outras providências.",
+      "id": 2482388,
+      "numero": 101,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482388"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024, do Conselho Nacional dos Direitos da Criança e do Adolescente (CONANDA).",
+      "id": 2482078,
+      "numero": 3,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o \"Dia Nacional do Tropeiro\" e dá outras providências.",
+      "id": 2477224,
+      "numero": 4776,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2477224"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o §9º do artigo 166 da Constituição Federal para destinar parte dos recursos oriundos das emendas individuais a programas e ações relacionados ao Esporte.",
+      "id": 2471383,
+      "numero": 44,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2471383"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o Programa de Reconstrução Dentária para Mulheres Vítimas de Violência Doméstica, no âmbito do Sistema Único de Saúde (SUS), visando garantir o atendimento odontológico especializado para a reconstrução dentária de mulheres que tenham sofrido agressões que comprometam a saúde bucal.",
+      "id": 2470252,
+      "numero": 4440,
+      "outcome": "became_law",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2470252"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Autoriza a realização de provas acompanhadas de equipamentos e recursos essenciais ao controle de doenças raras por portadores dessas condições em exames e avaliações públicas, em âmbito federal.",
+      "id": 2467314,
+      "numero": 4284,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467314"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para aumentar as penas para crimes de incêndio florestal criminoso, especialmente em áreas de proteção ambiental, e estabelece agravantes para a reincidência.",
+      "id": 2458362,
+      "numero": 3571,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458362"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta dispositivo à Consolidação das Leis do Trabalho – CLT, para ampliar as formas de execução do trabalho do menor aprendiz nos setores agroindustrial e rural - avicultura, pecuária, agricultura, silvicultura nas indústrias de modo geral, e dá outras providências.",
+      "id": 2454164,
+      "numero": 3234,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2454164"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a entrega domiciliar gratuita de medicamentos de alto custo para pacientes cadastrados no Sistema Único de Saúde (SUS).",
+      "id": 2453438,
+      "numero": 3184,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453438"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o §2º no Art. 4º da Constituição para acrescentar a integração dos países de língua portuguesa entre os princípios que regem as relações internacionais da República Federativa do Brasil.",
+      "id": 2436619,
+      "numero": 23,
+      "outcome": "pending",
+      "theme": "Relações Internacionais e Comércio Exterior",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2436619"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acresce dois parágrafos ao art. 124, um parágrafo único ao artigo 125, um segundo parágrafo ao artigo 126 e um parágrafo único ao artigo 128, todos do Código Penal Brasileiro, e dá outras providências.",
+      "id": 2434493,
+      "numero": 1904,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2434493"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o art. 13 da Lei nº 9.656, de 3 de junho de 1998, que dispõe sobre planos privados de assistência à saúde, para tratar da rescisão unilateral de planos contratados coletivamente.",
+      "id": 2433985,
+      "numero": 1837,
+      "outcome": "unknown",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2433985"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 7.713, de 1988, para conceder isenção do imposto de renda sobre os proventos de aposentadoria ou reforma recebidos por pessoas acometidas pela doença de Pompe, acromegalia, cushing, mucopolissacaridose, distrofia muscular, esclerose lateral amiotrófica, amiloidose hereditária, síndrome do intestino curto, acondroplasia, raquitismo hipofosfatêmico e deficiência do transportador de riboflavina.",
+      "id": 2430203,
+      "numero": 1459,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430203"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o Dia Nacional do Tropeiro.",
+      "id": 2426600,
+      "numero": 1233,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2426600"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a obrigatoriedade da administração de estádios de futebol e clubes de futebol do Brasil de fixar placa e ou letreiro, em local de fácil visualização, com frases de combate ao racismo.",
+      "id": 2424242,
+      "numero": 1040,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2424242"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o artigo 122 do Ato das Disposições Constitucionais Transitórias.",
+      "id": 2404706,
+      "numero": 62,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2404706"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Protocolo Individualizado de Avaliação (PIA) para os alunos com Transtornos Globais do Desenvolvimento, incluindo-se o Transtorno do Espectro Autista (TEA), nas instituições de ensino de todo o País.",
+      "id": 2402803,
+      "numero": 5406,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2402803"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 8.989, de 1995, para conceder isenção de - Imposto Sobre Produtos Industrializados - IPI na aquisição de veículo por condutores autônomos de transporte escolar.",
+      "id": 2400927,
+      "numero": 5305,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2400927"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Dia Nacional do Rosário da Virgem Maria.",
+      "id": 2395452,
+      "numero": 4943,
+      "outcome": "became_law",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2395452"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre o exercício da profissão de Multimídia.",
+      "id": 2392925,
+      "numero": 4816,
+      "outcome": "became_law",
+      "theme": "Trabalho e Emprego",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2392925"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 13.445, de 24 de maio de 2017, para acrescentar causa de impedimento de ingresso e de expulsão de estrangeiro do País no caso de condenação ou denúncia pela prática de discriminação ou preconceito de raça, cor, etnia ou procedência nacional no contexto de atividades esportivas.",
+      "id": 2391704,
+      "numero": 4743,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391704"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Confere aos Municípios de Boituva e de Iperó, no Estado de São Paulo, o título de Capitais Nacionais do Balonismo Turístico e Esportivo.",
+      "id": 2376632,
+      "numero": 3818,
+      "outcome": "pending",
+      "theme": "Esporte e Lazer",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2376632"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui a obrigatoriedade para realização de exames pré-operatórios em procedimentos cirúrgicos odontológicos.",
+      "id": 2374332,
+      "numero": 3607,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374332"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Define como crime contra a economia popular a venda de ingressos de competições esportivas, audições musicais, apresentações teatrais ou quaisquer outros eventos de diversão e lazer por preços superiores aos fixados pelas entidades promotoras do evento.",
+      "id": 2369934,
+      "numero": 3120,
+      "outcome": "archived",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2369934"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Abril Laranja como mês de conscientização para a prevenção da crueldade contra animais.",
+      "id": 2361898,
+      "numero": 2519,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2361898"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre autorização e obrigatoriedade de instalação de detectores de metais do tipo penal nos estabelecimentos de ensino públicos e privados.",
+      "id": 2354475,
+      "numero": 1551,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2354475"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Acrescenta art. 23-A à Lei nº 8.742, de 7 de dezembro de 1993, que dispõe sobre a organização da Assistência Social, para instituir serviços de acolhimento em repúblicas, em número mínimo destinado a órfãos maiores de 18 (dezoito) anos em situação de vulnerabilidade social.",
+      "id": 2352064,
+      "numero": 1260,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2352064"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Acrescenta § 4º-A ao art. 150 da Constituição Federal, para dispor sobre a imunidade tributária de que tratam as suas alíneas “b” e “c” do inciso VI.",
+      "id": 2351506,
+      "numero": 5,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506"
+    }
+  ]
+}

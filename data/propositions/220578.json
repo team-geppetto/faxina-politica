@@ -1,0 +1,416 @@
+{
+  "count": 41,
+  "deputy_id": 220578,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Institui o Marco Nacional de Modernização Econômica e Simplificação Regulatória, com o objetivo de fortalecer a liberdade econômica, reduzir a burocracia, promover a transformação digital da administração pública, incentivar a inovação, ampliar a segurança jurídica e elevar a competitividade nacional.",
+      "id": 2631841,
+      "numero": 3066,
+      "outcome": "unknown",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631841"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre o controle sanitário e ético da prescrição, manipulação, dispensação, comercialização e de implantes hormonais no território nacional.",
+      "id": 2631818,
+      "numero": 3065,
+      "outcome": "unknown",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631818"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 12.068, de 29 de outubro de 2009, para instituir o Dia Nacional do Pescador Artesanal.",
+      "id": 2616056,
+      "numero": 1828,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2616056"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 155 da Constituição Federal para estabelecer alíquota máxima e base de cálculo exclusiva do Imposto sobre a Propriedade de Veículos Automotores – IPVA, e acrescenta dispositivos ao Ato das Disposições Constitucionais Transitórias para limitar despesas com publicidade institucional e com o Poder Legislativo.",
+      "id": 2604173,
+      "numero": 3,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604173"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 9.504, de 30 de setembro de 1997, para vedar a interferência político-eleitoral em contratações e demissões de trabalhadores terceirizados que prestem serviços à administração pública.",
+      "id": 2583375,
+      "numero": 5773,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2583375"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 8.918, de 14 de julho de 1994, para instituir o Sistema Integrado de Rastreabilidade de Bebidas (SIRB); e altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para agravar a pena nos casos de adulteração de bebidas com substâncias tóxicas.",
+      "id": 2566556,
+      "numero": 4912,
+      "outcome": "archived",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2566556"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 8.112, de 11 de dezembro de 1990, para dispor sobre a redução de jornada de trabalho de servidores públicos federais com fibromialgia.",
+      "id": 2553702,
+      "numero": 4255,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2553702"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 8.213, de 24 de julho de 1991, para revogar a autorização de desconto de benefícios previdenciários de mensalidades de associações e demais entidades de aposentados legalmente reconhecidas, ainda que autorizadas por seus filiados.",
+      "id": 2502896,
+      "numero": 1979,
+      "outcome": "archived",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2502896"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 14.320, de 31 de março de 2022, para criar a Política Nacional de Prevenção das Doenças Cardiovasculares na Mulher.",
+      "id": 2495182,
+      "numero": 1538,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2495182"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a alteração da Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para ampliar o prazo da licença-maternidade de 120 para 180 dias.",
+      "id": 2487330,
+      "numero": 1059,
+      "outcome": "pending",
+      "theme": "Trabalho e Emprego",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487330"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a criação de salas multissensoriais e de acomodação nos aeroportos brasileiros para passageiros neurodivergentes e estabelece diretrizes para capacitação de profissionais do setor.",
+      "id": 2486704,
+      "numero": 949,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2486704"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a manutenção do benefício de alimentação durante o período de afastamento por motivo de saúde do empregado.",
+      "id": 2486111,
+      "numero": 799,
+      "outcome": "pending",
+      "theme": "Previdência e Assistência Social",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2486111"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 8.080, de 16 de setembro de 1990, para dispor sobre a oferta de terapias neuromoduladoras no Sistema Único de Saúde – SUS",
+      "id": 2485912,
+      "numero": 757,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485912"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o art. 25 da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), para dispor sobre as hipóteses de dispensa da demonstração de exigências para transferências voluntárias em situações de emergência ou calamidade pública.",
+      "id": 2485415,
+      "numero": 50,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485415"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dá nova redação ao inciso XIII, do artigo 7° da Constituição Federal para dispor sobre a redução da jornada de trabalho para quatro dias por semana no Brasil.",
+      "id": 2485341,
+      "numero": 8,
+      "outcome": "archived",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485341"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta o § 6º do art. 2º da Portaria MF nº 1.138, de 10 de julho de 2024, que permite à Secretaria do Tesouro Nacional suspender a contratação de novas operações equalizáveis em caso de insuficiência de recursos orçamentários.",
+      "id": 2485107,
+      "numero": 98,
+      "outcome": "unknown",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485107"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Proíbe a utilização de polimetilmetacrilato (PMMA) como preenchimento estético.",
+      "id": 2482417,
+      "numero": 113,
+      "outcome": "pending",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482417"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 11.788, de 25 de setembro de 2008, para incluir a obrigatoriedade de disponibilização mínima de vagas de aprendizagem pela administração pública e dá outras providências.",
+      "id": 2467417,
+      "numero": 4285,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467417"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 7.998, de 11 de janeiro de 1990, para estabelecer destinação mínima de vagas de qualificação profissional para a Região Norte.",
+      "id": 2456494,
+      "numero": 3445,
+      "outcome": "pending",
+      "theme": "Trabalho e Emprego",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2456494"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Constituição Federal para acrescentar o Capítulo IX - Da Promoção Da Igualdade Racial, que institui o Fundo Nacional de Reparação Econômica e de Promoção da Igualdade Racial (FNREPIR) com o objetivo de promover a igualdade de oportunidades e a inclusão social dos brasileiros pretos e pardos, e dá outras providências",
+      "id": 2447265,
+      "numero": 27,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447265"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 8.742, de 7 de dezembro de 1993 para permitir a acumulação do benefício de prestação continuada com benefícios de natureza assistencial; e altera a Lei nº 14.601, de 19 de junho de 2023 para isentar o benefício de prestação continuada do cálculo da renda familiar per capita mensal quando recebido por pessoa com deficiência.",
+      "id": 2443985,
+      "numero": 2630,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2443985"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 13.146, de 6 de julho de 2015, que Institui a Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência), para dispor sobre a incumbência do poder público em relação ao plano educacional individualizado.",
+      "id": 2439840,
+      "numero": 2309,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2439840"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para instituir a Política Nacional de Inclusão e Apoio aos Autistas Adultos no mercado de Trabalho e dá outras providências.",
+      "id": 2439838,
+      "numero": 2308,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2439838"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui a Política Nacional dos Deslocados Ambientais e Climáticos – PNDAC, estabelecendo seus direitos e fornecendo diretrizes para que o Poder Público promova sua proteção.",
+      "id": 2431186,
+      "numero": 1594,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2431186"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 8.989, de 1995, para instituir isenção do Imposto sobre Produtos Industrializados – IPI, na aquisição de automóveis por motoristas que prestem esse serviço.",
+      "id": 2430442,
+      "numero": 1487,
+      "outcome": "unknown",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430442"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre avaliação de alunos com Transtorno do Espectro Autista - TEA, nas Instituições de Ensino.",
+      "id": 2427058,
+      "numero": 1278,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2427058"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta dispositivo ao Decreto-Lei nº 5.452, de 1º de maio de 1943 e à Lei nº 8.112, de 11 de dezembro de 1990, para garantir licença às mulheres que comprovem sintomas graves associados ao fluxo menstrual.",
+      "id": 2424686,
+      "numero": 1094,
+      "outcome": "archived",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2424686"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990, para incluir a realização do “teste do olhinho”.",
+      "id": 2418899,
+      "numero": 486,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418899"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a comercialização de calçados para pessoas com deficiência nos membros inferiores.",
+      "id": 2418898,
+      "numero": 485,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418898"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para dispor sobre a proteção ao noticiante ou denunciante de violência doméstica e familiar contra a mulher.",
+      "id": 2418450,
+      "numero": 383,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418450"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera as Leis nº 8.987, de 13 de fevereiro de 1995, e nº 13.460, de 26 de junho de 2017, para definir prazo mínimo de trinta dias para envio de comunicação prévia referente à suspensão da prestação de serviço público e dá outras providências.",
+      "id": 2404754,
+      "numero": 5584,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2404754"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o artigo 122 do Ato das Disposições Constitucionais Transitórias.",
+      "id": 2404706,
+      "numero": 62,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2404706"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre Indenização às Vítimas de Crimes Contra a Liberdade Sexual. \r\n\r\nNOVA EMENTA: Altera o art. 387 do Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para estabelecer regras referentes à fixação de valor mínimo de indenização em favor do ofendido, a fim de reparar os danos causados pela infração.",
+      "id": 2376157,
+      "numero": 3777,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2376157"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a redução da jornada de trabalho para pai, mãe ou responsável legal de crianças com diagnóstico de Transtorno do Espectro Autista (TEA).",
+      "id": 2369935,
+      "numero": 3121,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2369935"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre segurança nas escolas públicas e privadas.",
+      "id": 2356659,
+      "numero": 1943,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2356659"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre o Programa Mãe Coruja. O programa tem por objetivo atender às famílias que desempenham suas atividades profissionais e acadêmicas no horário noturno.",
+      "id": 2353794,
+      "numero": 1463,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2353794"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o art. 13 da Lei nº 9.249, de 26 de dezembro de 1995, e a Lei nº 9.250, de 26 de dezembro de 1955, para anuir à dedução de doações e despesas à causa animal, no imposto de renda de pessoas físicas e jurídicas.",
+      "id": 2351203,
+      "numero": 1088,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351203"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Programa Minha Primeira Empresa (PROMPE), para o incentivo ao empreendedorismo e o fomento para implantação de novos negócios no país.",
+      "id": 2349173,
+      "numero": 635,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349173"
+    },
+    {
+      "ano": 2023,
+      "ementa": "“Dá nova redação ao § 2º do art. 9.º da Lei nº 9.263, de 12 de janeiro de 1996, para determinar prazo para oferecimento de métodos e técnicas contraceptivas e disciplina condições para esterilização no âmbito do planejamento familiar.",
+      "id": 2348355,
+      "numero": 444,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2348355"
+    },
+    {
+      "ano": 2023,
+      "ementa": "“Estabelece, no âmbito da União, dos Estados, do Distrito Federal e dos Municípios, restrições aplicáveis aos atos de nomeação para cargos em comissão e de designação para funções de confiança, bem como para inscrições em concursos públicos destinados ao provimento dos cargos que discrimina, contratação de empregado por empresa e dá outras providências.”",
+      "id": 2347096,
+      "numero": 291,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347096"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 10.260, de 12 de julho de 2020, que dispõe sobre o Fundo de Financiamento ao estudante do Ensino Superior e dá outras providências, com vistas a conceder anistia total às dívidas junto ao Fundo de Financiamento Estudantil (FIES), prejudicados pela crise econômica decorrente da pandemia da covid-19.",
+      "id": 2347034,
+      "numero": 237,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347034"
+    }
+  ]
+}

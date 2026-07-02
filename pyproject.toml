@@ -1,7 +1,7 @@
 [project]
 name = "poligrafo-politico"
 version = "0.4.0"
-description = "Score dos Políticos — ETL cívico e apartidário que gera um Score de Integridade (0-1000) de parlamentares brasileiros a partir de dados públicos oficiais."
+description = "Faxina Política — ETL cívico e apartidário que gera um Score de Integridade (0-1000) de parlamentares brasileiros a partir de dados públicos oficiais."
 license = "MIT"
 requires-python = ">=3.12"
 dependencies = []

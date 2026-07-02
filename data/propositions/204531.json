@@ -1,0 +1,66 @@
+{
+  "count": 6,
+  "deputy_id": 204531,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Esta Lei dispõe sobre procedimentos de investigação digital e interação entre órgãos públicos e empresas privadas na repressão a crimes",
+      "id": 2624348,
+      "numero": 2366,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2624348"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Inclui no rol dos crimes hediondos as figuras agravadas de homicídio doloso, latrocínio e extorsão praticadas por integrantes de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, introduzidas pela Lei nº 15.358, de 24 de março de 2026.",
+      "id": 2623431,
+      "numero": 2301,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623431"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 155 da Constituição Federal para estabelecer alíquota máxima e base de cálculo exclusiva do Imposto sobre a Propriedade de Veículos Automotores – IPVA, e acrescenta dispositivos ao Ato das Disposições Constitucionais Transitórias para limitar despesas com publicidade institucional e com o Poder Legislativo.",
+      "id": 2604173,
+      "numero": 3,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604173"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei Complementar nº 152, de 3 de dezembro de 2015, para estabelecer que o servidor público policial será aposentado, compulsoriamente, com proventos proporcionais ao tempo de serviço, aos 65 anos (sessenta e cinco) anos de idade, qualquer que seja a natureza dos serviços prestados.",
+      "id": 2422073,
+      "numero": 30,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2422073"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o Decreto-Lei 3.689, de 03 de outubro de 1941 (Código de Processo Penal), para estabelecer como regra a audiência de custódia por sistema de videoconferência, e dá outras providências.",
+      "id": 2421904,
+      "numero": 855,
+      "outcome": "archived",
+      "theme": "Direito e Justiça",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2421904"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o Decreto-Lei 3.689, de 03 de outubro de 1941 (Código de Processo Penal), para estabelecer que, durante a audiência de custódia ou em qualquer outro ato processual em que esteja presente o acusado, constatada a pendência de citação em outros processos criminais, deverá a autoridade judicial proceder a citação pessoal, comunicando de imediato o juízo competente.",
+      "id": 2421903,
+      "numero": 854,
+      "outcome": "pending",
+      "theme": "Direito e Justiça",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2421903"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-# Score dos Políticos
+# Faxina Política
 
 **Portal cívico, apartidário e open source** que calcula um **Score de Integridade (0–1000)**
 de parlamentares brasileiros — hoje **Deputados Federais**, **Senadores** e um perfil factual

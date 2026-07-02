@@ -1,0 +1,88 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ANDRÉ DE PAULA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANDRÉ CARLOS ALVES DE PAULA FILHO",
+      "party": "PSD",
+      "sq_candidate": "170001610248",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CARLOS ANDRADE LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS ANTONIO GOMES DE ANDRADE LIMA",
+      "party": "UNIÃO",
+      "sq_candidate": "170001609174",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "DAYSE MEDEIROS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DAYSE JOYCE RODRIGUES DE MEDEIROS",
+      "party": "PSTU",
+      "sq_candidate": "170001601200",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "CANTOR ESTEVES JACINTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ESTEVES JACINTO BRAZ",
+      "party": "PRTB",
+      "sq_candidate": "170001717122",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "GILSON MACHADO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GILSON MACHADO GUIMARÃES NETO",
+      "party": "PL",
+      "sq_candidate": "170001604083",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "GUILHERME COELHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GUILHERME CRUZ DE SOUZA COELHO",
+      "party": "PSDB",
+      "sq_candidate": "170001608748",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "EUGÊNIA LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA EUGENIA WANDERLEY LIMA",
+      "party": "PSOL",
+      "sq_candidate": "170001613411",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "TERESA LEITÃO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "MARIA TERESA LEITÃO DE MELO",
+      "party": "PT",
+      "sq_candidate": "170001618130",
+      "state": "PE"
+    },
+    {
+      "ballot_name": "ROBERTA RITA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROBERTA RITA CAVALCANTI PEREIRA",
+      "party": "PCO",
+      "sq_candidate": "170001717466",
+      "state": "PE"
+    }
+  ],
+  "count": 9,
+  "position": "senador",
+  "uf": "PE"
+}

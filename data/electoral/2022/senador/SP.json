@@ -1,0 +1,106 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ANTÔNIO CARLOS",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTÔNIO CARLOS SILVA",
+      "party": "PCO",
+      "sq_candidate": "250001652585",
+      "state": "SP"
+    },
+    {
+      "ballot_name": "EDSON APARECIDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDSON APARECIDO DOS SANTOS",
+      "party": "MDB",
+      "sq_candidate": "250001612459",
+      "state": "SP"
+    },
+    {
+      "ballot_name": "JANAINA PASCHOAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JANAINA CONCEIÇÃO PASCHOAL",
+      "party": "PRTB",
+      "sq_candidate": "250001619910",
+      "state": "SP"
+    },
+    {
+      "ballot_name": "ALDO REBELO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ ALDO REBELO FIGUEIREDO",
+      "party": "PDT",
+      "sq_candidate": "250001639699",
+      "state": "SP"
+    },
+    {
+      "ballot_name": "MANCHA COLETIVO SOCIALISTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIZ CARLOS PRATES",
+      "party": "PSTU",
+      "sq_candidate": "250001610580",
+      "state": "SP"
+    },
+    {
+      "ballot_name": "DR. AZKOUL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCO ANTONIO AZKOUL",
+      "party": "DC",
+      "sq_candidate": "250001693450",
+      "state": "SP"
+    },
+    {
+      "ballot_name": "ASTRONAUTA MARCOS PONTES",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "MARCOS CESAR PONTES",
+      "party": "PL",
+      "sq_candidate": "250001612472",
+      "state": "SP"
+    },
+    {
+      "ballot_name": "MÁRCIO FRANÇA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MÁRCIO LUIZ FRANÇA GOMES",
+      "party": "PSB",
+      "sq_candidate": "250001615891",
+      "state": "SP"
+    },
+    {
+      "ballot_name": "RICARDO MELLÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RICARDO LUIS MELLÃO",
+      "party": "NOVO",
+      "sq_candidate": "250001597895",
+      "state": "SP"
+    },
+    {
+      "ballot_name": "PROF. TITO BELLINI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "TITO FLAVIO BELLINI NOGUEIRA DE OLIVEIRA",
+      "party": "PCB",
+      "sq_candidate": "250001649420",
+      "state": "SP"
+    },
+    {
+      "ballot_name": "VIVIAN MENDES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VIVIAN MENDES DA SILVA",
+      "party": "UP",
+      "sq_candidate": "250001602002",
+      "state": "SP"
+    }
+  ],
+  "count": 11,
+  "position": "senador",
+  "uf": "SP"
+}

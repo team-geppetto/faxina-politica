@@ -1,0 +1,1690 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ADELMA FELIX",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADELMA FELIX SOARES",
+      "party": "PSD",
+      "sq_candidate": "200001598464",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "BONITA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADENILDE MEDEIROS CHIANCA",
+      "party": "AVANTE",
+      "sq_candidate": "200001738630",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "AGOMEDES SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AGOMEDES DA SILVA MEDEIROS",
+      "party": "PRTB",
+      "sq_candidate": "200001669194",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "AILA  CORTEZ PEREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AILA MARIA RAMALHO CORTEZ DE OLIVEIRA",
+      "party": "PDT",
+      "sq_candidate": "200001620348",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "GARI ALDAIR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALDAIR DE LUCENA DA SILVA",
+      "party": "PODE",
+      "sq_candidate": "200001647085",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "DR ALESSANDRU",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALESSANDRU EMMANUEL PINHEIRO E ALVES",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "200001601304",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ALEX DA RENAVIN",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALEX DOS SANTOS GARCIA",
+      "party": "PSC",
+      "sq_candidate": "200001620405",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ALEXANDRE MOTTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALEXANDRE MOTTA CÂMARA",
+      "party": "PT",
+      "sq_candidate": "200001603647",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "VAGNER DA VISTORIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALEXANDRE VAGNER DA COSTA SOARES",
+      "party": "PODE",
+      "sq_candidate": "200001647086",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ALEX TOMAZ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALEXSANDRO DA COSTA TOMAZ",
+      "party": "PSD",
+      "sq_candidate": "200001598458",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ALMIR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALMIR ANGELO DE SOUZA FILHO",
+      "party": "PMN",
+      "sq_candidate": "200001608756",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "CAROL PIRES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANA CAROLINA CARVALHO DE LIMA PIRES",
+      "party": "UNIÃO",
+      "sq_candidate": "200001608800",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ANA CÉLIA SIQUEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANA CÉLIA SIQUEIRA FERREIRA",
+      "party": "PSTU",
+      "sq_candidate": "200001652379",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "MISSIONÁRIA ANA LÚCIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANA LÚCIA DE OLIVEIRA XAVIER",
+      "party": "PMN",
+      "sq_candidate": "200001608758",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "PATRICIA SANTIAGO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANA PATRICIA DE SOUSA SANTIAGO",
+      "party": "PC DO B",
+      "sq_candidate": "200001603648",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "AP. ANA PAULA DAMACENO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ANA PAULA SILVA DE ALMEIDA DAMACENO",
+      "party": "PRTB",
+      "sq_candidate": "200001669192",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ANDIARA FREITAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANDIARA DE FREITAS EMIDIO",
+      "party": "PATRIOTA",
+      "sq_candidate": "200001667346",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "BELA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANGELICA REGINA ARAÚJO DA CRUZ",
+      "party": "PMN",
+      "sq_candidate": "200001608759",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ANNA RODRIGUES",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANNA KARLA RODRIGUES SANTOS",
+      "party": "REDE",
+      "sq_candidate": "200001667827",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "CARLOS SANTOS",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ANTONIO CARLOS JESUS DOS SANTOS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "200001603382",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "VALMIR JUNIOR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO VALMIR DA SILVA JUNIOR",
+      "party": "PTB",
+      "sq_candidate": "200001647096",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "BARBARA DANTAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "BARBARA DE MEDEIROS DANTAS",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "200001601296",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "BEATRIZ VALLE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "BEATRIZ DOS SANTOS VALLE SILVA",
+      "party": "PMB",
+      "sq_candidate": "200001613168",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "BORIS MINORA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "BORIS PINHEIRO MINORA DE ALMEIDA",
+      "party": "MDB",
+      "sq_candidate": "200001653696",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "CAMILA DA JUNTAS",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CAMILA BARBOSA DOS SANTOS",
+      "party": "PSOL",
+      "sq_candidate": "200001667828",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "PRETA OPRESSORA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CAMILA DUMAS DAMÁSIO GEORG",
+      "party": "PSC",
+      "sq_candidate": "200001620409",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "CAMILA ARAÚJO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CAMILA ROUSE DE ARAÚJO CABRAL",
+      "party": "UNIÃO",
+      "sq_candidate": "200001608802",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "CAPITÃ CARLA CÂMARA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CARLA KALINE FERNANDES CÂMARA",
+      "party": "PL",
+      "sq_candidate": "200001602997",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "BETO ROSADO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS ALBERTO DE SOUSA ROSADO SEGUNDO",
+      "party": "PP",
+      "sq_candidate": "200001600544",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "CARLINHOS DO VALE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS ANTONIO LIMA DA SILVA",
+      "party": "PODE",
+      "sq_candidate": "200001647087",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "CABRAL DA ELETRONICA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS GILBERTO DE SOUSA CABRAL",
+      "party": "PTB",
+      "sq_candidate": "200001647098",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "CIRO BEZERRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CIRO GUSTAVO ALVES BEZERRA",
+      "party": "AVANTE",
+      "sq_candidate": "200001604078",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "PROFESSORA CLARICE MAIA ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLARICE TEIXEIRA MAIA",
+      "party": "DC",
+      "sq_candidate": "200001695817",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "CLARISSA MATIAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLARISSA PEREIRA MATIAS DA COSTA",
+      "party": "PODE",
+      "sq_candidate": "200001647088",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "OBAMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLAÚDIO HENRIQUE DO NASCIMENTO",
+      "party": "PDT",
+      "sq_candidate": "200001620343",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "SARGENTO CLÁUDIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLÁUDIA FERREIRA DE FRANÇA OLIVEIRA DE MORAIS",
+      "party": "PP",
+      "sq_candidate": "200001600537",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ALINE GUIMARÃES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CRISTIANE ALINE GUIMARÃES DE OLIVEIRA",
+      "party": "PRTB",
+      "sq_candidate": "200001669193",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "CÍCERO MARTINS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CÍCERO ALVES MARTINS",
+      "party": "PP",
+      "sq_candidate": "200001600542",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "DELKIZA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DELKIZA ALVES CAVALCANTE",
+      "party": "PSDB",
+      "sq_candidate": "200001620544",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "PROFESSOR DIEGO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DIEGO AMERICO DE CARVALHO",
+      "party": "PSB",
+      "sq_candidate": "200001612242",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "DJAKSON DA ROCHA BEZERRA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "DJAKSON DA ROCHA BEZERRA",
+      "party": "PCO",
+      "sq_candidate": "200001712607",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "TOCHA LOPES",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDNARDO BERNARDINO RODRIGUES LOPES",
+      "party": "PSOL",
+      "sq_candidate": "200001667830",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "GENERAL GIRÃO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "ELIESER GIRÃO MONTEIRO FILHO",
+      "party": "PL",
+      "sq_candidate": "200001603004",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ELMA SOUZA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELMA MARIA DE SOUZA",
+      "party": "PV",
+      "sq_candidate": "200001603644",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "EMANUEL DE SANTANA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EMANUEL DOS SANTOS DE ARAÚJO",
+      "party": "PDT",
+      "sq_candidate": "200001620349",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "CAPITÃO EMERSON",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EMERSON LIMA MOREIRA DE MENEZES",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "200001603379",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ERINELSON MORAIS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ERINELSON SILVA DE MORAIS",
+      "party": "PMN",
+      "sq_candidate": "200001608757",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ERIVAN DE SEU ELINO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ERIVAN ALVES FARIAS",
+      "party": "PSC",
+      "sq_candidate": "200001620410",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "DR ESTÁCIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ESTÁCIO RUBINSTEIN DE MEDEIROS COSTA",
+      "party": "PSDB",
+      "sq_candidate": "200001620537",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "SARGENTO GONÇALVES",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "EVANDRO GONÇALVES DA SILVA JUNIOR",
+      "party": "PL",
+      "sq_candidate": "200001602999",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "FABIANO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FABIANO NICOMEDES DE ALBUQUERQUE",
+      "party": "PMN",
+      "sq_candidate": "200001608760",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "FELINTO GADELHA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FELINTO GADELHA SEGUNDO",
+      "party": "PSD",
+      "sq_candidate": "200001598459",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "MINEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "FERNANDO WANDERLEY VARGAS DA SILVA",
+      "party": "PT",
+      "sq_candidate": "200001603645",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "FLÁVIO DE TÊTE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FLÁVIO DOS SANTOS TEIXEIRA",
+      "party": "PSDB",
+      "sq_candidate": "200001620540",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ALEK LIMA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "FRANCISCO ALEK SANDRO DE LIMA",
+      "party": "PATRIOTA",
+      "sq_candidate": "200001667348",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ANDRÉ GOLEIRO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "FRANCISCO ANDRÉ LIMA DA CRUZ",
+      "party": "AGIR",
+      "sq_candidate": "200001654032",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "TÊ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCO DE ASSIS SOUTO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "200001601302",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "EDUARDO DE MARIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCO EDUARDO DA SILVA SALES",
+      "party": "PMN",
+      "sq_candidate": "200001608761",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "PAULINHO SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO PAULO DA SILVA",
+      "party": "PC DO B",
+      "sq_candidate": "200001603646",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "GABRIEL CESAR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GABRIEL CÉSAR DE OLIVEIRA SIQUEIRA",
+      "party": "PL",
+      "sq_candidate": "200001602998",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "GABI SALERNO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "GABRIELA BRAGA SALERNO",
+      "party": "PDT",
+      "sq_candidate": "200001620347",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "GARIBALDE LEITE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GARIBALDE LEITE DE OLIVEIRA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "200001601297",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "GARIBALDI FILHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GARIBALDI ALVES FILHO",
+      "party": "MDB",
+      "sq_candidate": "200001653701",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "IRMÃ GERUZA COSTUREIRA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "GERUZA LIMA DE SOUZA",
+      "party": "AGIR",
+      "sq_candidate": "200001654033",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "GIDEON ISMAIAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GIDEON ISMAIAS PEREIRA DA SILVA",
+      "party": "CIDADANIA",
+      "sq_candidate": "200001620539",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "GILBERTO MEDEIROS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GILBERTO MEDEIROS DE MELO",
+      "party": "PSC",
+      "sq_candidate": "200001620411",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "GILSON VERAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GILSON CARLOS MEIRA VERAS",
+      "party": "PODE",
+      "sq_candidate": "200001647089",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "GILZA MOURA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "GILZA MOURA MENDES",
+      "party": "AVANTE",
+      "sq_candidate": "200001604079",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "SARGENTO GLAUCIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GLAUCIA PAIVA VIRGINIO",
+      "party": "AVANTE",
+      "sq_candidate": "200001604075",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "HENRIQUE ALVES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "HENRIQUE EDUARDO LYRA ALVES",
+      "party": "PSB",
+      "sq_candidate": "200001612238",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "CARLA DICKSON",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HILKEA CARLA DE SOUZA MEDEIROS LIMA",
+      "party": "UNIÃO",
+      "sq_candidate": "200001608803",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "HUDSON TOURINHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "HUDSON CARLOS DE CARVALHO ALVES",
+      "party": "AVANTE",
+      "sq_candidate": "200001604076",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "MAJOR BRILHANTE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "INÁCIO BRILHANTE DE ARAÚJO FILHO",
+      "party": "PP",
+      "sq_candidate": "200001600545",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "IRON JR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "IRON LUCAS DE OLIVEIRA JÚNIOR",
+      "party": "MDB",
+      "sq_candidate": "200001653700",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "BEBEL MEDEIROS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ISABEL CRISTINA GORGONIO DE MEDEIROS",
+      "party": "PSB",
+      "sq_candidate": "200001612235",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ISLENE CÂNDIDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ISLENE DE LIMA CÂNDIDO",
+      "party": "PSD",
+      "sq_candidate": "200001598460",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ISRAEL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ISRAEL ALVES ARAÚJO SANTOS",
+      "party": "PMN",
+      "sq_candidate": "200001608764",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "JACK DOUGLAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JACK DOUGLAS FELIX FERREIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "200001724063",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "JACÓ JÁCOME",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JACOB HELDER GUEDES DE OLIVEIRA JACOME",
+      "party": "PSD",
+      "sq_candidate": "200001598457",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "JAIME CALADO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JAIME CALADO PEREIRA DOS SANTOS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "200001603376",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ARTESA JANAINA TENORIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JANAINA TENORIO DA SILVA ALVES",
+      "party": "DC",
+      "sq_candidate": "200001695811",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "JANEAYRE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JANEAYRE ALMEIDA DE SOUTO",
+      "party": "PSB",
+      "sq_candidate": "200001612239",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "DR JEAN CARLOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JEAN CARLOS DA COSTA",
+      "party": "PTB",
+      "sq_candidate": "200001647097",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "JEAN CARLOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JEAN CARLOS DE FRANÇA FREITAS",
+      "party": "PSD",
+      "sq_candidate": "200001598461",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "JEAN RODRIGUES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JEAN RODRIGUES DO NASCIMENTO",
+      "party": "DC",
+      "sq_candidate": "200001695812",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "JEINICARTHE",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JEINICARTHE RICARDO DA SILVA",
+      "party": "PSOL",
+      "sq_candidate": "200001667829",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "JERÔNIMO DO SERTÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JERÔNIMO ALVES",
+      "party": "PP",
+      "sq_candidate": "200001600538",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "EDUARDO GAÚCHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE EDUARDO MIGLIAVACA DOMINGO",
+      "party": "AVANTE",
+      "sq_candidate": "200001604074",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "GILVAN ALVES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE GILVAN ALVES",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "200001601301",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "TOURUM PRODUÇÕES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE MARIA DA SILVA",
+      "party": "AVANTE",
+      "sq_candidate": "200001604080",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "PROFESSOR OZILDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE OZILDO DOS SANTOS SEGUNDO",
+      "party": "PODE",
+      "sq_candidate": "200001647090",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "RENATO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE RENATO DA SILVA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "200001731295",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "RICARDO JARDIM LOLA ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE RICARDO DE MACEDO",
+      "party": "DC",
+      "sq_candidate": "200001695815",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "RICARDINHO DO PLANALTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE RICARDO SOUSA DA COSTA",
+      "party": "DC",
+      "sq_candidate": "200001695813",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "VALQUE RADIALISTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE VALQUE ANOMINONDAS",
+      "party": "DC",
+      "sq_candidate": "200001695816",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "JOSELIO PEREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSELIO PEREIRA",
+      "party": "PMB",
+      "sq_candidate": "200001613167",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "JOSUÉ MOREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSUÉ DE OLIVEIRA MOREIRA",
+      "party": "PL",
+      "sq_candidate": "200001602996",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "JOSÉ ALDENIR",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ ALDENIR DA SILVA",
+      "party": "REDE",
+      "sq_candidate": "200001667831",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ZEZINHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ DA SILVA OLIVEIRA",
+      "party": "PRTB",
+      "sq_candidate": "200001669195",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "NETINHO FRANÇA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ FRANÇA SOARES NETO",
+      "party": "PSB",
+      "sq_candidate": "200001612243",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ZÉ LINS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ MARCIONILO DE BARROS LINS NETO",
+      "party": "PP",
+      "sq_candidate": "200001600543",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "RICARDO COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ RICARDO COSTA DE ARAÚJO",
+      "party": "PRTB",
+      "sq_candidate": "200001669197",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ZÉ ROBERTO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOSÉ ROBERTO ALBUQUERQUE CORREIA LIMA",
+      "party": "AGIR",
+      "sq_candidate": "200001654034",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "JOÃO MAIA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JOÃO DA SILVA MAIA",
+      "party": "PL",
+      "sq_candidate": "200001603000",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "FERNANDINHO DAS PADARIAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO FERNANDES DE MELO NETO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "200001603378",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "DRA  JULIA FERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JULIA FERREIRA LOPES",
+      "party": "PSDB",
+      "sq_candidate": "200001620541",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "KALINE DE DR BERNARDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "KALINE CRISTIANE FERREIRA DE ANDRADE AMORIM",
+      "party": "MDB",
+      "sq_candidate": "200001653699",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "KARLA VERUSKA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "KARLA VERUSKA FERNANDES DA SILVA BARBOSA",
+      "party": "PP",
+      "sq_candidate": "200001600540",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "KELPS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "KELPS DE OLIVEIRA LIMA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "200001601303",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "KESIA MAGALI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "KESIA MAGALI FERNANDES MACHADO RODRIGUES",
+      "party": "PODE",
+      "sq_candidate": "200001647091",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "KERINHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "KÉRICLIS ALVES RIBEIRO",
+      "party": "PP",
+      "sq_candidate": "200001600541",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "LAWRENCE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LAWRENCE CARLOS AMORIM DE ARAUJO",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "200001601298",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "LEILZA PALMEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LEILZA PALMEIRA DE MEDEIROS",
+      "party": "CIDADANIA",
+      "sq_candidate": "200001620543",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "LEONARDO REGO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LEONARDO NUNES REGO",
+      "party": "UNIÃO",
+      "sq_candidate": "200001608804",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "LIDNA SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LIDNA DA SILVA OLIVEIRA",
+      "party": "PRTB",
+      "sq_candidate": "200001669190",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "LUCI AZEVEDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUCI DE ARAUJO DANTAS AZEVEDO",
+      "party": "PSC",
+      "sq_candidate": "200001620412",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "LUCIANO COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUCIANO DO NASCIMENTO COSTA",
+      "party": "PTB",
+      "sq_candidate": "200001647094",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ENFERMEIRO LUCIANO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUCIANO GOMES CAVALCANTI",
+      "party": "PSD",
+      "sq_candidate": "200001598462",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "BENES LEOCÁDIO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "LUIZ BENES LEOCÁDIO DE ARAÚJO",
+      "party": "UNIÃO",
+      "sq_candidate": "200001608805",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "MAIKEL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MAIKEL JOHN DO NASCIMENTO",
+      "party": "PMN",
+      "sq_candidate": "200001608762",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "CIDINHO MEDEIROS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MANOEL APARECIDO DE MEDEIROS",
+      "party": "PMB",
+      "sq_candidate": "200001613169",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "DR MILANO MÁXIMO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MANOEL MILANO SOARES MAXIMO",
+      "party": "PDT",
+      "sq_candidate": "200001620342",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ATIVISTA MANUEL JUNIOR",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MANOEL SOARES JUNIOR",
+      "party": "REDE",
+      "sq_candidate": "200001667825",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "MARA COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARA REJANE SALDANHA DA COSTA",
+      "party": "PP",
+      "sq_candidate": "200001600539",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "MARCEL VITAL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCEL DE BRITO VITAL",
+      "party": "PATRIOTA",
+      "sq_candidate": "200001667343",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "MÁRCIA MAIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCIA FARIA MAIA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "200001603375",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "MARCO NOTÍCIAS NO FACE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCO ANTÔNIO DA ROCHA TRIGUEIRO",
+      "party": "PODE",
+      "sq_candidate": "200001647093",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "MARCOS LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCOS ALEXANDRE GURGEL DE LIMA",
+      "party": "PRTB",
+      "sq_candidate": "200001669198",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "MARCUS VINICIUS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCUS VINICIUS SALES RODRIGUES",
+      "party": "DC",
+      "sq_candidate": "200001695819",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "SAÚDE PAIVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA DA SÁUDE DE PAIVA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "200001603380",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "LIVRAMENTO DA SILVA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA DO LIVRAMENTO DA SILVA",
+      "party": "PSOL",
+      "sq_candidate": "200001667826",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ROSARIO CONTADORA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA DO ROSARIO DE OLIVEIRA",
+      "party": "MDB",
+      "sq_candidate": "200001653694",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "HELIANE DUARTE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA HELIANE DUARTE COSTA FILGUEIRA",
+      "party": "MDB",
+      "sq_candidate": "200001653698",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "SOL DA SAÚDE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA SOLEDADE SANTANA",
+      "party": "PTB",
+      "sq_candidate": "200001732362",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "SUELI PEDRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA SUELI PEDRO DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "200001667345",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "VILMA LEÃO COLETIVO NOSSA VOZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA VILMA LEÃO",
+      "party": "PC DO B",
+      "sq_candidate": "200001603650",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "WANDERLEIA FIRMINO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA WANDERLEIA FIRMINO DA SILVA",
+      "party": "PSDB",
+      "sq_candidate": "200001620536",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "MARINA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARINA TEODORO DA TRINDADE",
+      "party": "MDB",
+      "sq_candidate": "200001653697",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "MARLENE GERMANO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARLENE DOS SANTOS SILVA GERMANO",
+      "party": "PTB",
+      "sq_candidate": "200001647100",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "MAX SERRÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MAX SOUZA SERRÃO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "200001603377",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "MELQUIZEDEQUE LOPES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MELQUIZEDEQUE TAHAN LOPES DE SOUZA BARROS",
+      "party": "PTB",
+      "sq_candidate": "200001647099",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "MICHAEL BORGES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MICHAEL BORGES DE SOUZA",
+      "party": "PSDB",
+      "sq_candidate": "200001620542",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "MILKLEI LEITE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MILKLEI LEITE DE FARIAS",
+      "party": "PV",
+      "sq_candidate": "200001603651",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "MISAEL ARAUJO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MISAEL PEREIRA DE ARAUJO",
+      "party": "AVANTE",
+      "sq_candidate": "200001604077",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "PROFESSORA NADI FÉLIX",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NADI FÉLIX PEREIRA",
+      "party": "PMN",
+      "sq_candidate": "200001608763",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "DOUTORA TÁSSIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NADJA TASSIA VERISSIMO",
+      "party": "PSB",
+      "sq_candidate": "200001612236",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "NAIRA CAROLINE ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NAIRA CAROLINE DE OLIVEIRA BRITO",
+      "party": "DC",
+      "sq_candidate": "200001695818",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "NATHAN QUEIROZ CAPA LOKA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NATHAN ERYCK TORQUATO DE QUEIROZ",
+      "party": "PSC",
+      "sq_candidate": "200001620406",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "NATÁLIA BONAVIDES",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "NATÁLIA BASTOS BONAVIDES",
+      "party": "PT",
+      "sq_candidate": "200001603652",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "OZEIAS DE PAULA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "OZEIAS MOURA DE PAULA",
+      "party": "PSD",
+      "sq_candidate": "200001598465",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "PABLO AIRES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PABLO ANGLESON DA SILVA AIRES",
+      "party": "PSB",
+      "sq_candidate": "200001612240",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "PAULINHO FREIRE",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "PAULO EDUARDO DA COSTA FREIRE",
+      "party": "UNIÃO",
+      "sq_candidate": "200001608801",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "PHOANA BRITO ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PHOANA RODRIGUES BRITO CAMPELO",
+      "party": "PDT",
+      "sq_candidate": "200001648692",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "DR PIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PIO X FERNANDES",
+      "party": "MDB",
+      "sq_candidate": "200001653695",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "PROFESSORA NILDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RAIMUNDA NILDA DA SILVA CRUZ",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "200001601300",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "RAYANE MELO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RAYANE MELO DA SILVA",
+      "party": "PTB",
+      "sq_candidate": "200001647095",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "REJANE DE CLENIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "REJANE MARIA FREIRE DOS SANTOS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "200001603374",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "REVIL ALVES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "REVIL ALVES DOS SANTOS",
+      "party": "PATRIOTA",
+      "sq_candidate": "200001724064",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "RICARDO GURGEL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RICARDO HIRARUY ALENCAR GURGEL",
+      "party": "PSC",
+      "sq_candidate": "200001620407",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "DRA ROBERTA LACERDA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROBERTA LACERDA ALMEIDA DE MIRANDA DANTAS",
+      "party": "PL",
+      "sq_candidate": "200001603002",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ROBINSON FARIA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "ROBINSON MESQUITA DE FARIA",
+      "party": "PL",
+      "sq_candidate": "200001603001",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ROCHELLY POTIGUAR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROCHELLY ELEONORA SILVA DE BARROS",
+      "party": "PDT",
+      "sq_candidate": "200001620344",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "RODRIGO BEZERRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RODRIGO BEZERRA DE SOUZA",
+      "party": "PATRIOTA",
+      "sq_candidate": "200001667347",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ROSA GUERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROSANYA MARIA DA SILVA SÁTIRO",
+      "party": "PSC",
+      "sq_candidate": "200001620408",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ROSE DA ASPAN",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROSE FERREIRA DA SILVA GUERRA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "200001601299",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "SAMANDA ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SAMANDA ALVES DE FREITAS",
+      "party": "PT",
+      "sq_candidate": "200001603649",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "SANDRA ROSADO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SANDRA MARIA DA ESCOSSIA ROSADO",
+      "party": "UNIÃO",
+      "sq_candidate": "200001608807",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "SARGENTO SANDRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SANDRA MARIA DE SOUZA",
+      "party": "AVANTE",
+      "sq_candidate": "200001604081",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "DR. SANDRO RODRIGUES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SANDRO CARLOS OZIEL RODRIGUES",
+      "party": "AVANTE",
+      "sq_candidate": "200001604082",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "SARA BULHÕES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SARA MARY BEZERRA BULHÕES DE SÁ",
+      "party": "PSD",
+      "sq_candidate": "200001598463",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "SERGIO MENEZES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SERGIO MENEZES FERINO",
+      "party": "PDT",
+      "sq_candidate": "200001620350",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "SILVINHA ENFERMEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SILVIA HELENA DOS SANTOS GOMES",
+      "party": "PODE",
+      "sq_candidate": "200001647092",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "DELEGADO LEOCÁDIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SÉRGIO FERNANDO LEOCÁDIO TEIXEIRA",
+      "party": "UNIÃO",
+      "sq_candidate": "200001608799",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "PROFESSOR TALLEYRAND",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "TALLEYRAND CARLOS DE SOUZA",
+      "party": "PDT",
+      "sq_candidate": "200001620345",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "TASSYO MARDONNY",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "TASSYO MARDONNY LUCIANO DE ARAÚJO",
+      "party": "PSC",
+      "sq_candidate": "200001620413",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "KARINA MAGALHÃES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "TEREZA KARINA DE LIMA MAGALHAES",
+      "party": "PATRIOTA",
+      "sq_candidate": "200001667344",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "THABATTA PIMENTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "THABATTA PIMENTA DE MEDEIROS SILVA",
+      "party": "PSB",
+      "sq_candidate": "200001612241",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "THAWESLEY INÁCIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "THAWESLEY INÁCIO DA SILVA SANTOS",
+      "party": "PRTB",
+      "sq_candidate": "200001669196",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "THOMAS SENA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "THOMAS JOSE MEDEIROS DE SENA",
+      "party": "MDB",
+      "sq_candidate": "200001653702",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "VALDEMIR SABINO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VALDEMIR SABINO DA SILVA",
+      "party": "PRTB",
+      "sq_candidate": "200001669191",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "DRA VANESSA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VANESSA PINTO BRASILEIRO LOPES",
+      "party": "UNIÃO",
+      "sq_candidate": "200001608806",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "VICTOR HUGO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VICTOR HUGO DE ASSIS CRUZ",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "200001603381",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "VILMA DE CESAR BATISTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VILMA REJANE BATISTA DE ARAÚJO",
+      "party": "PL",
+      "sq_candidate": "200001603003",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "SARGENTO WALFRIDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WALFRIDO GONDIM NETO",
+      "party": "DC",
+      "sq_candidate": "200001695814",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "PEZÃO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WBIRANILTON LINHARES DE ARAUJO",
+      "party": "PSDB",
+      "sq_candidate": "200001620538",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "WELLINGTON BERNARDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WELLINGTON DE OLIVEIRA BERNARDO",
+      "party": "PSB",
+      "sq_candidate": "200001612237",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "MARIBONDO  VINAGRE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WILLIAM MARIBONDO VINAGRE FILHO",
+      "party": "PDT",
+      "sq_candidate": "200001620346",
+      "state": "RN"
+    }
+  ],
+  "count": 187,
+  "position": "deputado-federal",
+  "uf": "RN"
+}

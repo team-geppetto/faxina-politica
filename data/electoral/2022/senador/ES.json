@@ -1,0 +1,88 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ANTONIO BUNGENSTAB",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO BUNGENSTAB DE LIMA",
+      "party": "PRTB",
+      "sq_candidate": "80001723011",
+      "state": "ES"
+    },
+    {
+      "ballot_name": "ERICK MUSSO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ERICK CABRAL MUSSO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "80001654081",
+      "state": "ES"
+    },
+    {
+      "ballot_name": "FILIPE SKITER",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FILIPE SIQUEIRA FERMINO",
+      "party": "PSTU",
+      "sq_candidate": "80001601827",
+      "state": "ES"
+    },
+    {
+      "ballot_name": "GILBERTO CAMPOS COLETIVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GILBERTO BATISTA CAMPOS",
+      "party": "PSOL",
+      "sq_candidate": "80001610767",
+      "state": "ES"
+    },
+    {
+      "ballot_name": "CARONE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "IDALECIO CARONE FILHO",
+      "party": "AGIR",
+      "sq_candidate": "80001620431",
+      "state": "ES"
+    },
+    {
+      "ballot_name": "CORONEL LUGATO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JULIO CESAR LUGATO",
+      "party": "DC",
+      "sq_candidate": "80001723480",
+      "state": "ES"
+    },
+    {
+      "ballot_name": "MAGNO MALTA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "MAGNO PEREIRA MALTA",
+      "party": "PL",
+      "sq_candidate": "80001720164",
+      "state": "ES"
+    },
+    {
+      "ballot_name": "NELSON JUNIOR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NELSON PINTO FERREIRA NETO JUNIOR",
+      "party": "AVANTE",
+      "sq_candidate": "80001721974",
+      "state": "ES"
+    },
+    {
+      "ballot_name": "ROSE DE FREITAS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROSILDA DE FREITAS",
+      "party": "MDB",
+      "sq_candidate": "80001720737",
+      "state": "ES"
+    }
+  ],
+  "count": 9,
+  "position": "senador",
+  "uf": "ES"
+}

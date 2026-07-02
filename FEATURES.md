@@ -1,4 +1,4 @@
-# Funcionalidades — Score dos Políticos
+# Funcionalidades — Faxina Política
 
 Resumo público do que o portal já entrega. Para o histórico técnico completo de cada entrega
 (datas, números de execução real, decisões de arquitetura), ver [`STATUS.md`](STATUS.md); para

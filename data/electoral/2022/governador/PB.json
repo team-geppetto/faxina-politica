@@ -1,0 +1,79 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ADJANY SIMPLICIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADJANY SIMPLICIO DE CASTRO",
+      "party": "PSOL",
+      "sq_candidate": "150001635959",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "ADRIANO TRAJANO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADRIANO TRAJANO DA CONCEIÇÃO",
+      "party": "PCO",
+      "sq_candidate": "150001718244",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "NASCIMENTO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTÔNIO DO NASCIMENTO ALVES",
+      "party": "PSTU",
+      "sq_candidate": "150001597600",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "MAJOR FÁBIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FÁBIO RODRIGUES DE OLIVEIRA",
+      "party": "PRTB",
+      "sq_candidate": "150001636464",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "JOÃO",
+      "candidacy_status": "APTO",
+      "election_result": "2º TURNO",
+      "name": "JOÃO AZEVEDO LINS FILHO",
+      "party": "PSB",
+      "sq_candidate": "150001613757",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "NILVAN FERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NILVAN FERREIRA DO NASCIMENTO",
+      "party": "PL",
+      "sq_candidate": "150001718119",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "PEDRO CUNHA LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "2º TURNO",
+      "name": "PEDRO OLIVEIRA CUNHA LIMA",
+      "party": "PSDB",
+      "sq_candidate": "150001621388",
+      "state": "PB"
+    },
+    {
+      "ballot_name": "VENEZIANO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VENEZIANO VITAL DO REGO SEGUNDO NETO",
+      "party": "MDB",
+      "sq_candidate": "150001643180",
+      "state": "PB"
+    }
+  ],
+  "count": 8,
+  "position": "governador",
+  "uf": "PB"
+}

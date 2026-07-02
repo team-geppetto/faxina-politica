@@ -1,0 +1,79 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "CORONEL MENEZES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALFREDO ALEXANDRE DE MENEZES JUNIOR",
+      "party": "PL",
+      "sq_candidate": "40001643710",
+      "state": "AM"
+    },
+    {
+      "ballot_name": "ARTHUR NETO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ARTHUR VIRGILIO DO CARMO RIBEIRO NETO",
+      "party": "PSDB",
+      "sq_candidate": "40001650568",
+      "state": "AM"
+    },
+    {
+      "ballot_name": "BESSA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELISSANDRO AMORIM BESSA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "40001639641",
+      "state": "AM"
+    },
+    {
+      "ballot_name": "LUIZ CASTRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIZ CASTRO ANDRADE NETO",
+      "party": "PDT",
+      "sq_candidate": "40001615088",
+      "state": "AM"
+    },
+    {
+      "ballot_name": "CHICO PRETO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCO ANTONIO SOUZA RIBEIRO DA COSTA",
+      "party": "AVANTE",
+      "sq_candidate": "40001654978",
+      "state": "AM"
+    },
+    {
+      "ballot_name": "MARÍLIA FREIRE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARILIA FREIRE DA SILVA",
+      "party": "PSOL",
+      "sq_candidate": "40001719265",
+      "state": "AM"
+    },
+    {
+      "ballot_name": "OMAR AZIZ",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "OMAR JOSÉ ABDEL AZIZ",
+      "party": "PSD",
+      "sq_candidate": "40001618514",
+      "state": "AM"
+    },
+    {
+      "ballot_name": "PASTOR PETER MIRANDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PETER JUNIOR MIRANDA",
+      "party": "AGIR",
+      "sq_candidate": "40001718561",
+      "state": "AM"
+    }
+  ],
+  "count": 8,
+  "position": "senador",
+  "uf": "AM"
+}

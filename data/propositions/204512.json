@@ -1,0 +1,636 @@
+{
+  "count": 63,
+  "deputy_id": 204512,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 13.756, de 12 de dezembro de 2018, e a Lei nº 9.250, de 26 de dezembro de 1995, para dispor sobre a possibilidade de dedução, do imposto de renda devido, das doações realizadas ao Fundo Nacional de Segurança Pública (FNSP) e dá outras providências.",
+      "id": 2632728,
+      "numero": 3138,
+      "outcome": "unknown",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632728"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 9.956, de 12 de janeiro de 2000, para permitir, em caráter facultativo, o funcionamento de bombas de autosserviço operadas pelo próprio consumidor nos finais de semana e feriados.",
+      "id": 2629795,
+      "numero": 2826,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2629795"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 228 da Constituição Federal para admitir, em caráter excepcional, a redução da maioridade penal em casos de crimes hediondos e de crueldade extrema contra pessoas e animais.",
+      "id": 2623400,
+      "numero": 8,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623400"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Susta os efeitos do Decreto nº 12.888, de 23 de março de 2026, que Cria a Reserva de Desenvolvimento Sustentável Córregos dos Vales do Norte de Minas, localizada nos Municípios de Riacho dos Machados e de Serranópolis de Minas, Estado de Minas Gerais.",
+      "id": 2617407,
+      "numero": 253,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617407"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre a transação de dívidas do Fies para beneficiários adimplentes e inadimplentes até 180 dias.",
+      "id": 2617115,
+      "numero": 1882,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617115"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 33, §4º, da Lei nº 11.343, de 23 de agosto de 2006, para prever pequena quantidade de droga como uma das condições para a redução de pena.",
+      "id": 2613821,
+      "numero": 1640,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2613821"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 8.906, de 4 de julho de 1994 – Estatuto da Ordem dos Advogados do Brasil, para estabelecer impedimento ao exercício da advocacia perante tribunais por parentes de magistrados neles atuantes",
+      "id": 2611307,
+      "numero": 1337,
+      "outcome": "pending",
+      "theme": "Direito e Justiça",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611307"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera o art. 155 da Constituição Federal para estabelecer alíquota máxima e base de cálculo exclusiva do Imposto sobre a Propriedade de Veículos Automotores – IPVA, e acrescenta dispositivos ao Ato das Disposições Constitucionais Transitórias para limitar despesas com publicidade institucional e com o Poder Legislativo.",
+      "id": 2604173,
+      "numero": 3,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604173"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a legislação do imposto de renda das pessoas físicas, para isentar do tributo os valores recebidos por portadores de moléstia profissional ou doença grave que tiverem abono permanência.",
+      "id": 2602304,
+      "numero": 456,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602304"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera dispositivos das Leis nº 9.096, de 19 de setembro de 1995, e nº 9.504, de 30 de setembro de 1997, para disciplinar a responsabilidade por despesas eleitorais e afastar a atribuição automática de responsabilidade solidária aos partidos políticos.",
+      "id": 2602303,
+      "numero": 455,
+      "outcome": "pending",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602303"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Acrescenta o item 1 ao parágrafo 1º. do artigo 29 da Lei 14.967 de 09 de setembro de 2024, de forma a deixar clara a intenção do legislador no sentido de garantir o direito do vigilante superior e do vigilante, ao acesso aos cursos de atualização profissional, que deverão ser providenciados e totalmente custeados pelo empregador.",
+      "id": 2600777,
+      "numero": 262,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600777"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Dia Nacional do Físico Médico.",
+      "id": 2593298,
+      "numero": 6199,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2593298"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 14.965, de 9 de setembro de 2024, para dispor sobre a valoração do tempo de serviço em cargo público militar em concursos públicos.",
+      "id": 2591190,
+      "numero": 6123,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2591190"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 — Código Penal, para agravar a pena do crime de estelionato quando cometido mediante fraude relacionada à atividade advocatícia.",
+      "id": 2582185,
+      "numero": 5704,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2582185"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta os efeitos do Decreto nº 12.686, de 20 de outubro de 2025, que institui a Política Nacional de Educação Especial Inclusiva e a Rede Nacional de Educação Especial Inclusiva.",
+      "id": 2580057,
+      "numero": 931,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2580057"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o Art. 7° da Constituição Federal para prever a possibilidade de opção pelos empregados quanto à jornada de trabalho, podendo escolher entre o regime comum previsto pela Consolidação das Leis do Trabalho (CLT), ou um regime flexível baseado em horas trabalhadas.",
+      "id": 2578996,
+      "numero": 40,
+      "outcome": "pending",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2578996"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 8.742, de 7 de dezembro de 1993, que dispõe sobre a organização da Assistência Social, para prever a concessão de auxílio-funeral e destinação de recursos, por parte da União, para seu custeio, nos termos que especifica.",
+      "id": 2568076,
+      "numero": 5019,
+      "outcome": "unknown",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2568076"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta os efeitos da Consulta Pública Processo: 50000.034372/2025-74 de 02/10/2025, emitida pela Secretaria de Nacional de Trânsito – SENATRAN, que trata de Minuta de Resolução que “normatiza os procedimentos sobre a aprendizagem, habilitação e expedição de documentos de condutores e o processo de formação do candidato à obtenção da Carteira Nacional de Habilitação ou da Autorização para Conduzir Ciclomotor”.",
+      "id": 2567768,
+      "numero": 800,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2567768"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Esta Lei altera o artigo 5º, inciso XLIII, da Constituição Federal, o qual prevê que nos casos de crimes previstos neste inciso, a pena deverá ser cumprida integralmente em regime fechado, por eles respondendo os mandantes, os executores e os que, podendo evitá-los, se omitirem, e dá outras providências.",
+      "id": 2551011,
+      "numero": 32,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2551011"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o art. 157-A ao Decreto-Lei nº 3.689, de 3 de outubro de 1941 - Código de Processo Penal, para considerar inadmissíveis as provas obtidas a partir de diligência especulativa.",
+      "id": 2533839,
+      "numero": 3310,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2533839"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Revoga dispositivos da Lei nº 14.182, de 12 de julho de 2021, oriundos do Projeto de Lei nº 576, de 2021, que inserem obrigações de contratação compulsória de fontes energéticas específicas, por serem estranhos ao objeto original da proposição, e que geram impactos negativos à modicidade tarifária, à livre iniciativa, à liberdade econômica e à sustentabilidade do setor elétrico.",
+      "id": 2529111,
+      "numero": 3112,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2529111"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta os efeitos do Decreto nº 12.499, de 11 de junho de 2025, que altera o Decreto nº 6.306, de 14 de dezembro de 2007, regulamentando o Imposto sobre Operações de Crédito, Câmbio e Seguro, ou relativas a Títulos ou Valores Mobiliários – IOF.",
+      "id": 2525262,
+      "numero": 322,
+      "outcome": "archived",
+      "theme": "Economia",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525262"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 14.601, de 19 de junho de 2023, para dispor sobre prazo máximo para percepção dos benefícios financeiros do Programa Bolsa Família, nos casos em que especifica.",
+      "id": 2514470,
+      "numero": 2427,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2514470"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o parágrafo 3º ao artigo 26 da Lei 14.967 de 09 de setembro de 2024 (Estatuto da Segurança Privada), confirmando, para todos os fins, a atividade do vigilante, como atividade perigosa e de risco.",
+      "id": 2512223,
+      "numero": 2394,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2512223"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o inciso LXXX ao artigo 5º da Constituição Federal para tornar imprescritível os crimes sexuais quando cometidos contra menores de doze anos de idade.",
+      "id": 2504516,
+      "numero": 21,
+      "outcome": "pending",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2504516"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o artigo 344-A ao Decreto-Lei n. 2.848 de 7 de dezembro de 1.940 (Código Penal) para criminalizar a ação de divulgar gravação ou filmagem realizada durante audiência, em sede policial ou judicial, sem a anuência formal de todas as pessoas cuja imagem ou voz tiverem sido captadas e também acrescenta o parágrafo 7º ao artigo 367 da Lei n.13.105 de 16 de marco de 2015, (Código de Processo Civil), deixando clara a proibição da divulgação, na forma acima citada.",
+      "id": 2489294,
+      "numero": 1222,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2489294"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o caput do artigo 56 da Lei 14.967 de 09 de setembro de 2024, acrescentando o parágrafo 1º, alterando e renomeando o parágrafo único do mesmo artigo, para incluir restrição à alienação e adjudicação de veículos especiais blindados (carros-fortes).",
+      "id": 2487347,
+      "numero": 1063,
+      "outcome": "pending",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487347"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta os parágrafos 4º, 5º, 6º e 7º ao artigo 429 do Decreto-Lei 5.452 de 01 de maio de 1.943 (Consolidação das Leis do Trabalho -CLT), para regular situações específicas para a contratação de aprendizes.",
+      "id": 2485509,
+      "numero": 697,
+      "outcome": "pending",
+      "theme": "Trabalho e Emprego",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485509"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Determina o perdimento de todos os instrumentos empregados para a prática de crime doloso.",
+      "id": 2484256,
+      "numero": 505,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2484256"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o Regimento Interno da Câmara dos Deputados para dispor sobre o prazo para tramitação de requerimento de urgência e de proposições em regime de urgência.",
+      "id": 2483076,
+      "numero": 7,
+      "outcome": "pending",
+      "theme": "Processo Legislativo e Atuação Parlamentar",
+      "type": "PRC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483076"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta o Decreto nº 12.373, de 31 de Janeiro de 2025, que Regulamenta o exercício do poder de polícia da Fundação Nacional dos Povos Indígenas, nos termos do art. 49, V da Constituição Federal.",
+      "id": 2482788,
+      "numero": 61,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482788"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta o Decreto nº 12.341, de 23 de dezembro de 2024, que regulamenta a Lei nº 13.060, de 22 de dezembro de 2014, para disciplinar o uso da força e dos instrumentos de menor potencial ofensivo pelos profissionais de segurança pública.",
+      "id": 2482433,
+      "numero": 45,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482433"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 12.527, de 18 de novembro de 2011, para considerar de interesse público as informações relativas ao exercício de atividades representativas pelo cônjuge de Presidente da República, de Governador de Estado, de Governador do Distrito Federal e de Prefeito.",
+      "id": 2482427,
+      "numero": 117,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482427"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Susta o Decreto nº 6.660, de 21 de novembro de 2008, que regulamenta dispositivos da Lei nº 11.428, de 22 de dezembro de 2006, que dispõe sobre a utilização e proteção da vegetação nativa do Bioma Mata Atlântica.",
+      "id": 2479863,
+      "numero": 718,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2479863"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Estabelece que as medidas cautelares decretadas por juízo incompetente podem ser ratificadas ou renovadas pelo juízo competente",
+      "id": 2477213,
+      "numero": 4773,
+      "outcome": "pending",
+      "theme": "Direito e Justiça",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2477213"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 12.830, de 20 de junho de 2013, para possibilitar que o delegado de polícia recorra do indeferimento de medidas cautelares no curso da investigação criminal.",
+      "id": 2475830,
+      "numero": 4689,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2475830"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Tipifica a conduta criminosa de desacato ao profissional de segurança privada, Vigilante, no exercício de sua atividade.",
+      "id": 2473265,
+      "numero": 4605,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2473265"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o §9º do artigo 166 da Constituição Federal para destinar parte dos recursos oriundos das emendas individuais a programas e ações relacionados ao Esporte.",
+      "id": 2471383,
+      "numero": 44,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2471383"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o inciso IX ao artigo 50 da Lei 7.210 de 11 de julho de 1984 (Lei de Execuções Penais), para prever como falta grave, atribuída ao condenado à pena privativa de liberdade, a posse, guarda ou uso de bebidas alcóolicas ou drogas, ainda que em pequenas quantidades ou mesmo o fornecimento dessas substâncias a outros detentos.",
+      "id": 2469589,
+      "numero": 4401,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2469589"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 14.790, 29 de dezembro de 2023, a fim de restringir a realização de apostas por pessoas isentas do pagamento de imposto de renda em razão do seu nível de renda.",
+      "id": 2466762,
+      "numero": 4244,
+      "outcome": "pending",
+      "theme": "Esporte e Lazer",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466762"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 11.343, de 23 de agosto de 2006, para destinar a cannabis sativa, apreendida em grande quantidade, aos laboratórios autorizados a processá-la para uso medicinal.",
+      "id": 2462508,
+      "numero": 3951,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462508"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o inciso IX ao artigo 29 da Lei 14.967 de 09 de setembro de 2024 para prever direito à prisão especial ao vigilante supervisor e ao vigilante por ato decorrente do serviço .",
+      "id": 2459138,
+      "numero": 3690,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459138"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 10.871, de 20 de maio de 2004, para adequar a legislação dos servidores das Agências Reguladoras federais à Lei nº 12.813, de 16 de maio de 2013, de forma a adequar o conflito de interesse das carreiras.",
+      "id": 2454789,
+      "numero": 3290,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2454789"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o parágrafo 2º ao artigo 22 da Lei 9.096 de 19 de setembro de 1995 (Lei dos Partidos Políticos) para considerar inelegível, pelo período de 12 meses, aquele que se filiar, concomitantemente, a duas ou mais agremiações partidárias.",
+      "id": 2448710,
+      "numero": 122,
+      "outcome": "pending",
+      "theme": "Política, Partidos e Eleições",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2448710"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Constituição Federal para acrescentar o Capítulo IX - Da Promoção Da Igualdade Racial, que institui o Fundo Nacional de Reparação Econômica e de Promoção da Igualdade Racial (FNREPIR) com o objetivo de promover a igualdade de oportunidades e a inclusão social dos brasileiros pretos e pardos, e dá outras providências",
+      "id": 2447265,
+      "numero": 27,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447265"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera os §§ 4º, 4°-B e 7º do art. 40 da Constituição Federal e os artigos 5º, 10, 23, 24 e 26 da Emenda Constitucional nº 103, de 2019, acrescenta o art. 144-A a Constituição e dá outras providências.",
+      "id": 2442880,
+      "numero": 24,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2442880"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Determina a implantação de sistema de áudio e vídeo nos gabinetes de agentes políticos do poder executivo, legislativo e judiciário, bem como monitoramento e registro de suas ações e conversas através de câmeras corporais.",
+      "id": 2437306,
+      "numero": 2143,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2437306"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o parágrafo 2º ao artigo 22 da Lei 9.096 de 19 de setembro de 1995 (Lei dos Partidos Políticos) para considerar inelegível, pelo período de 12 meses, aquele que se filiar, concomitantemente, a duas ou mais agremiações partidárias.",
+      "id": 2425789,
+      "numero": 1195,
+      "outcome": "unknown",
+      "theme": "Direito e Justiça",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2425789"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta a alínea a, ao inciso IV do artigo 66 e altera o parágrafo 2º do artigo 122 da Lei 7210 de 11 de julho de 1984 (Lei de Execuções Penais) para determinar que não será concedido benefício de saída temporária a presos condenados por crimes cometidos com violência ou grave ameaça.",
+      "id": 2425782,
+      "numero": 1194,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2425782"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Autoriza a autoridade policial a representar diretamente a empresa concessionaria, buscando dados cadastrais de usuários e localização, inclusive em tempo real, de aparelhos celulares roubados ou furtados.",
+      "id": 2425746,
+      "numero": 1187,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2425746"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 14.300, de 6 de janeiro de 2022, com o objetivo de vedar que as atividades de produção de energia elétrica por meio de microgeração ou de minigeração distribuída e de exploração econômica dessas instalações sejam exercidas pelas concessionárias e permissionárias de distribuição de energia elétrica ou por suas controladas, coligadas ou controladoras.",
+      "id": 2420011,
+      "numero": 671,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2420011"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta a alínea a, ao inciso IV do artigo 66 e altera o parágrafo 2º do artigo 122 da Lei 7210 de 11 de julho de 1984 (Lei de Execuções Penais) para determinar que não será concedido benefício de saída\ntemporária a presos condenados por crimes cometidos com violência ou grave ameaça.",
+      "id": 2416987,
+      "numero": 63,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2416987"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera  disposições  sobre  servidores policiais, para dispor sobre seu Regime Jurídico Policial.",
+      "id": 2406638,
+      "numero": 64,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2406638"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dá nova redação ao art. 195 da Constituição Federal, para substituir as contribuições sobre a folha de salários e sobre a receita ou faturamento pela contribuição sobre a movimentação ou transmissão de valores e de créditos e direitos de natureza financeira, e dá outras providências.",
+      "id": 2405983,
+      "numero": 63,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2405983"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Acrescenta os artigos 3º.A e 3º B à Lei 13.260 de 16 de março de 2016 que regulamenta o disposto no inciso XLIII do artigo 5º. da Constituição Federal, disciplinando o terrorismo, para definir como organização terrorista os grupos Hamas e Hezbollah.",
+      "id": 2395532,
+      "numero": 4948,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2395532"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a redação do inciso II do parágrafo 6º. do artigo 28 da Lei 11.343, de 23 de agosto de 2006, para autorizar a conversão da pena restritiva de direitos em pena privativa de liberdade, no caso de recusa do agente ao cumprimento das medidas impostas inicialmente pela autoridade judiciária, e acrescenta o parágrafo 8º. ao artigo 28 da mesma Lei 11.343, de 23 de agosto de 2006, para ratificar que a posse ou porte de qualquer quantidade de substâncias entorpecentes ou drogas afins, sem autorização ou em desacordo com determinação legal ou regulamentar será sempre considerada conduta típica e punível.",
+      "id": 2392983,
+      "numero": 4826,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2392983"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Disciplina a fixação do número de Deputados por unidade da federação, regulamentando o art. 45, § 1º, da Constituição Federal de 1988.",
+      "id": 2374391,
+      "numero": 157,
+      "outcome": "pending",
+      "theme": "Política, Partidos e Eleições",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374391"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Estabelece reserva de vagas de vinte por cento, para contratação de mulheres na segurança privada. Acrescenta o artigo 22-A, à Lei 7.102 de 20 de junho de 1.983, que dispõe sobre segurança para estabelecimentos financeiros e estabelece normas para constituição e funcionamento das empresas particulares que exploram serviços de vigilância e de transporte de valores, e dá outras providências.",
+      "id": 2373298,
+      "numero": 3486,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2373298"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Criminaliza a produção, oferta, comercialização, divulgação, transmissão ou posse de imagens que representem crianças ou adolescentes em cenas de sexo explícito, implícito ou de cunho pornográfico, utilizando recursos de inteligência artificial ou meio semelhante. Acrescenta o artigo 241-F, à Lei 8.069 de 13 de julho de 1.990, (Estatuto da Criança e do Adolescente) e dá outras providências.",
+      "id": 2360615,
+      "numero": 2394,
+      "outcome": "archived",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2360615"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Suspende, até 31 de dezembro de 2024, as exigências de apresentação de Certidão Negativa de Débitos (CND) relativas a créditos tributários federais e à Dívida Ativa da União, perante a Secretaria Especial da Receita Federal do Brasil (SRFB) e a Procuradoria-Geral da Fazenda Nacional (PGFN), quando devidas pelos prestadores de serviço de saúde para renovação de contratos com o Sistema Único de Saúde (SUS).",
+      "id": 2358516,
+      "numero": 2157,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358516"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Inclui dispositivos à Lei 9.394, de 20 de dezembro 1996, a fim de proibir o uso de linguagem neutra no âmbito da educação básica nacional.",
+      "id": 2349035,
+      "numero": 603,
+      "outcome": "withdrawn",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349035"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei n. 8.080, de 19 de setembro de 1990, a fim de instituir a obrigação do registro audiovisual em estabelecimentos de saúde, públicos ou privados, que executem procedimentos com sedação ou anestesia de pacientes, com perda total ou parcial de consciência.",
+      "id": 2349034,
+      "numero": 602,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349034"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Inclui dispositivos à Lei 9.394, de 20 de dezembro 1996, a fim de proibir o uso de linguagem neutra no âmbito da educação básica nacional.",
+      "id": 2349033,
+      "numero": 601,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349033"
+    }
+  ]
+}

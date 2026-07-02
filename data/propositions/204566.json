@@ -1,0 +1,76 @@
+{
+  "count": 7,
+  "deputy_id": 204566,
+  "propositions": [
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o município de Caxias, no Estado do Maranhão, à Região Integrada de Desenvolvimento da Grande Teresina, de que trata a Lei Complementar nº 112, de 19 de setembro de 2001.",
+      "id": 2581532,
+      "numero": 234,
+      "outcome": "withdrawn",
+      "theme": "Administração Pública",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2581532"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o município de Caxias, no Estado do Maranhão, à Região Integrada de Desenvolvimento da Grande Teresina, de que trata a Lei Complementar nº 112, de 19 de setembro de 2001.",
+      "id": 2581509,
+      "numero": 233,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2581509"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Cria o Cadastro Nacional de Pessoas Condenadas por Crimes de Violência contra a Mulher (CNPC Mulher).",
+      "id": 2555995,
+      "numero": 4391,
+      "outcome": "unknown",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555995"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o programa de apoio psicológico para famílias de crianças com transtorno do espectro autista",
+      "id": 2452561,
+      "numero": 3147,
+      "outcome": "archived",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2452561"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a violência política contra a mulher.",
+      "id": 2448943,
+      "numero": 2861,
+      "outcome": "pending",
+      "theme": "Direito e Justiça",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2448943"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Modifica as regras dos regimes próprios de previdência social dos servidores dos municípios, objetivando o equilíbrio financeiro e atuarial dos regimes e a sustentabilidade fiscal desses entes, e dá outras providências.",
+      "id": 2380340,
+      "numero": 38,
+      "outcome": "pending",
+      "theme": "Previdência e Assistência Social",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2380340"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 7.713, de 1988, para incluir as doenças crônicas pulmonares no rol de doenças para as quais há a previsão de isenção do imposto de renda sobre os proventos de aposentadoria ou reforma.",
+      "id": 2372889,
+      "numero": 3442,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372889"
+    }
+  ]
+}

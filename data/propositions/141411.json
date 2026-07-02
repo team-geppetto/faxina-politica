@@ -1,0 +1,326 @@
+{
+  "count": 32,
+  "deputy_id": 141411,
+  "propositions": [
+    {
+      "ano": 2025,
+      "ementa": "Altera o art. 148 da Lei nº 9.503, de 23 de setembro de 1997 – Código de Trânsito Brasileiro, para dispor sobre a competência exclusiva da União, por meio de lei federal, para regulamentar a formação de condutores de veículos automotores, vedada a delegação dessa competência ao Conselho Nacional de Trânsito (CONTRAN) ou a qualquer outro órgão administrativo.",
+      "id": 2574768,
+      "numero": 5358,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2574768"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Dia Nacional do Varejista.",
+      "id": 2567807,
+      "numero": 4991,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2567807"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a equiparação dos direitos indígenas residentes em áreas urbanas aos direitos dos indígenas residentes em terras tradicionalmente ocupadas, no que se refere ao acesso a programas habitacionais específicos e ao atendimento diferenciado à saúde.",
+      "id": 2567384,
+      "numero": 4959,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2567384"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o inciso IX ao art. 225, §º1 da Constituição Federal, a alínea “e” ao inciso II do art. 9º, §3º e o §14 ao art. 9º da Emenda Constitucional 132/2023 para corrigir o tratamento injusto concedido pela Reforma Tributária aos agentes que atuam no setor de reciclagem, desvalorizando os materiais recicláveis e desincentivando a economia circular.",
+      "id": 2557024,
+      "numero": 34,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2557024"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, que dispõe sobre as sanções penais e administrativas derivadas de condutas e atividades lesivas ao meio ambiente, e dá outras providências, para agravar a pena cominada ao crime de maus-tratos a animais.",
+      "id": 2555811,
+      "numero": 4361,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555811"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a criação da Universidade Federal do Pantanal (UFPantanal), por desmembramento da Fundação Universidade Federal de Mato Grosso do Sul - UFMS, e dá outras providências.",
+      "id": 2509340,
+      "numero": 2330,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2509340"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre critérios para isenção de pagamento da taxa de inscrição para o Exame Nacional do Ensino Médio (Enem).",
+      "id": 2500776,
+      "numero": 1894,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2500776"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei no 8.078, de 11 de setembro de 1990 – Código de Defesa do Consumidor, para ampliar, para dez anos, o prazo máximo do plano de pagamento do consumidor superendividado.",
+      "id": 2497449,
+      "numero": 1678,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2497449"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para majorar a pena dos crimes de furto, roubo e receptação de dispositivo móvel de comunicação ou de componente de infraestrutura das redes de energia ou de telecomunicações, incluindo fiação ou cabeamento.",
+      "id": 2494944,
+      "numero": 1519,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2494944"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o Artigo 133º da Constituição Federal, que dispõe sobre a importância do exercicio do advogado, junto a administração da justiça.",
+      "id": 2487249,
+      "numero": 10,
+      "outcome": "pending",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487249"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dá nova redação ao inciso XIII, do artigo 7° da Constituição Federal para dispor sobre a redução da jornada de trabalho para quatro dias por semana no Brasil.",
+      "id": 2485341,
+      "numero": 8,
+      "outcome": "archived",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485341"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Dia Nacional de Combate à Meningite.",
+      "id": 2482857,
+      "numero": 247,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482857"
+    },
+    {
+      "ano": 2025,
+      "ementa": "“Altera a Lei nº 13.303, de 30 de junho de 2016, para incluir dispositivos referentes à vedação de contratação em empresas públicas e sociedades de economia mista.”",
+      "id": 2482693,
+      "numero": 224,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482693"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 13.185, de 6 de novembro de 2015, para inserir o conceito de wollying; e altera a Lei nº 14.164, de 10 de junho de 2021, para incluir a conscientização contra o wollying como novo objetivo para atuação na Semana Escolar de Combate à Violência contra a Mulher nas instituições públicas e privadas de ensino.",
+      "id": 2468006,
+      "numero": 4330,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2468006"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta os arts.91-A, 91-B e a alínea “g” do inciso I do artigo 159 da Constituição Federal, para instituir o Conselho Nacional de Mudança Climática, a Autoridade Climática Nacional e o Fundo Nacional de Mudança Climática.",
+      "id": 2455515,
+      "numero": 31,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2455515"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 8.989, de 1995, para atualizar o limite do valor do veículo beneficiado com isenção do Imposto sobre Produtos Industrializados (IPI), quando adquirido por pessoas com deficiência.",
+      "id": 2447158,
+      "numero": 2774,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447158"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Consolidação das Leis do Trabalho para dispor sobre o afastamento do empregado do trabalho para acompanhamento de filho menor de idade por motivo de saúde.",
+      "id": 2444808,
+      "numero": 2672,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2444808"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro.",
+      "id": 2441855,
+      "numero": 2467,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2441855"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro.",
+      "id": 2439520,
+      "numero": 2292,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2439520"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Estabelece medida excepcional de proteção social a ser adotada no contexto do estado de calamidade pública novamente reconhecido no Estado do Rio Grande do Sul em decorrência da persistência dos graves eventos climáticos que já atingiram quase oitenta por cento dos municípios gaúchos.",
+      "id": 2432258,
+      "numero": 1686,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2432258"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Estabelece medidas excepcionais destinadas às pessoas jurídicas instaladas no Estado do Rio Grande do Sul com o objetivo de criar condições para que o setor produtivo daquele ente federado possa mitigar as perdas decorrentes da persistência dos graves eventos climáticos que vitimaram seu território e institui o Recupera Rio Grande.",
+      "id": 2432256,
+      "numero": 1685,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2432256"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a garantia de transporte adaptado aos educandos com deficiência.",
+      "id": 2389211,
+      "numero": 4582,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2389211"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Modifica as regras dos regimes próprios de previdência social dos servidores dos municípios, objetivando o equilíbrio financeiro e atuarial dos regimes e a sustentabilidade fiscal desses entes, e dá outras providências.",
+      "id": 2380340,
+      "numero": 38,
+      "outcome": "pending",
+      "theme": "Previdência e Assistência Social",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2380340"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Susta os efeitos da Deliberação 249 da Agência Nacional de Transportes Terrestres - ANTT, que aprovou o reajuste da Tarifa Básica de Pedágio (TBP) do trecho explorado pela Concessionária MSVia, no percentual positivo de 16,82% (dezesseis inteiros e oitenta e dois centésimos por cento).",
+      "id": 2380023,
+      "numero": 264,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2380023"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o artigo 6º da Lei nº 10.826, de 22 de dezembro de 2003 – Estatuto do Desarmamento, para dispor sobre o porte de arma para agentes públicos encarregados da segurança patrimonial.",
+      "id": 2371840,
+      "numero": 3297,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2371840"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a certificação voluntária do Lítio Verde.",
+      "id": 2365362,
+      "numero": 2809,
+      "outcome": "pending",
+      "theme": "Energia, Recursos Hídricos e Minerais",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2365362"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 12.965, de 23 de abril de 2014, para estabelecer que os registros de contas de usuários menores de doze anos em redes sociais somente poderão ser efetuados com autorização expressa de um dos pais ou do responsável.",
+      "id": 2364463,
+      "numero": 2747,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2364463"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 13.675, de 11 de junho de 2018, instituindo o Sistema Nacional de Prevenção ao Crime de Pedofilia Cibernética - Sinape.",
+      "id": 2364460,
+      "numero": 2746,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2364460"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 5.809, de 10 de outubro de 1972, quanto ao fator de conversão da retribuição básica",
+      "id": 2353927,
+      "numero": 5,
+      "outcome": "became_law",
+      "theme": "Administração Pública",
+      "type": "PLV",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2353927"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Determina a inclusão de vacina contra doenças causadas pela bactéria meningococo do tipo B no Programa Nacional de Imunizações.",
+      "id": 2352222,
+      "numero": 1286,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2352222"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o Decreto-Lei n° 2.848, de 7 de dezembro de 1940 -  Código Penal, para acrescentar o art. 215-B, que tipifica como crime a prática de importunação sexual praticada de forma verbal.",
+      "id": 2351358,
+      "numero": 1149,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351358"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Tipifica o crime de violência obstétrica.",
+      "id": 2346928,
+      "numero": 190,
+      "outcome": "unknown",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2346928"
+    }
+  ]
+}

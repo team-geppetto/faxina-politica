@@ -1,0 +1,124 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "CIRO GOMES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CIRO FERREIRA GOMES",
+      "party": "PDT",
+      "sq_candidate": "280001612393",
+      "state": "BR"
+    },
+    {
+      "ballot_name": "JAIR BOLSONARO",
+      "candidacy_status": "APTO",
+      "election_result": "2º TURNO",
+      "name": "JAIR MESSIAS BOLSONARO",
+      "party": "PL",
+      "sq_candidate": "280001618036",
+      "state": "BR"
+    },
+    {
+      "ballot_name": "CONSTITUINTE EYMAEL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE MARIA EYMAEL",
+      "party": "DC",
+      "sq_candidate": "280001677435",
+      "state": "BR"
+    },
+    {
+      "ballot_name": "PADRE KELMON",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "KELMON LUIS DA SILVA SOUZA",
+      "party": "PTB",
+      "sq_candidate": "280001734029",
+      "state": "BR"
+    },
+    {
+      "ballot_name": "LÉO PÉRICLES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LEONARDO PÉRICLES VIEIRA ROQUE",
+      "party": "UP",
+      "sq_candidate": "280001602702",
+      "state": "BR"
+    },
+    {
+      "ballot_name": "FELIPE D AVILA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIZ FELIPE CHAVES D AVILA",
+      "party": "NOVO",
+      "sq_candidate": "280001603612",
+      "state": "BR"
+    },
+    {
+      "ballot_name": "LULA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "LUIZ INÁCIO LULA DA SILVA",
+      "party": "PT",
+      "sq_candidate": "280001607829",
+      "state": "BR"
+    },
+    {
+      "ballot_name": "PABLO MARÇAL",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "PABLO HENRIQUE COSTA MARÇAL",
+      "party": "PROS",
+      "sq_candidate": "280001600179",
+      "state": "BR"
+    },
+    {
+      "ballot_name": "ROBERTO JEFFERSON",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ROBERTO JEFFERSON MONTEIRO FRANCISCO",
+      "party": "PTB",
+      "sq_candidate": "280001655452",
+      "state": "BR"
+    },
+    {
+      "ballot_name": "SIMONE TEBET",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SIMONE NASSAR TEBET",
+      "party": "MDB",
+      "sq_candidate": "280001607833",
+      "state": "BR"
+    },
+    {
+      "ballot_name": "SOFIA MANZANO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SOFIA PADUA MANZANO",
+      "party": "PCB",
+      "sq_candidate": "280001600167",
+      "state": "BR"
+    },
+    {
+      "ballot_name": "SORAYA THRONICKE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SORAYA VIEIRA THRONICKE",
+      "party": "UNIÃO",
+      "sq_candidate": "280001644128",
+      "state": "BR"
+    },
+    {
+      "ballot_name": "VERA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VERA LUCIA PEREIRA DA SILVA SALGADO",
+      "party": "PSTU",
+      "sq_candidate": "280001607831",
+      "state": "BR"
+    }
+  ],
+  "count": 13,
+  "position": "presidente",
+  "uf": "BR"
+}

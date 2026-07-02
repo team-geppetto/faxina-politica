@@ -1,0 +1,43 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "MARCIA PINHEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCIA APARECIDA KUHN  PINHEIRO",
+      "party": "PV",
+      "sq_candidate": "110001719846",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PASTOR MARCOS RITELA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCOS ROBERTO LESSA RITELA",
+      "party": "PTB",
+      "sq_candidate": "110001722727",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MAURO MENDES",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "MAURO MENDES FERREIRA",
+      "party": "UNIÃO",
+      "sq_candidate": "110001643543",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MOISÉS FRANZ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MOISÉS FRANZ",
+      "party": "PSOL",
+      "sq_candidate": "110001611936",
+      "state": "MT"
+    }
+  ],
+  "count": 4,
+  "position": "governador",
+  "uf": "MT"
+}

@@ -1,0 +1,61 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ANIZIO TOCCHIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANIZIO LEITE TOCCHIO JUNIOR",
+      "party": "PSOL",
+      "sq_candidate": "120001596896",
+      "state": "MS"
+    },
+    {
+      "ballot_name": "JEFERSON BEZERRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JEFERSON JOSE BEZERRA",
+      "party": "AGIR",
+      "sq_candidate": "120001611531",
+      "state": "MS"
+    },
+    {
+      "ballot_name": "MANDETTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIZ HENRIQUE MANDETTA",
+      "party": "UNIÃO",
+      "sq_candidate": "120001609096",
+      "state": "MS"
+    },
+    {
+      "ballot_name": "JUIZ ODILON",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ODILON DE OLIVEIRA",
+      "party": "PSD",
+      "sq_candidate": "120001649892",
+      "state": "MS"
+    },
+    {
+      "ballot_name": "TEREZA CRISTINA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "TEREZA CRISTINA CORREA DA COSTA DIAS",
+      "party": "PP",
+      "sq_candidate": "120001651640",
+      "state": "MS"
+    },
+    {
+      "ballot_name": "PROFESSOR TIAGO BOTELHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "TIAGO RESENDE BOTELHO",
+      "party": "PT",
+      "sq_candidate": "120001652251",
+      "state": "MS"
+    }
+  ],
+  "count": 6,
+  "position": "senador",
+  "uf": "MS"
+}

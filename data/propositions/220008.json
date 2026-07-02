@@ -1,0 +1,66 @@
+{
+  "count": 6,
+  "deputy_id": 220008,
+  "propositions": [
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a possibilidade de pagamento parcial de saldo devedor de tributos e contribuições no âmbito do Simples Nacional e dá outras providências.",
+      "id": 2468626,
+      "numero": 193,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2468626"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a possibilidade de pagamento parcial de saldo devedor de tributos e contribuições no âmbito do Simples Nacional e dá outras providências.",
+      "id": 2465779,
+      "numero": 4153,
+      "outcome": "became_law",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2465779"
+    },
+    {
+      "ano": 2024,
+      "ementa": "DISPÕE SOBRE A PROIBIÇÃO DE TRANSEXUAIS COMPETIREM EM CATEGORIAS ESPORTIVAS DISTINTAS DO SEU SEXO BIOLÓGICO EM TODO TERRITÓRIO NACIONAL",
+      "id": 2465299,
+      "numero": 4129,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2465299"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre o uso de dispositivos eletrô nicos nas instituições de ensino e dá outras providências",
+      "id": 2459142,
+      "numero": 3691,
+      "outcome": "archived",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459142"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Cria o dia nacional do conservadorismo.",
+      "id": 2454267,
+      "numero": 3248,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2454267"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a obrigatoriedade de disponibilização de kits de APH-Tático e criação de um sistema de atendimento móvel de urgência exclusivo para os agentes de segurança pública elencados no art. 144 da Constituição federal.",
+      "id": 2451818,
+      "numero": 3101,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2451818"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ALBETIZA MOREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALBETIZA MOREIRA DE ARAÚJO",
+      "party": "PCO",
+      "sq_candidate": "180001713512",
+      "state": "PI"
+    },
+    {
+      "ballot_name": "PROFESSOR AJOSÉ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO JOSÉ FONTINELE DA SILVA",
+      "party": "PMN",
+      "sq_candidate": "180001714361",
+      "state": "PI"
+    },
+    {
+      "ballot_name": "FÁBIO SÉRVIO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "FÁBIO DE MELO SÉRVIO",
+      "party": "PODE",
+      "sq_candidate": "180001713961",
+      "state": "PI"
+    },
+    {
+      "ballot_name": "GEORGE MÁGNO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GEORGE MÁGNO CARVALHO CARDOSO",
+      "party": "PSOL",
+      "sq_candidate": "180001610857",
+      "state": "PI"
+    },
+    {
+      "ballot_name": "JOEL RODRIGUES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOEL RODRIGUES DA SILVA",
+      "party": "PP",
+      "sq_candidate": "180001600654",
+      "state": "PI"
+    },
+    {
+      "ballot_name": "WELLINGTON DIAS",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "JOSE WELLINGTON BARROSO DE ARAUJO DIAS",
+      "party": "PT",
+      "sq_candidate": "180001605662",
+      "state": "PI"
+    },
+    {
+      "ballot_name": "GERVÁSIO SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOÃO GERVÁSIO DOS SANTOS NETO",
+      "party": "PSTU",
+      "sq_candidate": "180001613584",
+      "state": "PI"
+    },
+    {
+      "ballot_name": "DON LOTTI",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MOACIR DOMINGOS LOTTI",
+      "party": "PATRIOTA",
+      "sq_candidate": "180001645373",
+      "state": "PI"
+    }
+  ],
+  "count": 8,
+  "position": "senador",
+  "uf": "PI"
+}

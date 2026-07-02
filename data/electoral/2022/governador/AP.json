@@ -1,0 +1,61 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "CLÉCIO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "CLÉCIO LUÍS VILHENA VIEIRA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "30001619676",
+      "state": "AP"
+    },
+    {
+      "ballot_name": "GESIEL DE OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GESIEL DE SOUZA OLIVEIRA",
+      "party": "PRTB",
+      "sq_candidate": "30001639521",
+      "state": "AP"
+    },
+    {
+      "ballot_name": "GIANFRANCO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GIANFRANCO GUSMÃO DE AZEVEDO",
+      "party": "PSTU",
+      "sq_candidate": "30001610045",
+      "state": "AP"
+    },
+    {
+      "ballot_name": "GILVAM BORGES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GILVAM PINHEIRO BORGES",
+      "party": "MDB",
+      "sq_candidate": "30001620571",
+      "state": "AP"
+    },
+    {
+      "ballot_name": "JAIME NUNES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JAIME DOMINGUES NUNES",
+      "party": "PSD",
+      "sq_candidate": "30001643108",
+      "state": "AP"
+    },
+    {
+      "ballot_name": "JAIRO PALHETA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JAIRO PALHETA DA SILVA MARQUES",
+      "party": "PCO",
+      "sq_candidate": "30001718032",
+      "state": "AP"
+    }
+  ],
+  "count": 6,
+  "position": "governador",
+  "uf": "AP"
+}

@@ -1,0 +1,46 @@
+{
+  "count": 4,
+  "deputy_id": 229082,
+  "propositions": [
+    {
+      "ano": 2024,
+      "ementa": "Institui a Política Nacional de Saúde na Escola.",
+      "id": 2458487,
+      "numero": 3591,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458487"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o Dia Nacional de Conscientização sobre a Dupla Excepcionalidade.",
+      "id": 2458210,
+      "numero": 3549,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458210"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o Dia Nacional de Combate ao Capacitismo.",
+      "id": 2458208,
+      "numero": 3548,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458208"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 9.250, de 26 de dezembro de 1995, para permitir a dedução, da base de cálculo do IRPF, das despesas relativas a consultas com enfermeiros.",
+      "id": 2454158,
+      "numero": 3233,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2454158"
+    }
+  ]
+}

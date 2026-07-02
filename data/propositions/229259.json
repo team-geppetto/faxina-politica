@@ -1,0 +1,36 @@
+{
+  "count": 3,
+  "deputy_id": 229259,
+  "propositions": [
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei n. 7.797 de 10 de JULHO de 1989 e a Lei n. 9.250, de 26 de dezembro de 1995 para autorizar a dedução do imposto de renda devido pelas pessoas físicas e jurídicas as doações efetuadas aos Fundos Municipais, Estaduais e Nacional do Meio Ambiente e de Enfrentamento aos Efeitos da Emergência Climática.",
+      "id": 2465106,
+      "numero": 4115,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2465106"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei Complementar nº 200, de 2023, para excluir dos limites do Novo Arcabouço Fiscal as despesas que especifica.",
+      "id": 2463235,
+      "numero": 165,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2463235"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Assegura às pessoas hipossuficientes a assistência técnica pública e gratuita para preservação de bens de interesse cultural.",
+      "id": 2457350,
+      "numero": 3492,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2457350"
+    }
+  ]
+}

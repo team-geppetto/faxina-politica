@@ -1,0 +1,196 @@
+{
+  "count": 19,
+  "deputy_id": 160588,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Institui o Programa \"Leite do Povo\", dispondo sobre a oferta subsidiada de 30 (trinta) litros de leite mensais às famílias beneficiárias do Programa Bolsa Família, mediante desconto simplificado no benefício, e dá outras providências.",
+      "id": 2601016,
+      "numero": 311,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601016"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre a integração do Programa Bolsa Família ao emprego formal, criando mecanismo de incentivo à formalização do trabalho de beneficiários, sem prejuízo temporário do benefício, e dá outras providências.",
+      "id": 2601005,
+      "numero": 304,
+      "outcome": "pending",
+      "theme": "Previdência e Assistência Social",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601005"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 8.001, de 13 de março de 1990, com o objetivo de modificar a base de cálculo e as alíquotas da Compensação Financeira pela Exploração de Recursos Minerais (CFEM) com a finalidade de incentivar a agregação de valor das substâncias minerais metálicas e elementos terras raras no Brasil.",
+      "id": 2597355,
+      "numero": 6471,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2597355"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 13.722, de 4 de outubro de 2018, para incluir a obrigatoriedade do ensino de noções básicas de primeiros socorros aos estudantes da educação básica.",
+      "id": 2589044,
+      "numero": 5991,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2589044"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta os efeitos da Consulta Pública Processo: 50000.034372/2025-74 de 02/10/2025, emitida pela Secretaria de Nacional de Trânsito – SENATRAN, que trata de Minuta de Resolução que “normatiza os procedimentos sobre a aprendizagem, habilitação e expedição de documentos de condutores e o processo de formação do candidato à obtenção da Carteira Nacional de Habilitação ou da Autorização para Conduzir Ciclomotor”.",
+      "id": 2567768,
+      "numero": 800,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2567768"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a destinação das receitas oriundas de multas aplicadas pelo Governo Federal em decorrência do rompimento da barragem de Fundão, em Mariana/MG, determinando sua compensação integral com a dívida do Estado de Minas Gerais junto à União.",
+      "id": 2521162,
+      "numero": 2757,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2521162"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera os artigos 34, 50, 57 e 63, todos do Regimento Interno da Câmara dos Deputados para conferir maior agilidade e produtividade aos trabalhos legislativos nas Comissões.",
+      "id": 2513983,
+      "numero": 43,
+      "outcome": "pending",
+      "theme": "Processo Legislativo e Atuação Parlamentar",
+      "type": "PRC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2513983"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o inciso LXXX ao artigo 5º da Constituição Federal para tornar imprescritível os crimes sexuais quando cometidos contra menores de doze anos de idade.",
+      "id": 2504516,
+      "numero": 21,
+      "outcome": "pending",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2504516"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o inciso VI ao art. 51 da Constituição Federal, para estabelecer competência privativa à Câmara dos Deputados relativa à fiscalização das atividades das agências reguladoras.",
+      "id": 2467670,
+      "numero": 42,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467670"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei 14.718, de 1º de novembro de 2023, que “Erige em monumento nacional a Rota do Café”, para incluir os municípios de Araguari, Arcerburgo, Abadia dos Dourados, Alterosa, Arapuá, Campo do Meio, Ibiraci, Cássia, Capetinga, Bom Jesus da Penha, São Tomás de Aquino, Guimarânia, Cruzeiro da Fortaleza, Rio Paranaíba, Ibiá, Santa Rosa da Serra, Córrego Danta, Candeias, Itamogi, Pratápolis, Jacuí, Fortaleza de Minas, Juruaia, Monte Santo de Minas, Lambari, Jesuânia, Olímpio Noronha, Nova Resende, São Pedro da União, Conceição da Aparecida, Campos Gerais, Fama, Serrania, Divisa Nova, Nepomuceno, Monte Carmelo, Indianópolis, Estrela do Sul, Cascalho Rico, Romaria, Iraí de Minas, Borda da Mata, Estiva, Itapeva, Camanducaia, Cambuí, Extrema, Ouro Fino, Grupiara, Coromandel, São Gonçalo do Sapucaí e Serra do Salitre.",
+      "id": 2411916,
+      "numero": 5943,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2411916"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Confere ao Município de Juruaia, no Estado de Minas Gerais, o título de Capital Nacional da Lingerie.",
+      "id": 2400310,
+      "numero": 5279,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2400310"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Revoga o inciso I, do §3º, do art. 2º, da Lei nº 10.101, de 19 de dezembro de 2000, que “dispõe sobre a participação dos trabalhadores nos lucros ou resultados da empresa e dá outras providências”.",
+      "id": 2390158,
+      "numero": 4643,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2390158"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Denomina Passarela Oscar Soares de Andrade, a passarela para travessia de pedestres situada sobre a Rodovia BR-262 km 368, no município de Juatuba, no Estado de Minas Gerais.",
+      "id": 2389629,
+      "numero": 4608,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2389629"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 8.987, de 13 de fevereiro 1995, e a Lei nº 12.587, de 3 de janeiro de 2012, para estabelecer tempo mínimo de permanência sem cobrança nos estacionamentos dos aeroportos.",
+      "id": 2389623,
+      "numero": 4607,
+      "outcome": "pending",
+      "theme": "Viação, Transporte e Mobilidade",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2389623"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 13.431, de 04 de abril de 2017, para estabelecer prazos para a realização da escuta especializada e do depoimento especial da criança e do adolescente e dá outras providências",
+      "id": 2366530,
+      "numero": 2873,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2366530"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o “Programa Nacional de Segurança Escolar” e dá outras providências.",
+      "id": 2356844,
+      "numero": 1965,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2356844"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, a fim de disciplinar a atuação dos despachantes documentalistas junto aos órgãos e entidades integrantes do Sistema Nacional de Trânsito - SNT.",
+      "id": 2355894,
+      "numero": 1833,
+      "outcome": "pending",
+      "theme": "Viação, Transporte e Mobilidade",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2355894"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 9.250, de 26 de dezembro de 1995 para permitir que despesas de aquisição de medicamentos de uso contínuo, para consumo do contribuinte com renda mensal de até 5 (cinco) salários mínimos, sejam dedutíveis na declaração do imposto de renda de pessoas físicas.",
+      "id": 2354175,
+      "numero": 1519,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2354175"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 8.001, de 13 de março de 1990, que define os percentuais da distribuição da compensação financeira pela exploração de recursos minerais.",
+      "id": 2349753,
+      "numero": 774,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349753"
+    }
+  ]
+}

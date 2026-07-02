@@ -1,0 +1,376 @@
+{
+  "count": 37,
+  "deputy_id": 220697,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Institui o Open Asset Brasil.",
+      "id": 2634680,
+      "numero": 3254,
+      "outcome": "unknown",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2634680"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 14.300, de 6 de janeiro de 2022, que institui o marco legal da microgeração e minigeração distribuída, o Sistema de Compensação de Energia Elétrica (SCEE) e o Programa de Energia Renovável Social (PERS), para garantir a isenção do pagamento de componentes tarifárias pelo uso da rede elétrica por consumidores-geradores de energia solar e outras fontes renováveis.",
+      "id": 2612368,
+      "numero": 1438,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612368"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre a transparência na utilização de sistemas automatizados de definição ou alteração de preços e estabelece limites ao uso de precificação algorítmica em bens essenciais nas relações de consumo, e altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor).",
+      "id": 2611053,
+      "numero": 1309,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611053"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 14.601, de 19 de junho de 2023, que institui o Programa Bolsa Família, para excluir, do cálculo da renda familiar per capita mensal utilizada para a concessão de benefícios do programa, o Benefício de Prestação Continuada (BPC), previsto no art. 20 da Lei nº 8.742, de 7 de dezembro de 1993 (Lei Orgânica da Assistência Social), recebido por pessoa com deficiência que necessite de terceiros para a realização das atividades básicas da vida diária, e dispor sobre o benefício complementar nos casos de famílias unipessoais.",
+      "id": 2601495,
+      "numero": 393,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601495"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 9.795, de 27 de abril de 1999, para dispor sobre a empatia aos animais no âmbito da educação ambiental.",
+      "id": 2596640,
+      "numero": 6411,
+      "outcome": "pending",
+      "theme": "Educação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2596640"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o inciso XVI do art. 37 da Constituição Federal para permitir a acumulação de cargos públicos por outros profissionais da área da educação.",
+      "id": 2595818,
+      "numero": 48,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2595818"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Marco de Fomento à Economia Digital no Brasil.",
+      "id": 2587636,
+      "numero": 5960,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2587636"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui normas nacionais de proteção e bem estar de animais domésticos mantidos como animais de companhia, estabelece a Política Nacional de Guarda Responsável e disciplina deveres de detentores e prestadores de serviços.",
+      "id": 2583049,
+      "numero": 5751,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2583049"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui a Política Nacional de Descarte Digno e Cremação de Animais Domésticos e Domesticados Mortos, cria o Programa Federal de Unidades Públicas e Parcerias para Cremação Animal e estabelece diretrizes gerais para o manejo sanitário e ambiental de carcaças de animais domésticos e domesticados mortos.",
+      "id": 2579083,
+      "numero": 5526,
+      "outcome": "unknown",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2579083"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Estatuto Conectividade Significativa, cria o Plano Nacional de Conectividade Significativa (PNCS), dispõe sobre direitos, deveres, governança, financiamento e mecanismos de monitoramento.",
+      "id": 2569165,
+      "numero": 5031,
+      "outcome": "unknown",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2569165"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a convivência de animais de estimação em condomínios residenciais e imóveis urbanos locados, vedando restrições abusivas e estabelecendo regras de bem-estar e convivência harmoniosa.",
+      "id": 2560888,
+      "numero": 4563,
+      "outcome": "pending",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2560888"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o inciso IX ao art. 225, §º1 da Constituição Federal, a alínea “e” ao inciso II do art. 9º, §3º e o §14 ao art. 9º da Emenda Constitucional 132/2023 para corrigir o tratamento injusto concedido pela Reforma Tributária aos agentes que atuam no setor de reciclagem, desvalorizando os materiais recicláveis e desincentivando a economia circular.",
+      "id": 2557024,
+      "numero": 34,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2557024"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta, nos termos do art. 49, V, X e XI, da Constituição Federal, dispositivos do Decreto nº 8.424, de 31 de março de 2015, do Decreto nº 8.425, de 31 de março de 2015, e do Decreto nº 12.527, de 24 de junho de 2025.",
+      "id": 2541143,
+      "numero": 515,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2541143"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 14.790, de 29 de dezembro de 2023, para instituir o Sistema Nacional de Autoexclusão de Apostadores (Sinaap), estabelecer a autoexclusão como direito básico do apostador e reforçar as medidas de proteção à saúde pública",
+      "id": 2526777,
+      "numero": 2948,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2526777"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o art. 2º-B à Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre limite de coparticipação financeira em terapias destinadas a pessoas com Transtorno do Espectro Autista (TEA) no âmbito da saúde suplementar",
+      "id": 2525582,
+      "numero": 2874,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525582"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a redução progressiva da produção e do uso de plásticos no Brasil, considerando seu ciclo de vida e a contaminação ambiental por microplásticos.",
+      "id": 2483289,
+      "numero": 336,
+      "outcome": "pending",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483289"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a adaptação do conteúdo das provas do  Exame Nacional do Ensino Médio (Enem) para pessoas com Transtorno do Espectro Autista (TEA), a fim de promover equidade e acessibilidade educacional.",
+      "id": 2477351,
+      "numero": 4780,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2477351"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o §9º do artigo 166 da Constituição Federal para destinar parte dos recursos oriundos das emendas individuais a programas e ações relacionados ao Esporte.",
+      "id": 2471383,
+      "numero": 44,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2471383"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 14.533, de 11 de janeiro de 2023, que institui a Política Nacional de Educação Digital, para incluir o Programa Nacional de Letramento Digital para Pessoas Idosas, visando à inclusão e capacitação digital desse público.",
+      "id": 2467147,
+      "numero": 4263,
+      "outcome": "pending",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467147"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui as Comunidades Energéticas no Brasil, estabelecendo diretrizes para a sua formação, operação e incentivo na promoção da geração descentralizada de energia renovável e a autossuficiência energética local.",
+      "id": 2459937,
+      "numero": 3798,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459937"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 11.445, de 5 de janeiro de 2007, para priorizar a aplicação de recursos públicos federais em ações de saneamento básico em municípios que possuam seu território parcial ou totalmente inserido em unidades de conservação.",
+      "id": 2450674,
+      "numero": 3025,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2450674"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a tramitação prioritária de processos judiciais e administrativos que visem apurar maus tratos contra animais, estabelece diretrizes para o tratamento físico e ético adequado dos animais e institui a Campanha Dezembro Verde de Combate ao Abandono de Animais e Conscientização sobre Adoção Animal Responsável.",
+      "id": 2447119,
+      "numero": 2769,
+      "outcome": "pending",
+      "theme": "Direito e Justiça",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447119"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o Programa de Priorização do Abastecimento Escolar com Produtos Frescos e Orgânicos oriundos da agricultura local e familiar e altera a Lei nº 11.947, de 16 de junho de 2009, para incluir diretrizes sobre a produção e aquisição de gêneros alimentícios livres de agrotóxicos no Programa Nacional de Alimentação Escolar (PNAE).",
+      "id": 2442143,
+      "numero": 2481,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2442143"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o §2º no Art. 4º da Constituição para acrescentar a integração dos países de língua portuguesa entre os princípios que regem as relações internacionais da República Federativa do Brasil.",
+      "id": 2436619,
+      "numero": 23,
+      "outcome": "pending",
+      "theme": "Relações Internacionais e Comércio Exterior",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2436619"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o Programa Nacional de Facilitação ao Acesso de Tratamentos à Base de Canabidiol (CBD) para Pessoas com Transtorno do Espectro Autista (TEA).",
+      "id": 2436367,
+      "numero": 2041,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2436367"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta art. 132-A e altera o art. 168 da Constituição Federal, para conferir autonomia orçamentária às Procuradorias dos Estados e do Distrito Federal e à Advocacia-Geral da União e seus órgãos vinculados.",
+      "id": 2432987,
+      "numero": 17,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2432987"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a dedução de doações no imposto sobre a renda das doações efetuadas para a assistência às pessoas afetadas e a recuperação de danos decorrentes das enchentes no estado do Rio Grande do Sul em 2024.",
+      "id": 2431025,
+      "numero": 1563,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2431025"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Estabelece diretrizes para a criação da Estratégia Nacional de Recuperação de Celulares Roubados, visando reduzir a incidência de roubos, furtos e o comércio ilegal de dispositivos móveis, além de promover a recuperação dos aparelhos subtraídos e garantir a segurança dos usuários.",
+      "id": 2426705,
+      "numero": 1239,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2426705"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a prorrogação do prazo de incentivos da Política Industrial Para o Setor de Tecnologias da Informação e Comunicação e para o Setor de Semicondutores, estabelecida pelas Leis nº 11.484, de 31 de maio de 2007 e Lei nº 8.248, de 23 de outubro de 1991, com as alterações da Lei nº 13.969, de 26 de dezembro de 2019.",
+      "id": 2420536,
+      "numero": 719,
+      "outcome": "archived",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2420536"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera as Leis nºs 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), 11.771, de 17 de setembro de 2008 (Política Nacional do Turismo) e 12.974, de 15 de maio de 2014 (Lei das Agências de Turismo) para criar mecanismos nas relações consumeristas e atribuir responsabilidades aos prestadores de serviços na forma que especifica.",
+      "id": 2416947,
+      "numero": 57,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2416947"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera  disposições  sobre  servidores policiais, para dispor sobre seu Regime Jurídico Policial.",
+      "id": 2406638,
+      "numero": 64,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2406638"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a automatização e atualização eletrônica imediata do sistema de transplante de órgãos no Brasil.",
+      "id": 2388447,
+      "numero": 4532,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2388447"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui a Política Nacional de Prevenção ao Assoreamento de Rios, por meio da Recomposição de Matas Ciliares e do Controle da Erosão, e dá outras providências.",
+      "id": 2387999,
+      "numero": 4488,
+      "outcome": "pending",
+      "theme": "Meio Ambiente e Desenvolvimento Sustentável",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2387999"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a oferta de profissionais de apoio escolar especializados nas salas de aula para atendimento aos alunos com deficiência, e dá outras providências.\r\n\r\nNOVA EMENTA: Dispõe sobre a oferta do profissional de apoio escolar em instituições públicas e privadas de ensino.",
+      "id": 2381431,
+      "numero": 4050,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2381431"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Estabelece diretrizes para o uso de Deepfakes pós morte",
+      "id": 2374333,
+      "numero": 3608,
+      "outcome": "pending",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374333"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a criação de salas de silêncio para autorregulação de alunos autistas e neuroatípicos nas escolas.",
+      "id": 2366293,
+      "numero": 2864,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2366293"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o art. 32, do Regimento Interno da Câmara dos Deputados, aprovado pela Resolução nº 17, de 21 de setembro de 1989, para alterar a competência das Comissões de Ciência, Tecnologia e Inovação e de Comunicação.",
+      "id": 2351531,
+      "numero": 43,
+      "outcome": "pending",
+      "theme": "Processo Legislativo e Atuação Parlamentar",
+      "type": "PRC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351531"
+    }
+  ]
+}

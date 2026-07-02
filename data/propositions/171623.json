@@ -1,0 +1,26 @@
+{
+  "count": 2,
+  "deputy_id": 171623,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera os art. 150 Constituição Federal para incluir as entidades esportivas sem fins lucrativos.",
+      "id": 2633488,
+      "numero": 15,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2633488"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera as Leis nº 11.196, de 21 de novembro de 2005, e nº 8.981, de 20 de janeiro de 1995, para dispor sobre o parcelamento do imposto de renda incidente sobre ganho de capital na alienação de imóveis residenciais.",
+      "id": 2579042,
+      "numero": 5524,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2579042"
+    }
+  ]
+}

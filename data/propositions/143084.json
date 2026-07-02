@@ -1,0 +1,36 @@
+{
+  "count": 3,
+  "deputy_id": 143084,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Institui o Programa Nacional de Estabilização Tributária com Compensação Direta ao Contribuinte, cria mecanismo de devolução de receita tributária extraordinária em decorrência de variações de preços de bens essenciais, e dá outras providências.",
+      "id": 2626327,
+      "numero": 2512,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2626327"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para aprimorar a eleição dos representantes municipais no Conselho Superior do CGIBS, instituindo cotas regionais, comissão eleitoral com órgãos de controle, validação de chapas, sistema misto de votação e votos ponderados por população, e dá outras providências.",
+      "id": 2595700,
+      "numero": 264,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2595700"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a obrigatoriedade do descarte seguro de garrafas de vidro em eventos públicos e privados, como medida de prevenção à falsificação de bebidas e incentivo à reciclagem.",
+      "id": 2570338,
+      "numero": 5063,
+      "outcome": "archived",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2570338"
+    }
+  ]
+}

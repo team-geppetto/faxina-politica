@@ -1,0 +1,52 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "DAVI DAVINO FILHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DAVID CABRAL DAVINO FILHO",
+      "party": "PP",
+      "sq_candidate": "20001653095",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "RENAN FILHO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "JOSÉ RENAN VASCONCELOS CALHEIROS FILHO",
+      "party": "MDB",
+      "sq_candidate": "20001698127",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "MARIO AGRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIO AGRA JÚNIOR",
+      "party": "PSOL",
+      "sq_candidate": "20001611211",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "BOMBEIRO SUZANA SOUZA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SUZANA SOUZA DA SILVA",
+      "party": "PMB",
+      "sq_candidate": "20001718299",
+      "state": "AL"
+    },
+    {
+      "ballot_name": "CORONEL DO VALLE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WALTER DO VALLE DE MELO JÚNIOR",
+      "party": "PROS",
+      "sq_candidate": "20001608378",
+      "state": "AL"
+    }
+  ],
+  "count": 5,
+  "position": "senador",
+  "uf": "AL"
+}

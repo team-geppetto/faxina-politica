@@ -1,0 +1,97 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "PROFESSOR ALEX ALANO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALEX BORGES ALANO",
+      "party": "PSTU",
+      "sq_candidate": "240001610793",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "MOISÉS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS MOISÉS DA SILVA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "240001610772",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "DÉCIO LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "2º TURNO",
+      "name": "DÉCIO NERY DE LIMA",
+      "party": "PT",
+      "sq_candidate": "240001647445",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ESPERIDIÃO AMIN",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ESPERIDIÃO AMIN HELOU FILHO",
+      "party": "PP",
+      "sq_candidate": "240001679805",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "GEAN LOUREIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GEAN MARQUES LOUREIRO",
+      "party": "UNIÃO",
+      "sq_candidate": "240001611133",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JORGE BOEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JORGE CATARINO LEONARDELI BOEIRA",
+      "party": "PDT",
+      "sq_candidate": "240001645017",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "JORGINHO MELLO",
+      "candidacy_status": "APTO",
+      "election_result": "2º TURNO",
+      "name": "JORGINHO DOS SANTOS MELLO",
+      "party": "PL",
+      "sq_candidate": "240001611127",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "LEANDRO BORGES",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LEANDRO BRUGNAGO BORGES",
+      "party": "PCO",
+      "sq_candidate": "240001679858",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "ODAIR TRAMONTIN",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ODAIR TRAMONTIN",
+      "party": "NOVO",
+      "sq_candidate": "240001605909",
+      "state": "SC"
+    },
+    {
+      "ballot_name": "RALF ZIMMER",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RALF GUIMARÃES ZIMMER JUNIOR",
+      "party": "PROS",
+      "sq_candidate": "240001611148",
+      "state": "SC"
+    }
+  ],
+  "count": 10,
+  "position": "governador",
+  "uf": "SC"
+}

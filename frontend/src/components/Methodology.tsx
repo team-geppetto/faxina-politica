@@ -52,7 +52,7 @@ export function Methodology({ db }: { db: Database }) {
       <section className="panel span-2">
         <h2>Como este portal funciona</h2>
         <p className="method-lead">
-          O <strong>Score dos Políticos</strong> é um projeto <strong>apartidário</strong>, sem fins
+          A <strong>Faxina Política</strong> é um projeto <strong>apartidário</strong>, sem fins
           lucrativos, que reúne e organiza <strong>exclusivamente dados públicos</strong>{" "}
           disponibilizados pelo próprio poder público (Câmara dos Deputados, Senado Federal,
           Controladoria-Geral da União e Justiça Eleitoral). Não coletamos dados privados, não fazemos juízo de valor

@@ -1,0 +1,124 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ALEXANDRE BISPO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ALEXANDRE FERREIRA BISPO DE OLIVEIRA",
+      "party": "PSDB",
+      "sq_candidate": "70001651530",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "CARLOS RODRIGUES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS DIVINO VIEIRA RODRIGUES",
+      "party": "PSD",
+      "sq_candidate": "70001701922",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "DAMARES ALVES",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "DAMARES REGINA ALVES",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "70001677309",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "ELCIMARA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELCIMARA AUGUSTO DE SOUZA",
+      "party": "PSTU",
+      "sq_candidate": "70001611534",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "EXPEDITO  MENDONÇA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EXPEDITO CARNEIRO DE MENDONÇA",
+      "party": "PCO",
+      "sq_candidate": "70001676503",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "FLÁVIA ARRUDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FLÁVIA CAROLINA PÉRES",
+      "party": "PL",
+      "sq_candidate": "70001621521",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "HÉLIO JOSÉ",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "HÉLIO JOSÉ DA SILVA LIMA",
+      "party": "SOLIDARIEDADE",
+      "sq_candidate": "70001727456",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "JOE VALLE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOE CARLO VIANA VALLE",
+      "party": "PDT",
+      "sq_candidate": "70001723767",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "TENENTE CORONEL SOUZA JÚNIOR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSE GABRIEL DE SOUZA JUNIOR",
+      "party": "DC",
+      "sq_candidate": "70001654029",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "MARCELO HIPÓLITO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCELO ABRUNHOSA HIPÓLITO",
+      "party": "PTB",
+      "sq_candidate": "70001666946",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "PEDRO IVO MANDATO COLETIVO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PEDRO IVO DE SOUZA BATISTA",
+      "party": "REDE",
+      "sq_candidate": "70001601732",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "ROSILENE CORRÊA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROSILENE CORRÊA LIMA",
+      "party": "PT",
+      "sq_candidate": "70001606812",
+      "state": "DF"
+    },
+    {
+      "ballot_name": "YARA PRADO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "YARA MARISTELA PRADO LOBO",
+      "party": "PSDB",
+      "sq_candidate": "70001732490",
+      "state": "DF"
+    }
+  ],
+  "count": 13,
+  "position": "senador",
+  "uf": "DF"
+}

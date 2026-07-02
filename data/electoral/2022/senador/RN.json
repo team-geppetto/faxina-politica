@@ -1,0 +1,97 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "CARLOS EDUARDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CARLOS EDUARDO NUNES ALVES",
+      "party": "PDT",
+      "sq_candidate": "200001638556",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "DÁRIO BARBOSA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DÁRIO BARBOSA DE MELO",
+      "party": "PSTU",
+      "sq_candidate": "200001652247",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "FREITAS JR.",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCO RAIMUNDO DE FREITAS",
+      "party": "PSOL",
+      "sq_candidate": "200001612997",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "GERALDO PINHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GERALDO SOUZA PINHO ALVES",
+      "party": "PODE",
+      "sq_candidate": "200001669828",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "PASTOR SILVESTRE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ SILVESTRE DE MOURA",
+      "party": "PMN",
+      "sq_candidate": "200001608738",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "MARCELO GUERREIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCELO BEZERRA GUERREIRO",
+      "party": "PRTB",
+      "sq_candidate": "200001668799",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "MARCOS DO MLB",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCOS ANTONIO RIBEIRO",
+      "party": "UP",
+      "sq_candidate": "200001600005",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "RAFAEL MOTTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "RAFAEL HUETE DA MOTTA",
+      "party": "PSB",
+      "sq_candidate": "200001612334",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "ROGÉRIO MARINHO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "ROGÉRIO SIMONETTI MARINHO",
+      "party": "PL",
+      "sq_candidate": "200001603037",
+      "state": "RN"
+    },
+    {
+      "ballot_name": "VETERINARIA SHIRLEI MEDEIROS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SHIRLEI BARROS DE MEDEIROS",
+      "party": "DC",
+      "sq_candidate": "200001696018",
+      "state": "RN"
+    }
+  ],
+  "count": 10,
+  "position": "senador",
+  "uf": "RN"
+}

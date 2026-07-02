@@ -1,0 +1,2968 @@
+{
+  "candidates": [
+    {
+      "ballot_name": " ADAVILSO AZEVEDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADAVILSO AZEVEDO DA COSTA",
+      "party": "PL",
+      "sq_candidate": "110001620547",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ADEIR RUFINO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADEIR RUFINO ROSA",
+      "party": "PSDB",
+      "sq_candidate": "110001655620",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ZINHO DO TRANSPORTE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADEMILSON PEREIRA",
+      "party": "PP",
+      "sq_candidate": "110001621193",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ENFERMEIRO ADEMILSON",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADEMILSON PEREIRA DA SILVA",
+      "party": "CIDADANIA",
+      "sq_candidate": "110001655610",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ADENILSON ROCHA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADENILSON APARECIDO FIRMINO DA ROCHA",
+      "party": "PSDB",
+      "sq_candidate": "110001655609",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ADRIANA DESCHAMPS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADRIANA DESCHAMPS CAVALCANTI BAPTISTA DE SOUZA",
+      "party": "PSDB",
+      "sq_candidate": "110001655602",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ADRIANA ENFERMEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADRIANA MARCIA DOS SANTOS",
+      "party": "PSB",
+      "sq_candidate": "110001604912",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PROFESSORA ADRIANA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADRIANA TAVARES DE SOUZA",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595921",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "INSPETOR ADRIANO CARVALHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ADRIANO CARVALHO",
+      "party": "PODE",
+      "sq_candidate": "110001604415",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PROFESSORA ADY",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADY RODRIGUES DE CAMPOS",
+      "party": "PC DO B",
+      "sq_candidate": "110001732471",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PROFESSORA ADÉLIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ADÉLIA CAMPOS DE ALMEIDA CAMPOS",
+      "party": "MDB",
+      "sq_candidate": "110001623197",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ALBERT ARRUDA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ALBERT EINSTEIN PINTO DE ARRUDA",
+      "party": "PDT",
+      "sq_candidate": "110001719544",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "BETO DOIS A UM",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ALBERTO MACHADO",
+      "party": "PSB",
+      "sq_candidate": "110001604930",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ALCEU MOGNON",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALCEU MOGNON",
+      "party": "PTB",
+      "sq_candidate": "110001635704",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ZIZE MADEIREIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALCIDES SZULCZEWSKI FILHO",
+      "party": "PSD",
+      "sq_candidate": "110001643415",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ALEX RABELO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALEX RABELO DE ARAÚJO",
+      "party": "PSD",
+      "sq_candidate": "110001643416",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ALEX SANDRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALEX SANDRO NASCIMENTO RIBEIRO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635654",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ALTIR PERUZZO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ALTIR ANTONIO PERUZZO",
+      "party": "PT",
+      "sq_candidate": "110001719776",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "BASSANI",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ALUIZIO JOSE BASSANI",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635644",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "AMORÉSIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AMOREZIO DIAS VIDRAGO",
+      "party": "AGIR",
+      "sq_candidate": "110001618150",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ANDREA JENEFFER",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANDREA JENEFFER DE CAMPOS OLIVEIRA",
+      "party": "PSOL",
+      "sq_candidate": "110001608796",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ANDRÉ PEDRA 90",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANDRÉ AUGUSTO SIRICO",
+      "party": "PC DO B",
+      "sq_candidate": "110001719780",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ANDRE TOLEDO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANDRÉ TAVARES RUBIM DE TOLEDO",
+      "party": "DC",
+      "sq_candidate": "110001643971",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "TÓ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTONIO CARLOS DE JESUS FERNANDES",
+      "party": "PSOL",
+      "sq_candidate": "110001608794",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "TONINHO BROLIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTONIO CESAR BROLIO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635650",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "COMANDANTE ANTÔNIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTÔNIO CARLOS DA SILVA",
+      "party": "PL",
+      "sq_candidate": "110001620569",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "GUERREIRO AZUL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ANTÔNIO DA SILVA SALES",
+      "party": "PDT",
+      "sq_candidate": "110001719542",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "TONINHO DE SOUZA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ANTÔNIO FERREIRA DE SOUZA",
+      "party": "PSD",
+      "sq_candidate": "110001701688",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ARLAN CATULÉ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ARLAN SOARES CATULÉ FILHO",
+      "party": "UNIÃO",
+      "sq_candidate": "110001612946",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ARLETE BARROMEU",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ARLETE BARROMEU DA SILVA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635649",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ARMINDO DA CAIXA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ARMINDO GOMES NETTO",
+      "party": "AGIR",
+      "sq_candidate": "110001618151",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DR ARNALDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ARNALDO XAVIER OLIVEIRA JUNIOR",
+      "party": "PP",
+      "sq_candidate": "110001621188",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ARNILDO NETO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ARNILDO GERHARDT NETO",
+      "party": "PODE",
+      "sq_candidate": "110001604416",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "BISPO AROLDO TELLES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "AROLDO LEITE",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595922",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "AURIVAN DOURADO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "AURIVAM DOURADO ALENCAR",
+      "party": "PV",
+      "sq_candidate": "110001719781",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "BENEDITA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "BENEDITA RIBEIRO MOURA",
+      "party": "DC",
+      "sq_candidate": "110001643972",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "BRUNO BOTELHO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "BRUNO CORREA BOTELHO",
+      "party": "PDT",
+      "sq_candidate": "110001723672",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CAMILA HONDA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CAMILA DE SOUZA HONDA MARTIN PESSOA FERNANDES",
+      "party": "MDB",
+      "sq_candidate": "110001623196",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CAMILA NALEVAIKO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "CAMILA NALEVAIKO",
+      "party": "PSB",
+      "sq_candidate": "110001604913",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SUBTENENTE GUINANCIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CARLOS ALBERTO GUINANCIO COELHO",
+      "party": "PSDB",
+      "sq_candidate": "110001655618",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CARLOS AVALONE",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "CARLOS AVALONE JUNIOR",
+      "party": "PSDB",
+      "sq_candidate": "110001655604",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CARLOS LONGO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CARLOS VIANEI LONGO",
+      "party": "PTB",
+      "sq_candidate": "110001635713",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CASCILDA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "CASCILDA DE AGUIAR OLIVEIRA",
+      "party": "DC",
+      "sq_candidate": "110001643967",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CELOIR GUEDES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CELOIR TERESINHA GUEDES",
+      "party": "PDT",
+      "sq_candidate": "110001719538",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PROFESSOR CESAR LEITE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CESAR AMARAL DE SOUZA LEITE",
+      "party": "PTB",
+      "sq_candidate": "110001635572",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CESAR DO CARMO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CESAR DO CARMO ADORNO",
+      "party": "PTB",
+      "sq_candidate": "110001635706",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DELEGADO CLAUDEMIR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLAUDEMIR RIBEIRO DE SOUZA",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595932",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CLAUDETE BETT",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLAUDETE ANTONIA ALVES DA MAIA BETT",
+      "party": "MDB",
+      "sq_candidate": "110001729622",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DRA. CLAUDIA LOPES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLAUDIA MAURICIA LOPES",
+      "party": "PTB",
+      "sq_candidate": "110001635701",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DELEGADO CLAUDINEI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLAUDINEI DE SOUZA LOPES",
+      "party": "PL",
+      "sq_candidate": "110001620556",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PRESBITERO CLAUDIO COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLAUDIO DOMINGOS DA COSTA",
+      "party": "PTB",
+      "sq_candidate": "110001635699",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CLAUDIO FERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "CLAUDIO FERREIRA DE SOUZA",
+      "party": "PTB",
+      "sq_candidate": "110001635705",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CLAUDIO SENA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLAUDIO MUHAMMAD JABER",
+      "party": "PTB",
+      "sq_candidate": "110001635712",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CLEMILSON FRANÇA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CLEMILSON FRANCA DA SILVA",
+      "party": "PODE",
+      "sq_candidate": "110001604417",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CLEOMAR PILAR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLEOMAR BATISTA DO PILAR",
+      "party": "PC DO B",
+      "sq_candidate": "110001719789",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CLEUZIJAN DE SOUZA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CLEUZIJAN NEVES DE SOUZA",
+      "party": "PL",
+      "sq_candidate": "110001620563",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "GORDINTUR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CREUDSON PEREIRA DE AVILA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635645",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CRISTIANO BICÔ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CRISTIANO ALVES DE OLIVEIRA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635639",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CRISTINA DA CULTURA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "CRISTINA DOS SANTOS",
+      "party": "PP",
+      "sq_candidate": "110001729621",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MAJOR CÍCERO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "CÍCERO ANTONIO",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595923",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DAMIANE LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DAMIANE LIMA DE BARROS",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595912",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PEIXOTINHO CAMINHONEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DANIEL ANDRADE DA MOTA",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595929",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DANIEL FERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DANIEL FERREIRA MANOEL",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001655772",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DANIEL BOCA RICA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DANIEL NOGUEIRA DA COSTA",
+      "party": "DC",
+      "sq_candidate": "110001643968",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DANIEL CARCAÇA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DANIEL RODRIGO DE SOUZA",
+      "party": "PTB",
+      "sq_candidate": "110001635711",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "LUCIANO SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DARLI LUCIANO DA SILVA",
+      "party": "PODE",
+      "sq_candidate": "110001604418",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DEJAMIR SOARES ENFERMEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DEJAMIR SOUZA SOARES",
+      "party": "MDB",
+      "sq_candidate": "110001623191",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DIEGO GUIMARÃES",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "DIEGO ARRUDA VAZ GUIMARÃES",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635657",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DILEMÁRIO ALENCAR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DILEMARIO DO VALE ALENCAR",
+      "party": "PODE",
+      "sq_candidate": "110001604421",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DILMA CAMARGO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DILMA CONCEICAO DE CAMARGO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635651",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DILMAR DAL BOSCO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "DILMAR DAL BOSCO",
+      "party": "UNIÃO",
+      "sq_candidate": "110001612944",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PROFESSOR DIMORVAN",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DIMORVAN ALENCAR BRESCANCIM",
+      "party": "PSB",
+      "sq_candidate": "110001604910",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DIVINO CARLOS DIOLINDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "DIVINO CARLOS DIOLINDO ALMEIDA",
+      "party": "PSB",
+      "sq_candidate": "110001604920",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DR DIVINO HENRIQUE",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "DIVINO HENRIQUE RODRIGUES DOS SANTOS",
+      "party": "PDT",
+      "sq_candidate": "110001719539",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DIVINO CORRETOR",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "DIVINO PEREIRA DE SOUSA",
+      "party": "DC",
+      "sq_candidate": "110001643966",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DORACY",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DORACY PEREIRA DE MOURA CAMPOS",
+      "party": "AGIR",
+      "sq_candidate": "110001618152",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DULCINÉA DE SOUZA COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DULCINEA DE SOUZA COSTA",
+      "party": "PODE",
+      "sq_candidate": "110001604422",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "EBENICE AMORIM",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EBENICE RAMOS DE AMORIM",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595911",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "EDCLEY COELHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDCLAY LOPES COELHO",
+      "party": "PSB",
+      "sq_candidate": "110001604924",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "EDER MORAES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDER DE MORAES DIAS",
+      "party": "PV",
+      "sq_candidate": "110001719784",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "XUXU DAL MOLIN",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDERSON DAL MOLIN",
+      "party": "UNIÃO",
+      "sq_candidate": "110001612947",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "EDIANA FERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDIANA FERREIRA DE CAMPOS",
+      "party": "PSDB",
+      "sq_candidate": "110001655624",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "EDIANA TANARA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDIANA TANARA DE OLIVEIRA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635652",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "EDIFRANÇA TEIXEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDIFRANÇA ALVES TEIXEIRA",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001602927",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "EDILSON SAMPAIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDILSON MOTA SAMPAIO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635658",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CANTORA EDNA LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDNA GERMANO LIMA",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595928",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "EDNA SAMPAIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDNA LUZIA ALMEIDA SAMPAIO",
+      "party": "PT",
+      "sq_candidate": "110001719770",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "EDNALDO RAMOS",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EDNALDO RAMOS SILVA",
+      "party": "DC",
+      "sq_candidate": "110001729625",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ENGENHEIRO EDSON MENDES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EDSON MENDES DE FREITAS NETO",
+      "party": "PL",
+      "sq_candidate": "110001620564",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "EFRAIN CASTILHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EFRAIN DE SOUSA CASTILHO SOBRINHO",
+      "party": "PSOL",
+      "sq_candidate": "110001608795",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ELAINE ANTUNES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELAINE ANTUNES DE FRANÇA SANTOS",
+      "party": "PODE",
+      "sq_candidate": "110001604423",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ELENIR VALE VERDE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELENIR DOS SANTOS TEODORA",
+      "party": "PV",
+      "sq_candidate": "110001719782",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ELI LEAL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELI PADILHA LEAL",
+      "party": "PV",
+      "sq_candidate": "110001719777",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ELIANE HELLER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELIANE HELLER",
+      "party": "PTB",
+      "sq_candidate": "110001635702",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ELIANE XUNAKALO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELIANE RODRIGUES DE LIMA",
+      "party": "PT",
+      "sq_candidate": "110001719787",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ELINEI MACIEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELINEI CANDIDA MACIEL",
+      "party": "PSDB",
+      "sq_candidate": "110001655616",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ELISÂNGELA RENASCER",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELISÂNGELA DO ESPÍRITO SANTO SILVA",
+      "party": "PSOL",
+      "sq_candidate": "110001608797",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ELIZEU NASCIMENTO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ELIZEU FRANCISCO DO NASCIMENTO",
+      "party": "PL",
+      "sq_candidate": "110001620549",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ELIZEU PEREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ELIZEU PEREIRA DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595913",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DRA ELZA QUEIROZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ELZA LUIZ DE QUEIROZ",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635653",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "EMANOEL FLORES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EMANOEL ALVES DAS FLORES",
+      "party": "PSB",
+      "sq_candidate": "110001604927",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "EMIDIO DE SOUZA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EMIDIO ANTÔNIO DE SOUZA",
+      "party": "UNIÃO",
+      "sq_candidate": "110001612933",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ENEDIR ALVES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ENEDIR DA SILVA ALVES",
+      "party": "PTB",
+      "sq_candidate": "110001635709",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SARGENTO ERVESON",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ERVESON JONES PEREIRA DE SOUZA",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595914",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "EUDES DO PASTEL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EUDES OSORIO BORBA",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595924",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PROFESSOR EURICO ROCHA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "EURICO DE BRITO CORREA DA ROCHA",
+      "party": "PP",
+      "sq_candidate": "110001621189",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "FABINHO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "FABIO JOSÉ TARDIN",
+      "party": "PSB",
+      "sq_candidate": "110001604919",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "FABIO DE OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FABIO ROGÉRIO MARTINS DE OLIVEIRA",
+      "party": "UNIÃO",
+      "sq_candidate": "110001612937",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "FABRIZIO CISNEROS",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FABRIZIO CISNEROS COLOMBO",
+      "party": "DC",
+      "sq_candidate": "110001643976",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "FAISSAL",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "FAISSAL JORGE CALIL FILHO",
+      "party": "CIDADANIA",
+      "sq_candidate": "110001655607",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "FANIZE ALBUES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FANIZE ALBUES",
+      "party": "PT",
+      "sq_candidate": "110001719772",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "FERNANDA DA VERDADE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FERNANDA APARECIDA DOS SANTOS GOMES",
+      "party": "PODE",
+      "sq_candidate": "110001604424",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DRA. FLAVIANE RAMALHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FLAVIANE RAMALHO DOS SANTOS",
+      "party": "PTB",
+      "sq_candidate": "110001635703",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DELEGADO STRINGUETA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "FLÁVIO HENRIQUE STRINGUETA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635648",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "FRANCIS MARIS DA COMETA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCIS MARIS CRUZ",
+      "party": "PSDB",
+      "sq_candidate": "110001655623",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DA SILVA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FRANCISCO DA SILVA LEITE",
+      "party": "AGIR",
+      "sq_candidate": "110001618153",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CHICO GUARNIERI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO GUARNIERI DE LIMA",
+      "party": "PTB",
+      "sq_candidate": "110001635695",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DR. FRANCISCO CABEÇA E PESCOÇO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FRANCISCO PEREIRA FILHO",
+      "party": "MDB",
+      "sq_candidate": "110001623192",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "FRED PEREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "FREEDMAN PEREIRA DE ABREU",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595915",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "FÁBIO PIOVEZZAN",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "FÁBIO PIOVEZAN TEIXEIRA",
+      "party": "PSDB",
+      "sq_candidate": "110001655606",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "GASPAR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GASPAR DOMINGOS LAZARI",
+      "party": "PSD",
+      "sq_candidate": "110001643421",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "IRMÃO GEREMIAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GEREMIAS DA SILVA LIMA",
+      "party": "PL",
+      "sq_candidate": "110001620562",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "GESENILTON NELO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GESENILTON FIGUEIREDO NELO",
+      "party": "PTB",
+      "sq_candidate": "110001635693",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "GILBERTO FIGUEIREDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GILBERTO GOMES DE FIGUEIREDO",
+      "party": "UNIÃO",
+      "sq_candidate": "110001612938",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "GILBERTO CONFIRMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GILBERTO LOPES FILHO",
+      "party": "AGIR",
+      "sq_candidate": "110001618154",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "GILBERTO CATTANI",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "GILBERTO MOACIR CATTANI",
+      "party": "PL",
+      "sq_candidate": "110001620557",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "GILBERTO MELO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GILBERTO SCWARZ DE MELLO",
+      "party": "PL",
+      "sq_candidate": "110001620565",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "TAINA ALVES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GILIANE TAINA ALVES DA CRUZ NEVES",
+      "party": "PDT",
+      "sq_candidate": "110001719543",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PROF GILMAR MIRANDA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GILMAR MIRANDA DE ALMEIDA",
+      "party": "CIDADANIA",
+      "sq_candidate": "110001655622",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "GILSON LINDO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GILSON SIQUEIRA CAMARGO",
+      "party": "PODE",
+      "sq_candidate": "110001604425",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "GIL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GILVANETE DA SILVA TOMAS",
+      "party": "MDB",
+      "sq_candidate": "110001735500",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "GONÇALO SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "GONÇALO MENDES DA SILVA",
+      "party": "PSOL",
+      "sq_candidate": "110001608798",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PROFA GRACIELE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "GRACIELE MARQUES DOS SANTOS",
+      "party": "PT",
+      "sq_candidate": "110001719788",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PROFESSOR HENRIQUE LOPES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HENRIQUE LOPES DO NASCIMENTO",
+      "party": "PT",
+      "sq_candidate": "110001719773",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "HUGO GARCIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "HUGO HENRIQUE GARCIA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635655",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "IDILENE CABRAL",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "IDILENE RODRIGUES DOS SANTOS CABRAL DA SILVA",
+      "party": "UNIÃO",
+      "sq_candidate": "110001612934",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ILIZETH COENGA BEBÊ DA SAÚDE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ILIZETH LUIZA COENGA FERREIRA",
+      "party": "UNIÃO",
+      "sq_candidate": "110001612936",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "NASCIMENTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ISAC NASCIMENTO MARQUES",
+      "party": "UNIÃO",
+      "sq_candidate": "110001612932",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ITAMI SIRAVEGNA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ITAMI DOS SANTOS SIRAVEGNA",
+      "party": "PSD",
+      "sq_candidate": "110001701682",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PR JACKSON MESSIAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JACKSON MESSIAS DE SOUZA",
+      "party": "PTB",
+      "sq_candidate": "110001635716",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JOVEM JADIEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JADIEL SOUSA SANTOS",
+      "party": "MDB",
+      "sq_candidate": "110001623193",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JADSON BARROS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JADSON OLIVEIRA BARROS",
+      "party": "PL",
+      "sq_candidate": "110001620550",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JAIME RODRIGUES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JAIME RODRIGUES NETO",
+      "party": "PSB",
+      "sq_candidate": "110001604909",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JAMIL ABREU",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JAMIL NASSARDEN DE ABREU",
+      "party": "DC",
+      "sq_candidate": "110001643969",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CANTORA JANAINA LIMA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JANAINA LIMA DOS SANTOS",
+      "party": "PSOL",
+      "sq_candidate": "110001721637",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JANAÍNA RIVA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JANAÍNA GREYCE RIVA FAGUNDES",
+      "party": "MDB",
+      "sq_candidate": "110001623186",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JANE CARVALHO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JANE DE LIMA CARVALHO",
+      "party": "PSDB",
+      "sq_candidate": "110001655608",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JANOVAN RIOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JANOVAN RIOS DE SOUSA",
+      "party": "PSB",
+      "sq_candidate": "110001604915",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JEAN POPULAR",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JEAN CARLOS GARCIA TORRADA",
+      "party": "PL",
+      "sq_candidate": "110001620552",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PASTOR JEFERSON",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JEFERSON DE SOUZA SIQUEIRA",
+      "party": "PSD",
+      "sq_candidate": "110001701683",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JILEINE FERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JILEINE AUGUSTA FERREIRA LIMA",
+      "party": "PSD",
+      "sq_candidate": "110001701680",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JOANA D ARC",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOANA D ARC BARONI",
+      "party": "PTB",
+      "sq_candidate": "110001635700",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JOANIL SIQUEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOANIL LOURENÇO DE SIQUEIRA",
+      "party": "PODE",
+      "sq_candidate": "110001604403",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PROFESSORA JOLIANE ALMEIDA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JOLIANE ARRUDA DE ALMEIDA",
+      "party": "MDB",
+      "sq_candidate": "110001623185",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JONAS MUSIC BAR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JONAS HONORIO DE OLIVEIRA",
+      "party": "AGIR",
+      "sq_candidate": "110001618155",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JORDRÉ JANUÁRIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JORDRÉ JÚNIOR DA SILVA JANUÁRIO",
+      "party": "PODE",
+      "sq_candidate": "110001604419",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JORDÃO JORDÂNIA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "JORDÃO DOS SANTOS BRITO",
+      "party": "AGIR",
+      "sq_candidate": "110001701584",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SOLDADO BORGENS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JORGE LUIZ BORGENS DOS SANTOS",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595916",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JOSANE DIAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSANE MARIA DIAS NASCIMENTO",
+      "party": "PSD",
+      "sq_candidate": "110001643420",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JOTA MORENO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSIMAR ARRUDA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001602928",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SOUZA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSINO BENEDITO FERREIRA",
+      "party": "PODE",
+      "sq_candidate": "110001731892",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SANTEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSUALDO SANTINO DE OLIVEIRA",
+      "party": "AGIR",
+      "sq_candidate": "110001618157",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DR. JOSUE NASCIMENTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSUE ALVES NASCIMENTO",
+      "party": "PV",
+      "sq_candidate": "110001724783",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ZÉ AIRTON",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ  AIRTON DE ANDRADE",
+      "party": "PT",
+      "sq_candidate": "110001719774",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JOSÉ AMADEU",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ AMADEU DE SOUZA",
+      "party": "DC",
+      "sq_candidate": "110001643977",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ZÉ DO GÁS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ DE OLIVEIRA LIMA",
+      "party": "AGIR",
+      "sq_candidate": "110001618156",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "BOTELHO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JOSÉ EDUARDO BOTELHO",
+      "party": "UNIÃO",
+      "sq_candidate": "110001612930",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DR. EUGÊNIO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "JOSÉ EUGENIO DE PAIVA",
+      "party": "PSB",
+      "sq_candidate": "110001604908",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "BAIANO FILHO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOSÉ JOAQUIM DE SOUZA FILHO",
+      "party": "UNIÃO",
+      "sq_candidate": "110001612929",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JOSÉ JACOB",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ MENDONÇA JACOB",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595917",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ULISSES",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOSÉ ULISSES DE SOUZA",
+      "party": "DC",
+      "sq_candidate": "110001643973",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JOÃO BATISTA DO SINDSPEN",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOÃO BATISTA PEREIRA DE SOUZA",
+      "party": "PP",
+      "sq_candidate": "110001621202",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DR. JOÃO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "JOÃO JOSÉ DE MATOS",
+      "party": "MDB",
+      "sq_candidate": "110001623194",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JOÃO REIS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JOÃO MANOEL REIS FILHO",
+      "party": "PL",
+      "sq_candidate": "110001620559",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JUCELMA OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "JUCELMA OLIVEIRA DA SILVA",
+      "party": "PSD",
+      "sq_candidate": "110001701681",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JÚLIO CAMPOS",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "JÚLIO JOSÉ DE CAMPOS",
+      "party": "UNIÃO",
+      "sq_candidate": "110001612940",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PROF DR KAPITANGO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "KILWANGY KYA KAPITANGO-A-SAMBA",
+      "party": "PODE",
+      "sq_candidate": "110001604402",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SARGENTO DR LAUDICÉRIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LAUDICERIO AGUIAR MACHADO",
+      "party": "PP",
+      "sq_candidate": "110001621192",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "LAURA LEVENTI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LAURA GABRIELLE FERREIRA LEVENTI",
+      "party": "PSB",
+      "sq_candidate": "110001604929",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DAMIANI DA TV",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LEANDRO CARLOS DAMIANI",
+      "party": "PSDB",
+      "sq_candidate": "110001655615",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PROFESSOR LENNON COREZOMAÉ",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LENNON FERREIRA COREZOMAÉ",
+      "party": "PODE",
+      "sq_candidate": "110001604404",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "LUCAS BADAN",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUCAS BADAN FARIA",
+      "party": "PSB",
+      "sq_candidate": "110001724933",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "TENENTE ESTEVES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUCIANO ESTEVES CORREA COSTA",
+      "party": "PODE",
+      "sq_candidate": "110001604405",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "LUCIANO GOMES",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "LUCIANO GOMES DE OLIVEIRA",
+      "party": "DC",
+      "sq_candidate": "110001643970",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "LUCIENE FERREIRA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUCIENE FERREIRA DE SOUSA",
+      "party": "DC",
+      "sq_candidate": "110001643978",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "LÚDIO CABRAL",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "LUDIO FRANK MENDES CABRAL",
+      "party": "PT",
+      "sq_candidate": "110001719779",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DRA. LUDYMILA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUDYMILA FERREIRA DA SILVA GUIMARÃES",
+      "party": "UNIÃO",
+      "sq_candidate": "110001612941",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DR. GIMENEZ",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUIS AMILTON GIMENEZ",
+      "party": "PSD",
+      "sq_candidate": "110001643418",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "LUIZINHO MAGALHÃES",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIS CARLOS MAGALHAES SILVA",
+      "party": "PP",
+      "sq_candidate": "110001621191",
+      "state": "MT"
+    },
+    {
+      "ballot_name": " CESINHA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUIS CESAR DE LARA PINTO FILHO",
+      "party": "PL",
+      "sq_candidate": "110001620554",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "LUIZ ANTONIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUIZ ANTONIO DE OLIVEIRA",
+      "party": "PV",
+      "sq_candidate": "110001719775",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PROFESSOR LUIZINHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "LUIZ CARLOS DE ARAÚJO",
+      "party": "PDT",
+      "sq_candidate": "110001719540",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "LUIZA CABRAL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "LUIZA RODRIGUES CABRAL DA SILVA",
+      "party": "UNIÃO",
+      "sq_candidate": "110001737777",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "JUCA DO GUARANÁ FILHO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "LÍDIO BARBOSA",
+      "party": "MDB",
+      "sq_candidate": "110001623188",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MAKISUELL TEIXEIRA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MAKISUELL TEIXEIRA MOREIRA DE SOUZA",
+      "party": "DC",
+      "sq_candidate": "110001643974",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MANOEL CAMPOS DO LAVA JATO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MANOEL ESPIRITO SANTO CAMPOS",
+      "party": "AGIR",
+      "sq_candidate": "110001618158",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MARCELO BUSSIKI",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCELO EDUARDO BUSSIKI RONDON",
+      "party": "PODE",
+      "sq_candidate": "110001604406",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MARCIA NAZARÉ",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MARCIA MARIA DA SILVA NAZARÉ",
+      "party": "AGIR",
+      "sq_candidate": "110001618159",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MARCIO GREY",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCIO GREY DA SILVA SANTOS",
+      "party": "PTB",
+      "sq_candidate": "110001635696",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MARQUINHOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCO ANTONIO OLIVEIRA",
+      "party": "PSD",
+      "sq_candidate": "110001701686",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MARCO AURÉLIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCO AURÉLIO JULIEN",
+      "party": "MDB",
+      "sq_candidate": "110001623199",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DR MARCOS SANCHES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCOS ANTONIO SANCHES",
+      "party": "PSDB",
+      "sq_candidate": "110001655605",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MARCÃO DO ALHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARCOS ANTÔNIO RIBEIRO DA CRUZ",
+      "party": "PODE",
+      "sq_candidate": "110001604420",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DAVI OLIVEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCOS DAVI SANTOS OLIVEIRA",
+      "party": "PSB",
+      "sq_candidate": "110001604911",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DR MARCOS MORAES",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MARCOS DE MORAES GOMES",
+      "party": "PT",
+      "sq_candidate": "110001719786",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "TENENTE CORONEL PACCOLA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARCOS EDUARDO TICIANEL PACCOLA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635656",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CIDA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA APARECIDA CALVO",
+      "party": "DC",
+      "sq_candidate": "110001643981",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CIDA SANTANA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIA APARECIDA DA SILVA SANTANA",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595925",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "INSTRUTORA FÁTIMA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA DE FATIMA COSTA CAMPOS",
+      "party": "PP",
+      "sq_candidate": "110001621198",
+      "state": "MT"
+    },
+    {
+      "ballot_name": " BIA CALMON",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA FRANCISCA SILVA",
+      "party": "PL",
+      "sq_candidate": "110001620555",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PROFESSORA MAZÉ ARRUDA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARIA JOSÉ DE OLIVEIRA ARRUDA",
+      "party": "PL",
+      "sq_candidate": "110001620566",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MARILDES FERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARILDES FERREIRA",
+      "party": "PSB",
+      "sq_candidate": "110001604922",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MARI SOUZA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MARILEIA STEINKE DE SOUZA",
+      "party": "MDB",
+      "sq_candidate": "110001623182",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MARLI MARTINS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MARLI MARTINS DE MORAIS",
+      "party": "PTB",
+      "sq_candidate": "110001635707",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MARLUCE DA SAÚDE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARLUCE ALVES E SILVA",
+      "party": "PODE",
+      "sq_candidate": "110001731894",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MARTHA ALCIONE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARTHA ALCIONE FRANCO",
+      "party": "AGIR",
+      "sq_candidate": "110001618160",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MAURICIO CORREDOR",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "MAURICIO SANTOS DA SILVA",
+      "party": "DC",
+      "sq_candidate": "110001643982",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MAURO JUNGES",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MAURO JUNGES",
+      "party": "DC",
+      "sq_candidate": "110001643983",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MAURO SÉRGIO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MAURO SÉRGIO PEREIRA DE ASSIS",
+      "party": "MDB",
+      "sq_candidate": "110001623195",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MAX RUSSI",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "MAX JOEL RUSSI",
+      "party": "PSB",
+      "sq_candidate": "110001604916",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MAYSA LEÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MAYSA DO PRADO LEÃO GOMES",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635661",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CABO COSTA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MESSIAS DA COSTA ALMEIDA",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001602926",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MOACIR COUTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MOACIR COUTO FILHO",
+      "party": "PP",
+      "sq_candidate": "110001621199",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MOISES",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MOISES AZEVEDO WANDERLEY JUNIOR",
+      "party": "DC",
+      "sq_candidate": "110001643979",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MOISES DO JARDIM DO OURO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MOISES SERGIO TAVARES",
+      "party": "PL",
+      "sq_candidate": "110001620568",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MÁRCIO MIGUEL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "MÁRCIO GRACIL MIGUEL",
+      "party": "PL",
+      "sq_candidate": "110001620567",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "NADIELE",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "NADIELE ESTEFFANI CALDAS QUEIROZ",
+      "party": "PC DO B",
+      "sq_candidate": "110001719790",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "NAIUSA DUARTE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "NAIUSA MACHADO DUARTE",
+      "party": "PP",
+      "sq_candidate": "110001621190",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PASTOR NATANIEL DE JESUS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NATANIEL NAZARENO FERREIRA",
+      "party": "PDT",
+      "sq_candidate": "110001719541",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "NELSON SALES",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NELSON MEDEIROS DE SALES",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595926",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "NESTOR FIDELIS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NESTOR FERNANDES FIDELIS",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595927",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "NEURE REJANE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "NEURE REJANE ALVES DA SILVA",
+      "party": "CIDADANIA",
+      "sq_candidate": "110001655614",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "NILSON PORTELA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "NILSON PORTELA FERREIRA",
+      "party": "PODE",
+      "sq_candidate": "110001604407",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DRA NOELY",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "NOELY PACIENTE LUZ",
+      "party": "PL",
+      "sq_candidate": "110001620545",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "NORBERTO JUNIOR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "NORBERTO DE PAULA KOVALESKI JUNIOR",
+      "party": "PL",
+      "sq_candidate": "110001620553",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ODILZA PRETA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ODILZA TEREZINHA DA SILVA",
+      "party": "PV",
+      "sq_candidate": "110001719785",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "NININHO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "ONDANIR BORTOLINI",
+      "party": "PSD",
+      "sq_candidate": "110001643417",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DR PABLO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ORCILON DUARTE ALVES",
+      "party": "PDT",
+      "sq_candidate": "110001719536",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "OSCAR BEZERRA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "OSCAR MARTINS BEZERRA",
+      "party": "PP",
+      "sq_candidate": "110001621201",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "OSCARLINO ALVES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "OSCARLINO ALVES DE ARRUDA JUNIOR",
+      "party": "PV",
+      "sq_candidate": "110001719783",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "OSMAR ISOTON",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "OSMAR ISOTON",
+      "party": "CIDADANIA",
+      "sq_candidate": "110001655613",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SILLO BOASORTE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "OTACÍLIO DA SILVA VIEGAS",
+      "party": "MDB",
+      "sq_candidate": "110001623183",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "OZEAS VERAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "OZEAS LIMA VERAS",
+      "party": "PSB",
+      "sq_candidate": "110001604917",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "COMANDANTE OZEIAS DE SOUZA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "OZEIAS ALVES DE SOUZA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635640",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PASTOR PABLO GUERRA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PABLO LOPES GUERRA",
+      "party": "DC",
+      "sq_candidate": "110001643980",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PAULO RIBEIRO",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "PAULO JOSE SIQUEIRA RIBEIRO",
+      "party": "AGIR",
+      "sq_candidate": "110001618165",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PAULO ARAUJO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "PAULO ROBERTO ARAUJO",
+      "party": "PP",
+      "sq_candidate": "110001621200",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PRISCILA DOURADO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "PRISCILA DOURADO MARTINS DA SILVA",
+      "party": "PSB",
+      "sq_candidate": "110001604923",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DOUTORA PRISCILA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "PRISCILA VIEIRA ABBÁ",
+      "party": "PL",
+      "sq_candidate": "110001620548",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "POLICIALFEDERAL RAFAEL RANALLI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAFAEL BEAL RANALLI",
+      "party": "PL",
+      "sq_candidate": "110001620558",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "RAFAEL YONEKUBO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAFAEL DA SILVA YONEKUBO",
+      "party": "PTB",
+      "sq_candidate": "110001635697",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PROFESSOR EDVALDO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RAIMUNDO HEDVALDO COSTA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635646",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CORONEL RIDALVA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RIDALVA REIS DE SOUZA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635641",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "BETO CORRÊA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROBERTO CAMPOS CORRÊA JÚNIOR",
+      "party": "UNIÃO",
+      "sq_candidate": "110001612935",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "RODRIGÃO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "RODRIGO SERGIO GARCIA RODRIGUES",
+      "party": "AGIR",
+      "sq_candidate": "110001618161",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ROGERIO SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROGÉRIO SILVA SANTOS",
+      "party": "UNIÃO",
+      "sq_candidate": "110001612945",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "RONI MAGNANI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RONICLEI DOS SANTOS MAGNANI",
+      "party": "PSB",
+      "sq_candidate": "110001604918",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "RONIE PETERSON",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "RONIE PETERSON DIAS DA GUIA",
+      "party": "PTB",
+      "sq_candidate": "110001635694",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DRA ROSANGELA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROSANGELA SEIXAS STUDART GURGEL",
+      "party": "PDT",
+      "sq_candidate": "110001719537",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ROSE DO TRADIÇÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSELI GOMES DA SILVA RAMPAZIO",
+      "party": "PSB",
+      "sq_candidate": "110001604921",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ROSE PIRES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSEMEIRE DE SOUZA PIRES",
+      "party": "MDB",
+      "sq_candidate": "110001623189",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ROSILEY NUNES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSILEY NUNES RODRIGUES LEITE",
+      "party": "PTB",
+      "sq_candidate": "110001635715",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "MEIRE DO LANCHE",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSIMEIRE TANIA DA SILVA GONÇALVES DE MEIRA",
+      "party": "PSB",
+      "sq_candidate": "110001604914",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ROSINHA FIN",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSINHA FIN",
+      "party": "PSD",
+      "sq_candidate": "110001701684",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ROSE VITAL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "ROSIRENE VITAL DA SILVA LEITE",
+      "party": "PP",
+      "sq_candidate": "110001621195",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "RUI WOLFART",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "RUI ALBERTO WOLFART",
+      "party": "PSDB",
+      "sq_candidate": "110001655619",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SAMARA BASTOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SAMARA BASTOS COSTA",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595918",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "NETINHO COMPETITION",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SAMUEL REDES NETO",
+      "party": "PL",
+      "sq_candidate": "110001620551",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SARGENTO SANDRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SANDRA APARECIDA DA SILVA",
+      "party": "UNIÃO",
+      "sq_candidate": "110001612943",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SANDRA DAS BOTAS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SANDRA LOPES FERREIRA",
+      "party": "UNIÃO",
+      "sq_candidate": "110001612942",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SANDRA PRINA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SANDRA PRINA TORRES",
+      "party": "PP",
+      "sq_candidate": "110001621197",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CORONEL SANDRO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SANDRO BARBOSA DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595930",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SANDY DE PAULA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SANDY DE PAULA ALVES MAINARDES",
+      "party": "UNIÃO",
+      "sq_candidate": "110001612931",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SARAH",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SARAH DAMASCENO DOS SANTOS",
+      "party": "DC",
+      "sq_candidate": "110001643975",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SATURNINO DUTRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SATURNINO DUTRA CORREA",
+      "party": "PTB",
+      "sq_candidate": "110001635698",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PROF SEBASTIAN",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SEBASTIAN RAMOS",
+      "party": "CIDADANIA",
+      "sq_candidate": "110001655611",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SEBASTIÃO FERRUJA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SEBASTIAO RIBEIRO DA CRUZ",
+      "party": "PODE",
+      "sq_candidate": "110001604408",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ENG. SEBASTIÃO MACHADO REZENDE",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "SEBASTIÃO MACHADO REZENDE",
+      "party": "UNIÃO",
+      "sq_candidate": "110001612939",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SELMA DUARTE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SELMA SILVA DUARTE",
+      "party": "PODE",
+      "sq_candidate": "110001604409",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DELEGADO DR SERGIO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SERGIO RIBEIRO ARAUJO",
+      "party": "PP",
+      "sq_candidate": "110001621194",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SHEILA KLENER",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SHEILA KLENER JORGE DE SOUSA",
+      "party": "PSDB",
+      "sq_candidate": "110001655603",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SIDNEY DE PAULA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SIDNEY NASCIMENTO DE PAULO",
+      "party": "PSB",
+      "sq_candidate": "110001604926",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SILVANO AMARAL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SILVANO FERREIRA DO AMARAL",
+      "party": "MDB",
+      "sq_candidate": "110001623184",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SIMONE SOUZA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SIMONE APARECIDA DE SOUZA SILVA",
+      "party": "AGIR",
+      "sq_candidate": "110001724764",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SIMONE LAURA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SIMONE LAURA DE ALMEIDA BARROS",
+      "party": "PP",
+      "sq_candidate": "110001729620",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PROFESSOR SIVIRINO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SIVIRINO SOUZA DOS SANTOS",
+      "party": "PSD",
+      "sq_candidate": "110001643419",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SONINHA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SONIA FERREIRA MARTINS",
+      "party": "PODE",
+      "sq_candidate": "110001604410",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "STEFANYA PAIVA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "STEFANYA DE SOUZA PAIVA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635647",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "STÉFANO DO CARMO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "STEPHANO BENEVIDES DO CARMO",
+      "party": "PSD",
+      "sq_candidate": "110001701685",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SUELY CAMPOS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "SUELY BATISTA DE CAMPOS",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595919",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "SÔNIA CASSOL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "SÔNIA DE FÁTIMA CASSOL",
+      "party": "PL",
+      "sq_candidate": "110001620546",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "ENGENHEIRO NAKAMOTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "TAKAO NAKAMOTO",
+      "party": "PTB",
+      "sq_candidate": "110001635710",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "TANIA BARBOSA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "TANIA APARECIDA DA SILVA BARBOSA",
+      "party": "CIDADANIA",
+      "sq_candidate": "110001655621",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "TELMA GUERREIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "TELMA CILENE ESPIRITO SANTO DA CRUZ",
+      "party": "PSD",
+      "sq_candidate": "110001734567",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "TEREZINHA BERTINI",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "TEREZINHA BERTINI BUENO",
+      "party": "CIDADANIA",
+      "sq_candidate": "110001729011",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "TELMA DELGADO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "TERMA MARIA DE MORAES SILVA DELGADO",
+      "party": "PODE",
+      "sq_candidate": "110001604426",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "THADEU JR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "THADEU LUIZ SALGADO JUNIOR",
+      "party": "PSDB",
+      "sq_candidate": "110001655612",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "THAIS REGINA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "THAIS REGINA ARAÚJO SILVA",
+      "party": "PODE",
+      "sq_candidate": "110001604411",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "THAYANE CAMPELO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "THAYANE CAMPELO DE MOURA",
+      "party": "AGIR",
+      "sq_candidate": "110001618162",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "THIAGO SILVA",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "THIAGO ALEXANDRE RODRIGUES DA SILVA",
+      "party": "MDB",
+      "sq_candidate": "110001623190",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "UELIDA RIBEIRO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "UELIDA RIBEIRO LIMA",
+      "party": "PSDB",
+      "sq_candidate": "110001655617",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "VALCIR AMARO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VALCIR AMARO DA SILVA",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595931",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "CEL BARBOSA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "VALDEMIR BENEDITO BARBOSA",
+      "party": "DC",
+      "sq_candidate": "110001643984",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "VALDEMIR BERNARDINO VIGILANTE",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VALDEMIR BERNARDINO DA SILVA",
+      "party": "PODE",
+      "sq_candidate": "110001604412",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "VALDENIR SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VALDENIR JOSÉ DOS SANTOS",
+      "party": "MDB",
+      "sq_candidate": "110001623198",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "VALDENIRIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VALDENIRIA DUTRA FERREIRA",
+      "party": "PSB",
+      "sq_candidate": "110001604925",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "VALKIRIA BRANDÃO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VALDINEI PEREIRA OLIVEIRA",
+      "party": "CIDADANIA",
+      "sq_candidate": "110001655601",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "DRA VAL",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VALDINEIDE OVIDIO DA SILVA DIAS",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635659",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "VALDIR BARRANCO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "VALDIR MENDES BARRANCO",
+      "party": "PT",
+      "sq_candidate": "110001719771",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "VALMIR DA FARMÁCIA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "VALMIR JOSÉ DOS SANTOS",
+      "party": "PODE",
+      "sq_candidate": "110001604413",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "VALMIR MORETTO",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR QP",
+      "name": "VALMIR LUIZ MORETTO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635660",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "VALMIR TEIXEIRA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VALMIR TEIXEIRA",
+      "party": "PSB",
+      "sq_candidate": "110001604928",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "VALQUIRIA CATADORA",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VALQUIRIA PEREIRA DE BARROS",
+      "party": "PODE",
+      "sq_candidate": "110001604414",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "VALTINHO MIOTTO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VALTER MIOTTO FERREIRA",
+      "party": "MDB",
+      "sq_candidate": "110001623187",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "VALUCIO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "VALUCIO RODRIGUES DA SILVA",
+      "party": "PTB",
+      "sq_candidate": "110001635708",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "VANDA VALADARES",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VANDA VALADARES CARDOSO",
+      "party": "PV",
+      "sq_candidate": "110001719778",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "RECK JUNIOR",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VANDERLEI RECK JÚNIOR",
+      "party": "PSD",
+      "sq_candidate": "110001643422",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "VANESSA ANTONIA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "VANESSA ANTONIA DA SILVA GOZDZUIK",
+      "party": "PTB",
+      "sq_candidate": "110001635714",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "VANESSA PATRÍCIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VANESSA PATRÍCIA DE ARRUDA PEREIRA MARTINI",
+      "party": "AGIR",
+      "sq_candidate": "110001618163",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "PROFESSORA VÂNIA TRETTEL",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VANIA REGINA LADEIA TRETTEL",
+      "party": "PL",
+      "sq_candidate": "110001620561",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "VILMA BARROS",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "VILMA PAULA BARROS DE ASSIS",
+      "party": "PATRIOTA",
+      "sq_candidate": "110001595920",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "VIVIANE RIBEIRO",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "VIVIANE ELLEN RIBEIRO DE OLIVEIRA ASSIS",
+      "party": "PSD",
+      "sq_candidate": "110001701687",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "TENENTE-CORONEL VÂNIA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "VÂNIA GARCIA ROSA",
+      "party": "PL",
+      "sq_candidate": "110001620560",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "WANDERLEY PAULO",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WANDERLEY PAULO DA SILVA",
+      "party": "PP",
+      "sq_candidate": "110001621196",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "WANDERLÚCIO DA AMBULÂNCIA",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "WANDERLUCIO MOYA DUARTE",
+      "party": "AGIR",
+      "sq_candidate": "110001618164",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "WELYSON TEIXEIRA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "WELYSON PABLO TEIXEIRA",
+      "party": "DC",
+      "sq_candidate": "110001730193",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "WILSON SANTOS",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO POR MÉDIA",
+      "name": "WILSON  PEREIRA DOS SANTOS",
+      "party": "PSD",
+      "sq_candidate": "110001643414",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "WLAD MESQUITA",
+      "candidacy_status": "APTO",
+      "election_result": "SUPLENTE",
+      "name": "WLADIMIR DE MESQUITA PINTO",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635642",
+      "state": "MT"
+    },
+    {
+      "ballot_name": "TENENTE CORONEL ZILMAR",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "ZILMAR DIAS DA SILVA",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "110001635643",
+      "state": "MT"
+    }
+  ],
+  "count": 329,
+  "position": "deputado-estadual",
+  "uf": "MT"
+}

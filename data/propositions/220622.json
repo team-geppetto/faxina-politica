@@ -1,0 +1,486 @@
+{
+  "count": 48,
+  "deputy_id": 220622,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre a ampliação dos exames de triagem neonatal.",
+      "id": 2630257,
+      "numero": 2906,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630257"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui o Dia Nacional do Jazz, a ser celebrado anualmente no dia 30 de abril, em todo o território nacional.",
+      "id": 2616514,
+      "numero": 1842,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2616514"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Altera as Leis nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), e nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa), para assegurar os direitos linguísticos, identitários e culturais de pessoas surdas e surdocegas, garantir o acesso à Língua Brasileira de Sinais – Libras – e dispor sobre a oferta obrigatória de orientação interdisciplinar prévia à realização de implante coclear em crianças.",
+      "id": 2613852,
+      "numero": 1648,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2613852"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Institui a Política Nacional de Transparência e Informação Nutricional ao Consumidor de Alimentos Embalados e dispõe sobre princípios gerais de rotulagem nutricional e de advertência ao consumidor.",
+      "id": 2613065,
+      "numero": 1570,
+      "outcome": "pending",
+      "theme": "Direito e Defesa do Consumidor",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2613065"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Confere, ao Município de Bambuí, no Estado de Minas Gerais, o título de Capital Nacional da Própolis Verde.",
+      "id": 2611606,
+      "numero": 1374,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611606"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o art. 27 do Código de Águas (Decreto nº 24.643, de 10 de julho de 1934), para dispor sobre a propriedade do álveo abandonado.",
+      "id": 2584788,
+      "numero": 5839,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2584788"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Reconhece as corridas de carrinhos de rolimã como prática esportiva de caráter recreativo e cultural em todo o território nacional e dá outras providências.",
+      "id": 2578255,
+      "numero": 5460,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2578255"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Susta os efeitos do Decreto nº 12.686, de 20 de outubro de 2025, que institui a Política Nacional de Educação Especial Inclusiva e a Rede Nacional de Educação Especial Inclusiva.",
+      "id": 2577977,
+      "numero": 917,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PDL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2577977"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o art. 32 da Lei nº 9.605, de 12 de fevereiro de 1998, para dispor sobre o aumento da pena nos casos de abuso, maus-tratos, ferimento ou mutilação de animais.",
+      "id": 2552627,
+      "numero": 4231,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2552627"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), e a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet), para instituir medidas de prevenção, combate e responsabilização de conteúdos divulgados nos meios digitais que retratem crianças e adolescentes em contexto de adultização e sexualização.",
+      "id": 2545927,
+      "numero": 4014,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2545927"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para criar tipo penal específico para a lesão corporal praticada contra a mulher em razão do gênero e agravar a pena.",
+      "id": 2539182,
+      "numero": 3662,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2539182"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o inciso LXXX ao artigo 5º da Constituição Federal para tornar imprescritível os crimes sexuais quando cometidos contra menores de doze anos de idade.",
+      "id": 2504516,
+      "numero": 21,
+      "outcome": "pending",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2504516"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui a Política Nacional de Cuidado Integral às Pessoas com Neuralgia do Trigêmeo e altera a Lei nº 7.713, de 22 de dezembro de 1988, a Lei nº 8.213, de 24 de julho de 1991, e a Lei nº 8.036, de 11 de maio de 1990.",
+      "id": 2494911,
+      "numero": 1512,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2494911"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Programa Voucher Saúde da Mulher, destinado a ampliar o acesso aos exames preventivos de saúde da mulher por meio da utilização de serviços da rede privada de saúde.",
+      "id": 2485967,
+      "numero": 775,
+      "outcome": "archived",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485967"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Estabelece desconto aplicável às tarifas de energia elétrica das unidades consumidoras residenciais em que resida portador de doença ou patologia cujo tratamento ou procedimento médico pertinente requeira o uso continuado de aparelhos, equipamentos ou instrumentos que, para o seu funcionamento, demandem consumo de energia elétrica; altera as Leis nos 12.212, de 20 de janeiro de 2010, e 10.438, de 26 de abril de 2002.",
+      "id": 2485839,
+      "numero": 734,
+      "outcome": "archived",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485839"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Proíbe a utilização do polimetilmetacrilato (PMMA) como substância preenchedora em procedimentos estéticos.",
+      "id": 2485102,
+      "numero": 614,
+      "outcome": "pending",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485102"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a regulamentação do uso e comercialização de sprays de extratos vegetais e armas de choque como instrumento de defesa pessoal no território nacional e dá outras providências",
+      "id": 2478270,
+      "numero": 4814,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2478270"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui o Dia Internacional da Língua de Sinais no calendário oficial do Brasil e dá outras providências.",
+      "id": 2473269,
+      "numero": 4606,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2473269"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o §9º do artigo 166 da Constituição Federal para destinar parte dos recursos oriundos das emendas individuais a programas e ações relacionados ao Esporte.",
+      "id": 2471383,
+      "numero": 44,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2471383"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei Complementar nº79, de 7 de janeiro de 1994, e a Leinº 13.756, de 12 de dezembro de 2018, para dispor, expressamente, sobre a aplicação de recursos do Fundo Penitenciário Nacional (FUPEN) e do Fundo Nacional de Segurança Pública (FNSP) em órgãos e entidadesque implementam ações de prevenção e enfrentamento da violência contra a mulher nos âmbitos estadual e municipal.",
+      "id": 2454257,
+      "numero": 136,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2454257"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Denomina Sala “Eduardo Campos” a sala da Comissão de Ciência, Tecnologia e Inovação da Câmara dos Deputados.",
+      "id": 2449913,
+      "numero": 44,
+      "outcome": "became_law",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PRC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2449913"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o art. 47 da Lei nº 12.351, de 22 de dezembro de 2010, para incluir a Política Nacional de Cuidados entre os programas e projetos beneficiados pelo Fundo Social.",
+      "id": 2449804,
+      "numero": 2947,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2449804"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Cria o “Selo Cidade Mulher”, prêmio a ser conferido aos municípios brasileiros que se destacarem na efetividade das políticas públicas específicas para o bem-estar das mulheres.",
+      "id": 2442994,
+      "numero": 2549,
+      "outcome": "became_law",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2442994"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a regulamentação do uso de tecnologias de vigilância e coleta de dados pessoais no território nacional, complementando a Lei Geral de Proteção de Dados Pessoais (LGPD - Lei nº 13.709, de 14 de agosto de 2018) e estabelecendo diretrizes adicionais para a proteção da privacidade e dos direitos dos cidadãos.",
+      "id": 2441228,
+      "numero": 2416,
+      "outcome": "pending",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2441228"
+    },
+    {
+      "ano": 2024,
+      "ementa": "“Altera a Lei Complementar nº 79, de 7 de janeiro de 1994, que cria o Fundo Penitenciário Nacional - FUNPEN, e dá outras providências.”",
+      "id": 2436620,
+      "numero": 101,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2436620"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei Complementar nº 79, de 7 de janeiro de 1994, que cria o Fundo Penitenciário Nacional - FUNPEN, e dá outras providências.",
+      "id": 2436612,
+      "numero": 2073,
+      "outcome": "withdrawn",
+      "theme": null,
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2436612"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta art. 132-A e altera o art. 168 da Constituição Federal, para conferir autonomia orçamentária às Procuradorias dos Estados e do Distrito Federal e à Advocacia-Geral da União e seus órgãos vinculados.",
+      "id": 2432987,
+      "numero": 17,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2432987"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 13.693, de 10 de julho de 2018, para instituir o uso do cordão de fita com caricatura de mãos retratadas em aspecto multicolorido, como símbolo nacional de identificação de pessoas com doenças raras.",
+      "id": 2432309,
+      "numero": 1694,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2432309"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 10.332, de 19 de dezembro de 2001, para aumentar o financiamento de pesquisas e para a produção de medicamentos para doenças raras.",
+      "id": 2421028,
+      "numero": 758,
+      "outcome": "pending",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2421028"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a assistência psicossocial a pessoas com doenças raras e seus cuidadores",
+      "id": 2421027,
+      "numero": 757,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2421027"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 13.693, de 10 de julho de 2018, para especificar ações de conscientização sobre doenças raras.",
+      "id": 2421026,
+      "numero": 756,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2421026"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Acrescenta o inciso III ao § 3º do art. 122 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), a fim de majorar a pena se o agente praticar as condutas típicas mediante a divulgação ou a disseminação de informação inverídica ou ofensiva à honra da vítima.",
+      "id": 2419476,
+      "numero": 588,
+      "outcome": "unknown",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419476"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 11.664, de 29 de abril de 2008, que dispõe sobre a efetivação de ações de saúde que assegurem a prevenção, a detecção, o tratamento e o seguimento dos cânceres do colo uterino, de mama e colorretal no âmbito do Sistema Único de Saúde (SUS), para prever a realização de exames genéticos tumorais, visando adequação da modalidade terapêutica.",
+      "id": 2412571,
+      "numero": 5986,
+      "outcome": "archived",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2412571"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para criminalizar a manipulação não autorizada de imagem intima de mulher.",
+      "id": 2405555,
+      "numero": 5630,
+      "outcome": "archived",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2405555"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o artigo 122 do Ato das Disposições Constitucionais Transitórias.",
+      "id": 2404706,
+      "numero": 62,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2404706"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 9.615, de 24 de março de 1998, para determinar que, nos casos de manipulação de resultados, a Justiça Desportiva deverá garantir que as penalidades aplicadas sejam proporcionais e consistentes com o princípio da igualdade.",
+      "id": 2390580,
+      "numero": 4668,
+      "outcome": "unknown",
+      "theme": "Direito e Justiça",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2390580"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Tipifica as condutas de explorar loteria de apostas de quota fixa sem prévia outorga do órgão competente e de realizar, intermediar ou contribuir para a realização de aposta de quota fixa em instituição à qual não tenha sido concedida outorga pelo órgão competente .",
+      "id": 2390579,
+      "numero": 4667,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2390579"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Tipifica a conduta do gestor, dirigente ou treinador que deixar de comunicar à autoridade competente a prática de crime contra a incerteza do resultado esportivo de que teve conhecimento no exercício de suas funções ou em decorrência delas .",
+      "id": 2390577,
+      "numero": 4666,
+      "outcome": "unknown",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2390577"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 10.233, de 2001, para conceder anistia da taxa de fiscalização da Agência Nacional de Transportes Terrestres (ANTT) no período da pandemia de Covid-19, às empresas de transporte rodoviário coletivo interestadual e internacional de passageiros.",
+      "id": 2385835,
+      "numero": 4311,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2385835"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Denomina “Ala Eduardo Barbosa” o corredor de acesso às Comissões Permanentes da Câmara dos Deputados, na área limítrofe entre os Anexos 2 e 3, no pavimento térreo.",
+      "id": 2382571,
+      "numero": 106,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PRC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2382571"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 12.965, de 23 de abril de 2014, para coibir o uso, criação, distribuição e comercialização de aplicativos e programas destinados à criação de imagens ou vídeos pornográficos ou obscenos falsos.",
+      "id": 2379020,
+      "numero": 3902,
+      "outcome": "pending",
+      "theme": "Ciência, Tecnologia e Inovação",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2379020"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 10.257, de 10 de julho de 2001, para dispor sobre a inclusão de questões de gênero, raça e etnia na execução da política urbana.",
+      "id": 2374515,
+      "numero": 3637,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374515"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições), para dispor sobre regras da propaganda eleitoral gratuita de candidaturas de mulheres e de pessoas negras.",
+      "id": 2374514,
+      "numero": 3636,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374514"
+    },
+    {
+      "ano": 2023,
+      "ementa": "“Altera o art. 5º parágrafo §2º da Lei nº 8.112, de 11 de dezembro de 1990, para assegurar um mínimo de 10% de vagas nos concursos públicos que deverão ser reservados às Pessoas com Deficiências.”",
+      "id": 2368720,
+      "numero": 3033,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2368720"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Cria o Programa Tempo de Respeitar, que dispõe sobre a reflexão, conscientização e responsabilização dos autores de violência doméstica e grupos reflexivos de homens, e dá outras providências",
+      "id": 2358686,
+      "numero": 2195,
+      "outcome": "unknown",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358686"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui campanha para avaliação completa e periódica da saúde da mulher por profissional de saúde e para a promoção da conscientização acerca da importância da prevenção de doenças.",
+      "id": 2355750,
+      "numero": 1799,
+      "outcome": "unknown",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2355750"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a proibição da divulgação de imagens, vídeos ou outras informações dos autores de massacres, terrorismo ou de tiroteios violentos.",
+      "id": 2355748,
+      "numero": 1798,
+      "outcome": "unknown",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2355748"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 13.146, de 6 de julho de 2015, que institui a Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência), para dispor sobre o cordão de girassol como símbolo para identificação da pessoa com deficiência oculta ou não aparente.",
+      "id": 2349205,
+      "numero": 643,
+      "outcome": "archived",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349205"
+    }
+  ]
+}

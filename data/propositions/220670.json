@@ -1,0 +1,416 @@
+{
+  "count": 41,
+  "deputy_id": 220670,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre o Sistema Nacional de Enfrentamento da Violência contra Meninas e Mulheres e a destinação de recursos às ações de enfrentamento ao feminicídio e de garantia da vida de meninas e mulheres.",
+      "id": 2606313,
+      "numero": 41,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2606313"
+    },
+    {
+      "ano": 2026,
+      "ementa": "Dispõe sobre o enfrentamento à violência digital contra as mulheres por sua condição de mulher, com base na Lei Modelo Interamericana para Prevenir, Punir e Erradicar a Violência Digital de Gênero contra as Mulheres, elaborada no âmbito da Organização dos Estados Americanos (OEA).",
+      "id": 2605145,
+      "numero": 805,
+      "outcome": "pending",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605145"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para prever a disponibilização gratuita de protetores auriculares e abafadores de som em ambientes, cuja ruidosidade intrínseca possa se constituir em barreira ao acesso a pessoas com Transtorno do Espectro Autista (TEA)",
+      "id": 2586683,
+      "numero": 5919,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2586683"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dispõe sobre a realização periódica de exames de hemoglobina glicada, perfil lipídico e função renal para o acompanhamento dos cuidados de pessoas com diabetes e doenças associadas, no Sistema Único de Saúde (SUS) dentro do território nacional, e dá outras providências.",
+      "id": 2553944,
+      "numero": 4269,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2553944"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui a Política Nacional de Atenção Integral à Pessoa com Doença Celíaca no âmbito do Sistema Único de Saúde (SUS), e altera a Lei nº 10.674, de 16 de maio de 2003.",
+      "id": 2518960,
+      "numero": 2650,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2518960"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Institui o Dia Nacional de Conscientização sobre a Síndrome Congênita do Zika, a ser celebrado anualmente em 28 de maio.",
+      "id": 2517968,
+      "numero": 2614,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2517968"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 10.858, de 13 de abril de 2004, para incluir os preparados antissolares no Programa Farmácia Popular do Brasil.",
+      "id": 2500303,
+      "numero": 1870,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2500303"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Altera a Lei nº 11.326, de 24 de julho de 2006, para dispor sobre selo identificador dos alimentos isentos de glúten produzidos pela agricultura familiar.",
+      "id": 2490676,
+      "numero": 1293,
+      "outcome": "pending",
+      "theme": "Agricultura, Pecuária, Pesca e Extrativismo",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490676"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Dá nova redação ao inciso XIII, do artigo 7° da Constituição Federal para dispor sobre a redução da jornada de trabalho para quatro dias por semana no Brasil.",
+      "id": 2485341,
+      "numero": 8,
+      "outcome": "archived",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485341"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990, para assegurar a assistência de equipes especializadas multidisciplinares que necessariamente contem com fisioterapeutas nos serviços de saúde onde o parto for realizado.",
+      "id": 2473963,
+      "numero": 4631,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2473963"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a instalação de sistemas de Comunicação Aumentativa e Alternativa (CAA) de baixa tecnologia em espaços públicos e abertos ao público, visando à promoção da acessibilidade da pessoa com necessidades complexas de comunicação.",
+      "id": 2464780,
+      "numero": 4102,
+      "outcome": "became_law",
+      "theme": "Comunicações",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2464780"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei Complementar nº79, de 7 de janeiro de 1994, e a Leinº 13.756, de 12 de dezembro de 2018, para dispor, expressamente, sobre a aplicação de recursos do Fundo Penitenciário Nacional (FUPEN) e do Fundo Nacional de Segurança Pública (FNSP) em órgãos e entidadesque implementam ações de prevenção e enfrentamento da violência contra a mulher nos âmbitos estadual e municipal.",
+      "id": 2454257,
+      "numero": 136,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PLP",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2454257"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Dispõe sobre a triagem auditiva neonatal.",
+      "id": 2453448,
+      "numero": 3189,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453448"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o art. 47 da Lei nº 12.351, de 22 de dezembro de 2010, para incluir a Política Nacional de Cuidados entre os programas e projetos beneficiados pelo Fundo Social.",
+      "id": 2449804,
+      "numero": 2947,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2449804"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Institui a Política Nacional de Conscientização sobre o Lipedema.",
+      "id": 2443749,
+      "numero": 2610,
+      "outcome": "pending",
+      "theme": "Saúde",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2443749"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Inscreve o nome de Flora de Oliveira Lima no Livro dos Heróis e Heroínas da Pátria.",
+      "id": 2434420,
+      "numero": 1888,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2434420"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Inscreve o nome de Francisco Julião no Livro dos Heróis e Heroínas da Pátria.",
+      "id": 2434408,
+      "numero": 1886,
+      "outcome": "pending",
+      "theme": "Estrutura Fundiária",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2434408"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a Lei nº 9.263, de 12 de janeiro de 1996, para tratar da Política Nacional de Atenção Integral em Reprodução Humana Assistida, e a Lei nº 11.664, de 29 de abril de 2008, para dispor sobre o dever do Sistema Único de Saúde de garantir o acesso tempestivo a serviços de reprodução humana assistida, inclusive a criopreservação de óvulos, para mulheres em tratamento de câncer que possa afetar a sua fertilidade.",
+      "id": 2430613,
+      "numero": 1508,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430613"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o inciso X do § 22 e insere o § 21-A no art. 40 da Constituição, altera o art. 11 da Emenda Constitucional nº 103, de 12 de novembro de 2019 e revoga os §§ 1º-A, 1º-B e 1º-C do art. 149 da Constituição e o § 8º do art. 9º da Emenda Constitucional nº 103, de 2019.",
+      "id": 2419252,
+      "numero": 6,
+      "outcome": "pending",
+      "theme": "Administração Pública",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419252"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o art. 1.641 da Lei nº 10.406, de 10 de janeiro de 2002 - Código Civil.",
+      "id": 2418931,
+      "numero": 494,
+      "outcome": "pending",
+      "theme": "Direito Civil e Processual Civil",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418931"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a regulamentação da licença-paternidade prevista no inciso XIX do art. 7º da Constituição Federal e altera as Leis nº 8.212 e nº 8.213, ambas de 24 de julho de 1991, para instituir o benefício do salário-paternidade no âmbito da Previdência Social.",
+      "id": 2416586,
+      "numero": 6216,
+      "outcome": "archived",
+      "theme": "Previdência e Assistência Social",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2416586"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre os contratos especiais de estágio de aprendizagem destinados a pessoas com transtorno do espectro autista.\r\n\r\nNOVA EMENTA: Altera a Lei nº 13.667, de 17 de maio de 2018, para estabelecer medidas que favoreçam a inserção de pessoas com transtorno do espectro autista no mercado de trabalho",
+      "id": 2408709,
+      "numero": 5813,
+      "outcome": "became_law",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2408709"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o artigo 122 do Ato das Disposições Constitucionais Transitórias.",
+      "id": 2404706,
+      "numero": 62,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2404706"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Cria a lei Ana Benevides que dispõe sobre o fornecimento obrigatório e gratuito de água potável em eventos artísticos, shows e festivais de música.",
+      "id": 2404276,
+      "numero": 5539,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2404276"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera os arts. 40 e 144 da Constituição Federal para dispor sobre as Polícias Municipais.",
+      "id": 2402861,
+      "numero": 57,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2402861"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 10.893, de 13 de julho de 2004, para incluir novas disposições relacionadas aos estaleiros brasileiros e ao Fundo da Marinha Mercante (FMM)",
+      "id": 2389979,
+      "numero": 4632,
+      "outcome": "pending",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2389979"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui Regime Especial de Tributação para a importação de embarcações destinadas à reciclagem em estaleiro nacional autorizado.",
+      "id": 2389978,
+      "numero": 4631,
+      "outcome": "pending",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2389978"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera o Decreto-Lei nº 5.452, de 1º de maio de 1943, permitindo o abono ao empregado, sem prejuízo do salário, para acompanhar filho, tutelado ou qualquer outra pessoa que esteja sob sua responsabilidade legal, até os 12 (doze) anos de idade, em consultas médicas, exames complementares, internação hospitalar ou em tratamento que exija observação permanente.",
+      "id": 2388196,
+      "numero": 4514,
+      "outcome": "pending",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2388196"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Denomina “Ala Eduardo Barbosa” o corredor de acesso às Comissões Permanentes da Câmara dos Deputados, na área limítrofe entre os Anexos 2 e 3, no pavimento térreo.",
+      "id": 2382571,
+      "numero": 106,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PRC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2382571"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 12.933, de 26 de dezembro de 2013, para assegurar aos profissionais de saúde o benefício do pagamento de meia entrada.",
+      "id": 2379583,
+      "numero": 3930,
+      "outcome": "pending",
+      "theme": "Arte, Cultura e Religião",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2379583"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei das Eleições e a Lei dos Partidos Políticos para autorizar o pagamento de despesas com a segurança pessoal de candidatos no período de campanha eleitoral com recursos oriundos dos Fundos Eleitoral e Partidário.",
+      "id": 2377511,
+      "numero": 3867,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2377511"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Cria o Selo “Empresa Amiga da Amamentação”.\r\n\r\nNOVA EMENTA: Cria o selo Empresa Amiga da Amamentação, para estimular o desenvolvimento de ações de incentivo ao aleitamento materno.",
+      "id": 2374507,
+      "numero": 3635,
+      "outcome": "became_law",
+      "theme": "Indústria, Comércio e Serviços",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374507"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Tipifica como crime o estupro marital.",
+      "id": 2373120,
+      "numero": 3470,
+      "outcome": "pending",
+      "theme": "Direito Penal e Processual Penal",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2373120"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 12.513, de 26 de outubro de 2011; a Lei nº 12.764, de 27 de dezembro de 2012; e a Lei nº 13.667, de 17 de maio de 2018, para dispor sobre ações específicas para a qualificação profissional da pessoa com autismo.",
+      "id": 2373111,
+      "numero": 3469,
+      "outcome": "unknown",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2373111"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dá nova redação ao Art. 166-A  da Constituição Federal, para autorizar a Transferência Especial de recursos federais a Estados, ao Distrito Federal e a Municípios mediante emendas individuais e bancadas ao projeto de lei orçamentária anual.",
+      "id": 2362646,
+      "numero": 26,
+      "outcome": "withdrawn",
+      "theme": "Finanças Públicas e Orçamento",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2362646"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe sobre a ampliação da licença-maternidade para cento oitenta dias no âmbito da Consolidação das Leis do Trabalho, do Regime Geral de Previdência Social (RGPS), do Regime Jurídica Único dos Servidores Públicos Civis da União e do Estatuto dos Militares.",
+      "id": 2362067,
+      "numero": 2543,
+      "outcome": "archived",
+      "theme": "Administração Pública",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2362067"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui a Política de Convivência com a Seca Nordestina.",
+      "id": 2361928,
+      "numero": 2525,
+      "outcome": "pending",
+      "theme": "Meio Ambiente e Desenvolvimento Sustentável",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2361928"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Institui o Dia Nacional em Defesa da Vacina.",
+      "id": 2358912,
+      "numero": 2242,
+      "outcome": "pending",
+      "theme": "Homenagens e Datas Comemorativas",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358912"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Dispõe acerca de salas de acolhimento exclusivas para mulheres vítimas de violência nos serviços de saúde próprios e os serviços privados contratados ou conveniados que integram o Sistema Único de Saúde.\r\n\r\nNOVA EMENTA: Altera a Lei nº 8.080, de 19 de setembro de 1990 (Lei Orgânica da Saúde), para dispor sobre o atendimento de mulheres vítimas de violência em ambiente privativo e individualizado nos serviços de saúde prestados no âmbito do Sistema Único de Saúde.",
+      "id": 2358793,
+      "numero": 2221,
+      "outcome": "became_law",
+      "theme": "Direitos Humanos e Minorias",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358793"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera as Leis nº 9.433, de 8 de janeiro de 1997, que institui a Política Nacional de Recursos Hídricos, 11.445, de 5 de janeiro de 2007, que estabelece as diretrizes nacionais para o saneamento básico, e 10.257, de 10 de julho de 2001 (Estatuto da Cidade), para dispor sobre o aproveitamento da água de chuva preferencialmente para fins potáveis.",
+      "id": 2353415,
+      "numero": 1397,
+      "outcome": "pending",
+      "theme": "Cidades e Desenvolvimento Urbano",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2353415"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, aumentar a pena do crime de importação de resíduos sólidos perigosos e rejeitos.",
+      "id": 2351477,
+      "numero": 1172,
+      "outcome": "pending",
+      "theme": "Meio Ambiente e Desenvolvimento Sustentável",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351477"
+    }
+  ]
+}

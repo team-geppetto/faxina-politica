@@ -1,0 +1,13 @@
+{
+  "command": [
+    "/usr/local/bin/python",
+    "scripts/run_pipeline.py",
+    "--use-existing"
+  ],
+  "duration_seconds": 1.0,
+  "finished_at": "2026-07-02T05:50:04.402694+04:00",
+  "log_file": "pipeline_20260702_055003.log",
+  "return_code": 0,
+  "started_at": "2026-07-02T05:50:03.405995+04:00",
+  "status": "ok"
+}

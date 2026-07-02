@@ -1,0 +1,79 @@
+{
+  "candidates": [
+    {
+      "ballot_name": "ACIR GURGACZ",
+      "candidacy_status": "INAPTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ACIR MARCOS GURGACZ",
+      "party": "PDT",
+      "sq_candidate": "220001635965",
+      "state": "RO"
+    },
+    {
+      "ballot_name": "CLAUDIA MOURA",
+      "candidacy_status": "INAPTO",
+      "election_result": "#NULO",
+      "name": "CLAUDIA LUCENNA AIRES MOURA DE OLIVEIRA",
+      "party": "MDB",
+      "sq_candidate": "220001609501",
+      "state": "RO"
+    },
+    {
+      "ballot_name": "JAQUELINE CASSOL",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "DIRLAINE JAQUELINE CASSOL",
+      "party": "PP",
+      "sq_candidate": "220001609385",
+      "state": "RO"
+    },
+    {
+      "ballot_name": "EXPEDITO JUNIOR",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "EXPEDITO GONÇALVES FERREIRA JUNIOR",
+      "party": "PSD",
+      "sq_candidate": "220001713936",
+      "state": "RO"
+    },
+    {
+      "ballot_name": "JAIME BAGATTOLI",
+      "candidacy_status": "APTO",
+      "election_result": "ELEITO",
+      "name": "JAIME MAXIMINO BAGATTOLI",
+      "party": "PL",
+      "sq_candidate": "220001713729",
+      "state": "RO"
+    },
+    {
+      "ballot_name": "PASTOR JOSINELIO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "JOZINELIO MUNIZ DE OLIVEIRA",
+      "party": "PMB",
+      "sq_candidate": "220001713816",
+      "state": "RO"
+    },
+    {
+      "ballot_name": "MARIANA CARVALHO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "MARIANA FONSECA RIBEIRO CARVALHO DE MORAES",
+      "party": "REPUBLICANOS",
+      "sq_candidate": "220001614361",
+      "state": "RO"
+    },
+    {
+      "ballot_name": "DRA ROSANGELA LÁZARO",
+      "candidacy_status": "APTO",
+      "election_result": "NÃO ELEITO",
+      "name": "ROSANGELA LÁZARO DE OLIVEIRA",
+      "party": "AGIR",
+      "sq_candidate": "220001713924",
+      "state": "RO"
+    }
+  ],
+  "count": 8,
+  "position": "senador",
+  "uf": "RO"
+}

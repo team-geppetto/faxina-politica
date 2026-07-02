@@ -1,0 +1,66 @@
+{
+  "count": 6,
+  "deputy_id": 74090,
+  "propositions": [
+    {
+      "ano": 2026,
+      "ementa": "Altera a Lei nº 14.541, de 3 de abril de 2023, para dispor sobre a ampliação gradual da instalação e do funcionamento de Delegacias Especializadas de Atendimento à Mulher (Deam).",
+      "id": 2602562,
+      "numero": 485,
+      "outcome": "pending",
+      "theme": "Defesa e Segurança",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602562"
+    },
+    {
+      "ano": 2025,
+      "ementa": "Acrescenta o inciso LXXX ao artigo 5º da Constituição Federal para tornar imprescritível os crimes sexuais quando cometidos contra menores de doze anos de idade.",
+      "id": 2504516,
+      "numero": 21,
+      "outcome": "pending",
+      "theme": "Direito Constitucional",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2504516"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera o §9º do artigo 166 da Constituição Federal para destinar parte dos recursos oriundos das emendas individuais a programas e ações relacionados ao Esporte.",
+      "id": 2471383,
+      "numero": 44,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PEC",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2471383"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Modifica a Lei nº 6.088, de 16 de julho de 1974, que dispõe sobre a criação da Companhia de Desenvolvimento do Vale do São Francisco – Codevasf, para incluir a bacia hidrográfica do rio Amazonas e demais bacias hidrográficas e litorâneas do estado do Amazonas em sua jurisdição.",
+      "id": 2436633,
+      "numero": 2079,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2436633"
+    },
+    {
+      "ano": 2024,
+      "ementa": "Altera a redação do art. 8º da Lei nº 9.250, de 26 de dezembro de 1995, para permitir a dedução, da base de cálculo do imposto de renda da pessoa física (IRPF), dos gastos com equipamentos para a geração de energia elétrica a partir de fontes renováveis.",
+      "id": 2420973,
+      "numero": 752,
+      "outcome": "pending",
+      "theme": "Economia",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2420973"
+    },
+    {
+      "ano": 2023,
+      "ementa": "Reconhece a rodovia BR-319-RO/AM como infraestrutura crítica, indispensável à segurança nacional e estabelece a garantia de sua trafegabilidade nas condições que especifica.",
+      "id": 2395883,
+      "numero": 4994,
+      "outcome": "pending",
+      "theme": "Viação, Transporte e Mobilidade",
+      "type": "PL",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2395883"
+    }
+  ]
+}
