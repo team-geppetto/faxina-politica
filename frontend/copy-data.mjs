@@ -104,3 +104,15 @@ for (const name of ["votes", "votes_senado"]) {
     console.warn(`[copy-data] ${votesSource} not found; histórico de votos ficará indisponível em dev.`);
   }
 }
+
+// Fotos locais dos deputados (download_photos.py) — servidas em /photos/<id>.jpg,
+// mesmo path relativo usado por Avatar.tsx. No Docker isso vem de um volume
+// montado (nginx.conf); aqui é preciso copiar para o build estático (Pages).
+const photosSource = resolve(here, "..", "data", "photos");
+try {
+  await access(photosSource);
+  await cp(photosSource, resolve(here, "public", "photos"), { recursive: true });
+  console.log(`[copy-data] photos/ -> public/photos/`);
+} catch {
+  console.warn(`[copy-data] ${photosSource} not found; fotos locais indisponíveis (fallback remoto ativa).`);
+}
