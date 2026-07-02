@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "count": { "type": "integer" },
+    "generated_at": { "type": "string" },
+    "methodology": { "type": "object" },
+    "period": { "type": "object" },
+    "records": {
+      "items": {
+        "additionalProperties": true,
+        "properties": {
+          "attendance": { "type": "object" },
+          "authored_proposition_count": { "type": "integer" },
+          "committee_membership_count": { "type": "integer" },
+          "deputy_id": { "type": "integer" },
+          "event_count": { "type": "integer" },
+          "productivity_index": { "type": "integer" },
+          "speech_count": { "type": "integer" },
+          "vacation_or_recess": { "type": "object" }
+        },
+        "required": [
+          "deputy_id",
+          "event_count",
+          "speech_count",
+          "authored_proposition_count",
+          "committee_membership_count",
+          "attendance",
+          "vacation_or_recess",
+          "productivity_index"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "source": { "const": "camara_dados_abertos" },
+    "year": { "type": "integer" }
+  },
+  "required": ["source", "generated_at", "year", "period", "count", "methodology", "records"],
+  "type": "object"
+}

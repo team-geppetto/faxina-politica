@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "source": { "type": "string" },
+    "source_url": { "type": "string" },
+    "generated_at": { "type": "string" },
+    "count": { "type": "integer" },
+    "catalog": {
+      "type": "object",
+      "additionalProperties": { "type": ["string", "null"] }
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "additionalProperties": true,
+        "type": "object",
+        "properties": {
+          "deputy_id": { "type": "integer" },
+          "frentes_count": { "type": "integer" },
+          "frentes": { "type": "array", "items": { "type": "integer" } }
+        },
+        "required": ["deputy_id", "frentes_count", "frentes"]
+      }
+    }
+  },
+  "required": ["source", "generated_at", "count", "catalog", "records"],
+  "type": "object"
+}

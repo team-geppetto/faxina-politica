@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "ambiguous_count": { "type": "integer" },
+    "candidate_count": { "type": "integer" },
+    "count": { "type": "integer" },
+    "deputy_count": { "type": "integer" },
+    "generated_at": { "type": "string" },
+    "matched_count": { "type": "integer" },
+    "methodology": { "type": "object" },
+    "penalized_count": { "type": "integer" },
+    "reason": { "type": "string" },
+    "records": {
+      "items": {
+        "additionalProperties": true,
+        "properties": {
+          "deputy_id": { "type": "integer" },
+          "findings": {
+            "items": {
+              "additionalProperties": true,
+              "properties": {
+                "points": { "type": "integer" },
+                "type": { "type": "string" }
+              },
+              "required": ["type", "points"],
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "legal_penalty": { "type": "integer" },
+          "match_status": { "type": "string" },
+          "matched": { "type": "boolean" }
+        },
+        "required": ["deputy_id", "matched", "legal_penalty", "findings"],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "source": { "const": "tse_consulta_cand" },
+    "source_file": { "type": ["string", "null"] },
+    "source_url": { "type": "string" },
+    "status": { "enum": ["ok", "skipped"] },
+    "year": { "type": ["integer", "null"] }
+  },
+  "required": ["source", "generated_at", "status", "deputy_count", "count", "records"],
+  "type": "object"
+}

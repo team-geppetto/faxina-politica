@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "version": { "type": "integer" },
+    "generated_at": { "type": "string" },
+    "year": { "type": ["integer", "null"] },
+    "minimum_wage_monthly": { "type": "number" },
+    "minimum_wage_note": { "type": "string" },
+    "editable": { "type": "boolean" },
+    "cards": {
+      "items": {
+        "additionalProperties": true,
+        "properties": {
+          "id": { "type": "string" },
+          "kind": { "type": "string", "enum": ["stat", "comparison", "quote", "reflection"] },
+          "title": { "type": "string" },
+          "body": { "type": "string" },
+          "metric": { "type": ["string", "null"] },
+          "source": { "type": ["string", "null"] },
+          "emphasis": { "type": "string" },
+          "enabled": { "type": "boolean" },
+          "weight": { "type": "number" }
+        },
+        "required": ["id", "kind", "title", "body"],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": ["version", "generated_at", "minimum_wage_monthly", "cards"],
+  "type": "object"
+}

@@ -1,0 +1,40 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+*.py[cod]
+*.egg-info/
+.env
+.env.*
+!.env.example
+.DS_Store
+# Configuração local do Claude Code (específica da máquina, não do projeto).
+.claude/settings.local.json
+
+# --- data/ é inteiramente SAÍDA do ETL (backend/poligrafo_politico/*.py), regenerada por
+# --- scripts/run_pipeline.py e scripts/run_pipeline_senado.py — nunca editada à mão, nunca
+# --- versionada. Veja README.md/SECURITY.md para o porquê (integridade: só o pipeline escreve).
+data/cache/
+# Todos os artefatos consolidados (database.json, database_senado.json, president.json,
+# insights*.json, expenses.json, legislative.json, etc.) — regenerados pelo pipeline.
+data/*.json
+# Manifesto de integridade (FEAT — checksums) — gerado junto com os artefatos acima.
+data/CHECKSUMS.sha256
+# CSVs brutos do TSE (baixados por tse.download_consulta_cand) — grandes, regeneráveis.
+data/tse/
+# Fotos baixadas (download_photos.py / president.download_president_photo) — regeneráveis.
+data/photos/
+# Per-deputy proposition files (FEAT-35) — gerados pelo ETL, servidos por volume.
+data/propositions/
+# Camada eleitoral (FEAT-04 Fase 2) — shards por cargo/UF, gerados pelo ETL, servidos por volume.
+data/electoral/
+# Intermediários do pipeline do Senado (FEAT-04/36) — CEAPS CSV e derivados regeneráveis.
+data/senado/
+# Histórico de votação nominal por parlamentar — gerado pelo ETL, servido por volume.
+data/votes/
+data/votes_senado/
+
+# --- Insumos versionados (NÃO são saída de ETL — mantidos rastreados):
+#   data/geo/br-states.geojson  (GeoJSON de UFs, fonte externa simplificada uma vez)
+#   data/logos/TEAM-GEPPETTO.png (marca do time, usada no rodapé)
+!data/.gitkeep

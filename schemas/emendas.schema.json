@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "source": { "type": "string" },
+    "source_url": { "type": "string" },
+    "generated_at": { "type": "string" },
+    "status": { "type": "string" },
+    "year": { "type": "integer" },
+    "count": { "type": "integer" },
+    "matched_emenda_count": { "type": "integer" },
+    "total_emenda_count": { "type": "integer" },
+    "records": {
+      "type": "array",
+      "items": {
+        "additionalProperties": true,
+        "type": "object",
+        "properties": {
+          "deputy_id": { "type": "integer" },
+          "emendas_count": { "type": "integer" },
+          "valor_empenhado": { "type": "number" },
+          "valor_liquidado": { "type": "number" },
+          "valor_pago": { "type": "number" },
+          "top_funcoes": { "type": "array", "items": { "type": "string" } }
+        },
+        "required": ["deputy_id", "emendas_count", "valor_pago"]
+      }
+    }
+  },
+  "required": ["source", "generated_at", "year", "count", "records"],
+  "type": "object"
+}

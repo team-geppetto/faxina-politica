@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "count": { "type": "integer" },
+    "generated_at": { "type": "string" },
+    "methodology": { "type": "object" },
+    "periods": { "type": "array" },
+    "records": {
+      "items": {
+        "additionalProperties": true,
+        "properties": {
+          "deputy_id": { "type": "integer" },
+          "productivity_index": { "type": ["integer", "null"] },
+          "recess_activity_count": { "type": "integer" },
+          "recess_expenses": { "type": "number" },
+          "recess_signal": { "type": "string" },
+          "recess_spend_per_activity": { "type": ["number", "null"] }
+        },
+        "required": ["deputy_id", "recess_expenses", "recess_activity_count", "recess_signal"],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "source": { "type": "string" },
+    "source_url": { "type": "string" },
+    "summary": { "type": "object" },
+    "year": { "type": "integer" }
+  },
+  "required": [
+    "source",
+    "source_url",
+    "generated_at",
+    "year",
+    "periods",
+    "count",
+    "methodology",
+    "summary",
+    "records"
+  ],
+  "type": "object"
+}

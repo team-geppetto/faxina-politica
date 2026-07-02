@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "count": { "type": "integer" },
+    "generated_at": { "type": "string" },
+    "methodology": { "type": "object" },
+    "period": { "type": "object" },
+    "records": {
+      "items": {
+        "additionalProperties": true,
+        "properties": {
+          "absence_rate": { "type": ["number", "null"] },
+          "absences": { "type": "integer" },
+          "deputy_id": { "type": "integer" },
+          "has_sufficient_sample": { "type": "boolean" },
+          "name": { "type": ["string", "null"] },
+          "nominal_voting_count": { "type": "integer" },
+          "participation_rate": { "type": ["number", "null"] },
+          "party": { "type": ["string", "null"] },
+          "party_divergence_rate": { "type": ["number", "null"] },
+          "party_divergences": { "type": "integer" },
+          "state": { "type": ["string", "null"] },
+          "votes_cast": { "type": "integer" },
+          "votes_with_party_orientation": { "type": "integer" }
+        },
+        "required": [
+          "deputy_id",
+          "nominal_voting_count",
+          "votes_cast",
+          "absences",
+          "absence_rate",
+          "party_divergence_rate",
+          "has_sufficient_sample"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "source": { "const": "camara_dados_abertos" },
+    "summary": { "type": "object" }
+  },
+  "required": ["source", "generated_at", "period", "count", "summary", "methodology", "records"],
+  "type": "object"
+}

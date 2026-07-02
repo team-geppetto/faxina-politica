@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "count": { "type": "integer" },
+    "deputies": {
+      "items": {
+        "additionalProperties": true,
+        "properties": {
+          "civil_name": { "type": ["string", "null"] },
+          "email": { "type": ["string", "null"] },
+          "id": { "type": "integer" },
+          "name": { "type": ["string", "null"] },
+          "party": { "type": ["string", "null"] },
+          "state": { "type": ["string", "null"] },
+          "uri": { "type": ["string", "null"] }
+        },
+        "required": ["id", "name", "party", "state"],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "generated_at": { "type": "string" },
+    "source": { "const": "camara_dados_abertos" },
+    "source_url": { "type": "string" }
+  },
+  "required": ["source", "source_url", "generated_at", "count", "deputies"],
+  "type": "object"
+}
+

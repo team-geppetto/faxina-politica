@@ -1,0 +1,56 @@
+[project]
+name = "poligrafo-politico"
+version = "0.4.0"
+description = "Score dos Políticos — ETL cívico e apartidário que gera um Score de Integridade (0-1000) de parlamentares brasileiros a partir de dados públicos oficiais."
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.5",
+]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["backend"]
+
+[project.scripts]
+build-compensation = "poligrafo_politico.compensation:main"
+build-database = "poligrafo_politico.build_database:main"
+build-insights = "poligrafo_politico.insights:main"
+build-legal-analysis = "poligrafo_politico.legal_analysis:main"
+build-performance = "poligrafo_politico.performance:main"
+build-recess-analysis = "poligrafo_politico.recess_analysis:main"
+build-voting-analysis = "poligrafo_politico.voting_analysis:main"
+aggregate-expenses = "poligrafo_politico.expenses_aggregate:main"
+calculate-fiscal-baseline = "poligrafo_politico.fiscal_baseline:main"
+write-checksums = "poligrafo_politico.checksums:main"
+download-photos = "poligrafo_politico.download_photos:main"
+enrich-deputies = "poligrafo_politico.enrich_deputies:main"
+extract-deputies = "poligrafo_politico.extract_deputies:main"
+extract-electoral = "poligrafo_politico.electoral:main"
+extract-emendas = "poligrafo_politico.emendas:main"
+extract-expenses = "poligrafo_politico.extract_expenses:main"
+extract-frentes = "poligrafo_politico.frentes:main"
+extract-legislation = "poligrafo_politico.legislative:main"
+extract-president = "poligrafo_politico.president:main"
+extract-sanctions = "poligrafo_politico.extract_sanctions:main"
+run-pipeline = "poligrafo_politico.run_pipeline:main"
+run-pipeline-senado = "poligrafo_politico.run_pipeline_senado:main"
+worker = "poligrafo_politico.worker:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["backend"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

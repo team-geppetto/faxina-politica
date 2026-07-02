@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "generated_at": { "type": "string" },
+    "reason": { "type": "string" },
+    "sanction_count": { "type": "integer" },
+    "sanctions": {
+      "items": {
+        "additionalProperties": true,
+        "properties": {
+          "publication_url": { "type": ["string", "null"] },
+          "sanction_type": { "type": ["string", "null"] },
+          "sanctioned_name": { "type": ["string", "null"] },
+          "sanctioned_tax_id": { "type": "string" },
+          "source": { "type": "string" }
+        },
+        "required": ["source", "sanctioned_tax_id"],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "source": { "const": "portal_transparencia" },
+    "source_url": { "type": "string" },
+    "status": { "enum": ["ok", "skipped", "partial"] },
+    "supplier_tax_id_count": { "type": "integer" },
+    "queried_supplier_count": { "type": "integer" }
+  },
+  "required": [
+    "source",
+    "generated_at",
+    "status",
+    "supplier_tax_id_count",
+    "sanction_count",
+    "sanctions"
+  ],
+  "type": "object"
+}

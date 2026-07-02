@@ -1,0 +1,24 @@
+API de dados - Cadastro
+Novo usuário da API?
+Autentique-se pelo Gov.br utilizando uma conta Nível Verificado (Prata) ou Comprovado (Ouro), ou com CPF/Senha com autenticação em dois fatores, para receber uma chave de acesso (token) para utilização das APIs do Portal da Transparência. A chave será entregue no e-mail cadastrado na conta Gov.br.
+
+A autenticação pelo Gov.br deve ser feita utilizando uma das seguintes formas:
+
+Caso possua conta Nível Verificado (Prata) ou Comprovado (Ouro), selecione diretamente a opção que corresponda ao método utilizado para obtenção do selo (bancos credenciados; certificado digital; certificado digital em nuvem);
+Caso não possua conta Nível Verificado (Prata) ou Comprovado (Ouro), informe CPF e senha. Nesse caso, é necessário habilitar a verificação em duas etapas.
+A fim de garantir a estabilidade do ambiente, os seguintes limites são definidos:
+
+De 00:00 às 06:00: até 700 requisições por minuto
+Nos demais horários: 400 requisições por minuto
+APIs restritas: 180 requisições por minuto.
+As APIs restritas são:
+
+/api-de-dados/despesas/documentos-por-favorecido
+/api-de-dados/bolsa-familia-disponivel-por-cpf-ou-nis
+/api-de-dados/bolsa-familia-por-municipio
+/api-de-dados/bolsa-familia-sacado-por-nis
+/api-de-dados/auxilio-emergencial-beneficiario-por-municipio
+/api-de-dados/auxilio-emergencial-por-cpf-ou-nis
+/api-de-dados/auxilio-emergencial-por-municipio
+/api-de-dados/seguro-defeso-codigo
+Usos acima desses limites terão o token suspenso por 0 hora(s).

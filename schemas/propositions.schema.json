@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "description": "Arquivo por deputado (data/propositions/<deputy_id>.json) com a lista completa de proposições de autoria (FEAT-35).",
+  "properties": {
+    "deputy_id": { "type": "integer" },
+    "count": { "type": "integer" },
+    "propositions": {
+      "type": "array",
+      "items": {
+        "additionalProperties": true,
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer" },
+          "type": { "type": ["string", "null"] },
+          "numero": { "type": ["integer", "string", "null"] },
+          "ano": { "type": ["integer", "null"] },
+          "ementa": { "type": ["string", "null"] },
+          "theme": { "type": ["string", "null"] },
+          "outcome": { "type": "string" },
+          "url": { "type": "string" }
+        },
+        "required": ["id", "outcome", "url"]
+      }
+    }
+  },
+  "required": ["deputy_id", "count", "propositions"],
+  "type": "object"
+}

@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "Perfil factual do Presidente (FEAT-36 — Executivo, data/president.json). Sem score/percentil (n=1, sem CEAP/CEAPS/votações nominais). Produção = Medidas Provisórias.",
+  "type": "object",
+  "additionalProperties": true,
+  "properties": {
+    "source": { "type": "string" },
+    "generated_at": { "type": "string" },
+    "term_years": { "type": "array", "items": { "type": "integer" } },
+    "profile": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "name": { "type": ["string", "null"] },
+        "ballot_name": { "type": ["string", "null"] },
+        "party": { "type": ["string", "null"] },
+        "state": { "type": ["string", "null"] },
+        "candidacy_status": { "type": ["string", "null"] },
+        "election_result": { "type": ["string", "null"] },
+        "election_year": { "type": ["integer", "null"] }
+      }
+    },
+    "compensation": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "monthly_salary": { "type": "number" },
+        "source_note": { "type": "string" }
+      },
+      "required": ["monthly_salary"]
+    },
+    "executive_production": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "issued": { "type": "integer" },
+        "became_law": { "type": "integer" },
+        "archived": { "type": "integer" },
+        "rejected": { "type": "integer" },
+        "withdrawn": { "type": "integer" },
+        "pending": { "type": "integer" },
+        "propositions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "properties": {
+              "id": { "type": "integer" },
+              "type": { "type": ["string", "null"] },
+              "numero": { "type": ["integer", "string", "null"] },
+              "ano": { "type": ["integer", "null"] },
+              "ementa": { "type": ["string", "null"] },
+              "theme": { "type": ["string", "null"] },
+              "outcome": { "type": "string" },
+              "url": { "type": "string" }
+            },
+            "required": ["id", "outcome", "url"]
+          }
+        }
+      },
+      "required": ["issued", "propositions"]
+    },
+    "methodology": { "type": "object", "additionalProperties": true }
+  },
+  "required": ["profile", "compensation", "executive_production"]
+}

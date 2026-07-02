@@ -1,0 +1,84 @@
+services:
+  app:
+    build: .
+    working_dir: /app
+    environment:
+      PYTHONPATH: /app/backend
+    volumes:
+      - .:/app
+    command: bash
+
+  # Production-style static frontend: Vite/React built and served by nginx.
+  # The generated data/ directory is mounted read-only, so re-running the ETL
+  # pipeline updates the site without rebuilding the image.
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    ports:
+      - "8080:80"
+    volumes:
+      - ./data:/usr/share/nginx/html/data:ro
+      # Locally downloaded deputy photos (scripts/download_photos.py), served at /photos.
+      - ./data/photos:/usr/share/nginx/html/photos:ro
+    depends_on:
+      - app
+
+  # Local CI/CD worker (FEAT-26): runs the ETL pipeline on a daily cron (02:00 BRT),
+  # writing to the shared data/ volume that the frontend serves live. Controlled
+  # environment only — it does not publish anything (public deploy = FEAT-27, deferred).
+  #   docker compose up -d worker                       # schedule the daily run
+  #   docker compose run --rm worker python -m poligrafo_politico.worker --once   # run now
+  worker:
+    build: .
+    working_dir: /app
+    environment:
+      PYTHONPATH: /app/backend
+      TZ: Asia/Dubai
+      # Optional: read from the host env or a git-ignored .env (see .env.example).
+      PORTAL_TRANSPARENCIA_API_KEY: "${PORTAL_TRANSPARENCIA_API_KEY:-}"
+    volumes:
+      - .:/app
+    # --use-existing: refresh diário rápido (reconsolida database.json a partir dos intermediários
+    # já presentes), sem reextrair tudo. A varredura de sanções (longa) roda como processo dedicado
+    # resumível — ver README "Sanções completas (retomada incremental)".
+    # Cron diário às 02:00 no fuso Asia/Dubai (--tz).
+    command: python -m poligrafo_politico.worker --at 02:00 --tz Asia/Dubai -- --use-existing
+    restart: unless-stopped
+
+  # Dedicated, resumable sanctions sweep (FEAT-28). Long (hours): scans all ~14k suppliers,
+  # checkpointing to data/cache/sanctions/progress.jsonl so it resumes where it left off.
+  # Opt-in (profile "sweep"), so a bare `docker compose up` does not start it:
+  #   docker compose up -d sanctions          # start/resume the full sweep
+  #   docker compose logs -f sanctions        # follow progress
+  # Needs PORTAL_TRANSPARENCIA_API_KEY (from .env). Auto-resumes on crash (restart: on-failure);
+  # exits cleanly when sanctions.json reaches status "ok".
+  sanctions:
+    build: .
+    working_dir: /app
+    profiles: ["sweep"]
+    environment:
+      PYTHONPATH: /app/backend
+      TZ: America/Sao_Paulo
+      PORTAL_TRANSPARENCIA_API_KEY: "${PORTAL_TRANSPARENCIA_API_KEY:-}"
+      SANCTIONS_BUDGET_SECONDS: "${SANCTIONS_BUDGET_SECONDS:-1800}"
+    volumes:
+      - .:/app
+    command: bash scripts/sweep_sanctions.sh
+    restart: unless-stopped
+
+  # Optional hot-reload dev server: `docker compose --profile dev up frontend-dev`.
+  frontend-dev:
+    image: node:22-alpine
+    working_dir: /app/frontend
+    profiles: ["dev"]
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./frontend:/app/frontend
+      - ./data:/app/data:ro
+      - frontend_node_modules:/app/frontend/node_modules
+    command: sh -c "npm install && npm run dev -- --host 0.0.0.0"
+
+volumes:
+  frontend_node_modules:

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "count": { "type": "integer" },
+    "generated_at": { "type": "string" },
+    "records": {
+      "items": {
+        "additionalProperties": true,
+        "properties": {
+          "ceap": { "type": "object" },
+          "deputy_id": { "type": "integer" },
+          "estimated_public_cost": { "type": "object" },
+          "housing_allowance": { "type": "object" },
+          "mandate_allowance": { "type": "object" },
+          "office_staff_budget": { "type": "object" },
+          "salary": { "type": "object" },
+          "year": { "type": "integer" }
+        },
+        "required": [
+          "deputy_id",
+          "year",
+          "salary",
+          "office_staff_budget",
+          "housing_allowance",
+          "mandate_allowance",
+          "ceap",
+          "estimated_public_cost"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "source": { "type": "string" },
+    "source_notes": { "type": "object" },
+    "year": { "type": "integer" }
+  },
+  "required": ["source", "generated_at", "year", "count", "source_notes", "records"],
+  "type": "object"
+}

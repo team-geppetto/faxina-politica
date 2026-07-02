@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "Arquivo por parlamentar (data/votes/<id>.json ou data/votes_senado/<id>.json) com o histórico de votação nominal: data, descrição, o voto do parlamentar e o resultado. Servido por volume, carregado sob demanda pelo frontend.",
+  "type": "object",
+  "additionalProperties": true,
+  "properties": {
+    "deputy_id": { "type": "integer" },
+    "count": { "type": "integer" },
+    "votes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "date": { "type": ["string", "null"] },
+          "description": { "type": ["string", "null"] },
+          "matter": { "type": ["string", "null"] },
+          "ementa": { "type": ["string", "null"] },
+          "result": { "type": ["string", "null"] },
+          "vote": { "type": ["string", "null"] }
+        },
+        "required": ["vote"]
+      }
+    }
+  },
+  "required": ["deputy_id", "count", "votes"]
+}

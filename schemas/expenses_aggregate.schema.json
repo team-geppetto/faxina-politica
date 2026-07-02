@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "source": { "type": "string" },
+    "generated_at": { "type": "string" },
+    "count": { "type": "integer" },
+    "deputies": {
+      "type": "array",
+      "items": {
+        "additionalProperties": true,
+        "type": "object",
+        "properties": {
+          "deputy_id": { "type": "integer" },
+          "total_net": { "type": "number" },
+          "suppliers": {
+            "type": "array",
+            "items": {
+              "additionalProperties": true,
+              "type": "object",
+              "properties": {
+                "key": { "type": "string" },
+                "tax_id": { "type": "string" },
+                "name": { "type": ["string", "null"] },
+                "net": { "type": "number" },
+                "docs": { "type": "integer" }
+              },
+              "required": ["key", "net", "docs"]
+            }
+          }
+        },
+        "required": ["deputy_id", "total_net", "suppliers"]
+      }
+    }
+  },
+  "required": ["source", "generated_at", "count", "deputies"],
+  "type": "object"
+}

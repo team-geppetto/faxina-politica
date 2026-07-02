@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "count": { "type": "integer" },
+    "expenses": {
+      "items": {
+        "additionalProperties": true,
+        "properties": {
+          "deputy_id": { "type": "integer" },
+          "expense_type": { "type": ["string", "null"] },
+          "net_value": { "type": ["number", "null"] },
+          "supplier_name": { "type": ["string", "null"] },
+          "supplier_tax_id": { "type": ["string", "null"] },
+          "year": { "type": ["integer", "null"] }
+        },
+        "required": ["deputy_id", "year", "expense_type", "net_value"],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "generated_at": { "type": "string" },
+    "source": { "const": "camara_dados_abertos" },
+    "source_url": { "type": "string" },
+    "year": { "type": "integer" }
+  },
+  "required": ["source", "source_url", "generated_at", "year", "count", "expenses"],
+  "type": "object"
+}
+

@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "deputies": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "deputy_id": { "type": "integer" },
+          "name": { "type": ["string", "null"] },
+          "overall_average_ratio": { "type": ["number", "null"] },
+          "party": { "type": ["string", "null"] },
+          "party_average_ratio": { "type": ["number", "null"] },
+          "state": { "type": ["string", "null"] },
+          "state_average_ratio": { "type": ["number", "null"] },
+          "total_net_expenses": { "type": "number" },
+          "year": { "type": "integer" }
+        },
+        "required": ["deputy_id", "year", "total_net_expenses"],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "deputy_count": { "type": "integer" },
+    "expense_count": { "type": "integer" },
+    "generated_at": { "type": "string" },
+    "overall_average_net_expenses": { "type": "number" },
+    "party_average_net_expenses": { "type": "object" },
+    "source": { "const": "camara_dados_abertos" },
+    "state_average_net_expenses": { "type": "object" },
+    "year": { "type": "integer" }
+  },
+  "required": [
+    "source",
+    "generated_at",
+    "year",
+    "deputy_count",
+    "expense_count",
+    "overall_average_net_expenses",
+    "state_average_net_expenses",
+    "party_average_net_expenses",
+    "deputies"
+  ],
+  "type": "object"
+}
+

@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "Camada eleitoral (FEAT-04 Fase 2): índice (data/electoral/<ano>/index.json) e shards por cargo/UF (data/electoral/<ano>/<cargo>/<UF>.json) a partir do consulta_cand do TSE. Informativo, fora do score.",
+  "oneOf": [
+    {
+      "description": "index.json — contagens por cargo/UF e metadados.",
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "source": { "type": "string" },
+        "status": { "type": "string", "enum": ["ok", "skipped"] },
+        "year": { "type": ["integer", "null"] },
+        "candidate_count": { "type": "integer" },
+        "apto_count": { "type": "integer" },
+        "inapto_count": { "type": "integer" },
+        "positions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "properties": {
+              "code": { "type": "integer" },
+              "slug": { "type": "string" },
+              "label": { "type": "string" },
+              "total": { "type": "integer" },
+              "apto": { "type": "integer" },
+              "inapto": { "type": "integer" },
+              "elected": { "type": "integer" },
+              "states": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "properties": {
+                    "uf": { "type": "string" },
+                    "total": { "type": "integer" },
+                    "apto": { "type": "integer" },
+                    "inapto": { "type": "integer" },
+                    "elected": { "type": "integer" }
+                  },
+                  "required": ["uf", "total", "apto", "inapto"]
+                }
+              }
+            },
+            "required": ["code", "slug", "label", "total", "states"]
+          }
+        }
+      },
+      "required": ["source", "status", "candidate_count", "positions"]
+    },
+    {
+      "description": "Shard de candidatos de um cargo numa UF.",
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "position": { "type": "string" },
+        "uf": { "type": "string" },
+        "count": { "type": "integer" },
+        "candidates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "properties": {
+              "sq_candidate": { "type": ["string", "null"] },
+              "name": { "type": ["string", "null"] },
+              "ballot_name": { "type": ["string", "null"] },
+              "party": { "type": ["string", "null"] },
+              "state": { "type": ["string", "null"] },
+              "candidacy_status": { "type": ["string", "null"] },
+              "election_result": { "type": ["string", "null"] }
+            },
+            "required": ["name", "candidacy_status"]
+          }
+        }
+      },
+      "required": ["position", "uf", "count", "candidates"]
+    }
+  ]
+}

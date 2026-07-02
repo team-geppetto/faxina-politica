@@ -1,0 +1,22 @@
+Achados do spike (dados reais 2022)
+O julgamento das contas NÃO está em formato útil: o arquivo de prestação de contas de candidatos é 390 MB de transações (receitas/despesas), sem coluna de "aprovada/rejeitada". O julgamento das contas só existe na API DivulgaCandContas (consulta por candidato, frágil/não documentada) — não em bulk.
+
+O sinal jurídico que EXISTE no consulta_cand é a situação da candidatura (APTO/INAPTO) — e ele praticamente não se aplica aos deputados atuais:
+
+Dos realmente eleitos a Dep. Federal em 2022: 1.024 APTO, 2 INAPTO.
+Os 2 INAPTO são Deltan Dallagnol (PR) — que foi eleito mas cassado pela Justiça Eleitoral (inelegibilidade) e não está mais entre os 513 atuais.
+Ou seja: os INAPTO foram cassados e removidos → os 513 deputados em exercício são todos APTO. É exatamente a limitação que o legal_analysis já tinha encontrado.
+Conclusão honesta
+A Opção 1 (jurídico para deputados em exercício via TSE) é um beco sem saída: todos os atuais são APTO, e "contas rejeitadas" exigiria scraping per-candidato do DivulgaCandContas (frágil, sinal indireto). O desbloqueio do TSE não resolve isso para quem está no mandato.
+
+Mas o mesmo dado (DS_SITUACAO_CANDIDATURA = APTO/INAPTO) é ouro na Opção 2: na camada eleitoral, cada candidato tem sua elegibilidade ali — de graça, automatizável, e é o sinal jurídico que faz sentido para o eleitor de 2026 ("este candidato está INAPTO/inelegível?"). O caso Deltan prova que o sinal funciona; ele só "some" entre os atuais porque foi cassado.
+
+Recomendação
+Pular direto para a Opção 2 (camada eleitoral) — ela absorve o sinal jurídico onde ele tem valor real (elegibilidade por candidato), em vez de gastar esforço numa Opção 1 que os dados mostram ser vazia para os deputados atuais. Concretamente, a Opção 2 entregaria:
+
+Generalizar o ETL para candidatos por cargo/UF a partir do consulta_cand (Presidente, Governador, Senador, Dep. Federal/Estadual — todos no mesmo CSV).
+Sinal de elegibilidade APTO/INAPTO por candidato (o "jurídico" que a FEAT-29 queria, mas no lugar certo).
+Frontend com seletor de cargo + UF; protótipo com 2022 agora, pronto para 2026 quando os dados saírem em agosto.
+Isso atende ao espírito de ambas as opções: o jurídico entra (via elegibilidade), e a camada eleitoral é construída.
+
+Pergunto: seguimos a recomendação (ir para a Opção 2, levando o sinal de elegibilidade junto), ou você prefere que eu ainda tente a Opção 1 via DivulgaCandContas (per-candidato, mais frágil e com sinal indireto de "contas rejeitadas")?

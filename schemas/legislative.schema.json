@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "source": { "type": "string" },
+    "source_url": { "type": "string" },
+    "generated_at": { "type": "string" },
+    "years": { "items": { "type": "integer" }, "type": "array" },
+    "substantive_types": { "items": { "type": "string" }, "type": "array" },
+    "self_interest_rubric": { "type": "object" },
+    "count": { "type": "integer" },
+    "records": {
+      "items": {
+        "additionalProperties": true,
+        "properties": {
+          "deputy_id": { "type": "integer" },
+          "authored_substantive": { "type": "integer" },
+          "became_law": { "type": "integer" },
+          "archived": { "type": "integer" },
+          "rejected": { "type": "integer" },
+          "withdrawn": { "type": "integer" },
+          "pending": { "type": "integer" },
+          "output_index": { "type": "number" },
+          "self_interest_count": { "type": "integer" },
+          "top_themes": { "items": { "type": "string" }, "type": "array" }
+        },
+        "required": ["deputy_id", "authored_substantive", "became_law", "output_index"],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": ["source", "generated_at", "years", "count", "records"],
+  "type": "object"
+}

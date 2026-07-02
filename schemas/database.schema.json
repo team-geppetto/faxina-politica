@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "deputies": {
+      "items": {
+        "additionalProperties": true,
+        "properties": {
+          "compensation": { "type": "object" },
+          "fiscal": { "type": "object" },
+          "id": { "type": "integer" },
+          "legal": { "type": "object" },
+          "name": { "type": ["string", "null"] },
+          "party": { "type": ["string", "null"] },
+          "performance": { "type": "object" },
+          "recess_analysis": { "type": "object" },
+          "score": {
+            "additionalProperties": false,
+            "properties": {
+              "base_fiscal_penalty": { "type": "integer" },
+              "fiscal_penalty": { "type": "integer" },
+              "incoherence_penalty": { "type": "integer" },
+              "inefficiency_penalty": { "type": "integer" },
+              "integrity": { "type": "integer" },
+              "legal_penalty": { "type": "integer" },
+              "max_fiscal_penalty": { "type": "integer" },
+              "max_incoherence_penalty": { "type": "integer" },
+              "max_inefficiency_penalty": { "type": "integer" },
+              "max_legal_penalty": { "type": "integer" },
+              "sanctioned_supplier_penalty": { "type": "integer" },
+              "total_penalty": { "type": "integer" }
+            },
+            "required": [
+              "integrity",
+              "total_penalty",
+              "base_fiscal_penalty",
+              "sanctioned_supplier_penalty",
+              "fiscal_penalty",
+              "max_fiscal_penalty",
+              "legal_penalty",
+              "max_legal_penalty",
+              "inefficiency_penalty",
+              "max_inefficiency_penalty",
+              "incoherence_penalty",
+              "max_incoherence_penalty"
+            ],
+            "type": "object"
+          },
+          "state": { "type": ["string", "null"] },
+          "voting": { "type": "object" }
+        },
+        "required": [
+          "id",
+          "name",
+          "party",
+          "state",
+          "score",
+          "fiscal",
+          "legal",
+          "voting",
+          "compensation",
+          "performance"
+          ,"recess_analysis"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "fiscal_baseline": {
+      "additionalProperties": false,
+      "properties": {
+        "party_average_net_expenses": { "type": "object" },
+        "state_average_net_expenses": { "type": "object" }
+      },
+      "required": ["state_average_net_expenses", "party_average_net_expenses"],
+      "type": "object"
+    },
+    "generated_at": { "type": "string" },
+    "rankings": { "type": "object" },
+    "source": { "const": "camara_dados_abertos" },
+    "source_url": { "type": "object" },
+    "summary": { "type": "object" },
+    "year": { "type": "integer" },
+    "version": { "type": "string" }
+  },
+  "required": [
+    "version",
+    "generated_at",
+    "source",
+    "year",
+    "summary",
+    "deputies",
+    "rankings",
+    "fiscal_baseline"
+  ],
+  "type": "object"
+}
